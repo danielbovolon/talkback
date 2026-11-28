@@ -1,0 +1,167 @@
+{
+ "key": "2026-11-28",
+ "label": "Sat 28 Nov 2026",
+ "generated": "2026-11-28T15:16:25+01:00",
+ "auto": true,
+ "lesson": {
+  "body": "Timecode comes in standard frame rates: 24, 25 (the European broadcast rate), 30, and the NTSC-derived 23.976 and 29.97, which run 1000/1001 slower than 24 and 30. Longitudinal timecode (LTC) carries the address as an audio-band signal: an 80-bit word per frame, biphase-mark encoded so polarity doesn't matter. At 25 fps that is 80 × 25 = 2,000 bits per second. In a Broadcast WAV file, the start time is stored in the bext chunk's TimeReference field as a count of samples since midnight. iXML metadata usually carries the frame rate and other details alongside it.\n\nAt 29.97 fps, a frame counter that counts a full 30 frames per second falls behind the wall clock by about 3.6 seconds per hour. Drop-frame timecode fixes this by skipping frame numbers 00 and 01 at the start of every minute, except every tenth minute. That is 2 × 54 = 108 numbers per hour, matching the 108 frames of drift. No frames of picture are dropped, only labels. Drop-frame is written with a semicolon before the frames (01:00:00;00). Mixing DF and NDF on one job shifts sync further and further as time goes on.\n\nBecause timecode is only an address, two devices jammed to the same time will still drift apart if their clocks run at slightly different rates. A clock error of 1 ppm is 3.6 ms per hour. Over a 12-hour day that is about 43 ms, slightly more than one frame at 25 fps (40 ms). This is why sync boxes quote accuracy in ppm, why you re-jam at lunch on long days with older gear, and why a camera that only reads timecode at the start of a take can slip over a long interview. Locking the recorder's sample clock to a common reference (genlock, word clock, or a sync box that disciplines the sample rate) stops the drift itself, rather than just relabelling it.\n\nOn set, agree the project frame rate and DF/NDF with post before day one. Use time-of-day timecode as free run so every device shares a reference, and log what each camera actually receives. Small cameras often share one input between timecode and a mic. In post, conform from the BWF TimeReference, not from file creation times, and check sync at the end of long takes as well as the start.",
+  "inPractice": "Jam a recorder and a camera from the same sync box, roll both for an hour on a clap at the start and the end, then line up the start clap in your DAW and measure the offset at the end clap. That tells you how much the pair actually drifts and how often you need to re-jam.",
+  "keyPoints": [
+   "Timecode is a frame address (HH:MM:SS:FF), not a speed reference.",
+   "LTC uses 80 bits per frame: 2,000 bit/s at 25 fps.",
+   "29.97 DF skips frame numbers 00 and 01 every minute except each tenth minute: 108 per hour.",
+   "1 ppm clock error = 3.6 ms per hour of drift.",
+   "BWF stores start time as samples since midnight in bext TimeReference.",
+   "Genlock or word clock stops drift; jamming only resets the address."
+  ],
+  "level": "core",
+  "mistake": "Many people think 'drop frame' means frames of picture or audio are thrown away. Only the frame numbers are skipped, to keep the displayed time in step with the clock. The media itself stays continuous.",
+  "sayIt": "Timecode is like a street address stamped on every frame, so we can line things up later. It doesn't make the camera and recorder run at exactly the same speed, so on long days they can creep apart unless we re-jam or lock them to a common clock.",
+  "summary": "SMPTE timecode (SMPTE ST 12) labels each video frame with an address in hours, minutes, seconds and frames (HH:MM:SS:FF). It tells devices where they are, so separately recorded picture and sound can be lined up later. It does not set how fast each device runs. That is the job of each device's internal crystal, or of an external reference such as genlock or word clock.",
+  "terms": [
+   {
+    "def": "Longitudinal timecode: timecode carried as a biphase-mark audio-band signal on a cable or audio track, 80 bits per frame.",
+    "term": "LTC"
+   },
+   {
+    "def": "A 29.97 fps counting scheme that skips frame numbers 00 and 01 each minute except every tenth, so displayed time matches real time.",
+    "term": "Drop-frame (DF)"
+   },
+   {
+    "def": "Setting a device's timecode generator to match a master, after which it free-runs on its own clock.",
+    "term": "Jam sync"
+   },
+   {
+    "def": "Locking a device's frame or sample clock to an external reference so its running speed matches the master.",
+    "term": "Genlock"
+   },
+   {
+    "def": "The Broadcast WAV field holding the file's start time as a sample count since midnight.",
+    "term": "bext TimeReference"
+   }
+  ],
+  "title": "Timecode is an address, not a clock",
+  "topic": "Film and post"
+ },
+ "quiz": {
+  "questions": [
+   {
+    "level": "advanced",
+    "topic": "Reverb & delay",
+    "q": "A 5 ms delay is fed back on itself with high positive feedback. At which frequencies does it resonate?",
+    "options": [
+     "100 Hz, 300 Hz, 500 Hz and so on",
+     "5 kHz only",
+     "200 Hz, 400 Hz, 600 Hz and so on",
+     "500 Hz, 1 kHz, 1.5 kHz and so on"
+    ],
+    "answer": 2,
+    "explain": "A feedback comb filter reinforces frequencies whose period fits the loop a whole number of times: f = n/t = n × 200 Hz. The odd-multiple series at 100, 300, 500 Hz is where a negative-feedback loop would peak."
+   },
+   {
+    "level": "advanced",
+    "topic": "Phase & polarity",
+    "q": "Two mics pick up a snare at equal level. One is 68.6 cm farther from the snare than the other (speed of sound 343 m/s). Where is the first comb-filter notch when they are summed?",
+    "options": [
+     "500 Hz",
+     "125 Hz",
+     "250 Hz",
+     "1 kHz"
+    ],
+    "answer": 2,
+    "explain": "68.6 cm ÷ 343 m/s = 2 ms. The first notch is at 1/(2t) = 1/(0.004 s) = 250 Hz, and the following notches come every 500 Hz (750 Hz, 1.25 kHz…). The trap is using 1/t, which gives the spacing between notches, not the first notch."
+   },
+   {
+    "level": "advanced",
+    "topic": "Digital audio",
+    "q": "At a 96 kHz sample rate, how long is one 64-sample buffer?",
+    "options": [
+     "1.33 ms",
+     "0.33 ms",
+     "6.4 ms",
+     "0.67 ms"
+    ],
+    "answer": 3,
+    "explain": "64 / 96,000 = 0.000667 s, about 0.67 ms. The round-trip latency through an interface is several buffers plus converter delay, so it is always longer than one buffer."
+   },
+   {
+    "level": "intermediate",
+    "topic": "Microphones",
+    "q": "Which type of microphone shows essentially no proximity effect?",
+    "options": [
+     "A pressure-operated omni",
+     "A ribbon figure-8",
+     "A large-diaphragm cardioid",
+     "A shotgun with a supercardioid capsule"
+    ],
+    "answer": 0,
+    "explain": "Proximity effect comes from the pressure-gradient part of the response. A sealed pressure omni has none; the figure-8, being pure gradient, has the most."
+   },
+   {
+    "level": "intermediate",
+    "topic": "Compression",
+    "q": "What does parallel compression mainly do to a drum bus?",
+    "options": [
+     "Reduces the peaks of the dry signal more than series compression would",
+     "Raises quiet detail and sustain while the uncompressed path keeps the transients",
+     "Removes low-frequency rumble",
+     "Lowers the overall loudness without changing the dynamics"
+    ],
+    "answer": 1,
+    "explain": "Blending a heavily compressed copy under the dry signal lifts low-level parts, a kind of upward compression, while the dry path keeps the attacks intact. Watch for comb filtering if the compressed path has latency that is not compensated."
+   },
+   {
+    "level": "intermediate",
+    "topic": "Synthesis",
+    "q": "In simple FM synthesis, a 200 Hz carrier is modulated by a 100 Hz sine with a moderate index. Where do the sidebands fall?",
+    "options": [
+     "Only at 100 Hz and 300 Hz, whatever the index",
+     "At random inharmonic frequencies",
+     "At 200 ± n·100 Hz, giving a harmonic spectrum on a 100 Hz fundamental",
+     "At multiples of 200 Hz only"
+    ],
+    "answer": 2,
+    "explain": "FM sidebands appear at carrier ± n × modulator frequency, so here at 100, 300, 400 Hz and so on, all multiples of 100 Hz. A whole-number carrier-to-modulator ratio gives a harmonic sound; the index sets how many sidebands are strong."
+   },
+   {
+    "level": "basic",
+    "topic": "Live sound",
+    "q": "A lectern mic starts ringing before the speech is loud enough. What is usually the most effective first fix?",
+    "options": [
+     "Boost the high-mid EQ for clarity",
+     "Turn up the main PA and lower the mic gain by the same amount",
+     "Add reverb to mask the ringing",
+     "Get the mic closer to the talker's mouth"
+    ],
+    "answer": 3,
+    "explain": "Gain before feedback depends most on the talker-to-mic distance: each halving gives 6 dB. Swapping PA level for mic gain leaves the loop gain unchanged."
+   },
+   {
+    "level": "basic",
+    "topic": "Psychoacoustics",
+    "q": "At moderate listening levels, which frequency range is human hearing most sensitive to?",
+    "options": [
+     "Below 100 Hz",
+     "Around 500 Hz",
+     "Roughly 2–5 kHz",
+     "Above 15 kHz"
+    ],
+    "answer": 2,
+    "explain": "Equal-loudness contours dip most around 2–5 kHz, helped by the ear canal's resonance near 3 kHz. That is why harshness in this band is tiring and why small boosts there sound much louder."
+   },
+   {
+    "level": "basic",
+    "topic": "Connectors",
+    "q": "What does a DI box mainly do?",
+    "options": [
+     "Converts a high-impedance unbalanced instrument signal to a low-impedance balanced signal for a mic input",
+     "Adds phantom power to a dynamic microphone",
+     "Converts analogue audio to Dante",
+     "Boosts a mic signal to line level"
+    ],
+    "answer": 0,
+    "explain": "A DI matches an instrument's high-impedance, unbalanced output to a balanced, low-impedance mic input, so long cable runs stay quiet and the pickup is not loaded down. Many also give a ground lift and a pad."
+   }
+  ]
+ }
+}

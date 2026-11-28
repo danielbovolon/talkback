@@ -1,0 +1,321 @@
+{
+ "period": "day",
+ "key": "2026-11-28",
+ "label": "Sat 28 Nov 2026",
+ "range": "26 Nov – 28 Nov 2026",
+ "generated": "2026-11-28T15:16:25+01:00",
+ "auto": true,
+ "headline": "Today's sound headlines",
+ "lead": "30 new stories from 12 sound and audio news sources over the last 48 hours, including Sound On Sound, Production Expert, FOH, CineD, Gearnews and 7 more. This edition is assembled automatically from the outlets' own feeds: titles and summaries are theirs, sorted into sections. Open a story for the full article.",
+ "items": [
+  {
+   "cat": "plugins",
+   "signal": 2,
+   "auto": true,
+   "date": "2026-11-28",
+   "title": "Audiobook Checker - A Free Tool For Audiobook Producers - Is It Worth Using?",
+   "take": "Audiobook Checker is a new free tool which 23audio launched alongside its paid Voice Processor, as a free app and plugin that checks audiobook chapters against ACX's audio requirements. Matt, the developer, has spent nearly 20 years as an audio freelancer in audiobook and voiceover studios.",
+   "source": "Production Expert",
+   "url": "https://www.production-expert.com/production-expert-1/audiobook-checker-a-free-checker-for-audio-book-producers",
+   "free": true
+  },
+  {
+   "cat": "software",
+   "signal": 2,
+   "auto": true,
+   "date": "2026-11-28",
+   "title": "Melbourne Instruments update the Roto-Control",
+   "take": "Cubase and FL Studio have just become the latest DAWs to gain enhanced integration with Melbourne Instruments' motorised MIDI controller.",
+   "source": "Sound On Sound",
+   "url": "https://www.soundonsound.com/news/melbourne-instruments-update-roto-control"
+  },
+  {
+   "cat": "ai",
+   "signal": 2,
+   "auto": true,
+   "date": "2026-11-28",
+   "title": "Ableton Live 13 arrives in early 2027, a major update without AI?",
+   "take": "The upcoming Ableton Live 13 arrives in early 2027; could it be a major update without AI? When Ableton Live first appeared in 2001, it was something of a rebel. It didn’t always adhere to conventional standards, and it bridged the gap between recording and performance.",
+   "source": "Bedroom Producers Blog",
+   "url": "https://bedroomproducersblog.com/2026/11/28/ableton-live-13-beta/"
+  },
+  {
+   "cat": "live",
+   "signal": 2,
+   "auto": true,
+   "date": "2026-11-28",
+   "title": "TT Audio GTX 7C Compact Cardioid Line Array",
+   "take": "The GTX 7C is an advanced cardioid line array module engineered for precise, high-performance sound reinforcement in demanding applications.",
+   "source": "FOH",
+   "url": "https://fohonline.com/blogs/new-gear/tt-audio-gtx-7c-compact-cardioid-line-array/"
+  },
+  {
+   "cat": "instruments",
+   "signal": 2,
+   "auto": true,
+   "date": "2026-11-27",
+   "title": "5 of the Most Expensive Synths You Can Buy",
+   "take": "Feeling aspirational? Got money to burn? These are the most expensive synths on the market today.",
+   "source": "Gearnews",
+   "url": "https://www.gearnews.com/5-of-the-most-expensive-synths/"
+  },
+  {
+   "cat": "instruments",
+   "signal": 2,
+   "auto": true,
+   "date": "2026-11-27",
+   "title": "5 Minutes With: Behringer Cat : Classic Odyssey competitor from the 70s",
+   "take": "Chris from Battery Operated Orchestra takes some time to pet his<a href=\"https://clickfi...",
+   "source": "Sonicstate",
+   "url": "https://sonicstate.com/news/2026/11/27/5-minutes-with-behringer-cat/"
+  },
+  {
+   "cat": "instruments",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-11-28",
+   "title": "How Bryan Ferry’s slick signature song survived a chaotic debut at Live Aid",
+   "take": "Released in the midst of the synth-dominated ’80s, Slave To Love was like a sonic balm to the digital bombast of the age",
+   "source": "MusicRadar",
+   "url": "https://www.musicradar.com/artists/the-drummer-broke-his-snare-the-bass-was-in-a-different-tuning-gilmours-guitar-wasnt-working-properly-how-bryan-ferrys-slick-signature-song-survived-a-chaotic-debut-at-live-aid"
+  },
+  {
+   "cat": "instruments",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-11-28",
+   "title": "Waveboard iPad Modular Synth Returns as a Free Download",
+   "take": "Luke Bradford has rebuilt Waveboard, the touch-patching iPad modular synth first released in 2012. The app includes 30 editable instruments, a 38-component builder and USB and Bluetooth MIDI support.… Read More Waveboard iPad Modular Synth Returns as a Free Download",
+   "source": "Synthtopia",
+   "url": "https://www.synthtopia.com/content/2026/11/28/waveboard-ipad-modular-synth-returns-as-a-free-download/",
+   "free": true
+  },
+  {
+   "cat": "industry",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-11-28",
+   "title": "Latest Music Industry Hires: NYC Mayor’s Office of Media and Entertainment, Legends Global, Congress of Country Music, AEG, Downtown Music Publishing",
+   "take": "Here’s a recap of recent music industry hires and in-house promotions as of November 27th, 2026. If you have a job shuffle to share, we’re all ears. Send us a note to news@digitalmusicnews.com. If you’d like to post a job on our Job Board, just send us a request to noah@digitalmusicnews.com.",
+   "source": "Digital Music News",
+   "url": "https://www.digitalmusicnews.com/2026/11/27/music-industry-hires-nov-27-2026/"
+  },
+  {
+   "cat": "ai",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-11-27",
+   "title": "The New York Times Bans Photoshop 2027 for Freelancers – Hidden AI Could Mark Real Photos as AI-Generated",
+   "take": "The New York Times has told its freelance photographers not to use Adobe Photoshop 2027 (version 28.0.0 and later) on assignments for the paper.",
+   "source": "CineD",
+   "url": "https://www.cined.com/new-york-times-photoshop-2027-freelance-photographers-generative-ai-c2pa-metadata/"
+  },
+  {
+   "cat": "software",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-11-27",
+   "title": "open-field CF: Teenage Engineering OP-1 Field gets a massive unofficial feature boost",
+   "take": "open-field is a new project by LaP0573 that brings a massive unofficial feature boost to the Teenage Engineering OP-1 Field. In recent months, custom firmwares have dominated the news. Even the original Teenage Engineering OP-1 [...]",
+   "source": "Synth Anatomy",
+   "url": "https://synthanatomy.com/2026/11/open-field-cf-teenage-engineering-op-1-field-gets-a-massive-unofficial-feature-boost.html"
+  },
+  {
+   "cat": "ai",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-11-27",
+   "title": "Warner Music’s $1B YouTube windfall, Tidal banning AI music… it’s MBW’s Weekly Round-Up",
+   "take": "The biggest headlines from the past few days... Source",
+   "source": "Music Business Worldwide",
+   "url": "https://www.musicbusinessworldwide.com/from-warner-musics-billion-dollar-youtube-windfall-to-coachellas-walmart-lawsuit-its-mbws-weekly-round-up/"
+  },
+  {
+   "cat": "gear",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-11-27",
+   "title": "Radical Bundle 5 from Sound Radix",
+   "take": "Powair 2, MuteØmatic Studio and Radical1 have been added to Radical Bundle 5 alongside the original line-up of Auto-Align 2, Drum Leveler, SurferEQ 2 and Pi.",
+   "source": "Sound On Sound",
+   "url": "https://www.soundonsound.com/news/radical-bundle-5-sound-radix"
+  },
+  {
+   "cat": "plugins",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-11-27",
+   "title": "HOFA Analyzer V3 Moves Its Filter Bank Analysis To The GPU And Adds A Custom Layout Mode",
+   "take": "HOFA-Plugins released HOFA Analyzer V3 today, the latest version of its spectrum analyser and metering suite for studio and live use. Version 3 moves all processing and graphics to the GPU and doubles the available resolution.",
+   "source": "Production Expert",
+   "url": "https://www.production-expert.com/production-expert-1/hofa-analyzer-v3-moves-its-filter-bank-analysis-to-the-gpu-and-adds-a-custom-layout-mode"
+  },
+  {
+   "cat": "plugins",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-11-28",
+   "title": "Karanyi Sounds releases Brigade vocal multiplier as a FREE download",
+   "take": "Karanyi Sounds has released Brigade, a vocal multiplier plugin for macOS and Windows, as a free download for Black Friday. We covered the Brigade preregistration offer earlier this month, and the plugin is now finally available to claim.",
+   "source": "Bedroom Producers Blog",
+   "url": "https://bedroomproducersblog.com/2026/11/28/karanyi-sounds-brigade-free/",
+   "free": true
+  },
+  {
+   "cat": "live",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-11-28",
+   "title": "Total Sound Deploys NEXO on The Polar Express",
+   "take": "The Polar Express train ride comes to the Brecon Mountain Railway in South Wales for first time in 2026 as the magic of the 2004 motion picture is theatrically re-created, immersing visitors in the sights, sounds and intrigue of this classic children’s Christmas tale.",
+   "source": "FOH",
+   "url": "https://fohonline.com/newsroom/international-news/total-sound-deploys-nexo-on-the-polar-express/"
+  },
+  {
+   "cat": "gear",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-11-27",
+   "title": "Weird Music Videos: Top 5 WTF Moments From Music History",
+   "take": "Weird music videos can sometimes make or break a hit. From one-hit wonders to household names, here are 5 music videos that defied convention.",
+   "source": "Gearnews",
+   "url": "https://www.gearnews.com/weird-music-videos-5-wtf-moments-music-history/"
+  },
+  {
+   "cat": "software",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-11-27",
+   "title": "Free Audio Player For macOS & Windows : Sync Audio's SuperSample is a creative tool for manipulating and transforming audio",
+   "take": "Sync Audio has announced the release of SuperSample, a free audio player for macOS ...",
+   "source": "Sonicstate",
+   "url": "https://sonicstate.com/news/2026/11/27/free-audio-player-for-macos-windows/",
+   "free": true
+  },
+  {
+   "cat": "live",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-11-28",
+   "title": "Federal Judge Blocks ABC Early License Renewal Proceedings — FCC Criticizes the Decision as ‘Wrong on the Law’",
+   "take": "A federal judge has blocked the FCC’s “early review” of ABC’s broadcast licenses and granted a portion of the Walt Disney Company subsidiary’s preliminary injunction motion.",
+   "source": "Digital Music News",
+   "url": "https://www.digitalmusicnews.com/2026/11/27/abc-fcc-lawsuit/"
+  },
+  {
+   "cat": "plugins",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-11-28",
+   "title": "Push & Groove Releases Beadscape Core Free Granular Plugin, Based on Mutable Instruments Beads",
+   "take": "Push and Groove’s free BEADSCAPE CORE brings Mutable Instruments Beads-inspired granular processing to a DAW, with live audio input, an internal wave oscillator, tempo-synced grains and four texture modes.… Read More Push & Groove Releases Beadscape Core Free Granular Plugin, Based on Mutable…",
+   "source": "Synthtopia",
+   "url": "https://www.synthtopia.com/content/2026/11/27/push-groove-releases-beadscape-core-free-granular-plugin-based-on-mutable-instruments-beads/",
+   "free": true
+  },
+  {
+   "cat": "post",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-11-27",
+   "title": "Leitz Photographica Auction 49 – 220° Fisheye-Nikkor 6mm, One-Off Leica BOX Prototype and Lomo Anamorphics",
+   "take": "Tomorrow, November 28, 2026, Leitz Photographica Auction holds its 49th camera auction in Wetzlar, Germany, with 514 lots in the catalog. For me, the most exciting lot is not a Leica: it is the legendary Fisheye-Nikkor 2.8/6mm with its 220° angle of view.",
+   "source": "CineD",
+   "url": "https://www.cined.com/leitz-photographica-auction-49-fisheye-nikkor-6mm-leica-box-prototype-lomo-anamorphic/"
+  },
+  {
+   "cat": "gear",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-11-27",
+   "title": "Chad Smith joins Wu-Tang Clan for barnstorming Thanksgiving halftime show",
+   "take": "Show was executive produced by Eminem and his manager",
+   "source": "MusicRadar",
+   "url": "https://www.musicradar.com/artists/shows-festivals/chad-smith-joins-wu-tang-clan-for-barnstorming-thanksgiving-halftime-show"
+  },
+  {
+   "cat": "instruments",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-11-27",
+   "title": "Behringer CS Mini: the budget-friendly Yamaha CS-inspired analog synth – ready for pre-order",
+   "take": "Behringer CS Mini is a new 1-oscillator mini analog Synthesizer inspired by the legendary Yamaha CS-80: official info and video. Update: it’s ready for pre-order for 119€ from Thomann For several months, the Behringer CS [...]",
+   "source": "Synth Anatomy",
+   "url": "https://synthanatomy.com/2026/11/behringer-cs-mini-do-you-want-a-3-voice-cs-80-inspired-portable-analog-synth.html"
+  },
+  {
+   "cat": "software",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-11-28",
+   "title": "Akai Professional MPC Sample update brings community-built FX and brand-new features",
+   "take": "It’s been a busy period for Akai Professional, and for MPC users, it feels like Christmas came early. The flagship MPC 3 workflow officially rolled out of beta a few weeks ago, and now it’s time for the MPC Sample to welcome some significant changes.",
+   "source": "Bedroom Producers Blog",
+   "url": "https://bedroomproducersblog.com/2026/11/28/akai-professional-mpc-sample-update/"
+  },
+  {
+   "cat": "live",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-11-28",
+   "title": "Pliant Technologies CrewCom Flex Now Shipping in the U.S.",
+   "take": "Pliant Technologies’ highly anticipated CrewCom Flex matrix intercom line is now shipping in the United States.",
+   "source": "FOH",
+   "url": "https://fohonline.com/blogs/new-gear/pliant-technologies-crewcom-flex-now-shipping-in-the-u-s/"
+  },
+  {
+   "cat": "instruments",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-11-27",
+   "title": "Hardware FM Synth Uses Original Yamaha Chip : Amiteque Electronics introduces the Amiteque FM-01",
+   "take": "Amiteque Electronics , an independent Canadian electronic musical instrument manufacturer has introdu...",
+   "source": "Sonicstate",
+   "url": "https://sonicstate.com/news/2026/11/27/hardware-fm-synth-uses-original-yamaha-chip/"
+  },
+  {
+   "cat": "gear",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-11-27",
+   "title": "Gift Ideas for Guitarists: Check out These Effects Pedals for Every Budget!",
+   "take": "Looking for gift ideas for guitarists? A loved one, a friend, or even yourself? Check out these pedals. There are suggestions for every budget.",
+   "source": "Gearnews",
+   "url": "https://www.gearnews.com/gift-ideas-for-guitarists-guitar/"
+  },
+  {
+   "cat": "industry",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-11-27",
+   "title": "Live Nation Data Breach Impacted 1,394 People (and Counting)—State AGs Raising Questions Over Delayed Notifications",
+   "take": "A Live Nation data breach leads state attorneys general to raise questions over the 53-day gap between the incident and Live Nation notifying its customers.",
+   "source": "Digital Music News",
+   "url": "https://www.digitalmusicnews.com/2026/11/27/live-nation-data-breach-impact/"
+  },
+  {
+   "cat": "software",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-11-27",
+   "title": "Open-Source MTRX-1K Recreates The Classic Oberheim Matrix-1000",
+   "take": "MTRX-1K recreates the Oberheim Matrix-1000 by running its original firmware, with an expanded patch editor, up to 24-voice polyphony, integrated effects and open-source code.… Read More Open-Source MTRX-1K Recreates The Classic Oberheim Matrix-1000",
+   "source": "Synthtopia",
+   "url": "https://www.synthtopia.com/content/2026/11/27/open-source-mtrx-1k-recreates-the-classic-oberheim-matrix-1000/"
+  },
+  {
+   "cat": "gear",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-11-27",
+   "title": "Behind the scenes at the recording of Band Aid's Do They Know It's Christmas?",
+   "take": "\"I had to record all these vocals and mix the record that night. It was a 24-hour gig\": the recording engineer behind the first great charity record reveals all",
+   "source": "MusicRadar",
+   "url": "https://www.musicradar.com/artists/bands/behind-the-scenes-at-the-recording-of-band-aids-do-they-know-its-christmas"
+  }
+ ],
+ "craft": {
+  "body": "Two stories this week point the same way. The Frankfurt court decided a lyrics case on sworn evidence of a human draft, and Reservoir's suits turn on what was copied into training data. In both, records decided the argument.\n\nMake it routine: keep dated drafts, session notes saying who played, wrote or generated each part, and the exact tool and version for anything AI-assisted. Store them with the project backup, and put a line in your contracts about whether recordings may be used to train AI. It costs minutes per session and can be worth a lot later.",
+  "title": "Keep a paper trail of who made what"
+ }
+}
