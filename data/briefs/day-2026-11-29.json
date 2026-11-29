@@ -1,0 +1,190 @@
+{
+ "period": "day",
+ "key": "2026-11-29",
+ "label": "Sun 29 Nov 2026",
+ "range": "27 Nov – 29 Nov 2026",
+ "generated": "2026-11-29T15:20:02+01:00",
+ "auto": true,
+ "headline": "Today's sound headlines",
+ "lead": "17 new stories from 7 sound and audio news sources over the last 48 hours, including Sound On Sound, CineD, Gearnews, MusicRadar, Synthtopia and 2 more. This edition is assembled automatically from the outlets' own feeds: titles and summaries are theirs, sorted into sections. Open a story for the full article.",
+ "items": [
+  {
+   "cat": "plugins",
+   "signal": 2,
+   "auto": true,
+   "date": "2026-11-29",
+   "title": "Boroz: Free plug-in from fedDSP",
+   "take": "Said to be “the easiest way to turn your sound all the way to 11”, fedDSP’s latest release brings together compression, transformer-style saturation and tone shaping in a simple plug-in that’s said to be particularly effective on parallel busses.",
+   "source": "Sound On Sound",
+   "url": "https://www.soundonsound.com/news/boroz-free-plug-feddsp",
+   "free": true
+  },
+  {
+   "cat": "plugins",
+   "signal": 2,
+   "auto": true,
+   "date": "2026-11-29",
+   "title": "Valhalla Supermassive Update, Siren, BR108: Free Plugins of the Week",
+   "take": "Supermassive gets a big update, Siren might be the best free Melodyne alternative, and BR108 brings British console vibes to your DAW.",
+   "source": "Gearnews",
+   "url": "https://www.gearnews.com/supermassive-siren-br108-free-plugins/",
+   "free": true
+  },
+  {
+   "cat": "software",
+   "signal": 2,
+   "auto": true,
+   "date": "2026-11-28",
+   "title": "Exclusive premiere: Markus Guentner revisits classic album, 25 years later",
+   "take": "Markus Guentner's In Moll lives in the same timeless space as contemporaries Ulf Lohmann, Dettinger, and Wolfgang Voigt, all of whom defined the early-00s \"pop ambient\" sound with classic releases on Kompakt.",
+   "source": "CDM",
+   "url": "https://cdm.link/in-moll-reworks-premiere/"
+  },
+  {
+   "cat": "gear",
+   "signal": 2,
+   "auto": true,
+   "date": "2026-11-29",
+   "title": "Remembering George Harrison: The 5 post-Beatles songs you need to hear",
+   "take": "“I’m not a great lyricist or songwriter or producer. It's when you put all these things together — that makes me”",
+   "source": "MusicRadar",
+   "url": "https://www.musicradar.com/artists/remembering-george-harrison-the-5-post-beatles-songs-you-need-to-hear"
+  },
+  {
+   "cat": "ai",
+   "signal": 2,
+   "auto": true,
+   "date": "2026-11-29",
+   "title": "David Fincher Explains AI Use in Cliff Booth – Re-Lipped Takes and a Future Where Only the Master Is Shot",
+   "take": "David Fincher has confirmed that AI was used in the post-production of “The Further Mis-Adventures of Cliff Booth” to re-lip shots when the best line reading and the best picture came from different takes.",
+   "source": "CineD",
+   "url": "https://www.cined.com/david-fincher-explains-ai-use-in-cliff-booth-re-lipped-takes-and-a-future-where-only-the-master-is-shot/"
+  },
+  {
+   "cat": "instruments",
+   "signal": 2,
+   "auto": true,
+   "date": "2026-11-29",
+   "title": "MUTAVIA II Combines Two Mutation Sequencers In A Patchable iOS Synth",
+   "take": "Alessandro Guardascione’s MUTAVIA II pairs two interacting mutation sequencers with a patchable synthesis engine, combining generative sequencing, FM, ring modulation and wavefolding in a standalone iPhone and iPad instrument and AUv3 plugin.… Read More MUTAVIA II Combines Two Mutation Sequencers…",
+   "source": "Synthtopia",
+   "url": "https://www.synthtopia.com/content/2026/11/28/mutavia-ii-combines-two-mutation-sequencers-in-a-patchable-ios-synth/"
+  },
+  {
+   "cat": "software",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-11-28",
+   "title": "Joakim Eriksson fm1-dock: multiple synth firmwares for the FM-1 and SMK-37 in one package",
+   "take": "Joakim Eriksson fm1-dock is a new custom firmware that bundles multiple M-VAVE FM-1 synth firmwares into a single one. Thanks to its many alternative firmwares, the M-VAVE FM-1 has become one of 2026’s most hyped [...]",
+   "source": "Synth Anatomy",
+   "url": "https://synthanatomy.com/2026/11/joakim-eriksson-fm1-dock-multiple-synth-firmwares-for-the-fm-1-and-smk-37-in-one-package.html"
+  },
+  {
+   "cat": "instruments",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-11-28",
+   "title": "How Eric Persing Created the Most Famous Sounds of All Time",
+   "take": "Got an hour and a half to spare this weekend? Find out how Eric Persing created some of the most iconic presets in synth history.",
+   "source": "Gearnews",
+   "url": "https://www.gearnews.com/eric-persing-interview-synth/"
+  },
+  {
+   "cat": "gear",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-11-29",
+   "title": "Mike Love, Beach Boys co-founder and only constant member, dies aged 85",
+   "take": "Mike Love, Beach Boys co-founder and only constant member, dies aged 85",
+   "source": "MusicRadar",
+   "url": "https://www.musicradar.com/artists/singers-songwriters/mike-love-tributes-rip"
+  },
+  {
+   "cat": "software",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-11-29",
+   "title": "KickSide SideKick Turns The M-VAVE FM-1 Into A Song-Learning Practice Tool",
+   "take": "KickSide SideKick is a free beta firmware for the M-VAVE FM-1 that plays backing arrangements while showing muted parts as chords, keyboard notes, ukulele shapes or bass tablature.… Read More KickSide SideKick Turns The M-VAVE FM-1 Into A Song-Learning Practice Tool",
+   "source": "Synthtopia",
+   "url": "https://www.synthtopia.com/content/2026/11/28/kickside-sidekick-turns-the-m-vave-fm-1-into-a-song-learning-practice-tool/"
+  },
+  {
+   "cat": "plugins",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-11-28",
+   "title": "NUSofting Sinnah 2.0: free complex oscillator synth plugin gets a major update",
+   "take": "NUSofting Sinnah 2.0 is a free major update for its free complex oscillator Synthesizer plugin, now compatible with the latest macOS and Windows systems. Ten years ago, the Italian indie developer NUSofting released Sinnah, an [...]",
+   "source": "Synth Anatomy",
+   "url": "https://synthanatomy.com/2026/11/nusofting-sinnah-2-0-free-complex-oscillator-synth-gets-a-major-update.html",
+   "free": true
+  },
+  {
+   "cat": "instruments",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-11-28",
+   "title": "Sottovoce DSP Sotto Sampler Combines Multi-Song Chopping And Stem Separation",
+   "take": "Sottovoce DSP's Sotto Sampler combines automatic chopping, pitch and time controls, stem separation and multi-track performance in one plug-in for building new parts from several recordings.… Read More Sottovoce DSP Sotto Sampler Combines Multi-Song Chopping And Stem Separation",
+   "source": "Synthtopia",
+   "url": "https://www.synthtopia.com/content/2026/11/28/sottovoce-dsp-sotto-sampler-combines-multi-song-chopping-and-stem-separation/"
+  },
+  {
+   "cat": "instruments",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-11-28",
+   "title": "Ultimate Patches releases Behringer Wave patch library with 300 new sounds",
+   "take": "Ultimate Patches has released a new patch library with 300 new sounds for the Behringer Wave hybrid Synthesizer. The Behringer Wave is certainly one of the vintage clones that many people have been looking forward [...]",
+   "source": "Synth Anatomy",
+   "url": "https://synthanatomy.com/2026/11/ultimate-patches-releases-behringer-wave-patch-library-with-300-new-sounds.html"
+  },
+  {
+   "cat": "plugins",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-11-28",
+   "title": "The greatest free plugin of all time just got a big update",
+   "take": "Or to put it another way: Hey, did you know Valhalla Supermassive 6 is out?",
+   "source": "MusicRadar",
+   "url": "https://www.musicradar.com/music-tech/the-greatest-free-plugin-of-all-time-just-got-its-annual-update-and-at-this-point-there-is-no-excuse-for-not-downloading-it",
+   "free": true
+  },
+  {
+   "cat": "software",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-11-28",
+   "title": "Melbourne Instruments Roto-Control 4.0 Adds Cubase, FL Studio Integration",
+   "take": "Melbourne Instruments has released ROTO-SETUP 4.0, adding native Cubase and FL Studio integration to its motorized Roto-Control MIDI controller, including Cubase AI Knob support and hands-on FL Studio Channel Rack sequencing.… Read More Melbourne Instruments Roto-Control 4.0 Adds Cubase, FL Studio…",
+   "source": "Synthtopia",
+   "url": "https://www.synthtopia.com/content/2026/11/28/melbourne-instruments-roto-control-4-0-adds-cubase-fl-studio-integration/"
+  },
+  {
+   "cat": "ai",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-11-28",
+   "title": "The Chicks, Willie Colón and Carl Craig among the artists that have joined Suno class action",
+   "take": "Willie Colón, The Chicks and Carl Craig among the artists that have joined legal fight",
+   "source": "MusicRadar",
+   "url": "https://www.musicradar.com/music-industry/jason-isbells-suno-class-action-gathers-pace-as-16-more-artists-sign-up-to-suit"
+  },
+  {
+   "cat": "plugins",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-11-28",
+   "title": "DataMind Audio Zeelay: a Synthesizer plugin built around cross-feedback delays",
+   "take": "DataMind Audio Zeelay is a new, unique Synthesizer and FX plugin for macOS and Windows built around cross-feedback delays. Two or three VCOs, a filter, two envelopes, and an LFO—this is the classic recipe for [...]",
+   "source": "Synth Anatomy",
+   "url": "https://synthanatomy.com/2026/11/datamind-audio-zeelay-a-synthesizer-plugin-built-around-cross-feedback-delays.html"
+  }
+ ],
+ "craft": {
+  "title": "Freeze your OS until your tools catch up",
+  "body": "New Macs arrived this week on an operating system Pro Tools does not yet support, and the qualified HDX chassis list only just caught up with Thunderbolt 5. If a machine earns you money, the newest OS is a risk, not an upgrade.\n\nKeep a written list of the exact OS, DAW, chassis and plugin versions that work together on your main rig. Turn off automatic OS updates, wait for your DAW maker's compatibility statement, and test a new combination on a spare machine or partition with a real session before a paid job. If you must buy a Mac now, ask the dealer whether it can run the previous OS."
+ }
+}

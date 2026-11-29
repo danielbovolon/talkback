@@ -1,0 +1,167 @@
+{
+ "key": "2026-11-29",
+ "label": "Sun 29 Nov 2026",
+ "generated": "2026-11-29T15:20:02+01:00",
+ "auto": true,
+ "lesson": {
+  "body": "A pressure capsule is sealed at the back, so it responds to sound pressure from every direction equally: an omni, A = 1, B = 0. A pressure-gradient capsule is open on both sides and responds to the difference in pressure between front and back. That difference is largest for sound arriving on axis, zero for sound from the side and inverted in polarity from the rear, which gives the figure-8: A = 0, B = 1, r(θ) = cos θ, with nulls at 90° and 270°.\n\nMix the two and you get the cardioid family. A cardioid is 0.5 + 0.5·cos θ: full level at 0°, 0.5 (−6 dB) at 90° and a null at 180°. A supercardioid (about A = 0.37, B = 0.63) is −8.6 dB at the sides with nulls near 126°, and a small rear lobe about 11.7 dB down. A hypercardioid (A = 0.25, B = 0.75) is −12 dB at 90°, with nulls at about 110° and a rear lobe only 6 dB down. Setting cos θ = −A/B gives the null angle for any blend.\n\nThe pattern also decides how much diffuse room sound the mic hears. Relative to an omni, the random-energy efficiency is 1/3 for cardioid and figure-8 (about −4.8 dB), about 0.27 for supercardioid (−5.7 dB) and 0.25 for hypercardioid (−6 dB). The square root of the inverse gives the distance factor: a cardioid can be about 1.7 times as far away as an omni for the same direct-to-reverberant ratio, a hypercardioid about 2 times. This is why a hyper on a boom can work a little farther back than a cardioid in a reflective room.\n\nAnything with a gradient component also has proximity effect: close to a source the spherical wavefront raises the pressure difference at low frequencies, so the bass rises as distance shrinks. A figure-8 shows it most, a cardioid less, and a pure pressure omni not at all. Real mics are only first-order in theory: most omnis become directional at high frequencies, and many cardioids widen in the bass, so off-axis sound is coloured, not just quieter. Multi-pattern condensers use two back-to-back cardioid diaphragms: one alone is cardioid, both summed in phase give omni, and both summed with one polarity inverted give figure-8.",
+  "inPractice": "Put a speaker playing pink noise at 0°, 90°, 110° and 180° to a cardioid and a hypercardioid and compare levels and tone. Then aim your wedge or the noisy camera at the measured null, not just 'behind the mic'.",
+  "keyPoints": [
+   "r(θ) = A + B·cos θ, with A + B = 1: A is the omni part, B the figure-8 part.",
+   "Cardioid: −6 dB at 90°, null at 180°. Hypercardioid: −12 dB at 90°, nulls near 110°, rear lobe −6 dB.",
+   "Null angle: cos θ = −A/B.",
+   "Distance factor vs omni: cardioid ≈ 1.7, supercardioid ≈ 1.9, hypercardioid ≈ 2.0.",
+   "Proximity effect comes from the gradient part: none on a pure omni, strongest on a figure-8.",
+   "Real patterns change with frequency, so off-axis sound is coloured as well as reduced."
+  ],
+  "level": "core",
+  "mistake": "Many people put a wedge directly behind a hypercardioid vocal mic, assuming the rear is the quietest point. A hyper's rear lobe is only about 6 dB down; its nulls are at roughly 110°, so wedges belong off to the sides of the rear.",
+  "sayIt": "Every directional mic is a mix of an 'everything' mic and a 'front-and-back' mic, and the mix decides where it is deaf, how much room it hears and how much bass it adds up close.",
+  "summary": "A first-order microphone's polar pattern is a blend of a pressure (omnidirectional) response and a pressure-gradient (figure-8) response, written as r(θ) = A + B·cos θ with A + B = 1. Changing the ratio of A to B moves you from omni through cardioid, supercardioid and hypercardioid to figure-8, and sets where the nulls fall, how much room sound the mic picks up and how strong its proximity effect is.",
+  "terms": [
+   {
+    "def": "A diaphragm sealed at the back that responds to pressure equally from all directions (omni).",
+    "term": "Pressure capsule"
+   },
+   {
+    "def": "Response to the pressure difference between the two sides of an open diaphragm; gives the figure-8.",
+    "term": "Pressure gradient"
+   },
+   {
+    "def": "How much diffuse, all-directions sound a mic picks up relative to an omni.",
+    "term": "Random energy efficiency"
+   },
+   {
+    "def": "How much farther a directional mic can be placed than an omni for the same direct-to-reverberant ratio.",
+    "term": "Distance factor"
+   },
+   {
+    "def": "The low-frequency rise of gradient mics as the source gets close.",
+    "term": "Proximity effect"
+   }
+  ],
+  "title": "Polar patterns from first principles",
+  "topic": "Microphones"
+ },
+ "quiz": {
+  "questions": [
+   {
+    "level": "advanced",
+    "topic": "Acoustics",
+    "q": "A monitor's acoustic centre is 0.86 m from the wall behind it. Taking c = 343 m/s and a listener on axis, at roughly what frequency is the first SBIR null from that wall?",
+    "options": [
+     "About 50 Hz",
+     "About 100 Hz",
+     "About 200 Hz",
+     "About 400 Hz"
+    ],
+    "answer": 1,
+    "explain": "The first null is where the extra path (about 2d) equals half a wavelength, so f = c / (4d) = 343 / 3.44 ≈ 100 Hz. Using c / (2d) by mistake gives 200 Hz, the trap answer."
+   },
+   {
+    "level": "advanced",
+    "topic": "Microphones",
+    "q": "In a diffuse room, an omni gives the direct-to-reverberant ratio you want at 1 m. A hypercardioid picks up a quarter of the diffuse energy an omni does. Roughly how far away can it be for the same ratio?",
+    "options": [
+     "About 1.4 m",
+     "About 2 m",
+     "About 3 m",
+     "About 4 m"
+    ],
+    "answer": 1,
+    "explain": "Distance factor is the square root of 1/(random energy efficiency): √4 = 2. Using the ratio directly (4 m) forgets that direct sound falls with distance squared in energy terms."
+   },
+   {
+    "level": "advanced",
+    "topic": "Live sound",
+    "q": "Using PAG = 20·log(D0·D1 / (Ds·D2)) − 10·log(NOM) − 6 dB, what is the PAG for one open mic with D0 = 10 m, D1 = 4 m, Ds = 0.5 m and D2 = 8 m?",
+    "options": [
+     "8 dB",
+     "14 dB",
+     "20 dB",
+     "26 dB"
+    ],
+    "answer": 1,
+    "explain": "D0·D1 / (Ds·D2) = 40 / 4 = 10, and 20·log(10) = 20 dB. With one mic the NOM term is 0, and subtracting the 6 dB stability margin leaves 14 dB. Forgetting the margin gives the trap answer of 20 dB."
+   },
+   {
+    "level": "intermediate",
+    "topic": "Synthesis",
+    "q": "On a subtractive synth's low-pass filter, what does turning up resonance do?",
+    "options": [
+     "Raises the cutoff frequency",
+     "Boosts frequencies around the cutoff",
+     "Steepens the slope from 12 to 24 dB/octave",
+     "Adds a second oscillator"
+    ],
+    "answer": 1,
+    "explain": "Resonance feeds part of the output back to create a peak at the cutoff frequency. At high settings many filters self-oscillate there. The slope is a separate design choice."
+   },
+   {
+    "level": "intermediate",
+    "topic": "Acoustics",
+    "q": "You put a 1.2 m wide gobo between a drum kit and a vocal mic. Which part of the drum spill will it reduce least?",
+    "options": [
+     "Cymbal wash around 8 kHz",
+     "Snare crack around 2 kHz",
+     "Hi-hat around 5 kHz",
+     "Kick drum around 60 Hz"
+    ],
+    "answer": 3,
+    "explain": "At 60 Hz the wavelength is about 5.7 m, several times the gobo's width, so the sound diffracts round it. Higher frequencies have wavelengths of a few centimetres and are shadowed."
+   },
+   {
+    "level": "intermediate",
+    "topic": "Psychoacoustics",
+    "q": "Above roughly what frequency does the head start to shadow the far ear enough that interaural level difference becomes the main localisation cue?",
+    "options": [
+     "About 100 Hz",
+     "About 300 Hz",
+     "About 1.5 kHz",
+     "About 15 kHz"
+    ],
+    "answer": 2,
+    "explain": "The head is about 17–18 cm wide. Below about 1.5 kHz wavelengths are long enough to bend round it and time difference dominates; above it the head shadows the far ear and level difference takes over."
+   },
+   {
+    "level": "basic",
+    "topic": "Acoustics",
+    "q": "What is diffraction?",
+    "options": [
+     "Sound bending around obstacles and spreading through openings",
+     "Sound turning into heat in an absorber",
+     "Sound bouncing back off a hard wall",
+     "Sound speeding up in warm air"
+    ],
+    "answer": 0,
+    "explain": "Diffraction is bending and spreading. Turning into heat is absorption, bouncing back is reflection, and changes in speed with temperature cause refraction."
+   },
+   {
+    "level": "basic",
+    "topic": "Digital audio",
+    "q": "What sample rate does audio CD use?",
+    "options": [
+     "32 kHz",
+     "48 kHz",
+     "96 kHz",
+     "44.1 kHz"
+    ],
+    "answer": 3,
+    "explain": "CD audio is 16-bit, 44.1 kHz stereo. 48 kHz is the film and TV standard, so music for picture often needs sample-rate conversion."
+   },
+   {
+    "level": "basic",
+    "topic": "Post workflow",
+    "q": "In film and TV delivery, what is an M&E track?",
+    "options": [
+     "A mono mix for editing",
+     "The master and an extra backup",
+     "A mix of music and effects without dialogue",
+     "A metadata and export file"
+    ],
+    "answer": 2,
+    "explain": "M&E means music and effects: the full mix minus original-language dialogue, so distributors can dub the programme into other languages."
+   }
+  ]
+ }
+}
