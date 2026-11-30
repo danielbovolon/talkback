@@ -1,0 +1,167 @@
+{
+ "key": "2026-11-30",
+ "label": "Mon 30 Nov 2026",
+ "generated": "2026-11-30T18:00:04+01:00",
+ "auto": true,
+ "lesson": {
+  "body": "Any sound reinforcement system is a loop. The talker reaches the mic, the PA reproduces it, and part of the PA's output arrives back at the mic. If that returned sound is as loud as the original at some frequency, and in phase with it, the loop sustains itself and rings. Below that point the system still rings briefly after each word, which is why a system 'on the edge' sounds coloured and hollow even when it is not howling.\n\nThe classic estimate from Davis and Patronis uses four distances: Ds from talker to mic, D1 from mic to the nearest loudspeaker, D2 from that loudspeaker to the farthest listener, and D0 from talker to that listener. In a free field, PAG = 20·log(D0·D1 / (Ds·D2)) − 10·log(NOM) − FSM. NOM is the number of open microphones, and FSM is a feedback stability margin, usually 6 dB. NAG = 20·log(D0 / EAD), where EAD is the equivalent acoustic distance: how close the listener would have to stand to the unamplified talker to hear as well as they do with the system on. The design works only if PAG is at least NAG.\n\nThe formula shows where the decibels come from. Ds is the strongest lever: halving the talker-to-mic distance gains 6 dB, so going from 60 cm to 15 cm gains 12 dB. Moving the loudspeaker farther from the mic (larger D1) helps by the same law, and every doubling of open mics costs 3 dB. Directional mics and speakers add gain on top by rejecting the return path, which is why you aim a wedge into a cardioid's rear null or a supercardioid's nulls near 126°. EQ notches at ringing frequencies only buy a few dB, because the next peak in the loop response takes over.\n\nReal rooms are not free fields. Beyond the critical distance, the reverberant field dominates, and moving the speaker even farther from the mic stops helping. That is why lecterns in reverberant churches are hard, and why an automixer that keeps NOM low, plus a headset or lavalier close to the mouth, usually beats any amount of EQ.",
+  "inPractice": "At your next speech or theatre job, measure Ds, D1, D2 and D0 roughly with a laser meter and calculate PAG before soundcheck. Then compare the gain you can actually reach before ringing with the estimate, and note how much each change (closer mic, fewer open mics, moving a wedge) bought you.",
+  "keyPoints": [
+   "Feedback: loop gain ≥ 0 dB at a frequency where the loop phase is a whole number of cycles.",
+   "PAG = 20·log(D0·D1 / (Ds·D2)) − 10·log(NOM) − FSM (about 6 dB).",
+   "NAG = 20·log(D0 / EAD); the system works only if PAG ≥ NAG.",
+   "Halving talker-to-mic distance gives +6 dB; doubling open mics costs 3 dB.",
+   "Notch EQ adds only a few dB; geometry, directivity and fewer open mics add more.",
+   "Beyond critical distance, moving the speaker farther away stops helping."
+  ],
+  "level": "core",
+  "mistake": "Many engineers try to ring out a system with a graphic EQ until it is safe. That buys a few dB at best and makes the system sound thin; getting the mic closer to the source or closing unused mics is worth far more.",
+  "sayIt": "The closer the mic is to your mouth and the fewer mics are open, the louder I can make you before it starts to howl.",
+  "summary": "Feedback starts when the loop from microphone to amplifier to loudspeaker and back to the microphone has a gain of 0 dB or more at a frequency where the loop phase adds up to a whole number of cycles. Potential acoustic gain (PAG) is how much gain a system can give before that happens; needed acoustic gain (NAG) is how much it must give to be useful.",
+  "terms": [
+   {
+    "def": "Potential acoustic gain: the maximum gain a system can provide before feedback, after a stability margin.",
+    "term": "PAG"
+   },
+   {
+    "def": "Needed acoustic gain: the gain required for distant listeners to hear as if they were at the equivalent acoustic distance.",
+    "term": "NAG"
+   },
+   {
+    "def": "Equivalent acoustic distance: how close a listener would need to be to the unamplified talker to hear equally well.",
+    "term": "EAD"
+   },
+   {
+    "def": "Number of open microphones; each doubling reduces PAG by 3 dB.",
+    "term": "NOM"
+   },
+   {
+    "def": "Feedback stability margin, usually 6 dB, kept so the system does not ring.",
+    "term": "FSM"
+   }
+  ],
+  "title": "Gain before feedback: PAG and NAG",
+  "topic": "Live sound"
+ },
+ "quiz": {
+  "questions": [
+   {
+    "level": "advanced",
+    "topic": "Acoustics",
+    "q": "A loudspeaker has a 0.23 m wide front baffle. Using the common estimate f ≈ 115/W, around what frequency is the centre of its baffle-step transition?",
+    "options": [
+     "About 150 Hz",
+     "About 500 Hz",
+     "About 1.5 kHz",
+     "About 5 kHz"
+    ],
+    "answer": 1,
+    "explain": "115 / 0.23 ≈ 500 Hz. Well below that the speaker radiates into full space and loses up to about 6 dB on axis; well above it the baffle directs sound forwards into half-space."
+   },
+   {
+    "level": "advanced",
+    "topic": "Balanced lines",
+    "q": "A balanced input has a CMRR of 60 dB at 50 Hz. If 100 mV of 50 Hz hum appears equally on both signal conductors, how much differential hum reaches the output of the input stage?",
+    "options": [
+     "10 mV",
+     "1 mV",
+     "0.1 mV",
+     "0.01 mV"
+    ],
+    "answer": 2,
+    "explain": "60 dB is a voltage ratio of 1,000, so 100 mV of common-mode noise becomes 0.1 mV. CMRR applies only to noise that is equal on both legs; imbalance in source or cable impedances reduces the real-world figure."
+   },
+   {
+    "level": "advanced",
+    "topic": "Post workflow",
+    "q": "A sync box rated at ±0.5 ppm is jammed at 07:00 and free-runs for 12 hours. What is the worst-case timecode drift by 19:00, and what is that at 25 fps?",
+    "options": [
+     "About 2.2 ms, a tiny fraction of a frame",
+     "About 21.6 ms, just over half a frame",
+     "About 216 ms, more than five frames",
+     "None, because jammed timecode cannot drift"
+    ],
+    "answer": 1,
+    "explain": "0.5 × 10⁻⁶ × 43,200 s = 0.0216 s = 21.6 ms. A frame at 25 fps lasts 40 ms, so that is just over half a frame. Jamming sets the address once; after that each device's own crystal sets the speed."
+   },
+   {
+    "level": "intermediate",
+    "topic": "Loudness",
+    "q": "The K-weighting filter used in ITU-R BS.1770 loudness meters is made of which two stages?",
+    "options": [
+     "A low-shelf boost below 200 Hz and an A-weighting curve",
+     "A high-shelf boost above about 2 kHz and a low-frequency high-pass filter",
+     "A band-pass filter around 1 kHz and a de-emphasis curve",
+     "A C-weighting curve followed by a true-peak oversampler"
+    ],
+    "answer": 1,
+    "explain": "The first stage, a high shelf of about +4 dB, models the acoustic effect of the head; the second is the RLB high-pass that reduces the weight of low frequencies. It is not A- or C-weighting."
+   },
+   {
+    "level": "intermediate",
+    "topic": "Grounding",
+    "q": "What is the 'pin 1 problem' described by Neil Muncy?",
+    "options": [
+     "Equipment that ties the cable shield to internal circuit ground instead of directly to the chassis",
+     "An XLR cable wired with pins 2 and 3 swapped",
+     "Phantom power reaching pin 1 and damaging ribbon microphones",
+     "A connector whose pin 1 contact wears out and becomes intermittent"
+    ],
+    "answer": 0,
+    "explain": "If shield current enters the circuit-board ground before reaching the chassis, it flows through the audio ground and causes hum even on a balanced line. AES48 calls for the shield to go to chassis at the connector."
+   },
+   {
+    "level": "intermediate",
+    "topic": "Live sound",
+    "q": "In a free field, a presenter's mic moves from 60 cm to 15 cm from the mouth. How much more gain before feedback do you get, all else equal?",
+    "options": [
+     "+12 dB",
+     "+6 dB",
+     "+3 dB",
+     "+24 dB"
+    ],
+    "answer": 0,
+    "explain": "60 to 15 cm is two halvings of distance, and each halving gives 6 dB by the inverse square law: 20·log(60/15) = 12 dB. The 6 dB answer counts only one halving."
+   },
+   {
+    "level": "basic",
+    "topic": "Grounding",
+    "q": "What is the fundamental frequency of mains hum in Italy and the rest of Europe?",
+    "options": [
+     "60 Hz",
+     "50 Hz",
+     "100 Hz",
+     "120 Hz"
+    ],
+    "answer": 1,
+    "explain": "European mains runs at 50 Hz, so hum sits at 50 Hz with buzz harmonics at 100, 150 Hz and up. 60 Hz is the North American mains frequency."
+   },
+   {
+    "level": "basic",
+    "topic": "Hearing",
+    "q": "Up to what frequency does a standard clinical pure-tone audiogram usually test?",
+    "options": [
+     "2 kHz",
+     "4 kHz",
+     "16 kHz",
+     "8 kHz"
+    ],
+    "answer": 3,
+    "explain": "Standard audiometry covers about 250 Hz to 8 kHz. Testing above 8 kHz is called extended high-frequency audiometry and can reveal early noise damage that a standard test misses."
+   },
+   {
+    "level": "basic",
+    "topic": "Microphone technique",
+    "q": "What mainly creates the stereo image in a spaced AB pair of omnis?",
+    "options": [
+     "Differences in polar pattern between the two mics",
+     "Differences in arrival time between the two mics",
+     "Polarity inversion of one mic",
+     "The figure-8 side signal"
+    ],
+    "answer": 1,
+    "explain": "Omnis pick up nearly equal levels from most directions, so the image comes mainly from the time it takes sound to reach the farther mic."
+   }
+  ]
+ }
+}

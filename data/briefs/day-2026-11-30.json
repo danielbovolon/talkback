@@ -1,0 +1,319 @@
+{
+ "period": "day",
+ "key": "2026-11-30",
+ "label": "Mon 30 Nov 2026",
+ "range": "27 Nov – 30 Nov 2026",
+ "generated": "2026-11-30T18:00:04+01:00",
+ "auto": true,
+ "headline": "Today's sound headlines",
+ "lead": "30 new stories from 16 sound and audio news sources over the last 72 hours, including Sound On Sound, Production Expert, ProSoundWeb, FOH, TV Technology and 11 more. This edition is assembled automatically from the outlets' own feeds: titles and summaries are theirs, sorted into sections. Open a story for the full article.",
+ "items": [
+  {
+   "cat": "plugins",
+   "signal": 2,
+   "auto": true,
+   "date": "2026-11-30",
+   "title": "Waves Introduces New Rogue Modules Plugin Collection",
+   "take": "Includes six processors modeled on less familiar analog hardware, along with Rogue Rack, a modular environment for building custom signal chains.",
+   "source": "ProSoundWeb",
+   "url": "https://www.prosoundweb.com/waves-introduces-new-rogue-modules-plugin-collection/"
+  },
+  {
+   "cat": "instruments",
+   "signal": 2,
+   "auto": true,
+   "date": "2026-11-30",
+   "title": "Bits Happen from ALM/Busy Circuits",
+   "take": "ALM/Busy Circuits’ latest Eurorack module combines the immediacy of an analogue VCO with the flexibility of digital waveforms, resulting in a “distinctive and playful tool for audio, modulation, rhythm, sequencing and self-patching chaos”.",
+   "source": "Sound On Sound",
+   "url": "https://www.soundonsound.com/news/bits-happen-almbusy-circuits"
+  },
+  {
+   "cat": "science",
+   "signal": 2,
+   "auto": true,
+   "date": "2026-11-30",
+   "title": "Scientists challenge a Nobel Prize-winning theory of how we hear",
+   "take": "New research challenges a Nobel Prize-winning understanding of hearing, revealing that low-frequency sounds trigger synchronized vibrations across distant regions of the inner ear.",
+   "source": "ScienceDaily (hearing)",
+   "url": "https://www.sciencedaily.com/releases/2026/11/261130004227.htm"
+  },
+  {
+   "cat": "live",
+   "signal": 2,
+   "auto": true,
+   "date": "2026-11-30",
+   "title": "Waves Rogue Modules: 6 Analogue-Modelled Processors And A Rack To Chain Them",
+   "take": "Waves has released Rogue Modules, a collection of six analogue-modelled processors plus Rogue Rack, a modular host for chaining them together. The set draws on rare and overlooked hardware, from 1970s console modules to vintage sampler converters and bucket-brigade delays.",
+   "source": "Production Expert",
+   "url": "https://www.production-expert.com/production-expert-1/waves-rogue-modules-6-analogue-modelled-processors-and-a-rack-to-chain-them"
+  },
+  {
+   "cat": "gear",
+   "signal": 2,
+   "auto": true,
+   "date": "2026-11-30",
+   "title": "The Best Compact Analog Mixers for Your Studio",
+   "take": "Running out of inputs on your interface? We're checking out the best compact analog mixers for expanding your music production setup.",
+   "source": "Gearnews",
+   "url": "https://www.gearnews.com/best-compact-analog-mixers-live/"
+  },
+  {
+   "cat": "plugins",
+   "signal": 2,
+   "auto": true,
+   "date": "2026-11-30",
+   "title": "Get Excite Audio’s Bloom Palette Object Lite found-sound instrument for FREE",
+   "take": "Signing up for Plugin Boutique’s Beat Challenge gets you Bloom Palette Object Lite for free. It’s a sample-based instrument from Excite Audio built around everyday objects, percussion, and acoustic instruments.",
+   "source": "Bedroom Producers Blog",
+   "url": "https://bedroomproducersblog.com/2026/11/30/excite-audios-bloom-palette-object-lite/",
+   "free": true
+  },
+  {
+   "cat": "software",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-11-30",
+   "title": "Feel like screaming? Crying? Shouting for joy? Free Obliterate 2 understands",
+   "take": "Newfangled Audio's all-destruction Obliterate was a free, rage-worthy gem. Now it's back in an all-new version to suit \"a broader palette of emotions,\" with new forms of Obliteration, noise-generating Desecration, modulation, and a tunable reverb called Divination. We feel it all, Newfangled.",
+   "source": "CDM",
+   "url": "https://cdm.link/free-obliterate-2/",
+   "free": true
+  },
+  {
+   "cat": "post",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-11-30",
+   "title": "New Viz Engine 5.6 Integrates Gaussian Splatting",
+   "take": "Available as a new licensed feature, Gaussian splatting creates immersive viewing experiences",
+   "source": "TV Technology",
+   "url": "https://www.tvtechnology.com/production/virtual-production/new-viz-engine-5-6-integrates-gaussian-splatting"
+  },
+  {
+   "cat": "instruments",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-11-30",
+   "title": "Do You Know Funktion One? : Discussion with the people who make them",
+   "take": "We covered th...",
+   "source": "Sonicstate",
+   "url": "https://sonicstate.com/news/2026/11/30/do-you-know-funktion-one-/"
+  },
+  {
+   "cat": "live",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-11-28",
+   "title": "LEA Pro is Live in Specifi",
+   "take": "LEA Professional today announces its partnership with Specifi, the business management platform built for AV integrators.",
+   "source": "FOH",
+   "url": "https://fohonline.com/newsroom/on-the-move/lea-pro-is-live-in-specifi/"
+  },
+  {
+   "cat": "plugins",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-11-30",
+   "title": "$1499 worth of IK Multimedia software for $49? No, that’s not a typo",
+   "take": "I can’t quite believe this Cyber Monday deal on IK Multimedia’s mammoth 680GB Total VI Max 2 bundle at Plugin Boutique",
+   "source": "MusicRadar",
+   "url": "https://www.musicradar.com/music-tech/usd1499-worth-of-ik-multimedia-software-for-usd49-no-thats-not-a-typo"
+  },
+  {
+   "cat": "instruments",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-11-30",
+   "title": "DataMind Audio Zeelay Turns Cross-Feedback Delay Lines Into A Playable Synth",
+   "take": "DataMind Audio Zeelay turns four cross-connected delay lines per voice into a playable instrument, morphing between tempo-synced echoes and tuned resonators with up to 16-voice polyphony.… Read More DataMind Audio Zeelay Turns Cross-Feedback Delay Lines Into A Playable Synth",
+   "source": "Synthtopia",
+   "url": "https://www.synthtopia.com/content/2026/11/30/datamind-audio-zeelay-cross-feedback-delay-synth/"
+  },
+  {
+   "cat": "industry",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-11-30",
+   "title": "AEG Presents appoints B:Music’s Chris Proctor as Programming Director for four UK venues, including British Airways ARC",
+   "take": "Proctor, who spent 18 years at the Birmingham music charity, will report to Lucy Noble, AEG Presents' SVP, UK Venues, from December 7. Source",
+   "source": "Music Business Worldwide",
+   "url": "https://www.musicbusinessworldwide.com/proctor-who-spent-18-years-at-the-birmingham-music-charity-will-report-to-lucy-noble-aeg-presents-svp-uk-venues-from-december-7/"
+  },
+  {
+   "cat": "post",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-11-30",
+   "title": "Ruko F11PRO 2 Plus (RC4) Drone Introduced – 5.5-Inch 1,200-Nit Controller, and More",
+   "take": "Ruko has introduced the F11PRO 2 Plus (RC4), a version of its foldable F11PRO 2 Plus camera drone that comes with a dedicated touchscreen remote controller.",
+   "source": "CineD",
+   "url": "https://www.cined.com/ruko-f11pro-2-plus-rc4-drone-introduced-5-5-inch-1200-nit-controller-and-more/"
+  },
+  {
+   "cat": "instruments",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-11-30",
+   "title": "Behringer shuts down its German development center after 37 Years",
+   "take": "According to employees, Behringer is shutting down its development center in Germany (Wing…) after 37 years. Over the past few months, Behringer has made numerous announcements about open-source projects and new product releases. But it’s [...]",
+   "source": "Synth Anatomy",
+   "url": "https://synthanatomy.com/2026/11/behringer-shuts-down-its-german-development-center-after-37-years.html"
+  },
+  {
+   "cat": "industry",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-11-30",
+   "title": "Beach Boys Co-Founder Mike Love Dead at 85",
+   "take": "Beach Boys singer and longstanding frontman Mike Love, who co-founded the band with his cousins, passed away over the weekend at his home in Malibu. Singer-songwriter Mike Love, the Beach Boys’ longtime frontman and co-founder, passed away on Saturday at his home in Malibu, California. He was 85.",
+   "source": "Digital Music News",
+   "url": "https://www.digitalmusicnews.com/2026/11/29/beach-boys-co-founder-mike-love-dead-at-85/"
+  },
+  {
+   "cat": "speakers",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-11-30",
+   "title": "Road Test: Yamaha VXS Series Loudspeakers",
+   "take": "Evaluating the recently released VXS8 surface-mount loudspeaker and VXS10T subwoofer, both designed for a range of commercial audio applications.",
+   "source": "ProSoundWeb",
+   "url": "https://www.prosoundweb.com/road-test-yamaha-vxs-series-loudspeakers/"
+  },
+  {
+   "cat": "gear",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-11-30",
+   "title": "Audient Discontinues The ASP800 Eight-Channel Mic Preamp After 11 Years",
+   "take": "Audient has announced that it has discontinued the ASP800 eight-channel microphone preamp, and production has ended. Launched in 2015, the 1U unit combined eight channels of Audient's console mic preamp design and an ADAT output in one rack space, becoming a common way to expand an interface's…",
+   "source": "Production Expert",
+   "url": "https://www.production-expert.com/production-expert-1/audient-discontinues-the-asp800-eight-channel-mic-preamp-after-11-years"
+  },
+  {
+   "cat": "gear",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-11-30",
+   "title": "Voodoo Lab refresh the Amp Selector line-up",
+   "take": "Guitar power supply and switching experts Voodoo Lab have just revealed two products that build on the foundations laid by their Amp Selector unit.",
+   "source": "Sound On Sound",
+   "url": "https://www.soundonsound.com/news/voodoo-lab-refresh-amp-selector-line"
+  },
+  {
+   "cat": "gear",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-11-30",
+   "title": "Death By Audio Mini Fuzz War: The Fattest Fuzz Gets the Tiniest Box",
+   "take": "Death by Audio has launched the Mini Fuzz War, a shrunk edition of their famous fuzz pedal. It sounds just as mean.",
+   "source": "Gearnews",
+   "url": "https://www.gearnews.com/death-by-audio-mini-fuzz-war-guitar/"
+  },
+  {
+   "cat": "plugins",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-11-30",
+   "title": "The Crow Hill Company releases GUM, a plugin with 128 free instruments",
+   "take": "The Crow Hill Company has released GUM, a plugin containing 128 free instruments. The Crow Hill Company (Pedal Bass, Harmonic Piano, and Vintage String Synth) is back with another freebie, and this one’s been a few years in the making.",
+   "source": "Bedroom Producers Blog",
+   "url": "https://bedroomproducersblog.com/2026/11/30/crow-hill-gum-free/",
+   "free": true
+  },
+  {
+   "cat": "science",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-11-30",
+   "title": "Ampere: U.S. Overtakes Germany as World’s Second-Largest Soccer Media Rights Market",
+   "take": "Men’s World Cup helped lift U.S. football (soccer) media rights spending to $2.3B according to to research firm",
+   "source": "TV Technology",
+   "url": "https://www.tvtechnology.com/business/ampere-u-s-overtakes-germany-as-worlds-second-largest-soccer-media-rights-market"
+  },
+  {
+   "cat": "plugins",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-11-30",
+   "title": "Waves Audio Launches Rogue Modules : Six character-driven, rare analog-modeled plugins, with one rack to chain them",
+   "take": "Waves Audio has announced the launch of Rogue Modules , which they describe as a new...",
+   "source": "Sonicstate",
+   "url": "https://sonicstate.com/news/2026/11/30/waves-audio-launches-rogue-modules-/"
+  },
+  {
+   "cat": "live",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-11-28",
+   "title": "Islamic Institute of America Upgrades with EAW AC6",
+   "take": "Mercury Sound & Lighting employed EAW AC6 ADAPTive columns, MK Series monitors and a Dante network to deliver clear, consistent speech while preserving the architecture of the Islamic Institute of America",
+   "source": "FOH",
+   "url": "https://fohonline.com/newsroom/news/islamic-institute-of-america-upgrades-with-eaw-ac6/"
+  },
+  {
+   "cat": "instruments",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-11-30",
+   "title": "Mullret Intros Polyfray 8-Voice Textural Synthesizer",
+   "take": "Mullret Polyfray is an eight-voice macOS synthesizer combining dual oscillators and organic sample sources with stacked modulation, fragmentation, tape, distortion and spatial effects.… Read More Mullret Intros Polyfray 8-Voice Textural Synthesizer",
+   "source": "Synthtopia",
+   "url": "https://www.synthtopia.com/content/2026/11/30/mullret-intros-polyfray-8-voice-textural-synthesizer/"
+  },
+  {
+   "cat": "industry",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-11-30",
+   "title": "From Roblox royalties to a GTA VI buyout offer: Inside the music industry’s fight to fix gaming’s broken licensing model",
+   "take": "PRS's push for recurring royalties gains ground as GTA VI's record launch puts one-off payments back in the spotlight. Source",
+   "source": "Music Business Worldwide",
+   "url": "https://www.musicbusinessworldwide.com/from-roblox-royalties-to-a-gta-vi-buyout-offer-inside-the-music-industrys-fight-to-fix-gamings-broken-licensing-model/"
+  },
+  {
+   "cat": "instruments",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-11-30",
+   "title": "Dreadbox has discontinued Nymphes – if you’re quick you can bag an analogue poly for less than $400",
+   "take": "Grab a Juno-inspired desktop synthesizer at a killer price, before they disappear for good",
+   "source": "MusicRadar",
+   "url": "https://www.musicradar.com/music-tech/synths/dreadbox-has-just-discontinued-its-analogue-polysynth-nymphes-if-youre-quick-you-can-bag-one-of-the-last-ones-for-less-than-usd400"
+  },
+  {
+   "cat": "post",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-11-30",
+   "title": "Sigma 85mm F1.2 DG Art Now Available – Dual HLA AF, 13 Blades, Minimal Focus Breathing",
+   "take": "Sigma’s 85mm F1.2 DG | Art is now on sale in L-Mount and Sony E-mount. The medium-telephoto prime completes the company’s F1.2 Art trio for full-frame mirrorless cameras, pairs a dual HLA autofocus system with a 13-blade aperture, and is designed to minimize focus breathing for video work.",
+   "source": "CineD",
+   "url": "https://www.cined.com/sigma-85mm-f1-2-dg-art-now-available-dual-hla-af-13-blades-minimal-focus-breathing/"
+  },
+  {
+   "cat": "instruments",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-11-30",
+   "title": "Sonicware ELZ_1 core is available now: the ELZ_1 multi-engine synth in a compact synth",
+   "take": "Sonicware ELZ_1 core brings the colorful multi-engine of the ELZ_1 Play into a more compact desktop instrument: available now Update: the new Sonicware ELZ_1 core is available now Many hardware synthesizers, such as the MicroFreak [...]",
+   "source": "Synth Anatomy",
+   "url": "https://synthanatomy.com/2026/11/sonicware-elz-1-core-the-elz_1-multi-engine-synth-gets-a-compact-desktop-version.html"
+  },
+  {
+   "cat": "ai",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-11-28",
+   "title": "Exclusive: BumaStemra Officially Commences Legal Action Against AI Background Music Provider YourNeuroTune, Adds Veteran IP Attorney to Its Team",
+   "take": "Days after threatening legal action against YourNeuroTune, BumaStemra is taking the AI background music provider to court. BumaStemra confirmed the lawsuit in an email to Digital Music News on Thursday (November 26th), thereby kicking off yet another AI-focused courtroom confrontation.",
+   "source": "Digital Music News",
+   "url": "https://www.digitalmusicnews.com/2026/11/27/bumastemra-yourneurotune-lawsuit/"
+  }
+ ],
+ "craft": {
+  "body": "This year Atmos, MPEG-H and binaural delivery moved into ordinary DAWs. The tools will keep changing; the formats last longer. Spend a day with the actual delivery specs you are likely to meet (bed and object counts, loudness targets, binaural render modes) so that when a client asks for immersive delivery, the conversation is about creative choices rather than technical surprises.",
+  "title": "Learn the formats, not just the tools"
+ }
+}
