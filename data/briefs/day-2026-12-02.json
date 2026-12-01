@@ -1,0 +1,319 @@
+{
+ "period": "day",
+ "key": "2026-12-02",
+ "label": "Wed 2 Dec 2026",
+ "range": "30 Nov – 2 Dec 2026",
+ "generated": "2026-12-02T00:57:07+01:00",
+ "auto": true,
+ "headline": "Today's sound headlines",
+ "lead": "30 new stories from 16 sound and audio news sources over the last 48 hours, including Sound On Sound, Production Expert, ProSoundWeb, FOH, TV Technology and 11 more. This edition is assembled automatically from the outlets' own feeds: titles and summaries are theirs, sorted into sections. Open a story for the full article.",
+ "items": [
+  {
+   "cat": "live",
+   "signal": 2,
+   "auto": true,
+   "date": "2026-12-01",
+   "title": "Alcons Audio Delivers At BLCKSHFT Showcase 001 In Austria",
+   "take": "ProPerformance supplies system utilizing GR20 point-source loudspeakers in support of drum-and-bass performance by artist Enei (Critical Music) staged on a wind turbine nacelle.",
+   "source": "ProSoundWeb",
+   "url": "https://www.prosoundweb.com/alcons-audio-delivers-at-blckshft-showcase-001-in-austria/"
+  },
+  {
+   "cat": "plugins",
+   "signal": 2,
+   "auto": true,
+   "date": "2026-12-01",
+   "title": "Is McDSP APB Worth It? Every Analogue Plugin Explained",
+   "take": "McDSP might be known for their decades in perfecting their plugin prowess, however APB is something entirely different. Offering multiple channels of true recallable analogue processing in one box, here we run through the available flavours and discover what you get for the ultimate in analogue…",
+   "source": "Production Expert",
+   "url": "https://www.production-expert.com/production-expert-1/is-mcdsp-apb-worth-it-every-analogue-plugin-explained"
+  },
+  {
+   "cat": "instruments",
+   "signal": 2,
+   "auto": true,
+   "date": "2026-12-01",
+   "title": "Waves introduce Rogue Modules",
+   "take": "Rogue Modules includes six processors inspired by rare, unusual and overlooked analogue gear, and includes the Rogue Rack, a modular environment that allows users to create custom processing chains.",
+   "source": "Sound On Sound",
+   "url": "https://www.soundonsound.com/news/waves-introduce-rogue-modules"
+  },
+  {
+   "cat": "live",
+   "signal": 2,
+   "auto": true,
+   "date": "2026-12-01",
+   "title": "Let the sun shine: touring the wonders of Sól in the free Supermassive reverb",
+   "take": "Valhalla DSP's free Supermassive reverb/delay is the gift that keeps on giving. This year's edition just added a lush new Sól mode; it's inspired by 80s digital halls, but stretches those to their limits and non-repeating and organic.",
+   "source": "CDM",
+   "url": "https://cdm.link/free-supermassive-6/",
+   "free": true
+  },
+  {
+   "cat": "live",
+   "signal": 2,
+   "auto": true,
+   "date": "2026-12-01",
+   "title": "Geronimo Creek Adopts Pliant’s MicroCom XR Wireless Intercom",
+   "take": "Lighting and grip company needed a lightweight, reliable, plug-and-play solution",
+   "source": "TV Technology",
+   "url": "https://www.tvtechnology.com/production/remote-production/geronimo-creek-adopts-pliants-microcom-xr-wireless-intercom"
+  },
+  {
+   "cat": "science",
+   "signal": 2,
+   "auto": true,
+   "date": "2026-12-01",
+   "title": "Study Challenges Long-Standing Model of How the Inner Ear Processes Low-Frequency Sound",
+   "take": "The findings suggest that future cochlear implant design and stimulation strategies may need to be reevaluated to better mimic natural hearing mechanisms.",
+   "source": "Hearing Review",
+   "url": "https://hearingreview.com/inside-hearing/research/study-challenges-long-standing-model-of-how-the-inner-ear-processes-low-frequency-sound"
+  },
+  {
+   "cat": "live",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-01",
+   "title": "Riley Green Rides with Cohesion on 2026 North American Tour",
+   "take": "NORTH AMERICA – Country star Riley Green’s 2026 Cowboy as It Gets tour across North America included a Cohesion audio system. FOH engineer Seth Hewson credited the Clair Global-supplied system for consistent performance across a variety of venues.",
+   "source": "FOH",
+   "url": "https://fohonline.com/newsroom/news/riley-green-rides-with-cohesion-on-2026-north-american-tour/"
+  },
+  {
+   "cat": "industry",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-01",
+   "title": "SUPERBOOTH 27: Ticket Presales Are Live Now!",
+   "take": "Superbooth 27 is back at the FEZ Berlin from May 6-8, 2027. All the news, rumours, announcements and videos about the synth festival in one place.",
+   "source": "Gearnews",
+   "url": "https://www.gearnews.com/superbooth-rolling-report-news-synthesizer/"
+  },
+  {
+   "cat": "instruments",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-01",
+   "title": "Algoriddim Unveils TrackSense For djay Pro 6 : Music intelligence that understands every song",
+   "take": "Algoriddim has introduced TrackSense , a music intelligence system that po...",
+   "source": "Sonicstate",
+   "url": "https://sonicstate.com/news/2026/12/01/algoriddim-unveils-tracksense-for-djay-pro-6/"
+  },
+  {
+   "cat": "plugins",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-01",
+   "title": "Sinnah 2.0 brings VST3 and native Apple Silicon support to NUSofting’s FREE synth",
+   "take": "A resonant delay network takes the place of a conventional resonant filter in Sinnah, NUSofting’s free hybrid synthesizer. Version 2.0 brings VST3 support for Windows and native AU and VST3 versions for Apple Silicon and Intel Macs.",
+   "source": "Bedroom Producers Blog",
+   "url": "https://bedroomproducersblog.com/2026/12/01/sinnah-2-0/",
+   "free": true
+  },
+  {
+   "cat": "ai",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-02",
+   "title": "German Government Wants AI Platforms to Pay Rights Owners for Every Output",
+   "take": "Germany wants AI systems to pay rights holders per output, as the country and 14 other EU members call on the Commission to strengthen copyright protections in the age of AI as soon as possible.",
+   "source": "Digital Music News",
+   "url": "https://www.digitalmusicnews.com/2026/12/01/german-government-ai-firms-output/"
+  },
+  {
+   "cat": "industry",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-01",
+   "title": "DistroKid inks first API partnership with [untitled], the ‘work-in-progress’ music app used by Hayley Williams and PinkPantheress",
+   "take": "The integration will let [untitled] users send a finished project to DistroKid for release, with its audio, cover art, and track list carried across. Source",
+   "source": "Music Business Worldwide",
+   "url": "https://www.musicbusinessworldwide.com/distrokid-inks-partnership-with-untitled-the-work-in-progress-music-app-used-by-hayley-williams-and-pinkpantheress/"
+  },
+  {
+   "cat": "instruments",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-01",
+   "title": "Bob Moog Foundation Offers Three Eurorack Systems In 2026 Trifecta Raffle",
+   "take": "The Bob Moog Foundation’s 2026 Trifecta Eurorack Raffle offers three modular systems valued at more than $10,000 each, with proceeds supporting its educational, archival and museum programs.… Read More Bob Moog Foundation Offers Three Eurorack Systems In 2026 Trifecta Raffle",
+   "source": "Synthtopia",
+   "url": "https://www.synthtopia.com/content/2026/12/01/bob-moog-foundation-offers-three-eurorack-systems-in-2026-trifecta-raffle/"
+  },
+  {
+   "cat": "software",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-01",
+   "title": "Headwind Lab PP-1: an OP-1 inspired groovebox for iOS and macOS",
+   "take": "Headwind Lab PP-1 is a new groovebox for iOS and macOS, heavily inspired by the concept and workflow of the Teenage Engineering OP-1. Many Synthesizer plugins are modeled after legendary vintage classics from manufacturers such [...]",
+   "source": "Synth Anatomy",
+   "url": "https://synthanatomy.com/2026/12/headwind-lab-pp-1-an-op-1-inspired-groovebox-for-ios-and-macos.html"
+  },
+  {
+   "cat": "gear",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-01",
+   "title": "Cort Earth60MCE review: “A lot of charm and appeal, at a genuinely impressive price of $260”",
+   "take": "A new benchmark for electro-acoustic value?",
+   "source": "MusicRadar",
+   "url": "https://www.musicradar.com/guitars/acoustic-guitars/cort-earth60mce-review"
+  },
+  {
+   "cat": "software",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-01",
+   "title": "Sony BURANO Firmware 4.0 Coming in 2027 – X-OCN ST, Multi Camera System Control, and OpenTrackIO",
+   "take": "Sony has added firmware version 4.0 to the BURANO roadmap, and it targets the high end of production. According to Sony, the update arrives “from May 2027 or later” and brings X-OCN ST recording, control of the camera inside Sony’s Multi Camera System (MCS) through the MSU and the CNA-2, and…",
+   "source": "CineD",
+   "url": "https://www.cined.com/sony-burano-firmware-4-0-coming-2027-x-ocn-st-multi-camera-system-opentrackio/"
+  },
+  {
+   "cat": "hearing",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-01",
+   "title": "MadisonAV Appointed Australian Distributor For Williams AV",
+   "take": "Agreement provides local access to the manufacturer's assistive listening and communication technology portfolio, including Auracast broadcast audio, infrared and hearing loop systems, and more.",
+   "source": "ProSoundWeb",
+   "url": "https://www.prosoundweb.com/madisonav-appointed-australian-distributor-for-williams-av/"
+  },
+  {
+   "cat": "plugins",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-01",
+   "title": "Telepathic Instruments launch Orchid V",
+   "take": "Telepathic Instruments have just released a new plug-in that recreates their innovative Orchid instrument, and allows it to be controlled from any standard MIDI controller — or even just the computer’s own keyboard.",
+   "source": "Sound On Sound",
+   "url": "https://www.soundonsound.com/news/telepathic-instruments-launch-orchid-v"
+  },
+  {
+   "cat": "post",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-11-30",
+   "title": "How NoiseWorks Complete Bundle Rescues Vocals Or Dialogue",
+   "take": "NoiseWorks Audio has brought its four plugins together in a single one-time purchase called the Complete Bundle. It combines VoiceAssist Advanced with GainAim, TranSplit and Enshape. In this article, Paul Maunder takes a look at what this bundle has to offer.",
+   "source": "Production Expert",
+   "url": "https://www.production-expert.com/production-expert-1/how-noiseworks-complete-bundle-rescues-vocals-or-dialogue"
+  },
+  {
+   "cat": "ai",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-01",
+   "title": "BMG Completes Live Replay Upgrade",
+   "take": "Work includes EVS XT-VIA replay, UHD/4K capabilities and AI-powered XtraMotion",
+   "source": "TV Technology",
+   "url": "https://www.tvtechnology.com/production/live-production/bmg-completes-live-replay-upgrade"
+  },
+  {
+   "cat": "live",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-01",
+   "title": "Lawo Rental Relies on Sommer Cable for Live Productions",
+   "take": "RASTATT, Germany – For over 20 years, Lawo Rental has relied on cable and connection solutions from Sommer cable for its live productions. What began with the use of the FIBER4 system has developed into a close partnership characterized by customized solutions and personal interaction.",
+   "source": "FOH",
+   "url": "https://fohonline.com/newsroom/international-news/lawo-rental-relies-on-sommer-cable-for-live-productions/"
+  },
+  {
+   "cat": "science",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-01",
+   "title": "Guitar Journal: Ghost Frequency, $78 TONE3000 Pedal, & All Black Neural DSP",
+   "take": "Hungry Robot Ghost Frequency lo-fi pedal, TONE3000 $78 DIY Pedal, and limited All Black Neural DSP Quad Cortex and Nano Cortex",
+   "source": "Gearnews",
+   "url": "https://www.gearnews.com/guitar-journal-ghost-frequency-78-tone3000-pedal-all-black-neural-dsp/"
+  },
+  {
+   "cat": "software",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-01",
+   "title": "BEADSCAPE CORE brings Mutable Instruments Beads to your DAW as a FREE granular effect",
+   "take": "Mutable Instruments’ Beads granular engine has made its way into a free DAW effect with BEADSCAPE CORE from Push and Groove. The plugin adapts the Eurorack module’s open-source DSP code to process incoming audio or a built-in wave oscillator.",
+   "source": "Bedroom Producers Blog",
+   "url": "https://bedroomproducersblog.com/2026/12/01/beadscape-core-free/",
+   "free": true
+  },
+  {
+   "cat": "instruments",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-01",
+   "title": "Erykah Badu with Nardwuar : Talking her synth collection, songs & other stories",
+   "take": "We covered Erykah Badu in her studio...",
+   "source": "Sonicstate",
+   "url": "https://sonicstate.com/news/2026/12/01/erykah-badu-with-nardwuar/"
+  },
+  {
+   "cat": "hearing",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-01",
+   "title": "12-Year-Old with Progressive Hearing Loss Named CVS Home Team Heroes Grand Prize Winner",
+   "take": "Zoe, a 12-year-old soccer player with progressive hearing loss, has been named a grand prize winner of the CVS Home Team Heroes contest, earning a $25,000 grant for her club and national recognition for her advocacy.",
+   "source": "Hearing Review",
+   "url": "https://hearingreview.com/hearing-loss/patient-care/pediatric-care/12-year-old-with-progressive-hearing-loss-named-cvs-home-team-heroes-grand-prize-winner"
+  },
+  {
+   "cat": "ai",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-02",
+   "title": "Federal Judge Orders Udio to Produce ‘Prompt and Output Logs’ by December 18 in Sony Music Legal Battle",
+   "take": "A federal judge orders Udio to produce “prompt and output logs” from its genAI platform by December 18 in the long-running case filed by Sony Music.",
+   "source": "Digital Music News",
+   "url": "https://www.digitalmusicnews.com/2026/12/01/judge-orders-udio-produce-prompt-output-logs/"
+  },
+  {
+   "cat": "instruments",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-01",
+   "title": "PP-1 Turns Your iPhone Into A Teenage Engineering OP-1 Inspired Pocket Studio",
+   "take": "Headwind Lab has introduced PP-1, a pocket music-making app that combines a synthesizer, drum machine and four-track tape recorder, with an interface \"heavily inspired\" by the Teenage Engineering OP-1. … Read More PP-1 Turns Your iPhone Into A Teenage Engineering OP-1 Inspired Pocket Studio",
+   "source": "Synthtopia",
+   "url": "https://www.synthtopia.com/content/2026/12/01/pp-1-turns-your-iphone-into-a-teenage-engineering-op-1-inspired-pocket-studio/"
+  },
+  {
+   "cat": "industry",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-01",
+   "title": "Nicky Jam’s new label Fenix Music Group names David Daza as President",
+   "take": "The label, which launched in November, will work with Virgin Music Group for music distribution and has signed Dominican singer, songwriter, and producer Don Luciano as its first artist. Source",
+   "source": "Music Business Worldwide",
+   "url": "https://www.musicbusinessworldwide.com/nicky-jams-new-label-fenix-music-group-names-david-daza-as-president/"
+  },
+  {
+   "cat": "software",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-01",
+   "title": "Uwyn LinnStrument brings Roger Linn’s expressive MIDI controller to iOS and macOS",
+   "take": "Uwyn LinnStrument is a new app that brings Roger Linn’s expressive MIDI controller to iOS and macOS. Synthesizers and virtual instruments are typically played on keyboards with black and white keys. Over the past decade, [...]",
+   "source": "Synth Anatomy",
+   "url": "https://synthanatomy.com/2026/12/uwyn-linnstrument-brings-roger-linn-s-expressive-midi-controller-to-ios-and-macos.html"
+  },
+  {
+   "cat": "gear",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-01",
+   "title": "“Welcome news that the Government has listened to the music industry”: UK government to bring forward anti-tout legislation",
+   "take": "PM to speed up plans to outlaw secondary selling for profit",
+   "source": "MusicRadar",
+   "url": "https://www.musicradar.com/artists/shows-festivals/welcome-news-that-the-government-has-listened-industry-figures-and-ticketmaster-welcome-uks-vow-to-bring-outlaw-ticket-touting"
+  }
+ ],
+ "craft": {
+  "body": "New interfaces lead with 32-bit specs, but in most rooms the noise floor lives somewhere else: ground loops, a shared mains strip, an unbalanced cable run, a laptop charger. Before upgrading, record ten seconds of silence through your current chain with gain where you actually use it, then look at a spectrum. Hum at 50 Hz and its harmonics means a grounding problem, and no converter will fix it.",
+  "title": "Find the noise before you buy the converter"
+ }
+}

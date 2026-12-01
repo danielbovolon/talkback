@@ -1,0 +1,167 @@
+{
+ "key": "2026-12-02",
+ "label": "Wed 2 Dec 2026",
+ "generated": "2026-12-02T00:57:07+01:00",
+ "auto": true,
+ "lesson": {
+  "body": "Wavelength is the speed of sound divided by frequency: λ = c / f, with c about 343 m/s at 20 °C. So 100 Hz has a wavelength of 3.43 m, 1 kHz about 34 cm and 10 kHz about 3.4 cm. When sound meets an object, compare the object to that number. If the object is much smaller than the wavelength, the wave flows round it as if it were not there. If it is much larger, the high frequencies are blocked and a shadow forms behind it, while lower frequencies still bend in at the edges.\n\nThis is why a gobo or acoustic screen works on cymbals but not on kick drum or bass amp. A 1.2 m panel is several wavelengths wide at 2 kHz but only a third of a wavelength at 100 Hz. It is also why you hear the bass of a festival over a hill long after the vocals have gone. Outdoor noise barriers are judged by the extra path length δ that sound must travel over the top. The Fresnel number N = 2δ / λ grows with frequency, and Maekawa's chart (approximated by A ≈ 10·log10(3 + 20N) dB) shows attenuation rising from a few dB at low N to around 20 dB in practice. Low frequencies, with small N, get the least.\n\nThe same idea shapes loudspeakers and microphones. A speaker's front baffle is large compared with high-frequency wavelengths, so it radiates them forwards into half-space, but at low frequencies sound wraps round the cabinet into full space. That baffle step costs up to about 6 dB on axis, with a transition near f ≈ 115 / W, where W is the baffle width in metres. Microphones follow the same rule in reverse: a body or diaphragm comparable to the wavelength shadows sound arriving from the side or rear, so pressure omnis become directional at high frequencies, and large-diaphragm mics more so.\n\nYour own head is a diffracting object about 17–18 cm wide. Below roughly 1.5 kHz sound bends round it and you locate sources mainly by time difference between the ears. Above that, the head shadows the far ear, and level difference takes over. Binaural and HRTF rendering is largely a model of this diffraction.",
+  "inPractice": "Next time you place a gobo, solo the spill mic and sweep a low-pass and high-pass filter: you will hear the screen cutting cymbal spill while kick and bass come through almost unchanged. Use distance, mic pattern and the source's own directivity for low-frequency separation.",
+  "keyPoints": [
+   "λ = c / f: 100 Hz ≈ 3.4 m, 1 kHz ≈ 34 cm, 10 kHz ≈ 3.4 cm.",
+   "Obstacles smaller than the wavelength barely matter; larger ones cast a shadow.",
+   "Screens, gobos and barriers work on highs, hardly on lows.",
+   "Barrier attenuation rises with Fresnel number N = 2δ / λ.",
+   "Baffle step: up to about 6 dB loss below f ≈ 115 / W (W in metres).",
+   "Head shadow makes level differences the main cue above about 1.5 kHz."
+  ],
+  "level": "core",
+  "mistake": "A common belief is that a heavier or thicker screen will stop bass spill. Mass helps with transmission through the panel, but sound goes round the edges; at low frequencies the panel is too small compared with the wavelength to cast a shadow.",
+  "sayIt": "Low notes have waves several metres long, so they flow round walls, screens and people, while high notes are short enough to be blocked.",
+  "summary": "Diffraction is the bending and spreading of sound around obstacles and through openings. How much a wave diffracts depends on the size of the object compared with the wavelength: objects much smaller than the wavelength barely affect it, while objects much larger cast a clear acoustic shadow.",
+  "terms": [
+   {
+    "def": "Bending and spreading of a wave around obstacles and through openings.",
+    "term": "Diffraction"
+   },
+   {
+    "def": "Region behind an object where higher frequencies are reduced because the object is large compared with their wavelength.",
+    "term": "Acoustic shadow"
+   },
+   {
+    "def": "N = 2δ / λ, where δ is the extra path over a barrier; higher N means more attenuation.",
+    "term": "Fresnel number"
+   },
+   {
+    "def": "The rise of up to about 6 dB on axis as a speaker moves from radiating into full space at low frequencies to half-space at high frequencies.",
+    "term": "Baffle step"
+   },
+   {
+    "def": "Level reduction at the far ear caused by the head blocking higher frequencies.",
+    "term": "Head shadow"
+   }
+  ],
+  "title": "Diffraction: why bass ignores obstacles",
+  "topic": "Physics of sound"
+ },
+ "quiz": {
+  "questions": [
+   {
+    "level": "advanced",
+    "topic": "Microphones",
+    "q": "A hypercardioid follows r(θ) = 0.25 + 0.75·cos θ. How far below its on-axis level is sound arriving at exactly 90°?",
+    "options": [
+     "−3 dB",
+     "−6 dB",
+     "−12 dB",
+     "It is a complete null"
+    ],
+    "answer": 2,
+    "explain": "At 90°, cos θ = 0, so r = 0.25. 20·log10(0.25) ≈ −12 dB. The −6 dB figure belongs to the cardioid (0.5 at 90°); the hyper's nulls are near 110°, not 90°."
+   },
+   {
+    "level": "advanced",
+    "topic": "Grounding",
+    "q": "In an unbalanced connection, 20 mA of ground-loop current flows through a cable shield with 0.05 Ω resistance. The signal is at −10 dBV (about 316 mV). Roughly how far below the signal is the resulting hum?",
+    "options": [
+     "About 30 dB",
+     "About 50 dB",
+     "About 70 dB",
+     "About 90 dB"
+    ],
+    "answer": 1,
+    "explain": "V = I × R = 0.02 × 0.05 = 1 mV, and 20·log(1/316) ≈ −50 dB. In an unbalanced cable the shield is the signal return, so this voltage drop adds straight to the audio."
+   },
+   {
+    "level": "advanced",
+    "topic": "Live sound",
+    "q": "A panel goes from 2 to 8 open microphones, all at the same gain. By how much does potential acoustic gain fall?",
+    "options": [
+     "12 dB",
+     "9 dB",
+     "6 dB",
+     "3 dB"
+    ],
+    "answer": 2,
+    "explain": "The NOM penalty is 10·log(NOM), so the change is 10·log(8/2) = 10·log(4) ≈ 6 dB. Two doublings at 3 dB each: an automixer that keeps only the active mics open wins this back."
+   },
+   {
+    "level": "intermediate",
+    "topic": "Grounding",
+    "q": "A laptop feeding a mixer through an unbalanced cable causes a loud buzz. What is the safe fix?",
+    "options": [
+     "Remove the earth pin from the mixer's mains plug",
+     "Lower the mixer's channel gain and raise the laptop's output",
+     "Use the longest cable available so the loop is spread out",
+     "Insert a DI box with its ground lift engaged, or an isolation transformer"
+    ],
+    "answer": 3,
+    "explain": "A DI with ground lift or an isolation transformer breaks the loop in the audio path while the mains earth keeps protecting people. Removing the safety earth is dangerous, and a longer cable makes the loop bigger, not smaller."
+   },
+   {
+    "level": "intermediate",
+    "topic": "Loudness",
+    "q": "A master measures −8 LUFS integrated. A streaming service normalises playback to −14 LUFS. What happens on playback?",
+    "options": [
+     "It is turned down by about 6 dB",
+     "It is turned up by about 6 dB",
+     "It is turned down by 14 dB",
+     "Nothing changes"
+    ],
+    "answer": 0,
+    "explain": "Normalisation applies a gain offset equal to the difference: −14 − (−8) = −6 dB. The louder master gains no loudness advantage and keeps whatever dynamics it lost to limiting."
+   },
+   {
+    "level": "intermediate",
+    "topic": "EQ & filters",
+    "q": "Comparing minimum-phase Butterworth high-pass filters, how much phase shift does each have at its cutoff frequency?",
+    "options": [
+     "Both have 0°",
+     "Second order 45°, fourth order 90°",
+     "Second order 90°, fourth order 180°",
+     "Both have 90°"
+    ],
+    "answer": 2,
+    "explain": "A Butterworth filter has 45° of phase shift per order at its cutoff, so a second-order Butterworth is at 90° and a fourth-order at 180°. Steeper filters shift phase more, which is why steep high-passes near a fundamental can change the attack."
+   },
+   {
+    "level": "basic",
+    "topic": "Acoustics",
+    "q": "If the frequency of a sound doubles, what happens to its wavelength in the same air?",
+    "options": [
+     "It halves",
+     "It doubles",
+     "It stays the same",
+     "It quadruples"
+    ],
+    "answer": 0,
+    "explain": "Wavelength = speed of sound ÷ frequency. The speed stays the same in the same air, so doubling the frequency halves the wavelength."
+   },
+   {
+    "level": "basic",
+    "topic": "EQ & filters",
+    "q": "What is the slope of a first-order filter?",
+    "options": [
+     "3 dB per octave",
+     "12 dB per octave",
+     "6 dB per octave",
+     "24 dB per octave"
+    ],
+    "answer": 2,
+    "explain": "Each filter order adds 6 dB per octave, so a first-order filter falls at 6 dB per octave (20 dB per decade). 12 and 24 dB per octave are second and fourth order."
+   },
+   {
+    "level": "basic",
+    "topic": "Microphone technique",
+    "q": "Which stereo technique uses two coincident cardioid capsules angled roughly 90° apart with no spacing between them?",
+    "options": [
+     "ORTF",
+     "Spaced AB",
+     "Decca tree",
+     "XY"
+    ],
+    "answer": 3,
+    "explain": "XY places the capsules at the same point, so the stereo image comes only from level differences. ORTF spaces cardioids 17 cm apart at 110°, and AB and the Decca tree use spaced omnis."
+   }
+  ]
+ }
+}
