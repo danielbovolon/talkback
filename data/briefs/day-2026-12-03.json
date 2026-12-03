@@ -1,0 +1,319 @@
+{
+ "period": "day",
+ "key": "2026-12-03",
+ "label": "Thu 3 Dec 2026",
+ "range": "1 Dec – 3 Dec 2026",
+ "generated": "2026-12-03T06:07:57+01:00",
+ "auto": true,
+ "headline": "Today's sound headlines",
+ "lead": "30 new stories from 17 sound and audio news sources over the last 48 hours, including Sound On Sound, Production Expert, ProSoundWeb, FOH, TV Technology and 12 more. This edition is assembled automatically from the outlets' own feeds: titles and summaries are theirs, sorted into sections. Open a story for the full article.",
+ "items": [
+  {
+   "cat": "gear",
+   "signal": 2,
+   "auto": true,
+   "date": "2026-12-02",
+   "title": "Sennheiser Captures The Action On Netflix’s “The Mosquito Bowl”",
+   "take": "Production sound mixer Dane Cody deploys a custom Decca Tree array built around three MKH 8020 omni microphones in support of World War II drama.",
+   "source": "ProSoundWeb",
+   "url": "https://www.prosoundweb.com/sennheiser-captures-the-action-on-netflixs-the-mosquito-bowl/"
+  },
+  {
+   "cat": "gear",
+   "signal": 2,
+   "auto": true,
+   "date": "2026-12-02",
+   "title": "Q Up Arts MusicSketch 4.0 now available",
+   "take": "MusicSketch 4.0 introduces a new StrumBuilder function that helps to create realistic guitar parts along with multiple virtual instruments created from the company’s extensive pro sample library catalogue.",
+   "source": "Sound On Sound",
+   "url": "https://www.soundonsound.com/news/q-arts-musicsketch-40-now-available"
+  },
+  {
+   "cat": "software",
+   "signal": 2,
+   "auto": true,
+   "date": "2026-12-02",
+   "title": "Assigning A Track To More Than One Output In Pro Tools",
+   "take": "You don't need a send to feed one track to two places in Pro Tools. With a simple modifier key shortcut, a track can be routed to any number of outputs or buses simultaneously. In this article we look at how this works plus when you might opt to use a send instead.",
+   "source": "Production Expert",
+   "url": "https://www.production-expert.com/production-expert-1/assigning-a-track-to-more-than-one-output-in-pro-tools"
+  },
+  {
+   "cat": "software",
+   "signal": 2,
+   "auto": true,
+   "date": "2026-12-03",
+   "title": "Sound Devices 8-Series v12.00 Firmware Update",
+   "take": "Sound Devices has released firmware v12.00 for it 8-Series mixer/recorders. The latest firmware introduces Mix Automation with Wave Agent X v1.01 and support for Viviana Cloud VC2, now available, plus new file handling and routing options for the 833, 888, and Scorpio.",
+   "source": "Newsshooter (audio)",
+   "url": "https://www.newsshooter.com/2026/12/02/sound-devices-8-series-v12-00-firmware-update/"
+  },
+  {
+   "cat": "instruments",
+   "signal": 2,
+   "auto": true,
+   "date": "2026-12-03",
+   "title": "Scaler Liquify – A Dynamic Musical Processor : Five processing stages in one tool",
+   "take": "Scaler Music has announces the release of Scaler Liquify , which they describe as a ...",
+   "source": "Sonicstate",
+   "url": "https://sonicstate.com/news/2026/12/03/scaler-liquify-–-a-dynamic-musical-processor/"
+  },
+  {
+   "cat": "hearing",
+   "signal": 2,
+   "auto": true,
+   "date": "2026-12-03",
+   "title": "Registration Opens for AAA 2027 Annual Convention in St. Louis",
+   "take": "Registration is now open for AAA 2027, the American Academy of Audiology's annual convention, scheduled for April 7–10 in St. Louis.",
+   "source": "Hearing Review",
+   "url": "https://hearingreview.com/inside-hearing/events/registration-opens-for-aaa-2027-annual-convention-in-st-louis"
+  },
+  {
+   "cat": "live",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-02",
+   "title": "The Audio Calendar",
+   "take": "FOH Editor George Petersen reflects on the year just passed and looks forward to what's ahead in 2027.",
+   "source": "FOH",
+   "url": "https://fohonline.com/archives/december-2026/the-audio-calendar/"
+  },
+  {
+   "cat": "live",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-02",
+   "title": "Sony Unveils Three New 4K Pro BRAVIA Displays",
+   "take": "Lineup includes a 115-inch RGB LED model and two 98-inch Mini LED displays",
+   "source": "TV Technology",
+   "url": "https://www.tvtechnology.com/production/sony-unveils-three-new-4k-pro-bravia-displays"
+  },
+  {
+   "cat": "plugins",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-02",
+   "title": "Analog Modeling Plugins: Hardware Sound with Software Flexibility",
+   "take": "Analog modeling plugins are easily the most popular type of audio plugins you will find today, with recreated circuit behavior and classic interfaces.",
+   "source": "Gearnews",
+   "url": "https://www.gearnews.com/analog-modeling-plugins-studio/"
+  },
+  {
+   "cat": "games",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-02",
+   "title": "Arcade Dreams documents 100 years of machines and culture; streaming now",
+   "take": "From the earliest, fascinating mechanical delights of the early 1900s to the legends of pinball and video game cabinets to the latest technology and culture, Arcade Dreams is the ambitious history of the world gaming needs right now.",
+   "source": "CDM",
+   "url": "https://cdm.link/arcade-dreams-documentary/"
+  },
+  {
+   "cat": "plugins",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-02",
+   "title": "Godlike Loops releases Loft Piano, a FREE upright piano plugin for macOS and Windows",
+   "take": "Developer Godlike Loops has released Loft Piano, a free upright piano plugin for macOS and Windows. We’ve been on a good run with free pianos over the last couple of months. In October, The Crow Hill Company gave us 100 Year Old Piano as part of the free Vaults series.",
+   "source": "Bedroom Producers Blog",
+   "url": "https://bedroomproducersblog.com/2026/12/02/godlike-loops-loft-piano/",
+   "free": true
+  },
+  {
+   "cat": "plugins",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-03",
+   "title": "Sinevibes Malfunction v3: a filter plugin that circuit bends your sounds",
+   "take": "Sinevibes Malfunction v3 is a new experimental filter plugin for macOS, Linux, and Windows that sonically circuit-bends your sounds. Many electronic musicians enjoy circuit bending old digital keyboards, children’s toys, and other electronic devices. This [...]",
+   "source": "Synth Anatomy",
+   "url": "https://synthanatomy.com/2026/12/sinevibes-malfunction-v3-a-filter-plugin-that-circuit-bends-your-sounds.html"
+  },
+  {
+   "cat": "industry",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-03",
+   "title": "Johnny Gill Files Copyright Termination and Infringement Suit Against Universal Music, Accusing the Major of ‘False’ Ownership Claims",
+   "take": "Push has come to shove in an ugly copyright termination dispute between Universal Music Group (UMG) and New Edition member Johnny Gill, who’s officially filed an in-depth lawsuit against the major label.",
+   "source": "Digital Music News",
+   "url": "https://www.digitalmusicnews.com/2026/12/02/johnny-gill-universal-music-lawsuit/"
+  },
+  {
+   "cat": "instruments",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-02",
+   "title": "Sequential Take 5 Review: An Underrated Analog Polysynth?",
+   "take": "NTCK revisits Sequential’s Take 5, explaining why creating original sounds won them over after the factory presets failed to impress. The video explores the synth’s oscillators, filter, effects, sequencing and modulation.… Read More Sequential Take 5 Review: An Underrated Analog Polysynth?",
+   "source": "Synthtopia",
+   "url": "https://www.synthtopia.com/content/2026/12/02/sequential-take-5-review-an-underrated-analog-polysynth/"
+  },
+  {
+   "cat": "industry",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-02",
+   "title": "Stephanie Moses moves from The O2 to AEG Presents as Senior Director of Communications",
+   "take": "She will lead communications and PR strategy across AEG Presents' UK and Europe business, based in the company's London office. Source",
+   "source": "Music Business Worldwide",
+   "url": "https://www.musicbusinessworldwide.com/stephanie-moses-moves-from-the-o2-to-aeg-presents-as-senior-director-of-communications/"
+  },
+  {
+   "cat": "gear",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-02",
+   "title": "“Tank-proof build quality”: RME Babyface Pro FS review",
+   "take": "Fast converters and flexible routing in a reassuringly solid interface",
+   "source": "MusicRadar",
+   "url": "https://www.musicradar.com/music-tech/audio-interfaces/rme-babyface-pro-fs-review"
+  },
+  {
+   "cat": "speakers",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-02",
+   "title": "FEELWORLD P7XL Released – 7-Inch 10-Bit Monitor with 1500 Nits and a Built-In 31.82Wh Battery",
+   "take": "FEELWORLD has released the P7XL, a 7-inch on-camera monitor with a built-in 4300mAh / 31.82Wh battery, so there is no NP-F battery hanging off the back. The 1920×1080 touchscreen uses a native 10-bit IPS panel with 1500 nits, 97% DCI-P3 coverage and an anti-glare, anti-fingerprint coating.",
+   "source": "CineD",
+   "url": "https://www.cined.com/feelworld-p7xl-released-7-inch-10-bit-1500-nit-monitor-built-in-battery/"
+  },
+  {
+   "cat": "live",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-02",
+   "title": "Historic Admiral Hotel In Denmark Upgrades With Genelec",
+   "take": "Renovation project at the Copenhagen venue includes a new distributed system incorporating more than 50 Smart IP networked loudspeakers.",
+   "source": "ProSoundWeb",
+   "url": "https://www.prosoundweb.com/historic-admiral-hotel-in-denmark-upgrades-with-genelec/"
+  },
+  {
+   "cat": "software",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-02",
+   "title": "Tarn Audio reveal Wavefile & Overview",
+   "take": "Wavefile and Overview are Mac-only apps that have been designed for producers, mixers and mastering engineers who want to audition, measure and carry out fixes to audio files without opening up a DAW session,",
+   "source": "Sound On Sound",
+   "url": "https://www.soundonsound.com/news/tarn-audio-reveal-wavefile-overview"
+  },
+  {
+   "cat": "industry",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-02",
+   "title": "AES Comes to Nashville",
+   "take": "For 2026, the annual AES convention came to Nashville for the first time. FOH columnist John McJunkin was one of close to 3,000 attending the event, which included educational sessions and a big boost in exhibitor participation.",
+   "source": "FOH",
+   "url": "https://fohonline.com/articles/show-report/aes-comes-to-nashville/"
+  },
+  {
+   "cat": "instruments",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-02",
+   "title": "Podcast: SonicTALK 919 - RAM Shortage and Data : Live disasters and more",
+   "take": "Live Stream of our weekly music technology show. SonicTALK Covers the latest news and releases in synthesizers, softw...",
+   "source": "Sonicstate",
+   "url": "https://sonicstate.com/news/2026/12/02/podcast-sonictalk-919-ram-shortage-and-data/"
+  },
+  {
+   "cat": "gear",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-02",
+   "title": "Synergy for ASYX and A6, Plus Something for the Weeknd – Sounds and Presets",
+   "take": "This week we've got sounds for rejuvenated analogue classics with sounds for ASYX and A6, plus digital classics by Roland and more!",
+   "source": "Gearnews",
+   "url": "https://www.gearnews.com/synergy-for-asyx-a6-sounds-presets/"
+  },
+  {
+   "cat": "science",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-02",
+   "title": "Spanish University Master Class Offers Hands-On Use of LiveU EcoSystem",
+   "take": "Program at Madrid’s Complutense University will feature portable field units and LiveU Studio",
+   "source": "TV Technology",
+   "url": "https://www.tvtechnology.com/production/spanish-university-master-class-offers-hands-on-use-of-liveu-ecosystem"
+  },
+  {
+   "cat": "plugins",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-02",
+   "title": "OD Examer is a FREE plugin and hardware analyzer for Windows, macOS, and Linux",
+   "take": "OD Examer lets you see what your audio plugins are doing and compare two of them in the same graph. It’s from Ohlhorst Digital and is a free standalone analysis app for Windows, macOS, and Linux, available via newsletter signup.",
+   "source": "Bedroom Producers Blog",
+   "url": "https://bedroomproducersblog.com/2026/12/02/od-examer/",
+   "free": true
+  },
+  {
+   "cat": "hearing",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-02",
+   "title": "Caption Technology Showcase 2026",
+   "take": "These FCC-certified caption technology solutions can open up a whole new world of communication for audiology patients who struggle to understand phone and video calls.",
+   "source": "Hearing Review",
+   "url": "https://hearingreview.com/hearing-products/amplification/amplified-caption-phones/caption-technology-showcase-2026"
+  },
+  {
+   "cat": "industry",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-03",
+   "title": "Exclusive: Amazon Music Moves to Subpoena the MLC, Seeking ‘The Total Amount It Paid’ to Convicted Streaming Fraudster Michael Smith",
+   "take": "Is the Phonorecords V proceeding about to shed additional light on Michael Smith’s multimillion-dollar streaming fraud scheme? Possibly, as Amazon Music is now looking to subpoena related documents and information from the Mechanical Licensing Collective (MLC).",
+   "source": "Digital Music News",
+   "url": "https://www.digitalmusicnews.com/2026/12/02/phono-v-mlc-streaming-fraud-information/"
+  },
+  {
+   "cat": "plugins",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-02",
+   "title": "Roostbox Is A Free iOS Groovebox That Plays Like A Retro Arcade Game",
+   "take": "Roostbox is a free iPhone and iPad groovebox that turns touch gestures into looping performances. It includes two kits, Euclidean and Turing sequencers, motion recording, effects and a free AUv3 plugin.… Read More Roostbox Is A Free iOS Groovebox That Plays Like A Retro Arcade Game",
+   "source": "Synthtopia",
+   "url": "https://www.synthtopia.com/content/2026/12/02/roostbox-is-a-free-ios-groovebox-that-plays-like-a-retro-arcade-game/",
+   "free": true
+  },
+  {
+   "cat": "instruments",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-02",
+   "title": "Xfer Records Shrub: little Serum for FM-1 now has a drum synth, supports 16 voices, USB host, and more",
+   "take": "Xfer Records Shrub is a stripped-down version of Serum v1 for the M-VAVE FM-1: recent firmware updates added support a drum synth, up to 16 voices, USB host, and more. Firmware 1.56: it now also [...]",
+   "source": "Synth Anatomy",
+   "url": "https://synthanatomy.com/2026/12/xfer-records-shrub-serum-for-m-vave-fm-1-before-gta-6.html"
+  },
+  {
+   "cat": "gear",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-02",
+   "title": "Who’s the biggest artist in the world? Bad Bunny? Taylor Swift? Drake? It depends on who you ask…",
+   "take": "Answer differs depending on the platform",
+   "source": "MusicRadar",
+   "url": "https://www.musicradar.com/music-industry/streaming-sharing/spotify-wrapped-vs-apple-vs-amazon-whos-the-biggest-artist-in-the-world-bad-bunny-taylor-swift-drake-it-depends-on-who-you-ask"
+  },
+  {
+   "cat": "industry",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-02",
+   "title": "Warner Chappell Music hires Kobalt’s Kenny McGoff as EVP, Head of International A&R",
+   "take": "The role will focus on WCM's international A&R strategy across the EMEA and APAC regions. Source",
+   "source": "Music Business Worldwide",
+   "url": "https://www.musicbusinessworldwide.com/warner-chappell-music-hires-kobalts-kenny-mcgoff-as-evp-head-of-international-ar/"
+  }
+ ],
+ "craft": {
+  "body": "Two stories this week come back to one question: who owns and who has cleared the audio you touch. That covers a Suno cue a director drops into the cut, a stem you separate from a master, and a board recording you make at a gig.\n\nAdd two short lines to your standard quote: the client confirms all supplied material is cleared, and the quote states who owns any recordings you make on the job. It takes five minutes once and protects you on every job after.",
+  "title": "Put the rights question in writing"
+ }
+}
