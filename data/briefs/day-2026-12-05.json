@@ -1,0 +1,319 @@
+{
+ "period": "day",
+ "key": "2026-12-05",
+ "label": "Sat 5 Dec 2026",
+ "range": "3 Dec – 5 Dec 2026",
+ "generated": "2026-12-05T15:26:18+01:00",
+ "auto": true,
+ "headline": "Today's sound headlines",
+ "lead": "30 new stories from 18 sound and audio news sources over the last 48 hours, including Sound On Sound, Production Expert, ProSoundWeb, FOH, TV Technology and 13 more. This edition is assembled automatically from the outlets' own feeds: titles and summaries are theirs, sorted into sections. Open a story for the full article.",
+ "items": [
+  {
+   "cat": "post",
+   "signal": 2,
+   "auto": true,
+   "date": "2026-12-05",
+   "title": "Atmospheres 2 From Zak Sound - Free Reverb Plugin Using Text Prompts",
+   "take": "Zak Sound has released an interesting free reverb plugin where you imagine a space, describe it in a text prompt, and it generates a reverb based on your description. We explore what it does and try it out.",
+   "source": "Production Expert",
+   "url": "https://www.production-expert.com/production-expert-1/atmospheres-2-from-zak-sound-free-reverb-plugin-using-text-prompts",
+   "free": true
+  },
+  {
+   "cat": "gear",
+   "signal": 2,
+   "auto": true,
+   "date": "2026-12-05",
+   "title": "SongFlip launch music link converter",
+   "take": "SongFlip is a new privacy-first, zero-click mobile utility app that aims to simplify the process of sharing tracks among users of different streaming platforms.",
+   "source": "Sound On Sound",
+   "url": "https://www.soundonsound.com/news/songflip-launch-music-link-converter"
+  },
+  {
+   "cat": "industry",
+   "signal": 2,
+   "auto": true,
+   "date": "2026-12-04",
+   "title": "Yorkville Sound To Present A Range Of New Developments At NAMM 2027",
+   "take": "New product introductions will include the EL24S 24-inch subwoofer, white finish options for the IP-rated Paraline Compact Array series, the battery-powered EXM Pro6 and Pro8 loudspeakers, and more.",
+   "source": "ProSoundWeb",
+   "url": "https://www.prosoundweb.com/yorkville-sound-to-present-a-range-of-new-developments-at-namm-2027/"
+  },
+  {
+   "cat": "science",
+   "signal": 2,
+   "auto": true,
+   "date": "2026-12-04",
+   "title": "Popular joint pain supplement glucosamine linked to faster Alzheimer’s progression",
+   "take": "Researchers have uncovered a troubling link between glucosamine, a popular joint health supplement, and a 25% higher likelihood of progressing from mild cognitive impairment to dementia.",
+   "source": "ScienceDaily (hearing)",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261203012316.htm"
+  },
+  {
+   "cat": "gear",
+   "signal": 2,
+   "auto": true,
+   "date": "2026-12-05",
+   "title": "DBridge is a FREE diode-bridge compressor from Analog Obsession",
+   "take": "You can now download DBridge, Analog Obsession’s new diode-bridge compressor for macOS and Windows, for free from their Patreon. The download links are in the public Patreon post, including a Mac installer and a choice of an installer or ZIP for Windows.",
+   "source": "Bedroom Producers Blog",
+   "url": "https://bedroomproducersblog.com/2026/12/05/dbridge-analog-obsession/",
+   "free": true
+  },
+  {
+   "cat": "gear",
+   "signal": 2,
+   "auto": true,
+   "date": "2026-12-05",
+   "title": "Kondor Blue Mini Mic Mount",
+   "take": "The Kondor Blue Mini Mic Mount allows you to place your shotgun mic where you want it. It has silicone grip pads which feature a tooth-like design that firmly holds your microphone while creating air pockets to help dampen vibration and prevent contact with the aluminum frame.",
+   "source": "Newsshooter (audio)",
+   "url": "https://www.newsshooter.com/2026/12/04/kondor-blue-mini-mic-mount/"
+  },
+  {
+   "cat": "industry",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-05",
+   "title": "The 2028 NAMM Show: A New Stage for Live Production",
+   "take": "ANAHEIM, CA – Toward the end of each year, the January NAMM Show set for just a few weeks away naturally becomes top-of-mind for most show attendees. But NAMM is already making plans for the event set for Jan.",
+   "source": "FOH",
+   "url": "https://fohonline.com/newsroom/news/the-2028-namm-show-a-new-stage-for-live-production/"
+  },
+  {
+   "cat": "live",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-04",
+   "title": "Orbital Studios Grows Chicago Presence",
+   "take": "Strikes partnership with The Fields Studios to give its clients access to Orbital’s virtual production",
+   "source": "TV Technology",
+   "url": "https://www.tvtechnology.com/production/virtual-production/orbital-studios-grows-chicago-presence"
+  },
+  {
+   "cat": "software",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-04",
+   "title": "These extensions add extra digging and playback features to Bandcamp",
+   "take": "It's the last Bandcamp Friday of the year -- and every day is a good day to support artists and independent labels directly. Own, don't stream.",
+   "source": "CDM",
+   "url": "https://cdm.link/bandcamp-extensions/"
+  },
+  {
+   "cat": "gear",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-04",
+   "title": "ASM Hydrasynth Deluxe Oxygène 50th Anniversary Edition: Breathe it in",
+   "take": "Celebrate half a century of Jean-Michele Jarre’s groundbreaking album with the Hydrasynth Deluxe Oxygène 50th Anniversary Edition featuring original sounds recreated from the album.",
+   "source": "Gearnews",
+   "url": "https://www.gearnews.com/asm-hydrasynth-deluxe-oxygene-synth/"
+  },
+  {
+   "cat": "hearing",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-04",
+   "title": "Orka O1 Pro Hearing Aid Takes Best Technology Design at 2026 Wallpaper* China Design Awards",
+   "take": "The Orka O1 Pro hearing aid, which integrates Bose QuietControl active noise cancellation, has received the Best Technology Design honor at the 2026 Wallpaper* China Design Awards.",
+   "source": "Hearing Review",
+   "url": "https://hearingreview.com/hearing-products/hearing-aids/orka-o1-pro-hearing-aid-takes-best-technology-design-at-2026-wallpaper-china-design-awards"
+  },
+  {
+   "cat": "software",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-04",
+   "title": "Friday FUN - Arturia Minifreak 49 And M-Vave FM-1 : All the fun of the firmware (video)",
+   "take": "Its been a while since we've had time for a noodle. This time we grab the *Arturia MiniFreak 49* with the lates...",
+   "source": "Sonicstate",
+   "url": "https://sonicstate.com/news/2026/12/04/friday-fun-arturia-minifreak-49-and-m-vave-fm-1/"
+  },
+  {
+   "cat": "instruments",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-05",
+   "title": "ASM Hydrasynth Deluxe Oxygène Edition: celebrating 50 years of a groundbreaking album",
+   "take": "ASM (Ashun Sound Machines) celebrates the 50th anniversary of Jean-Michel Jarre’s Oxygène album with a special edition of the Hydrasynth Deluxe Synthesizer. When Jean-Michel Jarre released the album Oxygène in 1976, few believed it would [...]",
+   "source": "Synth Anatomy",
+   "url": "https://synthanatomy.com/2026/12/asm-hydrasynth-deluxe-oxygene-edition.html"
+  },
+  {
+   "cat": "post",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-05",
+   "title": "Awards Season 2026/27 for Cinematographers – Every Key Date From BIFA to the Oscars",
+   "take": "Awards season 2026/27 is underway, and for those of us who care most about the cinematography categories, it runs from the BIFA ceremony in London on December 6 all the way to the 99th Oscars on March 14, 2027.",
+   "source": "CineD",
+   "url": "https://www.cined.com/awards-season-2026-27-for-cinematographers-every-key-date-from-bifa-to-the-oscars/"
+  },
+  {
+   "cat": "gear",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-05",
+   "title": "“Slash is a talented cat”: Iggy Pop on his hard-rocking collaborations with Slash and Duff McKagan",
+   "take": "“They pulled up in a white stretch limo with my demo CD and a gallon of vodka!”",
+   "source": "MusicRadar",
+   "url": "https://www.musicradar.com/artists/slash-has-a-pretty-highly-developed-sense-of-timing-and-rhythm-he-knows-his-way-around-the-song-form-hes-a-talented-cat-and-he-had-access-to-a-lot-of-good-records-as-a-kid-iggy-pop-on-his-hard-rocking-collaborations-with-slash-and-duff-mckagan"
+  },
+  {
+   "cat": "ai",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-05",
+   "title": "YouTube is cutting fully AI-generated tracks out of its subscription payouts – and launching a tool to detect AI clones of artists’ singing voices",
+   "take": "\"When fans pay for a music subscription on YouTube, that money should benefit the people who make the music,\" says Google giant Source",
+   "source": "Music Business Worldwide",
+   "url": "https://www.musicbusinessworldwide.com/youtube-is-cutting-fully-ai-generated-tracks-out-of-its-subscription-payouts-and-launching-a-tool-to-detect-ai-clones-of-artists-singing-voices/"
+  },
+  {
+   "cat": "industry",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-05",
+   "title": "Let the Drake v. UMG Fireworks Continue — Appeals Battle Heats Up in Billion-Dollar ‘Not Like Us’ Defamation Dispute",
+   "take": "Let the Drake v. Universal Music fireworks continue: Following a lower-court dismissal, the rapper’s appeal – complete with a contentious argument about precisely when diss tracks may cross the line and constitute defamation – is now in full swing.",
+   "source": "Digital Music News",
+   "url": "https://www.digitalmusicnews.com/2026/12/04/drake-umg-lawsuit-appeal-hearing/"
+  },
+  {
+   "cat": "instruments",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-04",
+   "title": "Super C80 Brings CS-80-Inspired Polyphonic Synthesis To iPhone, iPad And Mac",
+   "take": "AudioKit Pro’s Super C80 is a CS-80-inspired virtual instrument for iPhone, iPad and Mac, with two-layer synthesis, expressive aftertouch, MPE, microtonal tuning, effects and built-in sequencing.… Read More Super C80 Brings CS-80-Inspired Polyphonic Synthesis To iPhone, iPad And Mac",
+   "source": "Synthtopia",
+   "url": "https://www.synthtopia.com/content/2026/12/04/super-c80-brings-cs-80-inspired-polyphonic-synthesis-to-iphone-ipad-and-mac/"
+  },
+  {
+   "cat": "speakers",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-04",
+   "title": "Sonarworks launch Best Studio Headphones 2026 report",
+   "take": "Room- and headphone-correction experts Sonarworks have just released the Best Studio Headphones 2026 report, a free guide to the top 30 pro studio headphones across three price tiers.",
+   "source": "Sound On Sound",
+   "url": "https://www.soundonsound.com/news/sonarworks-launch-best-studio-headphones-2026-report"
+  },
+  {
+   "cat": "speakers",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-04",
+   "title": "IK Multimedia Now Shipping New iLoud Micro Monitor 2",
+   "take": "Upgraded version of the company's compact reference studio monitor offers USB-C audio, Bluetooth connectivity, built-in ARC room correction and updated drivers.",
+   "source": "ProSoundWeb",
+   "url": "https://www.prosoundweb.com/ik-multimedia-now-shipping-new-iloud-micro-monitor-2/"
+  },
+  {
+   "cat": "plugins",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-04",
+   "title": "3 Ways To Control Vocal Vibrato In AutoTune Advanced",
+   "take": "Created in the image of an industry titan of tuning, Antares’ AutoTune Advanced features a raft of functions to help vocal producers. Following on from our exploration of advanced earlier this year, here we revisit the plugin to explore its brand new functionality for all-things vibrato-based.",
+   "source": "Production Expert",
+   "url": "https://www.production-expert.com/production-expert-1/3-ways-to-control-vocal-vibrato-in-autotune-advanced"
+  },
+  {
+   "cat": "speakers",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-04",
+   "title": "dBTechnologies’ 15”/18” Active OPERA Family Subwoofers",
+   "take": "dBTechnologies introduces OPERA SUB 1015 and OPERA SUB 1018, expanding the loudspeaker family with dedicated low-frequency reinforcement",
+   "source": "FOH",
+   "url": "https://fohonline.com/blogs/new-gear/dbtechnologies-15-18-active-opera-family-subwoofers/"
+  },
+  {
+   "cat": "live",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-04",
+   "title": "U.K. Post Studio Makes Color Team’s Expertise Available Remotely in U.S.",
+   "take": "Creative Outpost is bringing its CO-Stream remote grading platform stateside",
+   "source": "TV Technology",
+   "url": "https://www.tvtechnology.com/production/postproduction/u-k-post-studio-makes-color-teams-expertise-available-remotely-in-u-s"
+  },
+  {
+   "cat": "instruments",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-04",
+   "title": "Motorola Synths: These Gorgeous Classic Synthesizers Are All Powered by the Same DSP Chips",
+   "take": "These are the Motorola synths - and some are still being made today.",
+   "source": "Gearnews",
+   "url": "https://www.gearnews.com/motorola-synths/"
+  },
+  {
+   "cat": "software",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-04",
+   "title": "On “the chemo sessions,” Samir Ghobril chronicles relapse at its most raw",
+   "take": "Music production is often glossy, hyper-edited, a display of technique. But \"the chemo sessions\" captures something different -- pure emotion in the moment, facing challenges that test our ability to find musical inspiration. The results feel restorative.",
+   "source": "CDM",
+   "url": "https://cdm.link/the-chemo-sessions-samir-ghobril/"
+  },
+  {
+   "cat": "plugins",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-04",
+   "title": "Riemann Dub Techno 5 sample pack is FREE for a limited time",
+   "take": "Riemann Dub Techno 5 gives you loops, one-shots, and MIDI for building dub techno tracks, and the €29.95 sample pack is currently free.",
+   "source": "Bedroom Producers Blog",
+   "url": "https://bedroomproducersblog.com/2026/12/04/riemann-dub-techno-5-free/",
+   "free": true
+  },
+  {
+   "cat": "plugins",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-04",
+   "title": "VANIX - Yamaha AN1x as a Plugin : ISLA Electronics new instrument out now",
+   "take": "We're certainly spoiled for choice when it comes to software emulations in 2026 - here is <a href=\"https://islaelectr...",
+   "source": "Sonicstate",
+   "url": "https://sonicstate.com/news/2026/12/04/vanix-yamaha-an1x-plugin-now-available/"
+  },
+  {
+   "cat": "gear",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-04",
+   "title": "Shure MV360 Spatial Audio Microphone Kit",
+   "take": "The Shure MV360 Spatial Audio Microphone Kit provides mono, stereo, immersive binaural, and full 360° spatial audio recording to USB-C phones and computers. Key features It was designed for content creators, field recordists, musicians, ASMR artists, and mobile filmmakers.",
+   "source": "Newsshooter (audio)",
+   "url": "https://www.newsshooter.com/2026/12/03/shure-mv360-spatial-audio-microphone-kit/"
+  },
+  {
+   "cat": "science",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-03",
+   "title": "Misophonia Research Fund Announces Inaugural Consortium Awards and New Impact Awardees",
+   "take": "The Misophonia Research Fund has surpassed $22 million in total research commitments, awarding nearly $3 million in inaugural Consortium Awards to multi-site teams at two universities.",
+   "source": "Hearing Review",
+   "url": "https://hearingreview.com/hearing-loss/hearing-disorders/misophonia-research-fund-announces-inaugural-consortium-awards-and-new-impact-awardees"
+  },
+  {
+   "cat": "ai",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-05",
+   "title": "YouTube’s New AI Guardrails Demonetize Fully AI-Generated Tracks While Protecting Human Artist Voices",
+   "take": "YouTube is rolling out three major updates designed to keep human artistry and compensation in focus and build on its Content ID framework. The biggest is the demonetization of fully AI-generated tracks from the royalty pool.",
+   "source": "Digital Music News",
+   "url": "https://www.digitalmusicnews.com/2026/12/04/youtube-ai-guardrails-announced/"
+  }
+ ],
+ "craft": {
+  "body": "Tools like VoxSplit and FFT can now get things out of a recording that used to be impossible. That makes it easy to forget that every separation is a guess at what was there. Always keep the untouched original on its own track or playlist, and print the separated result next to it, not in its place. Judge the result in the mix at the playback level and on the system it will be heard on, not soloed on headphones. Artefacts that disappear in context are fine, and ones that only show up in the mix are not.\n\nWrite down which tool, version and profile you used in the session notes or clip names. If the editor, mixer or QC flags something weeks later, you can repeat the process or undo it in minutes instead of guessing.",
+  "title": "Treat separation as a destructive edit"
+ }
+}
