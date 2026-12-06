@@ -1,0 +1,317 @@
+{
+ "period": "day",
+ "key": "2026-12-06",
+ "label": "Sun 6 Dec 2026",
+ "range": "4 Dec – 6 Dec 2026",
+ "generated": "2026-12-06T15:28:28+01:00",
+ "auto": true,
+ "headline": "Today's sound headlines",
+ "lead": "30 new stories from 12 sound and audio news sources over the last 48 hours, including Sound On Sound, Production Expert, ProSoundWeb, TV Technology, CineD and 7 more. This edition is assembled automatically from the outlets' own feeds: titles and summaries are theirs, sorted into sections. Open a story for the full article.",
+ "items": [
+  {
+   "cat": "ai",
+   "signal": 2,
+   "auto": true,
+   "date": "2026-12-06",
+   "title": "YouTube: Latest To End Payouts On AI-Generated Music - And Goes Further",
+   "take": "YouTube will stop paying out subscription money for tracks that are fully AI-generated and is adding an opt-in tool to detect cloned voices. In the past, the appeals process has often been the weak point.",
+   "source": "Production Expert",
+   "url": "https://www.production-expert.com/production-expert-1/youtube-latest-to-take-aim-at-ai-generated-music"
+  },
+  {
+   "cat": "instruments",
+   "signal": 2,
+   "auto": true,
+   "date": "2026-12-06",
+   "title": "Lanes from ebbandflow",
+   "take": "Described as a “multitimbral sample playground”, the third release from ebbandflow brings together eight independent samplers that each offer a choice of playback modes and allow sources to be freely combined or split across different keyboard ranges.",
+   "source": "Sound On Sound",
+   "url": "https://www.soundonsound.com/news/lanes-ebbandflow"
+  },
+  {
+   "cat": "post",
+   "signal": 2,
+   "auto": true,
+   "date": "2026-12-04",
+   "title": "AtlasIED Supports Emergency Communications At The Erik Mortara Barracks In Italy",
+   "take": "Facility that serves as the regional headquarters for the Aosta Valley Fire Brigade and operates around the clock equipped with a multi-zone paging and announcement system incorporating the Atmosphere platform.",
+   "source": "ProSoundWeb",
+   "url": "https://www.prosoundweb.com/atlasied-supports-emergency-communications-at-the-erik-mortara-barracks-in-italy/"
+  },
+  {
+   "cat": "plugins",
+   "signal": 2,
+   "auto": true,
+   "date": "2026-12-06",
+   "title": "Mantra, Beadscape Core, Sinnah 2.0: Free Plugins of the Week",
+   "take": "Mantra is an LFO shaper and trance gate, Beadscape Core delivers Beads-style granular FX, and Sinnah 2.0 is a unique software synth: Free plugins of the week!",
+   "source": "Gearnews",
+   "url": "https://www.gearnews.com/mantra-free-plugins/",
+   "free": true
+  },
+  {
+   "cat": "software",
+   "signal": 2,
+   "auto": true,
+   "date": "2026-12-05",
+   "title": "As EU eases its rules, small shippers should worry more about USA (again)",
+   "take": "Despite initial worries, it's mostly good news now for dealing with packaging compliance in Europe. More on that -- but why a proposed Trump administration rule is more concerning, and how US readers may want to comment.",
+   "source": "CDM",
+   "url": "https://cdm.link/as-eu-eases-its-rules-small-shippers-should-worry-more-about-usa-again/"
+  },
+  {
+   "cat": "live",
+   "signal": 2,
+   "auto": true,
+   "date": "2026-12-04",
+   "title": "NAB Warns U.S. Fans Next World Cup Could Be Paywalled",
+   "take": "“Moving the men’s World Cup exclusively behind a paywall would risk leaving millions of fans behind,“ group says in a blog post",
+   "source": "TV Technology",
+   "url": "https://www.tvtechnology.com/production/sports-production/nab-warns-u-s-fans-next-world-cup-could-be-paywalled"
+  },
+  {
+   "cat": "ai",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-06",
+   "title": "The Tools Change, the Craft Stays: Why Education Matters Now – and MZed’s Plans for 2027",
+   "take": "Nino Leitner on why education matters right now, and what MZed plans for 2027: a new website, more new courses, an AI series and team plans.",
+   "source": "CineD",
+   "url": "https://www.cined.com/the-tools-change-the-craft-stays-why-education-matters-now-and-mzeds-plans-for-2027/"
+  },
+  {
+   "cat": "gear",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-06",
+   "title": "How Paul McCartney and George Martin changed the language of pop in one song",
+   "take": "In 1966 The Beatles were well on their way to expanding pop's musical boundaries. Giddy romance was out, and lonely old ladies were in…",
+   "source": "MusicRadar",
+   "url": "https://www.musicradar.com/tutorials/music-theory-songwriting/i-can-hear-a-whole-song-in-one-chord-in-fact-i-think-you-can-hear-a-whole-song-in-one-note-if-you-listen-hard-enough-how-paul-mccartney-changed-the-language-of-pop-with-the-beatles-1966-poignant-masterpiece"
+  },
+  {
+   "cat": "instruments",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-06",
+   "title": "ASM Announces Hydrasynth Deluxe Oxygène 50th Anniversary Edition",
+   "take": "ASM and Jean-Michel Jarre are marking the 50th anniversary of Oxygène with a gold-finished Hydrasynth Deluxe, featuring 47 patches recreated from the original album and 10 sounds inspired by Équinoxe.… Read More ASM Announces Hydrasynth Deluxe Oxygène 50th Anniversary Edition",
+   "source": "Synthtopia",
+   "url": "https://www.synthtopia.com/content/2026/12/05/asm-announces-hydrasynth-deluxe-oxygene-50th-anniversary-edition/"
+  },
+  {
+   "cat": "ai",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-05",
+   "title": "DistroKid Torches Universal Music Group In Latest Legal Retort; ‘UMG Should Hold Itself to Its Own Standards’",
+   "take": "DistroKid hits back against a lawsuit filed by UMG, trying to get it dismissed outright by asserting that the major’s AI guardrail claims are “flat-out wrong.” In the latest move in Universal Music Group’s legal action against DistroKid over claims of rampant distribution of “AI slop,” the indie…",
+   "source": "Digital Music News",
+   "url": "https://www.digitalmusicnews.com/2026/12/04/distrokid-umg-legal-retort/"
+  },
+  {
+   "cat": "plugins",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-04",
+   "title": "RemoteFM1: play M-VAVE FM-1 firmwares on your iOS and macOS (standalone and plugin)",
+   "take": "RemoteFM1 by M.P. Jones is a new free app that lets you run M-VAVE FM-1 firmware on your iPhone, iPad, or macOS (standalone and AUv3 plugin). Countless alternative firmwares are available for the M-VAVE FM-1, [...]",
+   "source": "Synth Anatomy",
+   "url": "https://synthanatomy.com/2026/12/remotefm1-play-m-vave-fm-1-firmwares-on-your-ios-and-macos-standalone-and-plugin.html"
+  },
+  {
+   "cat": "ai",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-04",
+   "title": "DistroKid asks court to throw out UMG’s ‘AI slop’ lawsuit, claiming Universal filed it to ‘hobble’ a rival",
+   "take": "\"UMG's assertions about the potential risks of AI cannot salvage its Complaint, which has not stated and cannot state a legally cognizable copyright infringement or deceptive trade practices claim,\" DistroKid's brief states Source",
+   "source": "Music Business Worldwide",
+   "url": "https://www.musicbusinessworldwide.com/distrokid-asks-court-to-throw-out-umgs-ai-slop-lawsuit-claiming-universal-filed-it-to-hobble-a-rival/"
+  },
+  {
+   "cat": "software",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-04",
+   "title": "Milab's DC-96 returns",
+   "take": "The new DC-96 builds on the technology introduced in the DC-96C, and includes a selection of updates shaped by user feedback.",
+   "source": "Sound On Sound",
+   "url": "https://www.soundonsound.com/news/milabs-dc-96-returns"
+  },
+  {
+   "cat": "live",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-04",
+   "title": "Making The Call: The Decision To Repair Or Replace Sound Reinforcement Gear",
+   "take": "A practical look at equipment maintenance, rider acceptance, replacement planning and resale strategies to help sound companies protect their investments and remain competitive.",
+   "source": "ProSoundWeb",
+   "url": "https://www.prosoundweb.com/making-the-call-the-decision-to-repair-or-replace-sound-reinforcement-gear-2/"
+  },
+  {
+   "cat": "gear",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-05",
+   "title": "FPGA Oscillators: The Speed of Sound",
+   "take": "Curious about how FPGA oscillators are different from other digital ones? Take a deep dive with us as we find out how speed affects sound.",
+   "source": "Gearnews",
+   "url": "https://www.gearnews.com/fpga-oscillators-synth/"
+  },
+  {
+   "cat": "live",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-04",
+   "title": "Blue Lucy Partners With QMPLY to Simplify Automated Compliance",
+   "take": "Integration brings QMPLY capabilities, including brand, product and logo identification while providing contextual scene understanding, directly into the Blue Lucy platform",
+   "source": "TV Technology",
+   "url": "https://www.tvtechnology.com/production/live-production/blue-lucy-partners-with-qmply-to-simplify-automated-compliance"
+  },
+  {
+   "cat": "software",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-05",
+   "title": "RED Control App Now Supports the Nikon ZR – Live View, Focus and Iris Control, Anamorphic De-Squeeze",
+   "take": "RED has just updated its RED Control and RED Control Pro apps with support for the Nikon ZR. Connect the camera over USB or Wi-Fi, and you get live view, LUTs, framing guides, anamorphic de-squeeze, focus and iris control, presets, and clip playback on your iPhone or iPad.",
+   "source": "CineD",
+   "url": "https://www.cined.com/red-control-app-nikon-zr-support-live-view-focus-iris-control-anamorphic-de-squeeze/"
+  },
+  {
+   "cat": "instruments",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-05",
+   "title": "Groove OS 3.0 Turns M-VAVE FM-1 Into A Standalone Groovebox, With Optional iPad Screen",
+   "take": "Groove OS 3.0 adds song mode and scene-based sequencing to the M-VAVE FM-1, alongside a free iPhone and iPad Studio app for mixing, effects and exporting songs.… Read More Groove OS 3.0 Turns M-VAVE FM-1 Into A Standalone Groovebox, With Optional iPad Screen",
+   "source": "Synthtopia",
+   "url": "https://www.synthtopia.com/content/2026/12/05/groove-os-3-0-turns-m-vave-fm-1-into-a-standalone-groovebox-with-optional-ipad-screen/"
+  },
+  {
+   "cat": "industry",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-05",
+   "title": "Cardi B Hit with $10 Million Lawsuit Over Cancelled Jamaica Concert",
+   "take": "Cardi B has been hit with a $10 million lawsuit over allegations that she failed to honor a concert commitment in Kingston, Jamaica, back in October.",
+   "source": "Digital Music News",
+   "url": "https://www.digitalmusicnews.com/2026/12/04/cardi-b-lawsuit-jamaica-concert/"
+  },
+  {
+   "cat": "industry",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-04",
+   "title": "Vevo dscvr artists to watch 2027: Mollie Elizabeth, F3miii, Dexter and the Moonrocks, Asha Banks",
+   "take": "Four more tips for the toppermost of the poppermost from Vevo's annual Artists To Watch list... Source",
+   "source": "Music Business Worldwide",
+   "url": "https://www.musicbusinessworldwide.com/vevo-dscvr-artists-to-watch-2027-mollie-elizabeth-f3miii-dexter-and-the-moonrocks-asha-banks/"
+  },
+  {
+   "cat": "live",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-04",
+   "title": "Neutrik To Debut DR Series Chassis Connectors At LDI 2026",
+   "take": "Five variants all offer rear-mount installation and IP65-rated environmental protection for live production, installation and industrial applications.",
+   "source": "ProSoundWeb",
+   "url": "https://www.prosoundweb.com/neutrik-to-debut-dr-series-chassis-connectors-at-ldi-2026/"
+  },
+  {
+   "cat": "gear",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-04",
+   "title": "Winter Guitar Storage: 6 Ways to Keep Your Axe Gig Ready",
+   "take": "Winter guitar storage is vital for ensuring your instrument's playability and longevity. Stay tuned for how to avoid future fret buzz and heinous high action.",
+   "source": "Gearnews",
+   "url": "https://www.gearnews.com/winter-guitar-storage-6-ways-keep-your-axe-ready/"
+  },
+  {
+   "cat": "live",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-04",
+   "title": "FCC Amends Audible Crawl Rules for Broadcasters",
+   "take": "Original rule, adopted in 2015, requires the use of a secondary audio stream to convey televised emergency information aurally when such information is conveyed visually",
+   "source": "TV Technology",
+   "url": "https://www.tvtechnology.com/regulatory-legal/fcc/fcc-amends-audible-crawl-rules-for-broadcasters"
+  },
+  {
+   "cat": "instruments",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-05",
+   "title": "Audio Modeling SWAM Percussion Designer Uses Physical Modeling To Create Percussion",
+   "take": "Audio Modeling’s SWAM Percussion Designer uses physical modeling to create expressive percussion instruments in real time, with seven performance macros and detailed controls for shaping resonances, materials and strikes.… Read More Audio Modeling SWAM Percussion Designer Uses Physical Modeling To…",
+   "source": "Synthtopia",
+   "url": "https://www.synthtopia.com/content/2026/12/05/audio-modeling-swam-percussion-designer-uses-physical-modeling-to-create-percussion/"
+  },
+  {
+   "cat": "ai",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-05",
+   "title": "Latest Music Industry Hires: iHeartRadio, Sony Music Italy, Tixel, ROAM, companyX, WMG, AEG Presents, ROSTR, The Neal Agency, Fenix Music Group, Scale AI, More",
+   "take": "Here’s a recap of recent music industry hires and in-house promotions as of December 4th, 2026. If you have a job shuffle to share, we’re all ears. Send us a note to news@digitalmusicnews.com. If you’d like to post a job on our Job Board, just send us a request to noah@digitalmusicnews.com.",
+   "source": "Digital Music News",
+   "url": "https://www.digitalmusicnews.com/2026/12/04/music-industry-hires-dec-4-2026/"
+  },
+  {
+   "cat": "speakers",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-04",
+   "title": "Electro-Voice Introduces New CENTURY Family Of Studio Monitors",
+   "take": "Powered series includes the CENTURY 55A with a 5.5-inch woofer and the CENTURY 65A with a 6.5-inch woofer, both designed for musicians, producers, DJs and content creators.",
+   "source": "ProSoundWeb",
+   "url": "https://www.prosoundweb.com/electro-voice-introduces-new-century-family-of-studio-monitors/"
+  },
+  {
+   "cat": "gear",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-04",
+   "title": "8 Amazing Gift Ideas for Drummers and Beat Producers",
+   "take": "Check out these gift ideas for drummers and beat producers! There is something for every budget!",
+   "source": "Gearnews",
+   "url": "https://www.gearnews.com/gift-ideas-for-drummers/"
+  },
+  {
+   "cat": "live",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-04",
+   "title": "Lawo’s Jamie Dunn on Why Software—Not Just ST 2110—Is the Real Broadcast Endgame",
+   "take": "New CEO discusses Lawo's evolution and the future of DMF and AI in M&E tech",
+   "source": "TV Technology",
+   "url": "https://www.tvtechnology.com/business/lawos-jamie-dunn-on-why-software-not-just-st-2110-is-the-real-broadcast-endgame"
+  },
+  {
+   "cat": "instruments",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-05",
+   "title": "Steve Duda’s SHRUB Adds Drum Machine, 303 Bass Synth And SMK-37 Support",
+   "take": "Xfer Records' free SHRUB firmware for the M-VAVE FM-1 adds a 12-voice drum machine, 303-style bass synth, USB MIDI host and support for M-VAVE's SMK-37 Pro and Elite keyboards.… Read More Steve Duda’s SHRUB Adds Drum Machine, 303 Bass Synth And SMK-37 Support",
+   "source": "Synthtopia",
+   "url": "https://www.synthtopia.com/content/2026/12/05/steve-dudas-shrub-adds-drum-machine-303-bass-synth-and-smk-37-support/"
+  },
+  {
+   "cat": "industry",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-05",
+   "title": "Spotify Wrapped Is a Victory Lap for the Middleman",
+   "take": "Spotify made €2.2 billion in operating profit in 2025. Your record helped somebody through the year. How much of what it earned actually reached you? The following comes from BTR Music, a partner of DMN. Congratulations. You made somebody’s Spotify Wrapped.",
+   "source": "Digital Music News",
+   "url": "https://www.digitalmusicnews.com/2026/12/04/spotify-wrapped-artist-earnings/"
+  }
+ ],
+ "craft": {
+  "body": "Today's tinnitus trial is a reminder that hearing problems are treatable, but only if someone measures them. A baseline audiogram, done when your ears feel fine, gives you and any future audiologist something to compare against. Book it after a quiet day, not the morning after a show, or you will measure temporary threshold shift instead of your real hearing.\n\nKeep a copy of the result with your work records and repeat it every year or two. If a ringing lasts more than a day after a job, or one ear starts to sound duller than the other, go back early. Changes caught soon are easier to manage, and your ears are the one tool you cannot replace.",
+  "title": "Get a baseline audiogram before you need one"
+ }
+}
