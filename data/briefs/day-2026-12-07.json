@@ -1,0 +1,320 @@
+{
+ "period": "day",
+ "key": "2026-12-07",
+ "label": "Mon 7 Dec 2026",
+ "range": "4 Dec – 7 Dec 2026",
+ "generated": "2026-12-07T18:07:44+01:00",
+ "auto": true,
+ "headline": "Today's sound headlines",
+ "lead": "30 new stories from 14 sound and audio news sources over the last 72 hours, including Sound On Sound, Production Expert, FOH, TV Technology, CineD and 9 more. This edition is assembled automatically from the outlets' own feeds: titles and summaries are theirs, sorted into sections. Open a story for the full article.",
+ "items": [
+  {
+   "cat": "gear",
+   "signal": 2,
+   "auto": true,
+   "date": "2026-12-07",
+   "title": "Dronar 1.5 from Gothic Instruments",
+   "take": "Gothic Instruments have recently announced the long-awaited return of their flagship virtual instrument, which now boasts an overhauled GUI, an array of new features and presets and a free movement-based MIDI control app named Dronar Hand.",
+   "source": "Sound On Sound",
+   "url": "https://www.soundonsound.com/news/dronar-15-gothic-instruments"
+  },
+  {
+   "cat": "post",
+   "signal": 2,
+   "auto": true,
+   "date": "2026-12-07",
+   "title": "Immersive Master Pro 1.5.1.0 Adds 4K Visualizer Export And Fixes 3.1.2 IAMF Export",
+   "take": "Immersive Machines has today announced Immersive Master Pro 1.5.1.0, a recommended update to its macOS app for batch processing and managing Dolby Atmos and Eclipsa Audio files. It follows version 1.5, which added IAMF and Eclipsa Audio authoring.",
+   "source": "Production Expert",
+   "url": "https://www.production-expert.com/production-expert-1/immersive-master-pro-1510-adds-4k-visualizer-export-and-fixes-312-iamf-export"
+  },
+  {
+   "cat": "gear",
+   "signal": 2,
+   "auto": true,
+   "date": "2026-12-07",
+   "title": "Why do we still use Leveling Amplifiers in the Recording Process?",
+   "take": "We check out the different types, formats, and applications of leveling amplifiers and how they are used in the recording process.",
+   "source": "Gearnews",
+   "url": "https://www.gearnews.com/leveling-amplifiers-studio/"
+  },
+  {
+   "cat": "live",
+   "signal": 2,
+   "auto": true,
+   "date": "2026-12-07",
+   "title": "Sinclair Taps Adam Ware as EVP of Programming and Content Strategy",
+   "take": "Former Growth Networks Group chief adds content responsibilities at local stations",
+   "source": "TV Technology",
+   "url": "https://www.tvtechnology.com/business/people/sinclair-taps-adam-ware-as-evp-of-programming-and-content-strategy"
+  },
+  {
+   "cat": "plugins",
+   "signal": 2,
+   "auto": true,
+   "date": "2026-12-07",
+   "title": "PitchNet 1.0 adds polyphonic editing to the FREE pitch correction plugin",
+   "take": "With version 1.0, PitchNet expands its pitch correction capabilities with polyphonic editing, which lets you change individual notes within recorded chords. The open-source pitch editor from Session Loops is available both as a standalone application and a plugin for Windows, macOS, and Linux.",
+   "source": "Bedroom Producers Blog",
+   "url": "https://bedroomproducersblog.com/2026/12/07/pitchnet-polyphonic-pitch-correction/",
+   "free": true
+  },
+  {
+   "cat": "instruments",
+   "signal": 2,
+   "auto": true,
+   "date": "2026-12-07",
+   "title": "COOLGEEK P1 Cassette Player With Bluetooth : Get retro and see the moving parts",
+   "take": "Hong Kong based COOLGEEK has successfully funded the P1 - exceeding their initial target of around...",
+   "source": "Sonicstate",
+   "url": "https://sonicstate.com/news/2026/12/07/coolgeek-p1-transparent-cassette-player-with-bluetooth-screen/"
+  },
+  {
+   "cat": "live",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-07",
+   "title": "The 2026 Parnelli Golf Classic",
+   "take": "LAS VEGAS – The entire Las Vegas valley may have experienced a rare and drenching downpour just days before the event, but by Dec. 5, when the annual PLSN/FOH Parnelli Golf Classic returned to the Rhodes Ranch Golf Club, the fairways were dry enough for play.",
+   "source": "FOH",
+   "url": "https://fohonline.com/featured/the-2026-parnelli-golf-classic/"
+  },
+  {
+   "cat": "software",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-06",
+   "title": "female:pressure has a new website, one that has grown with the collective",
+   "take": "female:pressure has grown -- intersecting with issues beyond just being female, for one, and expanding in its reach and projects. Their website has been a resource of incalculable impact, so this ground-up rebuild is absolutely newsworthy. Here's what's new, and some music, too.",
+   "source": "CDM",
+   "url": "https://cdm.link/femalepressure-has-a-new-website/"
+  },
+  {
+   "cat": "plugins",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-07",
+   "title": "1010music Bento multi-track sampler: new plugin SDK for custom effects",
+   "take": "1010music Bento is a portable, battery-powered creative multi-track sampler with granular and more: a new plugin SDK allows custom effects. Over the past few months, the world of digital music instruments has shifted dramatically. Access [...]",
+   "source": "Synth Anatomy",
+   "url": "https://synthanatomy.com/2026/12/1010music-bento-flagship-multi-track-granular-sampler-and-groovebox.html"
+  },
+  {
+   "cat": "instruments",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-07",
+   "title": "The Legacy of Moog trivia cards will put your vintage synth knowledge to the test",
+   "take": "Every one depicts a classic Moog instrument",
+   "source": "MusicRadar",
+   "url": "https://www.musicradar.com/music-tech/synths/think-you-know-everything-about-the-history-of-moog-synths-the-legacy-of-moog-instruments-trivia-cards-will-put-that-knowledge-to-the-test"
+  },
+  {
+   "cat": "software",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-07",
+   "title": "Free First Circuit Sampler, Synth & Sequencer Now Available For Mac & Windows",
+   "take": "First Circuit is a free eight-track sampler, drum synth and step sequencer inspired by hardware beatmaking workflows. Version 0.18.8 adds Windows support and a redesigned, resizable interface.… Read More Free First Circuit Sampler, Synth & Sequencer Now Available For Mac & Windows",
+   "source": "Synthtopia",
+   "url": "https://www.synthtopia.com/content/2026/12/07/free-first-circuit-sampler-synth-sequencer-now-available-for-mac-windows/",
+   "free": true
+  },
+  {
+   "cat": "ai",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-07",
+   "title": "Indie artist Zanther sues Udio, alleging AI generator recreated his song’s chorus from a prompt naming only him",
+   "take": "The Iowa-based artist is seeking up to USD $150,000 per song and wants every copy destroyed, including the ones in Udio's datasets. Source",
+   "source": "Music Business Worldwide",
+   "url": "https://www.musicbusinessworldwide.com/indie-artist-zanther-sues-udio-alleging-ai-generator-recreated-his-songs-chorus-from-a-prompt-naming-only-him/"
+  },
+  {
+   "cat": "post",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-07",
+   "title": "Golden Globes 2027 Nominations – The Cameras Behind the Best Motion Picture Nominees, From IMAX 65mm to ALEXA 35",
+   "take": "The nominations for the 84th Golden Globes are out, and Christopher Nolan’s The Odyssey leads the film field with nine nominations.",
+   "source": "CineD",
+   "url": "https://www.cined.com/golden-globes-2027-nominations-the-cameras-behind-the-best-motion-picture-nominees-from-imax-65mm-to-alexa-35/"
+  },
+  {
+   "cat": "industry",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-07",
+   "title": "The Strange Business of Awarding Art",
+   "take": "How the entertainment industry monetized the insecurities of creative people — and why we continue to cooperate… Every year when the Grammy nominations are announced, I get 10–20 messages from people who say, “Wow, I can’t believe you weren’t nominated.” I can.",
+   "source": "Digital Music News",
+   "url": "https://www.digitalmusicnews.com/2026/12/06/the-strange-business-of-awarding-art/"
+  },
+  {
+   "cat": "hearing",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-07",
+   "title": "Looking After Your Hearing: Why Your Daily Exposure Matters More Than Peak Volume",
+   "take": "Hearing damage builds from your total exposure across the day, not just the loud moments. We set out a daily noise budget based on guidance from Genelec's Thomas Lund and LimitEar's Stephen Wheatley.",
+   "source": "Production Expert",
+   "url": "https://www.production-expert.com/production-expert-1/looking-after-your-hearing-why-your-daily-exposure-matters-more-than-peak-volume"
+  },
+  {
+   "cat": "plugins",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-07",
+   "title": "Luma Audio introduce Luma FX",
+   "take": "Luma Audio have recently introduced a new effects plug-in that delivers a standalone version of the processing engine used in their sample-based instrument.",
+   "source": "Sound On Sound",
+   "url": "https://www.soundonsound.com/news/luma-audio-introduce-luma-fx"
+  },
+  {
+   "cat": "instruments",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-07",
+   "title": "KV331 Audio SynthMaster 2 is FREE for a Week!",
+   "take": "KV331 Audio is giving away SynthMaster 2 for free for a week! Grab the powerful hybrid software synth for Mac, Windows and iOS as an early Xmas present!",
+   "source": "Gearnews",
+   "url": "https://www.gearnews.com/kv331-audio-synthmaster-2-deal/",
+   "free": true
+  },
+  {
+   "cat": "live",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-07",
+   "title": "2026 MLB World Series Ratings Down 26%",
+   "take": "Small market finalists, NFL competition and change in measuring methodology all contributed to decline according to researcher GlobalData",
+   "source": "TV Technology",
+   "url": "https://www.tvtechnology.com/business/2026-mlb-world-series-ratings-down-26-percent"
+  },
+  {
+   "cat": "plugins",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-07",
+   "title": "The full SynthMaster 2 synth plugin is FREE for Windows, macOS, and iPad",
+   "take": "The full version of SynthMaster 2, KV331 Audio’s hybrid synthesizer plugin for Windows and macOS, is now available for free instead of $49. The offer ends on December 14.",
+   "source": "Bedroom Producers Blog",
+   "url": "https://bedroomproducersblog.com/2026/12/07/synthmaster-free-december-14/",
+   "free": true
+  },
+  {
+   "cat": "instruments",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-07",
+   "title": "Behringer ENIGMA Is Now In Production : Their version of the Buchla Easel synth is coming closer",
+   "take": "Behringer announced the ENIGMA , a desktop synthesizer inspired by the Buchla E...",
+   "source": "Sonicstate",
+   "url": "https://sonicstate.com/news/2026/12/07/behringer-enigma-is-now-in-production/"
+  },
+  {
+   "cat": "live",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-07",
+   "title": "Gift Ideas for the FOH Reader: THE MEGA EDITION!",
+   "take": "By George Petersen Let’s face it — sound reinforcement pros are not easy to shop for. We already have rack drawers full of cutesy chachkas, pocket Mini Maglites, Swiss Army knives, Leathermen and useless trinkets to last another century.",
+   "source": "FOH",
+   "url": "https://fohonline.com/newsroom/news/gift-ideas-for-the-foh-reader-the-mega-edition/"
+  },
+  {
+   "cat": "plugins",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-07",
+   "title": "1010music blackbox 2: compact sampler workstation: plugin SDK for custom effects",
+   "take": "1010music blackbox 2 is available now: the next generation of the compact sampler workstation with twice the power, new hardware, and more – new plugin SDK for custom effects. As you know, the new 1010music [...]",
+   "source": "Synth Anatomy",
+   "url": "https://synthanatomy.com/2026/12/1010music-blackbox-2-compact-sampler-workstation.html"
+  },
+  {
+   "cat": "gear",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-07",
+   "title": "“We had an actual tiger on the stage!”: Carl Palmer recalls the most bizarre performance of ELP’s career",
+   "take": "“Greg said, ‘Tell them if they get a tiger in the studio, we’ll do it.’ Well, they did”",
+   "source": "MusicRadar",
+   "url": "https://www.musicradar.com/artists/the-song-wasnt-earth-shattering-in-any-way-its-basically-a-12-bar-to-be-honest-but-we-had-an-actual-tiger-on-the-stage-in-the-studio-carl-palmer-recalls-the-most-bizarre-performance-of-elps-career"
+  },
+  {
+   "cat": "industry",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-07",
+   "title": "One year on, Johnny Cash estate and Coca-Cola end ELVIS Act lawsuit over ‘sound-alike’ singer in ad",
+   "take": "The court filings don't say whether Coca-Cola paid the Cash trust to end the case, and each side will cover its own legal costs. Source",
+   "source": "Music Business Worldwide",
+   "url": "https://www.musicbusinessworldwide.com/one-year-on-johnny-cash-estate-and-coca-cola-end-elvis-act-lawsuit-over-sound-alike-singer-in-ad/"
+  },
+  {
+   "cat": "instruments",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-07",
+   "title": "SynthMaker Filament Is A Browser-Based Modular Synthesizer With Real Circuit Simulation",
+   "take": "SynthMaker Filament is a browser-playable modular synthesizer with circuit-simulated modules, a self-playing Kestrel case and guided lessons that explore its hardware-inspired design.… Read More SynthMaker Filament Is A Browser-Based Modular Synthesizer With Real Circuit Simulation",
+   "source": "Synthtopia",
+   "url": "https://www.synthtopia.com/content/2026/12/07/synthmaker-filament-is-a-browser-based-modular-synthesizer-with-real-circuit-simulation/"
+  },
+  {
+   "cat": "post",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-07",
+   "title": "SmallRig Cage Kit for FUJIFILM X-T6 Introduced – Three-Point Lock, HawkLock NATO Rails, Arca-Type Base",
+   "take": "Only days after FUJIFILM announced the X-T6, SmallRig has a cage for it ready for pre-order. The new cage fits the camera with a three-point lock, adds HawkLock NATO rails on the top and side, and has an Arca-type plate built into the base.",
+   "source": "CineD",
+   "url": "https://www.cined.com/smallrig-cage-kit-for-fujifilm-x-t6-introduced-three-point-lock-hawklock-nato-rails-arca-type-base/"
+  },
+  {
+   "cat": "industry",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-05",
+   "title": "Global Music Publishing Revenue Topped $12 Billion in 2025 — With 10.4% Growth for Indie Publishers, IMPF Report Shows",
+   "take": "Global music publishing revenue increased by 11.3% year over year (YoY) to approach $12.4 billion in 2025, when indie publishers achieved 10.4% YoY revenue growth despite experiencing a small market-share decrease.",
+   "source": "Digital Music News",
+   "url": "https://www.digitalmusicnews.com/2026/12/04/global-music-publishing-revenue-2025/"
+  },
+  {
+   "cat": "live",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-07",
+   "title": "FCC Announces Fee Increases",
+   "take": "Fees up nearly 25% since 2021",
+   "source": "TV Technology",
+   "url": "https://www.tvtechnology.com/regulatory-legal/fcc/fcc-announces-fee-increases"
+  },
+  {
+   "cat": "instruments",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-07",
+   "title": "Analog Mixing & Mastering From Start To Finish : Studio 478 shows the full process",
+   "take": "Here we have a rundown of the process of mixing and mastering music with <a href=\"https://www.youtube.com/@_stud...",
+   "source": "Sonicstate",
+   "url": "https://sonicstate.com/news/2026/12/07/analog-mixing-mastering-from-start-to-finish/"
+  },
+  {
+   "cat": "instruments",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-07",
+   "title": "KORG SQ-1 mkII: Back in Black With New Functionality",
+   "take": "KORG’s workhorse hardware sequencer returns as SQ-1 mkII, bolstered with transpose, custom scales, USB-C connectivity and MIDI in.",
+   "source": "Gearnews",
+   "url": "https://www.gearnews.com/korg-sq-1-mkii-synth/"
+  }
+ ],
+ "craft": {
+  "body": "The Gorillaz dropouts were found by recording the RF picture over time, not by staring at a scan during soundcheck. Interference between IEM and mic transmitters often appears only at one stage position or one moment in the show, when packs and transmitters line up. Start every show with your scanner or coordination software logging, and note cue times when you hear a problem, so you can line them up afterwards.\n\nKeep IEM transmitters and their antennas well away from mic receive antennas, and treat the IEM bands as part of the coordination, not something you add at the end. When a problem appears, change one thing at a time and keep the log running so you can prove the fix.",
+  "title": "Log your RF before you chase it"
+ }
+}

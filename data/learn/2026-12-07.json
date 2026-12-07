@@ -1,0 +1,167 @@
+{
+ "key": "2026-12-07",
+ "label": "Mon 7 Dec 2026",
+ "generated": "2026-12-07T18:07:44+01:00",
+ "auto": true,
+ "lesson": {
+  "title": "Inverse square law and critical distance",
+  "topic": "Physics of sound",
+  "level": "core",
+  "summary": "In a free field, sound from a point source spreads over a sphere, so its intensity falls with the square of distance and its level drops by about 6 dB for every doubling of distance. In a real room the reflected, reverberant sound stays roughly constant, and the critical distance is where the direct and reverberant levels are equal.",
+  "body": "A small source radiating into free space spreads its power over a sphere whose area is 4πr². Double the distance and the same power covers four times the area, so intensity falls to a quarter. That is the inverse square law: intensity is proportional to 1/r². In decibels the level change is 20·log10(r2/r1), which gives about 6 dB per doubling of distance and 20 dB per tenfold change. The law only holds in the far field, once you are several times the size of the source away, and in free-field conditions. A long line source, such as a line array heard within its near field, spreads cylindrically instead and loses only about 3 dB per doubling.\n\nIndoors, every surface adds reflections. Close to the source the direct sound dominates and follows the inverse square law. Further away the reverberant field takes over, and its level is roughly the same throughout the room. The critical distance (dc) is the point where the two are equal. A common estimate is dc ≈ 0.057·√(Q·V/RT60), with V the room volume in m³, RT60 in seconds and Q the directivity factor of the source (1 for an omni). Larger, deader rooms and more directional sources push dc further out. Because dc depends on the square root, halving RT60 only increases it by about 1.4 times.\n\nFor recording, the critical distance tells you how much room you will capture. Inside dc the mic hears mostly direct sound; outside it, mostly room. A directional mic raises the effective distance at which it gives the same direct-to-reverberant ratio, which is why a cardioid can sit further back than an omni for a similar sound. On location, keeping the boom well inside dc keeps dialogue clear in a reflective set.\n\nIn live sound and monitoring the same idea applies. Listeners far beyond dc hear mostly the room, so more level does not buy more clarity. A more directional loudspeaker, aimed at the audience and away from walls, extends the distance over which direct sound dominates. In the studio, a listening position well inside dc of the monitors keeps the stereo image stable.",
+  "keyPoints": [
+   "Point source in free field: −6 dB per doubling of distance.",
+   "Level change = 20·log10(r2/r1); ×10 distance = −20 dB.",
+   "Line source in its near field: about −3 dB per doubling.",
+   "Critical distance: direct level equals reverberant level.",
+   "dc ≈ 0.057·√(Q·V/RT60); grows with directivity and absorption.",
+   "Beyond dc, moving further away barely changes the total level."
+  ],
+  "sayIt": "Close to the source you hear the instrument; past a certain point in this room you mostly hear the room, so moving the mic changes the balance a lot.",
+  "inPractice": "Walk a handheld SPL meter away from a speaker playing pink noise in a live room and note where the level stops falling by 6 dB per doubling. That is roughly your critical distance; place your close mics well inside it and your room mics outside it.",
+  "mistake": "Many people expect the inverse square law to hold everywhere indoors. It only describes the direct sound; past the critical distance the reverberant field dominates and the level stays roughly constant.",
+  "terms": [
+   {
+    "term": "Inverse square law",
+    "def": "Intensity from a point source in a free field falls in proportion to 1/r²."
+   },
+   {
+    "term": "Free field",
+    "def": "A space with no reflections, such as an anechoic chamber or open air well away from surfaces."
+   },
+   {
+    "term": "Critical distance",
+    "def": "The distance from a source at which direct and reverberant sound levels are equal."
+   },
+   {
+    "term": "Directivity factor (Q)",
+    "def": "The ratio of on-axis intensity of a source to that of an omni source radiating the same total power."
+   },
+   {
+    "term": "Reverberant field",
+    "def": "The diffuse sound built up from many reflections, roughly uniform in level through a room."
+   }
+  ]
+ },
+ "quiz": {
+  "questions": [
+   {
+    "level": "advanced",
+    "topic": "Acoustics",
+    "q": "Using dc ≈ 0.057·√(Q·V/RT60), what is the critical distance for a loudspeaker with Q = 4 in a 250 m³ room with an RT60 of 0.4 s?",
+    "options": [
+     "About 1.4 m",
+     "About 5.7 m",
+     "About 8.1 m",
+     "About 2.9 m"
+    ],
+    "answer": 3,
+    "explain": "Q·V/RT60 = 4 × 250 / 0.4 = 2500, √2500 = 50, and 0.057 × 50 ≈ 2.85 m. Forgetting the square root gives absurdly large answers."
+   },
+   {
+    "level": "advanced",
+    "topic": "Acoustics",
+    "q": "You add absorption to a room so its RT60 halves. Using the standard critical-distance estimate, what happens to the critical distance?",
+    "options": [
+     "It doubles",
+     "It halves",
+     "It increases by about 1.4 times",
+     "It stays the same"
+    ],
+    "answer": 2,
+    "explain": "dc is proportional to √(1/RT60), so halving RT60 multiplies dc by √2 ≈ 1.41. The trap is assuming a linear relationship."
+   },
+   {
+    "level": "advanced",
+    "topic": "Phase & polarity",
+    "q": "Two mics pick up the same source at equal level, but one is 68.6 cm further away (speed of sound 343 m/s). When the mics are summed, where is the second cancellation notch?",
+    "options": [
+     "250 Hz",
+     "500 Hz",
+     "750 Hz",
+     "1,000 Hz"
+    ],
+    "answer": 2,
+    "explain": "68.6 cm is a 2 ms delay. Notches fall at odd multiples of 1/(2t): 250 Hz, 750 Hz, 1,250 Hz and so on. 500 Hz and 1,000 Hz are peaks, where the delay equals whole cycles."
+   },
+   {
+    "level": "intermediate",
+    "topic": "Acoustics",
+    "q": "A long line array is heard from within its near field. Roughly how much does its level fall per doubling of distance?",
+    "options": [
+     "About 1 dB",
+     "About 3 dB",
+     "About 6 dB",
+     "About 12 dB"
+    ],
+    "answer": 1,
+    "explain": "A line source spreads cylindrically, so intensity falls as 1/r, which is 3 dB per doubling. The 6 dB figure applies to point sources."
+   },
+   {
+    "level": "intermediate",
+    "topic": "Balanced lines",
+    "q": "An output drives signal on pin 2 only. Pin 3 carries no signal but connects to ground through a resistor equal to pin 2's output impedance. Feeding a balanced input, what do you have?",
+    "options": [
+     "A balanced connection that rejects common-mode noise",
+     "An unbalanced connection with no noise rejection",
+     "A connection that will lose 6 dB and reject nothing",
+     "A short circuit on pin 3"
+    ],
+    "answer": 0,
+    "explain": "Noise rejection depends on equal impedances to ground, not on signal symmetry. This impedance-balanced design is common and works well."
+   },
+   {
+    "level": "intermediate",
+    "topic": "Psychoacoustics",
+    "q": "A source directly in front and one directly behind at the same distance give almost identical ITD and ILD. Without moving the head, what mainly lets a listener tell them apart?",
+    "options": [
+     "A larger ITD for sounds behind",
+     "The precedence effect",
+     "Spectral cues from the pinna, described by the HRTF",
+     "Bone conduction through the skull"
+    ],
+    "answer": 2,
+    "explain": "Front and back lie on the same cone of confusion, so ITD and ILD match. The outer ear filters sound differently by direction, mostly above about 5 kHz."
+   },
+   {
+    "level": "basic",
+    "topic": "Acoustics",
+    "q": "For a point source in a free field, sound intensity is proportional to what?",
+    "options": [
+     "1/r",
+     "1/r³",
+     "r²",
+     "1/r², where r is distance"
+    ],
+    "answer": 3,
+    "explain": "The same power spreads over a sphere of area 4πr², so intensity follows 1/r². 1/r describes sound pressure, not intensity, which is a frequent mix-up."
+   },
+   {
+    "level": "basic",
+    "topic": "Gain staging",
+    "q": "What voltage is 0 dBu referenced to?",
+    "options": [
+     "1 V RMS",
+     "1.228 V RMS",
+     "0.775 V RMS",
+     "0.316 V RMS"
+    ],
+    "answer": 2,
+    "explain": "0 dBu is 0.775 V, the voltage that gives 1 mW into 600 Ω. 1 V is the dBV reference, 1.228 V is +4 dBu and 0.316 V is −10 dBV."
+   },
+   {
+    "level": "basic",
+    "topic": "Psychoacoustics",
+    "q": "What is the loudness level in phons of a sound that is judged as loud as a 1 kHz tone at 70 dB SPL?",
+    "options": [
+     "7 phon",
+     "70 phon",
+     "35 phon",
+     "140 phon"
+    ],
+    "answer": 1,
+    "explain": "By definition, phon equals the dB SPL of the equally loud 1 kHz tone. The sound's own SPL may differ if it is at another frequency."
+   }
+  ]
+ }
+}
