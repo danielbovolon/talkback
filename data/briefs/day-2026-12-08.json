@@ -1,0 +1,317 @@
+{
+ "period": "day",
+ "key": "2026-12-08",
+ "label": "Tue 8 Dec 2026",
+ "range": "6 Dec – 8 Dec 2026",
+ "generated": "2026-12-08T17:48:25+01:00",
+ "auto": true,
+ "headline": "Today's sound headlines",
+ "lead": "30 new stories from 18 sound and audio news sources over the last 48 hours, including Sound On Sound, Production Expert, ProSoundWeb, FOH, TV Technology and 13 more. This edition is assembled automatically from the outlets' own feeds: titles and summaries are theirs, sorted into sections. Open a story for the full article.",
+ "items": [
+  {
+   "cat": "live",
+   "signal": 2,
+   "auto": true,
+   "date": "2026-12-08",
+   "title": "RØDE Introduces New NTH-50 Wireless On-Ear Headphones",
+   "take": "Builds on the acoustic design of the original NTH-50 and adds integrated microphones, voice processing and customizable EQ.",
+   "source": "ProSoundWeb",
+   "url": "https://www.prosoundweb.com/rode-introduces-new-nth-50-wireless-on-ear-headphones/"
+  },
+  {
+   "cat": "gear",
+   "signal": 2,
+   "auto": true,
+   "date": "2026-12-08",
+   "title": "Korg announce the SQ-1 MkII",
+   "take": "The latest version of Korg's SQ-1 boasts expanded MIDI connectivity, new Transpose and Custom Scale functions, and USB-C connectivity.",
+   "source": "Sound On Sound",
+   "url": "https://www.soundonsound.com/news/korg-announce-sq-1-mkii"
+  },
+  {
+   "cat": "ai",
+   "signal": 2,
+   "auto": true,
+   "date": "2026-12-08",
+   "title": "AI reveals a hidden weakness in the deadliest form of brain cancer",
+   "take": "Scientists have cracked some of the hidden rules that allow glioblastoma cells to change their identities and evade treatment.",
+   "source": "ScienceDaily (hearing)",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261202080923.htm"
+  },
+  {
+   "cat": "post",
+   "signal": 2,
+   "auto": true,
+   "date": "2026-12-08",
+   "title": "Kraxton Labs Session Architect Organises Music Multitracks And Post AAFs Into Mix-Ready Sessions",
+   "take": "Kraxton Labs has announced Session Architect, a macOS and Windows application that prepares sessions for mixing in both music and post-production. For music, it turns a folder of multitracks, stems, and MIDI into a sorted, named, and coloured session with the tempo map, meter, and key detected.",
+   "source": "Production Expert",
+   "url": "https://www.production-expert.com/production-expert-1/kraxton-labs-session-architect-organises-music-multitracks-and-post-aafs-into-mix-ready-sessions-1"
+  },
+  {
+   "cat": "science",
+   "signal": 2,
+   "auto": true,
+   "date": "2026-12-08",
+   "title": "MIT physicists push a surprisingly large object to the brink of the quantum world",
+   "take": "MIT physicists have brought a surprisingly large object to the brink of the quantum world simply by measuring its movements.",
+   "source": "ScienceDaily (acoustics)",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261207182454.htm"
+  },
+  {
+   "cat": "live",
+   "signal": 2,
+   "auto": true,
+   "date": "2026-12-08",
+   "title": "In Memoriam: Jules Belkin, 95",
+   "take": "CLEVELAND – Jules Belkin, the longtime concert promoter who co-founded Belkin Productions and helped establish Cleveland as a major rock and roll hub, died on Dec. 7, 2026, at age 95.",
+   "source": "FOH",
+   "url": "https://fohonline.com/newsroom/news/in-memoriam-jules-belkin-95/"
+  },
+  {
+   "cat": "plugins",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-08",
+   "title": "BEAT Advent Calendar 2026 offers over €7,000 in music gear prizes",
+   "take": "Our friends at Beat magazine are back with the BEAT Advent Calendar 2026, offering over €7,000 in music gear prizes alongside free sound packs and discounts. All 24 doors are already open, so you can browse everything now.",
+   "source": "Bedroom Producers Blog",
+   "url": "https://bedroomproducersblog.com/2026/12/08/beat-advent-calendar-2026/"
+  },
+  {
+   "cat": "live",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-08",
+   "title": "LABF Names 2027 Officers, Elects Two New Board Members",
+   "take": "ABC News Radio’s Steven Portnoy and Xperi’s Juan Galdamez join the foundation’s board of directors.",
+   "source": "TV Technology",
+   "url": "https://www.tvtechnology.com/business/people/labf-names-2027-officers-elects-two-new-board-members"
+  },
+  {
+   "cat": "software",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-08",
+   "title": "Bitwig Studio 6.2 Enters Public Beta!",
+   "take": "Now in public beta, Bitwig Studio 6.2 adds some powerful new features like Event Modulators, Stem Separation, ARA 2 support, and workflow improvements.",
+   "source": "Gearnews",
+   "url": "https://www.gearnews.com/bitwig-studio-6-studio/"
+  },
+  {
+   "cat": "hearing",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-08",
+   "title": "Amplifon Earns “A–” Score in CDP Climate Change Ranking",
+   "take": "Amplifon has earned an \"A–\" Leadership level score in the CDP Climate Change ranking, highlighting the global hearing care group's ongoing environmental transparency and science-based emission reduction targets.",
+   "source": "Hearing Review",
+   "url": "https://hearingreview.com/inside-hearing/industry-news/amplifon-earns-a-score-in-cdp-climate-change-ranking"
+  },
+  {
+   "cat": "software",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-08",
+   "title": "Bitwig Studio 6.2 Event Modulators, Stem Separation, ARA 2 : Public Beta + Melodyne Essential",
+   "take": "Bitwig has opened the public beta for Studio 6.2 , taking their modulation-first workflow down to the in...",
+   "source": "Sonicstate",
+   "url": "https://sonicstate.com/news/2026/12/08/bitwig-studio-6-2-event-modulators-stem-separation-ara-2/"
+  },
+  {
+   "cat": "post",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-08",
+   "title": "24 great new sound effects libraries: Combat cloth, thriller sounds, rally cars, glittering chimes & more",
+   "take": "Explore 24 new sound effects libraries, including combat cloth foley, thriller sounds, rally cars in an Australian forest, a stereo plugin, and more",
+   "source": "A Sound Effect",
+   "url": "https://www.asoundeffect.com/24-new-sound-effects-libraries-combat-cloth-rally-cars/"
+  },
+  {
+   "cat": "industry",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-08",
+   "title": "Ashley Winton promoted to EVP, Global Creative Services & Catalog Development at Warner Chappell Music",
+   "take": "The move brings the publisher's Creative Services and Global Catalog teams together in a single division. Source",
+   "source": "Music Business Worldwide",
+   "url": "https://www.musicbusinessworldwide.com/ashley-winton-promoted-to-evp-global-creative-services-catalog-development-at-warner-chappell-music/"
+  },
+  {
+   "cat": "industry",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-08",
+   "title": "Colombian Lawmakers Weigh 19% VAT for Concert Tickets — Live Nation/Ticketmaster Says the Measure ‘Puts the Viability of Events in the Country At Risk’",
+   "take": "Much to the dismay of Live Nation and Ticketmaster, Colombian lawmakers could soon impose a 19% value-added tax (VAT) impacting all crowd-based entertainment tickets priced at $60 and up.",
+   "source": "Digital Music News",
+   "url": "https://www.digitalmusicnews.com/2026/12/08/colombia-vat-event-tickets/"
+  },
+  {
+   "cat": "gear",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-08",
+   "title": "“The daddy of us all”: La Monte Young, giant of leftfield music has died, aged 91",
+   "take": "Composer and artist tutored John Cale and inspired Eno and countless others",
+   "source": "MusicRadar",
+   "url": "https://www.musicradar.com/artists/the-daddy-of-us-all-la-monte-young-ambient-and-leftfield-giant-has-died-aged-91"
+  },
+  {
+   "cat": "post",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-08",
+   "title": "OWC ThunderBay Dual Introduced – Two-Bay Thunderbolt 5 RAID with HDMI 2.1, 2.5GbE and a Built-In Dock",
+   "take": "OWC has just introduced the ThunderBay Dual, a two-bay Thunderbolt 5 RAID enclosure that also works as a desktop dock. One Thunderbolt 5 cable to your computer gives you up to 64TB of hardware RAID storage, plus 2.5GbE, an HDMI 2.1 output for up to 8K60, two 10Gb/s USB-A ports and a downstream…",
+   "source": "CineD",
+   "url": "https://www.cined.com/owc-thunderbay-dual-introduced-two-bay-thunderbolt-5-raid-hdmi-2-1-2-5gbe-built-in-dock/"
+  },
+  {
+   "cat": "software",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-08",
+   "title": "Drumboy Pro Firmware 1.10 Adds 10 Synth Engines & Expanded Routing",
+   "take": "Randomwaves Drumboy Pro firmware 1.10 adds ten sample-or-synth layers, five drum and five melodic engines, expanded routing, new effects and deeper sequencing to the open-source DIY drum machine.… Read More Drumboy Pro Firmware 1.10 Adds 10 Synth Engines & Expanded Routing",
+   "source": "Synthtopia",
+   "url": "https://www.synthtopia.com/content/2026/12/08/drumboy-pro-firmware-1-10-adds-10-synth-engines-expanded-routing/"
+  },
+  {
+   "cat": "plugins",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-08",
+   "title": "Warsaw Wave Revolt: a Synthesizer plugin that is fast, easy, and flexible to patch",
+   "take": "Warsaw Wave Revolt is a new patchable Synthesizer plugin for macOS, Linux, and Windows with a focus on ease of use, speed, and flexibility I’ve lost count of how many new modular-style synthesizer plugins have [...]",
+   "source": "Synth Anatomy",
+   "url": "https://synthanatomy.com/2026/12/warsaw-wave-revolt-a-synthesizer-plugin-that-is-quick-easy-and-flexible-to-patch.html"
+  },
+  {
+   "cat": "live",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-08",
+   "title": "OWC Introduces New USB4 Portable Dock Offering Expanded Laptop & Tablet Connectivity",
+   "take": "Compact unit connects through an integrated USB4 cable and supports dual displays, data transfers, wired networking and pass-through charging.",
+   "source": "ProSoundWeb",
+   "url": "https://www.prosoundweb.com/owc-introduces-new-usb4-portable-dock-offering-expanded-laptop-tablet-connectivity/"
+  },
+  {
+   "cat": "software",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-08",
+   "title": "Sound Devices 8-Series v12 Firmware Records Fader And Pan Moves So Production Mixes Can Be Revised",
+   "take": "Sound Devices has released 8-Series v12.00, a major firmware update for its 833, 888 and Scorpio mixer-recorders, headlined by Mix Automation. With it enabled, every fader movement and pan adjustment made during a take is stored as automation data in the recorded WAV file.",
+   "source": "Production Expert",
+   "url": "https://www.production-expert.com/production-expert-1/sound-devices-8-series-v12-firmware-records-fader-and-pan-moves-so-production-mixes-can-be-revised"
+  },
+  {
+   "cat": "software",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-08",
+   "title": "Sound Devices 8-Series v12 Firmware",
+   "take": "Sound Devices have just released a major firmware update that brings a powerful new Mix Automation feature to their 833, 888, and Scorpio mixer-recorders.",
+   "source": "Sound On Sound",
+   "url": "https://www.soundonsound.com/news/sound-devices-8-series-v12-firmware"
+  },
+  {
+   "cat": "software",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-08",
+   "title": "MPC 3 Beats upgrades Akai’s FREE beat-making DAW to 16 tracks",
+   "take": "I like MPC 3 Beats as a free beat-making DAW, and it’s cool that Akai upgraded the free version to support more tracks. You can now use up to 16 tracks, combining audio and MIDI. The original MPC Beats allowed eight MIDI tracks and two stereo audio tracks.",
+   "source": "Bedroom Producers Blog",
+   "url": "https://bedroomproducersblog.com/2026/12/08/mpc-3-beats/",
+   "free": true
+  },
+  {
+   "cat": "instruments",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-08",
+   "title": "Roland n/vision: New Momo Müller Software Editor for the Wavetable Synth",
+   "take": "Momo Müller has released one of his popular software editors for the Roland n/vision. Control the wavetable synth from the comfort of your DAW!",
+   "source": "Gearnews",
+   "url": "https://www.gearnews.com/roland-n-vision-review-synth/"
+  },
+  {
+   "cat": "live",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-08",
+   "title": "Digital Alert Systems Adds Wayne Childs in Business Development Post",
+   "take": "Focus to include expansion into new markets such as education, data centers, manufacturing and streaming",
+   "source": "TV Technology",
+   "url": "https://www.tvtechnology.com/business/people/digital-alert-systems-adds-wayne-childs-in-business-development-post"
+  },
+  {
+   "cat": "software",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-08",
+   "title": "Torso Electronics S4 Hardware Update : 14 GB of storage & redesigned controls",
+   "take": "torso electronics have announced an update to their S4 sculpting sampler, adding 14 GB of Storage and redesigned rota...",
+   "source": "Sonicstate",
+   "url": "https://sonicstate.com/news/2026/12/08/torso-electronics-s4-hardware-update/"
+  },
+  {
+   "cat": "live",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-07",
+   "title": "Meyer Sound Opens Facility for China Market in Shanghai",
+   "take": "In a new video, Meyer Sound’s co-founders, John and Helen Meyer, along with members of the company’s leadership team including COO John McMahon (pictured here) discuss last month’s opening of the company’s new manufacturing facility in Shanghai, China.",
+   "source": "FOH",
+   "url": "https://fohonline.com/fohtv/meyer-sound-opens-facility-for-china-market-in-shanghai/"
+  },
+  {
+   "cat": "hearing",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-07",
+   "title": "Interacoustics Releases VisualEyes 3.3 With Expanded Vestibular Testing Capabilities",
+   "take": "Interacoustics has released VisualEyes 3.3, featuring new fvHIT capabilities, expanded rotational chair analysis, and torsion testing designed to streamline balance diagnostics.",
+   "source": "Hearing Review",
+   "url": "https://hearingreview.com/hearing-loss/vestibular-care/vestibular-testing/interacoustics-releases-visualeyes-3-3-with-expanded-vestibular-testing-capabilities"
+  },
+  {
+   "cat": "industry",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-08",
+   "title": "‘Music streaming fraud is a serious problem in the industry with serious consequences.’",
+   "take": "The following MBW op/ed comes from Stephen White, Chair of the Music Fights Fraud Alliance (MFFA) and Chief Product Officer at EMPIRE Source",
+   "source": "Music Business Worldwide",
+   "url": "https://www.musicbusinessworldwide.com/music-streaming-fraud-is-a-serious-problem-in-the-industry-with-serious-consequences/"
+  },
+  {
+   "cat": "industry",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-08",
+   "title": "Twitch Unveils 2026 Recap, Now Offers Paid Sponsorships for DJs",
+   "take": "Twitch unveils its annual Recap with some exciting trends for musicians in 2026, alongside paid sponsorships for monetized DJs in Twitch’s DJ Program.",
+   "source": "Digital Music News",
+   "url": "https://www.digitalmusicnews.com/2026/12/08/twitch-2026-recap-dj-sponsorships/"
+  },
+  {
+   "cat": "software",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-08",
+   "title": "FM-1 Multiverse 1.0 Brings 12 New Audiovisual Instruments To M-VAVE FM-1",
+   "take": "Matias Gay’s free FM-1 Multiverse 1.0 combines 12 audiovisual instruments into two selectable firmware packages for the M-VAVE FM-1, with individual sounds, visuals, controls and GPL-licensed source code.… Read More FM-1 Multiverse 1.0 Brings 12 New Audiovisual Instruments To M-VAVE FM-1",
+   "source": "Synthtopia",
+   "url": "https://www.synthtopia.com/content/2026/12/08/fm-1-multiverse-1-0-brings-12-new-audiovisual-instruments-to-m-vave-fm-1/"
+  }
+ ],
+ "craft": {
+  "body": "Today's APU update changes how LRA is calculated, and that is normal: meters get revised, and two compliant meters can disagree by a few tenths. When a broadcaster queries a delivery months later, the first question is what you measured with.\n\nPut the meter name, version, standard (R128, A/85, platform spec) and the exact file name in every QC note, and measure the bounced file, not the live bus. Keep the report with the session archive. It takes a minute, and it turns an argument about numbers into a quick check.",
+  "title": "Write the meter version on every QC report"
+ }
+}
