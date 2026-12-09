@@ -1,0 +1,319 @@
+{
+ "period": "day",
+ "key": "2026-12-09",
+ "label": "Wed 9 Dec 2026",
+ "range": "7 Dec – 9 Dec 2026",
+ "generated": "2026-12-09T20:01:45+01:00",
+ "auto": true,
+ "headline": "Today's sound headlines",
+ "lead": "30 new stories from 19 sound and audio news sources over the last 48 hours, including Sound On Sound, Production Expert, ProSoundWeb, FOH, TV Technology and 14 more. This edition is assembled automatically from the outlets' own feeds: titles and summaries are theirs, sorted into sections. Open a story for the full article.",
+ "items": [
+  {
+   "cat": "live",
+   "signal": 2,
+   "auto": true,
+   "date": "2026-12-09",
+   "title": "BOOM Library Adds Granular Designs & Field Recordings To BOOM ONE",
+   "take": "The latest collection adds vehicle recordings, environmental beds and designed effects for film, television and game sound production.",
+   "source": "ProSoundWeb",
+   "url": "https://www.prosoundweb.com/boom-library-adds-granular-designs-field-recordings-to-boom-one/"
+  },
+  {
+   "cat": "software",
+   "signal": 2,
+   "auto": true,
+   "date": "2026-12-09",
+   "title": "StemStation First Look: Automated Stem Prints For Pro Tools",
+   "take": "With the promise of batch stem printing for Pro Tools on macOS, StemStation lets engineers group, queue, and print stems automatically so they can spend more time doing anything but. Here we put StemStation to work on our tracks to check out its hands-free print perfection.",
+   "source": "Production Expert",
+   "url": "https://www.production-expert.com/production-expert-1/stemstation-first-look-automated-stem-prints-for-pro-tools"
+  },
+  {
+   "cat": "software",
+   "signal": 2,
+   "auto": true,
+   "date": "2026-12-09",
+   "title": "Bitwig Studio 6.2 beta arrives",
+   "take": "Bitwig Studio's new Event Modulator system makes the DAW's renowned modulation system even more powerful, and comes alongside integrated stem separation, ARA 2 support and an assortment of other user-requested improvements.",
+   "source": "Sound On Sound",
+   "url": "https://www.soundonsound.com/news/bitwig-studio-62-beta-arrives"
+  },
+  {
+   "cat": "science",
+   "signal": 2,
+   "auto": true,
+   "date": "2026-12-09",
+   "title": "A tiny chip creates new colors of light and cracks a longstanding physics problem",
+   "take": "Researchers have created a tiny chip that reliably transforms a single color of laser light into three entirely new colors. An ingenious arrangement of microscopic rings overcomes a longstanding engineering challenge without requiring active tuning or extra heating.",
+   "source": "ScienceDaily (acoustics)",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261208005203.htm"
+  },
+  {
+   "cat": "instruments",
+   "signal": 2,
+   "auto": true,
+   "date": "2026-12-09",
+   "title": "Podcast: SonicTALK 920 - Keybird Piano, Push UI : NIN Archives, Tarn Audio Wavefile",
+   "take": "Live Stream of our weekly music technology show. SonicTALK Covers the latest news and releases in synthesizers, softw...",
+   "source": "Sonicstate",
+   "url": "https://sonicstate.com/news/2026/12/09/podcast-sonictalk-920-keybird-piano-push-ui/"
+  },
+  {
+   "cat": "live",
+   "signal": 2,
+   "auto": true,
+   "date": "2026-12-09",
+   "title": "MultiDyne Names Robert Szabo-Rowe CTO",
+   "take": "20-year vet brings experience in engineering, product management and business transformation",
+   "source": "TV Technology",
+   "url": "https://www.tvtechnology.com/business/people/multidyne-names-robert-szabo-rowe-cto"
+  },
+  {
+   "cat": "gear",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-09",
+   "title": "Forgotten Studio Effects That Deserve a Comeback",
+   "take": "We explore a selection of archaic, long-forgotten studio effects and discuss what makes them unique and how to recreate the sound affordably.",
+   "source": "Gearnews",
+   "url": "https://www.gearnews.com/forgotten-studio-effects/"
+  },
+  {
+   "cat": "hearing",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-09",
+   "title": "Med-El Refreshes Design Cover Collection With New Artwork and Community Input",
+   "take": "Med-El is expanding its audio processor Design Cover collection with five new artist-developed options—including a community-voted floral design—as part of a refreshed personalization strategy.",
+   "source": "Hearing Review",
+   "url": "https://hearingreview.com/hearing-products/implants-bone-conduction/cochlear-implants/med-el-refreshes-design-cover-collection-with-new-artwork-and-community-input"
+  },
+  {
+   "cat": "live",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-09",
+   "title": "Karnivool Tours Australia with Sennheiser Spectera",
+   "take": "SYDNEY – Across Karnivool’s recent Australian tour, monitor engineer Victor Jacobs relied on Sennheiser’s Spectera wideband wireless ecosystem to deliver 15 stereo monitoring mixes from one compact system – simplifying RF coordination, reducing touring hardware and giving the band greater space and…",
+   "source": "FOH",
+   "url": "https://fohonline.com/featured/karnivool-tours-australia-with-sennheiser-spectera/"
+  },
+  {
+   "cat": "instruments",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-09",
+   "title": "Sound Dust’s naive Test Drive is a FREE tape-layered instrument for Kontakt",
+   "take": "naive Test Drive lets you play through layers of worn-out tape recordings with your keyboard’s velocity, and Sound Dust offers it as a free Kontakt instrument. Unfortunately, the free Kontakt Player will only run it in demo mode, so the full version of Kontakt 6 is necessary for this one.",
+   "source": "Bedroom Producers Blog",
+   "url": "https://bedroomproducersblog.com/2026/12/09/sound-dusts-naive-test-drive/",
+   "free": true
+  },
+  {
+   "cat": "instruments",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-09",
+   "title": "Take a meditative trip with Pooja B’s solo debut — and listen to her on diversity",
+   "take": "There's something to be said for music for cats and cats on synthesizers. You know those moments when a cat walks in front of your computer or appears in your lap? Nur Ich Kann Mich Selbst Retten can do that for your mind.",
+   "source": "CDM",
+   "url": "https://cdm.link/pooja-b-solo-debut/"
+  },
+  {
+   "cat": "post",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-09",
+   "title": "Behind The Odyssey’s Epic Sound:",
+   "take": "Go behind The Odyssey's epic film sound, with Craig Henighan, Gary A. Rizzo and Willie Burton:",
+   "source": "A Sound Effect",
+   "url": "https://www.asoundeffect.com/the-odyssey-film-sound/"
+  },
+  {
+   "cat": "live",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-09",
+   "title": "RØDE NTH-50 Wireless adds Bluetooth, USB-C audio and built-in mics for $249",
+   "take": "RØDE's NTH-50 Wireless adds Bluetooth 5.4, USB-C digital audio and built-in Sonaura microphones to its NTH-50 on-ear headphones for $249 USD.",
+   "source": "Newsshooter (audio)",
+   "url": "https://www.newsshooter.com/2026/12/08/rode-nth-50-wireless/"
+  },
+  {
+   "cat": "gear",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-09",
+   "title": "Levi Seacer Jr on the musical knowledge behind Prince’s pop genius",
+   "take": "Levi Seacer Jr tells MusicRadar that Prince had a super power that allowed him to drop in all kinds of styles in a jam",
+   "source": "MusicRadar",
+   "url": "https://www.musicradar.com/artists/levi-seacer-jr-on-the-musical-knowledge-behind-prince-pop-genius"
+  },
+  {
+   "cat": "instruments",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-09",
+   "title": "Erica Synths Bullfrog Mix: four-channel performance mixer with built-in FXs",
+   "take": "Erica Synths Bullfrog Mix, previewed at the Chicago Electronic Music Conference, is a new 4-channel performance mixer with built-in FX. In mid-April, Erica Synths first showcased the Bullfrog Mix, a beginner-friendly performance mixer in their [...]",
+   "source": "Synth Anatomy",
+   "url": "https://synthanatomy.com/2026/12/erica-synths-bullfrog-mix-4-channel-performance-mixer-with-built-in-fxs.html"
+  },
+  {
+   "cat": "plugins",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-09",
+   "title": "Geco Makes Building VCV Rack 2 Plugins Visual",
+   "take": "Geco is a standalone application for creating plugins for VCV Rack 2, designed to make module development more accessible, while also speeding up routine work for experienced developers.… Read More Geco Makes Building VCV Rack 2 Plugins Visual",
+   "source": "Synthtopia",
+   "url": "https://www.synthtopia.com/content/2026/12/09/geco-makes-building-vcv-rack-2-plugins-visual/"
+  },
+  {
+   "cat": "ai",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-09",
+   "title": "Spotify Chops 400 Jobs Just In Time for Christmas (With Hundreds More Slated In ’27)",
+   "take": "Spotify is laying off approximately 5% of its workforce, or around 400 employees out of roughly 7,000 total staff, as part of a company-wide reorganization aimed at streamlining operations and pivoting toward artificial intelligence, according to reports emerging this morning.",
+   "source": "Digital Music News",
+   "url": "https://www.digitalmusicnews.com/2026/12/09/spotify-chops-400-jobs-christmas/"
+  },
+  {
+   "cat": "industry",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-09",
+   "title": "Symphonic expands in India, hiring ex-Orchard and Saregama exec Vijay Kadam as Senior Director of Label Development and A&R",
+   "take": "Kadam to lead the company's partnerships with Indian record labels and drive its A&R and artist development in the market Source",
+   "source": "Music Business Worldwide",
+   "url": "https://www.musicbusinessworldwide.com/symphonic-expands-in-india-hiring-ex-orchard-and-saregama-exec-vijay-kadam-as-senior-director-of-label-development-and-ar/"
+  },
+  {
+   "cat": "post",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-09",
+   "title": "FrameRate Video Platform Adds Transfer – 4K Hosting, Frame-Accurate Review and Free Vimeo Migrator",
+   "take": "FrameRate has added a file transfer tool to its video platform, bringing file delivery together with ad-free 4K hosting, frame-accurate client review, and password-protected Showcases. Paid plans start at $10 a month, and a free desktop app helps filmmakers move their existing Vimeo libraries.",
+   "source": "CineD",
+   "url": "https://www.cined.com/framerate-video-platform-adds-transfer-4k-hosting-frame-accurate-review-and-free-vimeo-migrator/",
+   "free": true
+  },
+  {
+   "cat": "live",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-09",
+   "title": "Solid State Logic For FOH Engineer Kenny Kaiser On Tour With Queens of the Stone Age",
+   "take": "Kaiser worked with an L550 Plus console as well as a UMD192 audio interface and THE BUS+ compressor on the stadium tour with the Foo Fighters earlier this year.",
+   "source": "ProSoundWeb",
+   "url": "https://www.prosoundweb.com/solid-state-logic-for-foh-engineer-kenny-kaiser-on-tour-with-queens-of-the-stone-age/"
+  },
+  {
+   "cat": "plugins",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-09",
+   "title": "MeldaProduction Version 18 Adds MReverbDesigner, MResonanceKiller And CLAP Support Across Its Plugins",
+   "take": "MeldaProduction has announced Version 18 of its entire plugin range, a free update for every MeldaProduction user, including those with only the free MFreeFXBundle.",
+   "source": "Production Expert",
+   "url": "https://www.production-expert.com/production-expert-1/meldaproduction-version-18-adds-mreverbdesigner-mresonancekiller-and-clap-support-across-its-plugins"
+  },
+  {
+   "cat": "plugins",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-09",
+   "title": "Instant Audio release Tetrasonic",
+   "take": "Instant Audio’s latest plug-in offers a modern take on classic chorus effects, and includes four voices that each come equipped with modulation, delay offset, filters, an effects processor and pitch-shifting.",
+   "source": "Sound On Sound",
+   "url": "https://www.soundonsound.com/news/instant-audio-release-tetrasonic"
+  },
+  {
+   "cat": "science",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-09",
+   "title": "The universe’s ghostliest particles expose a hidden limit of quantum physics",
+   "take": "An ambitious proposal to create a laser from ghostly particles called neutrinos has collided with two fundamental barriers of physics. MIT researchers discovered that radioactive atoms recoil too violently to sustain the quantum effect needed to amplify neutrinos.",
+   "source": "ScienceDaily (acoustics)",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261207182505.htm"
+  },
+  {
+   "cat": "instruments",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-09",
+   "title": "SonicLAB: u-he Melt - Eurorack Filter : Filter, distort and transform (video)",
+   "take": "We're looking at Melt from u-he , a hardware 14 HP Eurorack filter module with low-pass a...",
+   "source": "Sonicstate",
+   "url": "https://sonicstate.com/news/2026/12/09/soniclab-u-he-melt-eurorack-filter/"
+  },
+  {
+   "cat": "live",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-09",
+   "title": "In a Hardware Crisis, Monitoring Vendors Have Work To Do",
+   "take": "Going into 2027, there are two questions you should ask every monitoring vendor.",
+   "source": "TV Technology",
+   "url": "https://www.tvtechnology.com/insights/opinion/in-a-hardware-crisis-monitoring-vendors-have-work-to-do"
+  },
+  {
+   "cat": "gear",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-09",
+   "title": "VANIX at the Disco – Sounds and Presets",
+   "take": "Isla Electronics' VANIX is a love letter to the Yamaha AN1x and the early days of virtual analogue hardware. Thankfully, there are still plenty of sounds for it!",
+   "source": "Gearnews",
+   "url": "https://www.gearnews.com/vanix-at-the-disco-sounds-presets-synths/"
+  },
+  {
+   "cat": "plugins",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-09",
+   "title": "ToneGrid packs NAM captures, pedals, and VST3 hosting into a FREE guitar rig",
+   "take": "ToneGrid lets you build a guitar rig from NAM amp captures, pedals, cabinets, and rack effects, or even bring in an external VST3 amp. It’s a free guitar app for Windows, macOS, and Linux, plus plugin versions for your DAW.",
+   "source": "Bedroom Producers Blog",
+   "url": "https://bedroomproducersblog.com/2026/12/09/tonegrid-guitar-rig/",
+   "free": true
+  },
+  {
+   "cat": "post",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-09",
+   "title": "18 great new sound effects libraries: Cozy gardening, South Sudan, sci-fi gongs, a Ford Mustang, & more",
+   "take": "Explore 18 new sound effects libraries, including South Sudan ambiences, sci-fi gongs, a Ford Mustang, sewing machines, cozy gardening, and more.",
+   "source": "A Sound Effect",
+   "url": "https://www.asoundeffect.com/18-new-sound-effects-libraries-south-sudan-sci-fi-gongs/"
+  },
+  {
+   "cat": "live",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-09",
+   "title": "STAGETEC Boosts AXIO Interoperability with AES67/ST2110 and NMOS Support",
+   "take": "STAGETEC announces the release of AXIO firmware V1.1, a feature release that turns the AXIO networked audio I/O system into a workhorse for a variety of workflows, available in 8-, 16- and 32-channel versions.",
+   "source": "FOH",
+   "url": "https://fohonline.com/blogs/new-gear/stagetec-boosts-axio-interoperability-with-aes67-st2110-and-nmos-support/"
+  },
+  {
+   "cat": "hearing",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-08",
+   "title": "Starkey Names Mujo Bogaljevic Chief Operations Officer",
+   "take": "Starkey has appointed industry veteran Mujo Bogaljevic as chief operations officer to oversee the company's global manufacturing, supply chain, and engineering operations.",
+   "source": "Hearing Review",
+   "url": "https://hearingreview.com/inside-hearing/people/starkey-names-mujo-bogaljevic-chief-operations-officer"
+  }
+ ],
+ "craft": {
+  "body": "This week's lawsuits are about material that was copied and used for training without anyone agreeing to it. Meanwhile, services like TYGER and the AI scoring startups run on exactly what engineers deliver: clean, labelled stems. Once a stem package leaves your hands, you lose control of where it ends up unless the paperwork says so.\n\nAdd two short lines to your quote or delivery note. First, what the delivery may be used for (the named project and its formats). Second, whether it may be used to train or fine-tune AI models, and that this needs separate written consent. It takes a minute, it isn't confrontational, and it gives you something to point to if a stem turns up somewhere it shouldn't.",
+  "title": "Say in writing where your files may go"
+ }
+}

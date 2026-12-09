@@ -1,0 +1,167 @@
+{
+ "key": "2026-12-09",
+ "label": "Wed 9 Dec 2026",
+ "generated": "2026-12-09T20:01:45+01:00",
+ "auto": true,
+ "lesson": {
+  "title": "Room modes and RT60",
+  "topic": "Physics of sound",
+  "level": "core",
+  "summary": "Room modes are standing waves that form between surfaces at frequencies set by the room's dimensions, giving uneven bass from seat to seat. RT60 is the time sound takes to decay by 60 dB after the source stops, and Sabine's formula estimates it from room volume and total absorption.",
+  "body": "Between two parallel walls a distance L apart, sound reinforces itself whenever a whole number of half-wavelengths fits between them. These axial modes fall at f = n·c/2L, where c is the speed of sound (about 343 m/s) and n = 1, 2, 3 and so on. A 5.72 m room has its first length mode near 30 Hz, then 60, 90, 120 Hz. Tangential modes involve four surfaces and oblique modes all six. They are generally weaker; axial modes are usually the strongest and cause the most trouble. Every rectangular room has modes along length, width and height, and their spacing determines how even the low end sounds.\n\nEach mode has pressure peaks and nulls in fixed places. All modes have a pressure maximum at the walls and in the corners, which is why bass traps work best there. The first axial mode has a null halfway between its two walls, so a seat in the exact middle of the room hears that frequency weakly. As frequency rises, modes become more numerous and overlap until the room behaves statistically. The Schroeder frequency, roughly 2000·√(RT60/V), marks that transition. Below it, think in modes; above it, think in reflections and reverberation time.\n\nRT60 is the time for sound to fall 60 dB after the source stops. Sabine's formula estimates it as RT60 = 0.161·V/A, where V is the volume in m³ and A is total absorption in metric sabins (m²), the sum of each surface area multiplied by its absorption coefficient. Double the absorption and RT60 halves. Sabine works best in fairly live rooms; in very absorbent rooms the Eyring formula is more accurate. Since absorption coefficients vary with frequency, RT60 is quoted per octave band.\n\nIn practice, a vocal booth or control room with modes that pile up near the same frequency gives a boomy note on certain bass pitches and a thin one on others. On location you hear the same thing in small rooms: some dialogue gets boomy. Move the listening position or mic off the room's centre lines, treat corners with thick absorption, and check RT60 per band so the low end is not much longer than the mids.",
+  "keyPoints": [
+   "Axial modes: f = n·c/2L; strongest of the three mode types.",
+   "All modes peak at boundaries and corners.",
+   "The first axial mode has a null at the room's centre line.",
+   "Schroeder frequency ≈ 2000·√(RT60/V) separates modal and statistical behaviour.",
+   "Sabine: RT60 = 0.161·V/A; doubling absorption halves RT60.",
+   "RT60 varies with frequency, so measure it per octave band."
+  ],
+  "sayIt": "This room boosts some bass notes and swallows others because of its shape, so we'll adjust where we sit and treat the corners before we touch the EQ.",
+  "inPractice": "Calculate the first three axial modes for each dimension of your control room and play sine sweeps through that range. Walk the room and note where each one peaks and dips, then pick a mix position away from the nulls.",
+  "mistake": "A common belief is that EQ can fix room modes for every seat. Modes change from place to place, so EQ that flattens one position can make others worse; position and treatment come first.",
+  "terms": [
+   {
+    "term": "Room mode",
+    "def": "A resonance of the room at which sound reflecting between surfaces forms a standing wave."
+   },
+   {
+    "term": "Axial mode",
+    "def": "A mode between one pair of parallel surfaces, f = n·c/2L."
+   },
+   {
+    "term": "RT60",
+    "def": "Time for sound to decay by 60 dB after the source stops."
+   },
+   {
+    "term": "Metric sabin",
+    "def": "Unit of absorption equal to one square metre of perfectly absorbing surface."
+   },
+   {
+    "term": "Schroeder frequency",
+    "def": "Approximate frequency above which modes overlap densely enough for the room to behave statistically."
+   }
+  ]
+ },
+ "quiz": {
+  "questions": [
+   {
+    "level": "advanced",
+    "topic": "Acoustics",
+    "q": "A room is 5.72 m long. Taking c = 343 m/s, what is the frequency of the second axial mode along its length?",
+    "options": [
+     "About 30 Hz",
+     "About 90 Hz",
+     "About 60 Hz",
+     "About 120 Hz"
+    ],
+    "answer": 2,
+    "explain": "f = n·c/2L = 2 × 343 / 11.44 ≈ 60 Hz. 30 Hz is the first mode; the trap is forgetting to multiply by n."
+   },
+   {
+    "level": "advanced",
+    "topic": "Acoustics",
+    "q": "A 90 m³ control room should have an RT60 of 0.6 s. Using Sabine's formula, how much total absorption does it need?",
+    "options": [
+     "About 9 m² sabins",
+     "About 54 m² sabins",
+     "About 24 m² sabins",
+     "About 87 m² sabins"
+    ],
+    "answer": 2,
+    "explain": "Rearrange RT60 = 0.161·V/A to A = 0.161 × 90 / 0.6 ≈ 24.2 m². Forgetting the 0.161 constant leads to 150, and multiplying by RT60 instead of dividing gives about 9."
+   },
+   {
+    "level": "advanced",
+    "topic": "Microphone technique",
+    "q": "An AB pair of omnis is 60 cm apart. A source is fully to one side, along the line joining the mics (c = 343 m/s). Summed to mono, where is the first comb-filter notch?",
+    "options": [
+     "About 572 Hz",
+     "About 143 Hz",
+     "About 1.75 kHz",
+     "About 286 Hz"
+    ],
+    "answer": 3,
+    "explain": "The path difference is 0.6 m, which is 0.6 / 343 = 1.75 ms. The first notch is at 1/(2t) = 1 / (2 × 0.00175) ≈ 286 Hz. The trap is to use 1/t, which gives the first peak above zero, not the notch."
+   },
+   {
+    "level": "intermediate",
+    "topic": "Acoustics",
+    "q": "Where in a rectangular room do all room modes have a pressure maximum?",
+    "options": [
+     "In the exact centre",
+     "At the listening position",
+     "Halfway up each wall",
+     "In the corners"
+    ],
+    "answer": 3,
+    "explain": "Every mode has a pressure peak at the boundaries it involves, and the corners meet all of them. That is why corner bass traps are effective."
+   },
+   {
+    "level": "intermediate",
+    "topic": "Psychoacoustics",
+    "q": "Why does a dummy-head binaural recording lose most of its 3D effect on a pair of loudspeakers?",
+    "options": [
+     "Loudspeakers cannot reproduce frequencies above 5 kHz",
+     "Each ear hears both speakers, which mixes up the interaural cues",
+     "The recording has no level differences between channels",
+     "Binaural files are always mono"
+    ],
+    "answer": 1,
+    "explain": "Binaural cues assume each channel reaches only one ear. Speaker crosstalk sends both channels to both ears and blurs ITD and ILD."
+   },
+   {
+    "level": "intermediate",
+    "topic": "Digital audio",
+    "q": "A mix bus in a 32-bit float session peaks at +6 dBFS without audible clipping. What happens if you bounce it to a 24-bit fixed-point WAV without lowering the level?",
+    "options": [
+     "Everything above 0 dBFS is clipped in the file",
+     "The file keeps the overs and plays back cleanly",
+     "The DAW automatically normalises it to 0 dBFS",
+     "Only the true-peak meter reading changes"
+    ],
+    "answer": 0,
+    "explain": "Float can hold values above full scale, but a fixed-point format cannot represent anything over 0 dBFS, so those samples are clipped. Pull the level down before the bounce, or render to a float file."
+   },
+   {
+    "level": "basic",
+    "topic": "Acoustics",
+    "q": "Which type of room mode is usually the strongest?",
+    "options": [
+     "Tangential",
+     "Oblique",
+     "Axial",
+     "Diffuse"
+    ],
+    "answer": 2,
+    "explain": "Axial modes bounce between just two surfaces and lose the least energy. Tangential and oblique modes involve more reflections and are weaker."
+   },
+   {
+    "level": "basic",
+    "topic": "EQ & filters",
+    "q": "Which EQ type is the better choice on a live vocal channel, where latency must be as low as possible?",
+    "options": [
+     "Linear-phase EQ",
+     "Long FIR EQ",
+     "Minimum-phase EQ",
+     "Any mastering EQ in high-quality mode"
+    ],
+    "answer": 2,
+    "explain": "Minimum-phase EQ adds no latency beyond the system buffer. Linear-phase EQ adds tens of milliseconds, which a performer hears as a slap in their monitors."
+   },
+   {
+    "level": "basic",
+    "topic": "Psychoacoustics",
+    "q": "What does ITD stand for in localisation?",
+    "options": [
+     "Interaural time difference",
+     "Internal timing delay",
+     "Interaural tone distortion",
+     "Initial time delay"
+    ],
+    "answer": 0,
+    "explain": "ITD is the difference in arrival time of a sound at the two ears. Initial time delay is a separate room-acoustics term."
+   }
+  ]
+ }
+}
