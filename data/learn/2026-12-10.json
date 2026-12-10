@@ -1,0 +1,167 @@
+{
+ "key": "2026-12-10",
+ "label": "Thu 10 Dec 2026",
+ "generated": "2026-12-10T21:57:46+01:00",
+ "auto": true,
+ "lesson": {
+  "title": "Localisation: ITD, ILD and HRTF",
+  "topic": "Hearing and psychoacoustics",
+  "level": "deeper",
+  "summary": "We locate sounds mainly through the interaural time difference (ITD) and interaural level difference (ILD) between our two ears, plus the direction-dependent filtering of the head, torso and outer ear described by the head-related transfer function (HRTF). Each cue works best in a different frequency range.",
+  "body": "A sound from one side reaches the near ear first. That interaural time difference is zero straight ahead and reaches roughly 0.6 to 0.7 ms for a source at 90°. Woodworth's model estimates it as ITD = (r/c)·(θ + sin θ), with r the head radius (about 8.75 cm) and θ in radians. At low frequencies, below about 1.5 kHz, the ear compares the phase of the waveform at each ear. Above that, a wavelength is short compared with the head and phase becomes ambiguous, so timing comes mainly from the envelope of the sound.\n\nThe head also blocks sound. At high frequencies the far ear sits in an acoustic shadow, creating an interaural level difference that can exceed 20 dB at some angles and frequencies. Low frequencies diffract around the head, so ILD is small there. This split, timing at low frequencies and level at high frequencies, is Rayleigh's duplex theory.\n\nITD and ILD alone cannot tell front from back or up from down. Every point on a 'cone of confusion' around the axis through the ears gives the same pair of values. The HRTF resolves this. The folds of the pinna, plus reflections from the shoulders and torso, add direction-dependent peaks and notches, mostly above about 5 kHz. The brain learns these patterns for your own ears. Small head movements also help: turning the head changes ITD and ILD in opposite ways for a source in front and one behind.\n\nThese cues explain much of everyday practice. Spaced microphone pairs record time differences; coincident pairs record level differences. Pan pots create level differences between speakers, and the listener's ears turn those into usable cues. Binaural recording with a dummy head captures ITD, ILD and a generic HRTF, which works on headphones but loses its effect on speakers, where each ear hears both channels. Immersive mixing for headphones uses HRTF rendering, and results vary between listeners because their ears differ from the model. On set, a lavalier mic sitting on the chest misses the head and pinna filtering altogether, which is part of why it sounds different from a boom.",
+  "keyPoints": [
+   "ITD: up to about 0.6 to 0.7 ms at 90°; dominant below about 1.5 kHz.",
+   "ILD: from head shadowing; significant at high frequencies.",
+   "Duplex theory: time cues low, level cues high.",
+   "Cone of confusion: ITD and ILD alone cannot separate front, back and elevation.",
+   "HRTF: pinna, head and torso filtering, mostly above about 5 kHz.",
+   "Head movement resolves front/back ambiguity."
+  ],
+  "sayIt": "Your ears place sounds using tiny timing and level differences plus the way your outer ear colours sound, so headphone surround never sounds exactly the same for everyone.",
+  "inPractice": "Record the same source with a spaced omni pair and a coincident XY pair, then listen on speakers and headphones. Note how timing differences give width and spaciousness, while level differences give a sharper, more stable image.",
+  "mistake": "Many assume binaural recordings work equally well on loudspeakers. On speakers each ear hears both channels, which scrambles the interaural cues unless crosstalk cancellation is used.",
+  "terms": [
+   {
+    "term": "ITD",
+    "def": "Interaural time difference: the difference in arrival time of a sound at the two ears."
+   },
+   {
+    "term": "ILD",
+    "def": "Interaural level difference: the difference in level at the two ears, caused mainly by head shadowing."
+   },
+   {
+    "term": "HRTF",
+    "def": "Head-related transfer function: the direction-dependent filtering of sound by the head, torso and pinnae."
+   },
+   {
+    "term": "Cone of confusion",
+    "def": "The set of source positions that produce the same ITD and ILD."
+   },
+   {
+    "term": "Duplex theory",
+    "def": "Rayleigh's model that ITD governs low-frequency and ILD high-frequency lateral localisation."
+   }
+  ]
+ },
+ "quiz": {
+  "questions": [
+   {
+    "level": "advanced",
+    "topic": "Psychoacoustics",
+    "q": "Using Woodworth's model ITD = (r/c)·(θ + sin θ) with r = 0.0875 m and c = 343 m/s, what is the ITD for a source at 90° (θ = π/2)?",
+    "options": [
+     "About 0.66 ms",
+     "About 0.26 ms",
+     "About 1.3 ms",
+     "About 2.6 ms"
+    ],
+    "answer": 0,
+    "explain": "r/c ≈ 0.000255 s and π/2 + 1 ≈ 2.571, giving about 0.656 ms. Forgetting the sin θ term gives about 0.4 ms, and using diameter instead of radius doubles the answer."
+   },
+   {
+    "level": "advanced",
+    "topic": "Psychoacoustics",
+    "q": "A sound is either directly in front of or directly behind a listener. They turn their head 20° to the right, and the sound now reaches the left ear first. Where is the source?",
+    "options": [
+     "Behind",
+     "Directly overhead",
+     "In front",
+     "It cannot be determined from head movement"
+    ],
+    "answer": 2,
+    "explain": "After turning right, a source in front sits to the left of the new facing direction, so the left ear leads. A source behind would sit to the rear right and reach the right ear first."
+   },
+   {
+    "level": "advanced",
+    "topic": "EQ & filters",
+    "q": "A narrow linear-phase cut at 60 Hz has an impulse response that keeps ringing for about 30 ms after its main peak. When does the ringing start?",
+    "options": [
+     "Exactly at the main peak, as with any filter",
+     "About 15 ms before the main peak",
+     "About 30 ms before the main peak, because the impulse response is symmetric",
+     "About 60 ms before the main peak"
+    ],
+    "answer": 2,
+    "explain": "A linear-phase FIR has a symmetric impulse response, so whatever rings after the peak also rings before it, by the same time. That pre-ringing is what you hear as a swell before transients."
+   },
+   {
+    "level": "intermediate",
+    "topic": "Psychoacoustics",
+    "q": "A source directly in front and one directly behind at the same distance give almost identical ITD and ILD. Without moving the head, what mainly lets a listener tell them apart?",
+    "options": [
+     "A larger ITD for sounds behind",
+     "The precedence effect",
+     "Spectral cues from the pinna, described by the HRTF",
+     "Bone conduction through the skull"
+    ],
+    "answer": 2,
+    "explain": "Front and back lie on the same cone of confusion, so ITD and ILD match. The outer ear filters sound differently by direction, mostly above about 5 kHz."
+   },
+   {
+    "level": "intermediate",
+    "topic": "Acoustics",
+    "q": "In a reverberant hall, you walk from well inside the critical distance of a speaker to far beyond it. How does the total SPL behave?",
+    "options": [
+     "It keeps falling by 6 dB per doubling all the way",
+     "It falls at first, then levels off as the reverberant field dominates",
+     "It rises once you pass the critical distance",
+     "It stays constant everywhere in the room"
+    ],
+    "answer": 1,
+    "explain": "Near the source the direct sound follows the inverse square law; far away the roughly uniform reverberant field sets the level. Treating the room as a free field is the common error."
+   },
+   {
+    "level": "intermediate",
+    "topic": "EQ & filters",
+    "q": "On a minimum-phase EQ, which frequencies receive phase shift from a single bell boost?",
+    "options": [
+     "All frequencies equally, from 20 Hz to 20 kHz",
+     "Mainly those around the band, where the gain is changing",
+     "Only frequencies above the centre frequency",
+     "None, unless the Q is above 10"
+    ],
+    "answer": 1,
+    "explain": "In a minimum-phase filter the phase shift follows the change in magnitude, so it is concentrated around the band being altered. Where the response is flat, there is no phase shift."
+   },
+   {
+    "level": "basic",
+    "topic": "Psychoacoustics",
+    "q": "What does a head-related transfer function (HRTF) describe?",
+    "options": [
+     "The frequency response of a pair of headphones",
+     "The hearing loss of an individual listener",
+     "The delay between two loudspeakers",
+     "How the head, torso and outer ears filter sound arriving from a given direction"
+    ],
+    "answer": 3,
+    "explain": "An HRTF is direction-dependent filtering by the body before sound reaches the eardrum. Headphone response and audiograms are different measurements."
+   },
+   {
+    "level": "basic",
+    "topic": "Microphone technique",
+    "q": "What is a Decca Tree?",
+    "options": [
+     "Two coincident figure-8 mics at 90°",
+     "A mid cardioid and a side figure-8",
+     "Three spaced omnidirectional mics, with the centre mic placed forward of the left and right pair",
+     "Two cardioids 17 cm apart at 110°"
+    ],
+    "answer": 2,
+    "explain": "The Decca Tree is a spaced array of three omnis, widely used above and behind the conductor for orchestral and film-score recording."
+   },
+   {
+    "level": "basic",
+    "topic": "Connectors",
+    "q": "Which of these cables is unbalanced?",
+    "options": [
+     "A 3-pin XLR mic cable",
+     "A TRS cable used for a balanced line",
+     "A star-quad mic cable",
+     "A TS (tip-sleeve) instrument cable"
+    ],
+    "answer": 3,
+    "explain": "A TS cable has one signal conductor and a shield. The others carry two signal conductors plus a shield."
+   }
+  ]
+ }
+}

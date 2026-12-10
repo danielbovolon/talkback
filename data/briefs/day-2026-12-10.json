@@ -1,0 +1,319 @@
+{
+ "period": "day",
+ "key": "2026-12-10",
+ "label": "Thu 10 Dec 2026",
+ "range": "8 Dec – 10 Dec 2026",
+ "generated": "2026-12-10T21:57:46+01:00",
+ "auto": true,
+ "headline": "Today's sound headlines",
+ "lead": "30 new stories from 17 sound and audio news sources over the last 48 hours, including Sound On Sound, Production Expert, ProSoundWeb, FOH, TPi and 12 more. This edition is assembled automatically from the outlets' own feeds: titles and summaries are theirs, sorted into sections. Open a story for the full article.",
+ "items": [
+  {
+   "cat": "plugins",
+   "signal": 2,
+   "auto": true,
+   "date": "2026-12-10",
+   "title": "fedDSP Releases New loadNgo Dual-Cabinet IR Plugin",
+   "take": "Processor combines two independent cabinet slots with impulse response blending, dynamic low-frequency control, ambience and additional tone-shaping tools.",
+   "source": "ProSoundWeb",
+   "url": "https://www.prosoundweb.com/feddsp-releases-new-loadngo-dual-cabinet-ir-plugin/"
+  },
+  {
+   "cat": "gear",
+   "signal": 2,
+   "auto": true,
+   "date": "2026-12-10",
+   "title": "Dreamtonics release Instrument X: Orchestral Strings Collection 2",
+   "take": "The first expansion for Instrument X complements the existing ensembles with a set of four solo string instruments.",
+   "source": "Sound On Sound",
+   "url": "https://www.soundonsound.com/news/dreamtonics-release-instrument-x-orchestral-strings-collection-2"
+  },
+  {
+   "cat": "post",
+   "signal": 2,
+   "auto": true,
+   "date": "2026-12-10",
+   "title": "NUGEN VisLM 3: Stems Mode, LDR and QC Reports Explained",
+   "take": "NUGEN Audio recently released VisLM 3, a major update to their highly popular loudness meter. VisLM 3 gains a number of new features including stem monitoring within a single instance of the plugin, channel support up to 9.1.6, Loudness to Dialog Ratio measurement, timestamped notes,QC report…",
+   "source": "Production Expert",
+   "url": "https://www.production-expert.com/production-expert-1/nugen-vislm-3-stems-mode-ldr-and-qc-reports-explained"
+  },
+  {
+   "cat": "plugins",
+   "signal": 2,
+   "auto": true,
+   "date": "2026-12-10",
+   "title": "Plugins for Software Synths: Supercharge Your Synth Plugins",
+   "take": "We explore a selection of plugins for software synths that can turn even basic stock synth plugins into sound creation powerhouses in your DAW.",
+   "source": "Gearnews",
+   "url": "https://www.gearnews.com/plugins-for-software-synths-studio/"
+  },
+  {
+   "cat": "live",
+   "signal": 2,
+   "auto": true,
+   "date": "2026-12-10",
+   "title": "Fubo Launches on PlayStation 4 and 5",
+   "take": "U.S. users now can stream virtual pay TV provider’s sports, news and entertainment lineup",
+   "source": "TV Technology",
+   "url": "https://www.tvtechnology.com/platform/streaming/fubo-launches-on-playstation-4-and-5"
+  },
+  {
+   "cat": "software",
+   "signal": 2,
+   "auto": true,
+   "date": "2026-12-10",
+   "title": "Remembering La Monte Young – Drone, Repetition, and Inner Being",
+   "take": "La Monte Young's death this week marks the loss of a musical imagination that moved so many in our wider music community, including students, collaborators, and friends. At any age, those people leave a void. Our hearts go out to you. Here's a remembrance to add to the many heartfelt memorials.",
+   "source": "CDM",
+   "url": "https://cdm.link/remembering-la-monte-young/"
+  },
+  {
+   "cat": "plugins",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-10",
+   "title": "DAWJunkie releases DSS-130SE, a FREE Yamaha PSS-130-inspired synth plugin",
+   "take": "From developer DAWJunkie comes DSS-130SE, a free Yamaha PSS-130-inspired synth plugin. It’s always nice when DAWJunkie drops a new release. Whether it’s Super Duper Basses, Jack Johnsynth, or Drumbo Jr, a DAWJunkie plugin is always fun, hassle-free, and ready to use right away.",
+   "source": "Bedroom Producers Blog",
+   "url": "https://bedroomproducersblog.com/2026/12/10/dawjunkie-dss-130se-2/",
+   "free": true
+  },
+  {
+   "cat": "instruments",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-10",
+   "title": "The 30 Best Electronic Albums of 2026 : Pitchfork picks plus lists from DJ Mag & Bandcamp",
+   "take": "It's now the time for all the best of 2026 lists, and topping the bill is <a href=\"https://pitchfork.com/story/the-30...",
+   "source": "Sonicstate",
+   "url": "https://sonicstate.com/news/2026/12/10/the-30-best-electronic-albums-of-2026/"
+  },
+  {
+   "cat": "live",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-10",
+   "title": "Phase 3 Concepts brings dystopia to Miami’s Factory Town",
+   "take": "Over Halloween weekend, Phase 3 Concepts took over Miami’s Factory Town for Hocus Pocus, turning the industrial venue into the inner workings of a dystopian computer.",
+   "source": "TPi",
+   "url": "https://www.tpimagazine.com/phase-3-concepts-brings-dystopia-to-miamis-factory-town/"
+  },
+  {
+   "cat": "hearing",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-09",
+   "title": "MAAIA Should Be Judged by Triage, Not Turf",
+   "take": "The Medicare Audiology Access and Improvement Act (MAAIA) is the most consequential piece of audiology legislation in a generation. It is also widely misunderstood—including within the profession. The author presents his perspective on why it's so important.",
+   "source": "Hearing Review",
+   "url": "https://hearingreview.com/inside-hearing/legislation/maaia-should-be-judged-by-triage-not-turf"
+  },
+  {
+   "cat": "live",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-09",
+   "title": "WMSA White Paper Warns Against Further Loss of UHF Frequencies",
+   "take": "WASHINGTON, DC – The 15th Americas Spectrum Management Conference (ASMC 2026) took place in Washington, DC Dec. 6-7. The Wireless Microphone Spectrum Alliance (WMSA) delivered a white paper urging against further losses to available spectrum in the TV-UHF band (470-608 MHz).",
+   "source": "FOH",
+   "url": "https://fohonline.com/newsroom/news/wmsa-white-paper-warns-against-further-loss-of-uhf-frequencies/"
+  },
+  {
+   "cat": "live",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-10",
+   "title": "MusiCares expands Resilience on the Road initiative for touring professionals, as Irving Azoff, Marty Hom and Coran Capshaw lead advisory group",
+   "take": "Artists backing the initiative include Bruno Mars, Dave Matthews Band, Demi Lovato, Karol G, LCD Soundsystem, Leon Bridges, Matchbox Twenty, Nikki Glaser, Reba McEntire, Red Hot Chili Peppers, Rita Wilson, Taylor Hanson, and Tool, with more to be announced. Source",
+   "source": "Music Business Worldwide",
+   "url": "https://www.musicbusinessworldwide.com/musicares-expands-resilience-on-the-road-initiative-for-touring-professionals-as-irving-azoff-marty-hom-and-coran-capshaw-lead-advisory-group/"
+  },
+  {
+   "cat": "ai",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-10",
+   "title": "Getty Loses UK Appeal in Stability Copyright Infringement Dispute, Calls for Stronger Gen AI Transparency Requirements",
+   "take": "The UK’s Court of Appeal has sided with Stability AI in its copyright legal battle against Getty Images, determining in part that the latter’s “claim for secondary infringement cannot succeed.” Judge Richard Arnold rejected Getty’s appeal in a 54-page judgment, with which two other appellate judges…",
+   "source": "Digital Music News",
+   "url": "https://www.digitalmusicnews.com/2026/12/10/getty-stability-appeal-decision/"
+  },
+  {
+   "cat": "instruments",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-10",
+   "title": "Waldorf Blofeld Gets Final Orange Edition As Production Ends",
+   "take": "Waldorf is ending Blofeld production with a limited orange edition of 600 desktop and keyboard instruments, featuring an inverted display and the Desktop model’s included Sample License.… Read More Waldorf Blofeld Gets Final Orange Edition As Production Ends",
+   "source": "Synthtopia",
+   "url": "https://www.synthtopia.com/content/2026/12/10/waldorf-blofeld-gets-final-orange-edition-as-production-ends/"
+  },
+  {
+   "cat": "plugins",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-10",
+   "title": "“Ferocious fun”: Odeholm Audio Slam Amp Review",
+   "take": "Odeholm Audio’s first signature plugin sees it pairing with Slaughter To Prevail guitarist Jack Simmons for a breakdown-primed amp sim that goes for the jugular",
+   "source": "MusicRadar",
+   "url": "https://www.musicradar.com/music-tech/plugins/odeholm-audio-slam-amp"
+  },
+  {
+   "cat": "instruments",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-10",
+   "title": "Drizzlet Hygrostat: create your own custom Beads texture synth module in your browser",
+   "take": "Drizzlet Hygrostat is a new web-based editor that lets you create a custom Mutable Instruments Beads texture synth right in your browser. This summer, Rubato Audio released Plaits Palette, a web-based editor that lets you [...]",
+   "source": "Synth Anatomy",
+   "url": "https://synthanatomy.com/2026/12/drizzlet-hygrostat-create-your-own-custom-beads-texture-synth-module-in-your-browser.html"
+  },
+  {
+   "cat": "software",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-10",
+   "title": "Sony FX3 & FX6 Get Open Gate Via Hack | Nikon Z70 With 8K RAW | Camera Shipments to China Halve – Focus Check ep146",
+   "take": "Sony still doesn’t offer open gate on the FX3 – so the community did it themselves. Arcane Lantern, a hack that patches settings in the camera’s memory instead of flashing firmware, now unlocks 3:2 full-sensor recording on the a7 IV, FX3, FX30 and FX6, and a 5.7K mode at 24p on the a7 IV at up to…",
+   "source": "CineD",
+   "url": "https://www.cined.com/sony-fx3-fx6-get-open-gate-via-hack-nikon-z70-with-8k-raw-camera-shipments-to-china-halve-focus-check-ep146/"
+  },
+  {
+   "cat": "speakers",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-10",
+   "title": "Road Test: Alcons Audio GR20 Loudspeaker & GB181 Subwoofer",
+   "take": "Evaluating a recently released full-range loudspeaker with a pro-ribbon high-frequency driver along with a single 18-inch subwoofers.",
+   "source": "ProSoundWeb",
+   "url": "https://www.prosoundweb.com/road-test-alcons-audio-gr20-loudspeaker-gb181-subwoofer/"
+  },
+  {
+   "cat": "post",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-10",
+   "title": "NoiseWorks VoiceAssist 2.0 Adds Editable Module Lanes And A Faster Clean",
+   "take": "NoiseWorks Audio has today announced VoiceAssist 2.0, the second major version of its vocal and dialogue editing plugin. The update is aimed at editors cleaning up voice recordings against the clock.",
+   "source": "Production Expert",
+   "url": "https://www.production-expert.com/production-expert-1/noiseworks-voiceassist-20-adds-editable-module-lanes-and-a-faster-clean"
+  },
+  {
+   "cat": "ai",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-10",
+   "title": "LANDR launch Fair Trade AI Access",
+   "take": "Fair Trade AI Access rolls LANDR's opt-in AI licensing programme out to users of other distribution services without them needing to switch to LANDR or give up ownership of their material.",
+   "source": "Sound On Sound",
+   "url": "https://www.soundonsound.com/news/landr-launch-fair-trade-ai-access"
+  },
+  {
+   "cat": "instruments",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-10",
+   "title": "An Affordable Tube Synthesizer?! Plus Moog Trivia Cards, More: Synth Journal",
+   "take": "Eternal Engine’s Apparatus Mini may be the most affordable boutique tube synthesizer ever. That and much more in this week’s Synth Journal.",
+   "source": "Gearnews",
+   "url": "https://www.gearnews.com/an-affordable-tube-synthesizer-synth-journal/"
+  },
+  {
+   "cat": "live",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-10",
+   "title": "Parks: Monthly Pay TV Spend Drops 17% Since 2022",
+   "take": "Virtual MVPD subscribers on average now pay $69 per month",
+   "source": "TV Technology",
+   "url": "https://www.tvtechnology.com/platform/streaming/parks-monthly-pay-tv-spend-drops-17-percent-since-2022"
+  },
+  {
+   "cat": "instruments",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-10",
+   "title": "Project 1000: World Record Attempt : 1000 Track DJ set from James Hype",
+   "take": "Here's a dream DJ set for anyone with a short attention span, with 1000 tracks mixed together in under 2 hours by Jam...",
+   "source": "Sonicstate",
+   "url": "https://sonicstate.com/news/2026/12/10/project-1000-world-record-attempt/"
+  },
+  {
+   "cat": "software",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-10",
+   "title": "Keyspike is a FREE multiband drum gate and envelope shaper for Windows and macOS",
+   "take": "Keyspike, Kohina Audio’s first plugin, is a free multiband envelope shaper and gate for Windows and macOS that lets you draw how each part of a drum hit opens and fades away. To get it, select €0 on the product page and enter your email address.",
+   "source": "Bedroom Producers Blog",
+   "url": "https://bedroomproducersblog.com/2026/12/10/keyspike-drum-shaper/",
+   "free": true
+  },
+  {
+   "cat": "live",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-10",
+   "title": "repat.ch: the new marketplace for used live event gear",
+   "take": "What was the inspiration and idea behind the creation of repat.ch? “I’ve been running a sound and lighting company for over 30 years, and selling used gear has always been a real headache. You must list every item, take photos, write the descriptions, and then find the right place to post them.",
+   "source": "TPi",
+   "url": "https://www.tpimagazine.com/repat-ch-the-new-marketplace-for-used-live-event-gear/"
+  },
+  {
+   "cat": "plugins",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-09",
+   "title": "Otherworldly undulating winds in Sinevibes Drift plug-in — free",
+   "take": "The winds of the Lorenz attractors are blowing again. Drift is a gorgeous, evolving wind turbulence simulator made into a fine-tuned audio effect. And Sinevibes is giving it away for free on macOS, Windows, and Linux.",
+   "source": "CDM",
+   "url": "https://cdm.link/sinevibes-drift-plug-in-free/",
+   "free": true
+  },
+  {
+   "cat": "speakers",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-08",
+   "title": "Soundworks of Virginia Using Linea Research 48M Series at Monitors",
+   "take": "RICHMOND, VA – Linea Research’s 48M Series is now powering the monitor fleet at Soundworks of Virginia. The compay invested in eight of the eight-channel amplifiers to drive 32 bi-amped mixes for its proprietary SW2 stage monitors.",
+   "source": "FOH",
+   "url": "https://fohonline.com/newsroom/news/soundworks-of-virginia-using-linea-research-48m-series-at-monitors/"
+  },
+  {
+   "cat": "industry",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-10",
+   "title": "Warner’s ADA promotes Catherine Nicholls to GM of ANZ, hires ex-Believe exec Mashannoad Rinthamat to lead Southeast Asia",
+   "take": "Nicholls, a 13-year ADA veteran, will be based in Melbourne, while Rinthamat will run the Southeast Asia business from Bangkok. Source",
+   "source": "Music Business Worldwide",
+   "url": "https://www.musicbusinessworldwide.com/warners-ada-promotes-catherine-nicholls-to-gm-of-anz-hires-ex-believe-exec-mashannoad-rinthamat-to-lead-southeast-asia/"
+  },
+  {
+   "cat": "instruments",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-10",
+   "title": "Behringer MINI POPS 7 Brings Classic Oxygène Drum Machine Back",
+   "take": "Behringer’s MINI POPS 7 recreates the classic Korg rhythm machine with 13 analog drum voices, a 16-step sequencer, 32 patterns, nine independent outputs and built-in distortion.… Read More Behringer MINI POPS 7 Brings Classic Oxygène Drum Machine Back",
+   "source": "Synthtopia",
+   "url": "https://www.synthtopia.com/content/2026/12/10/behringer-mini-pops-7-brings-classic-oxygene-drum-machine-back/"
+  },
+  {
+   "cat": "industry",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-10",
+   "title": "Fleetwood Mac’s Lindsey Buckingham Signs to Independent Label Secretly Canadian Ahead of New Solo Album",
+   "take": "Fleetwood Mac guitarist, songwriter, and producer Lindsey Buckingham signs with independent label Secretly Canadian ahead of a new solo album. Today, Lindsey Buckingham announced his signing with the independent label Secretly Canadian.",
+   "source": "Digital Music News",
+   "url": "https://www.digitalmusicnews.com/2026/12/10/secretly-canadian-lindsey-buckingham-signing/"
+  }
+ ],
+ "craft": {
+  "body": "Most freelance money problems start in documents signed in a hurry: deal memos, letters of direction, split sheets, assignment forms. Before you sign, look for three things: who pays you and from what, whether you keep the right to check the numbers (audit or inspection rights), and any 'release' or 'waiver' wording that settles claims you don't yet know about.\n\nIf a form is called 'standard' and 'unchangeable', ask for the alternative anyway. As the Sony case shows, one may already exist. Keep a dated copy of every version you were sent and the one you signed, and save your royalty statements so a mismatch can be spotted years later.",
+  "title": "Read the paperwork that pays you"
+ }
+}
