@@ -1,0 +1,320 @@
+{
+ "period": "day",
+ "key": "2026-12-11",
+ "label": "Fri 11 Dec 2026",
+ "range": "9 Dec – 11 Dec 2026",
+ "generated": "2026-12-11T23:02:01+01:00",
+ "auto": true,
+ "headline": "Today's sound headlines",
+ "lead": "30 new stories from 16 sound and audio news sources over the last 48 hours, including Sound On Sound, Production Expert, ProSoundWeb, FOH, TV Technology and 11 more. This edition is assembled automatically from the outlets' own feeds: titles and summaries are theirs, sorted into sections. Open a story for the full article.",
+ "items": [
+  {
+   "cat": "live",
+   "signal": 2,
+   "auto": true,
+   "date": "2026-12-11",
+   "title": "Signal To Noise, Episode 338: Q&A With The Hosts",
+   "take": "Sean and Andy dig into the grab bag of questions from the Signal to Noise Discord community on a wide range of topics, from the practical challenges of corporate audio to the wilds of festival patching, and more.",
+   "source": "ProSoundWeb",
+   "url": "https://www.prosoundweb.com/signal-to-noise-episode-338-qa-with-the-hosts/"
+  },
+  {
+   "cat": "plugins",
+   "signal": 2,
+   "auto": true,
+   "date": "2026-12-11",
+   "title": "Big Rip Audio Launches The Big Rip, A Neural Time And Pitch AudioSuite Plugin For Pro Tools",
+   "take": "Big Rip Audio has announced The Big Rip, a neural time-stretch and pitch-shift AudioSuite plugin for Pro Tools on Apple silicon. It has four engines, each tuned for different material: Dialogue, Music, FX and Ambience.",
+   "source": "Production Expert",
+   "url": "https://www.production-expert.com/production-expert-1/big-rip-audio-launches-the-big-rip-a-neural-time-and-pitch-audiosuite-plugin-for-pro-tools"
+  },
+  {
+   "cat": "plugins",
+   "signal": 2,
+   "auto": true,
+   "date": "2026-12-11",
+   "title": "Overloud add Studio Sessions III to REmatrix",
+   "take": "Studio Sessions III is a new convolution reverb library that contains 200 impulse responses and 128 presets designed for Overloud's REmatrix plug-in.",
+   "source": "Sound On Sound",
+   "url": "https://www.soundonsound.com/news/overloud-add-studio-sessions-iii-rematrix"
+  },
+  {
+   "cat": "plugins",
+   "signal": 2,
+   "auto": true,
+   "date": "2026-12-11",
+   "title": "Unexpected joys of Euclidean rhythms and Pam’s Pro Workout, with Dots",
+   "take": "It's not always about the new hardware or the new plug-in or even the latest firmware update. It's also about finding techniques we can use to play. UK-based duo Dots have been creating some fascinating musical ideas with Euclidean rhythms -- call it a Pamela's Pro Workout technique master class.",
+   "source": "CDM",
+   "url": "https://cdm.link/dots-do-rhythms-with-pam/"
+  },
+  {
+   "cat": "live",
+   "signal": 2,
+   "auto": true,
+   "date": "2026-12-11",
+   "title": "Standard Media Promotes Travis Harmony to GM and Sales Manager of Ill. Stations",
+   "take": "Will oversee ABC, Fox and The CW affiliates in Champaign-Springfield-Decatur market",
+   "source": "TV Technology",
+   "url": "https://www.tvtechnology.com/business/people/standard-media-promotes-travis-harmony-to-gm-and-sales-manager-of-ill-stations"
+  },
+  {
+   "cat": "hearing",
+   "signal": 2,
+   "auto": true,
+   "date": "2026-12-11",
+   "title": "Next-Generation AAV Vector Delivers Hearing Gains in DFNB9 Gene Therapy Trial",
+   "take": "A new clinical trial published in *Nature Medicine* demonstrates that an inner hair cell-targeted AAV gene therapy successfully restored auditory function in eight participants with DFNB9 congenital deafness, utilizing a low-volume delivery strategy with a favorable safety profile over a 26-week…",
+   "source": "Hearing Review",
+   "url": "https://hearingreview.com/inside-hearing/research/next-generation-aav-vector-delivers-hearing-gains-in-dfnb9-gene-therapy-trial"
+  },
+  {
+   "cat": "plugins",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-11",
+   "title": "Best Free Plugins of 2026: vote and win IK Multimedia iLoud Micro Monitor 2",
+   "take": "With December here, it’s time to look back at the best free plugins of 2026. I’ve gathered my picks below, and it’s time for you to decide which ones were your favorites. 2026 has been the busiest year for free plugins that I can remember.",
+   "source": "Bedroom Producers Blog",
+   "url": "https://bedroomproducersblog.com/2026/12/11/best-free-plugins-of-2026/",
+   "free": true
+  },
+  {
+   "cat": "instruments",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-11",
+   "title": "Best New Synth Gifts Under $200",
+   "take": "Looking for an affordable but fun present for a loved one (or yourself)? These are the best new synth gifts - and all for under 200 bucks.",
+   "source": "Gearnews",
+   "url": "https://www.gearnews.com/best-new-synth-gifts-synth/"
+  },
+  {
+   "cat": "live",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-11",
+   "title": "Singapore Church Adopts Sennheiser Spectera",
+   "take": "SINGAPORE – Barker Road Methodist Church (BRMC) welcomes a total of more than 2,000 worshippers with 10 weekly services supported by advanced AV technologies including Sennheiser’s Spectera.",
+   "source": "FOH",
+   "url": "https://fohonline.com/featured/singapore-church-adopts-sennheiser-spectera/"
+  },
+  {
+   "cat": "instruments",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-11",
+   "title": "KRK Expands Professional Studio Control : KRK Mesh and KRK Control app introduced",
+   "take": "KRK tells us that they are spotlighting two technologies desi...",
+   "source": "Sonicstate",
+   "url": "https://sonicstate.com/news/2026/12/11/krk-expands-professional-studio-control/"
+  },
+  {
+   "cat": "industry",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-11",
+   "title": "Coachella Owner AEG Teeing Up a $20 Billion IPO (At Least According to This Report)",
+   "take": "AEG, Coachella organizer and parent of Ticketmaster competitor AXS, is exploring a potential $20 billion IPO, according to a new report.",
+   "source": "Digital Music News",
+   "url": "https://www.digitalmusicnews.com/2026/12/11/coachella-aeg-ipo-rumors/"
+  },
+  {
+   "cat": "instruments",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-11",
+   "title": "AudioThing Patchyard packs 15 years of DSP experience in a modular synth",
+   "take": "AudioThing Patchyard is a new modular Synthesizer for macOS, Linux, Windows, and iPadOS, featuring over 100 modules built on 15 years of DSP experience. Over the last few months, an almost absurd number of new modular [...]",
+   "source": "Synth Anatomy",
+   "url": "https://synthanatomy.com/2026/12/audiothing-patchyard-packs-15-years-of-dsp-experience-in-a-modular-synth.html"
+  },
+  {
+   "cat": "industry",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-11",
+   "title": "From Universal Music’s $800m China gambit to Vevo’s shock shutdown… it’s MBW’s Weekly Round-Up",
+   "take": "The biggest headlines from the past few days... Source",
+   "source": "Music Business Worldwide",
+   "url": "https://www.musicbusinessworldwide.com/from-universal-musics-800m-china-gambit-to-vevos-shock-shutdown-its-mbws-weekly-round-up/"
+  },
+  {
+   "cat": "gear",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-11",
+   "title": "The most affordable option for adventures in ambient guitar? Meet the Klowra Posthaze Infinite Ensemble",
+   "take": "Pairing a huge stereo reverb and delay with an ensemble engine that turns your guitar into a string section, Posthaze has to be heard to be believed",
+   "source": "MusicRadar",
+   "url": "https://www.musicradar.com/guitars/klowra-posthaze-infinite-ensemble"
+  },
+  {
+   "cat": "instruments",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-11",
+   "title": "Free JP8k Browser Synth Takes Inspiration From Roland JP-8000",
+   "take": "Retrosynth’s free JP8k is a browser-based synthesizer inspired by the Roland JP-8000. It can be installed as a web app or downloaded as an HTML file for offline use, with an interface designed for multitouch screens.… Read More Free JP8k Browser Synth Takes Inspiration From Roland JP-8000",
+   "source": "Synthtopia",
+   "url": "https://www.synthtopia.com/content/2026/12/11/free-jp8k-browser-synth-takes-inspiration-from-roland-jp-8000/",
+   "free": true
+  },
+  {
+   "cat": "post",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-11",
+   "title": "Last-Minute Gifts for Filmmakers – 12 Ideas for the Holidays",
+   "take": "The holidays are almost here, and whether you’re shopping for a filmmaker or looking to treat yourself, there is no need to panic. Our last-minute gift guide collects 12 ideas, from a gift subscription and pocket-sized accessories to cinema lenses. The selection covers a range of budgets.",
+   "source": "CineD",
+   "url": "https://www.cined.com/last-minute-gifts-for-filmmakers-12-ideas-for-the-holidays/"
+  },
+  {
+   "cat": "industry",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-11",
+   "title": "Wisycom MPR60 Named 2027 NAMM TEC Award Finalist",
+   "take": "The wideband receiver supports in-ear monitoring and IFB applications, with a tuning range designed for professional wireless workflows across multiple frequency bands.",
+   "source": "ProSoundWeb",
+   "url": "https://www.prosoundweb.com/wisycom-mpr60-named-2027-namm-tec-award-finalist/"
+  },
+  {
+   "cat": "ai",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-11",
+   "title": "LANDR Opens Fair Trade AI Licensing To Artists Distributed Elsewhere, With A $10 Advance Per Track",
+   "take": "LANDR has launched Fair Trade AI Access, which opens its opt-in AI licensing programme to independent artists whose music is distributed by other services.",
+   "source": "Production Expert",
+   "url": "https://www.production-expert.com/production-expert-1/landr-opens-fair-trade-ai-licensing-to-artists-distributed-elsewhere-with-a-10-advance-per-track"
+  },
+  {
+   "cat": "post",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-11",
+   "title": "Techivation introduce Loudener",
+   "take": "Loudener has been designed to increase perceived loudness without altering the dynamics of the original audio, but also includes a mode dedicated to regaining headroom.",
+   "source": "Sound On Sound",
+   "url": "https://www.soundonsound.com/news/techivation-introduce-loudener"
+  },
+  {
+   "cat": "software",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-11",
+   "title": "LUME is a FREE visualizer for whatever your computer is playing",
+   "take": "Looking at LUME, I can’t help but remember my teenage years, back when Windows Media Player was still a thing. Imaginando’s new free visualizer brings that idea to whatever music your Mac or PC is playing.",
+   "source": "Bedroom Producers Blog",
+   "url": "https://bedroomproducersblog.com/2026/12/11/imaginando-lume/",
+   "free": true
+  },
+  {
+   "cat": "live",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-11",
+   "title": "Netflix Wins U.S. Rights to Next Two FIFA World Cups",
+   "take": "Could putting the world's biggest sporting event behind a paywall prompt Congressional action?",
+   "source": "TV Technology",
+   "url": "https://www.tvtechnology.com/production/sports-production/nyp-netflix-wins-u-s-rights-to-next-two-fifa-world-cup"
+  },
+  {
+   "cat": "gear",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-11",
+   "title": "Marmite Guitars: 5 Fugly Guitars That Are Actually Good",
+   "take": "Marmite guitars: you either love them or you hate them. Here are 5 examples that look horrific, but offer rewardable playing characteristics.",
+   "source": "Gearnews",
+   "url": "https://www.gearnews.com/marmite-guitars-5-fugly-that-are-actually-good/"
+  },
+  {
+   "cat": "hearing",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-11",
+   "title": "Starkey CTO Dr Achin Bhowmik Elected Fellow of the National Academy of Inventors",
+   "take": "Starkey Chief Technology Officer Dr Achin Bhowmik has been elected a Fellow of the National Academy of Inventors in recognition of his pioneering work in AI, sensory augmentation, and advanced hearing technology.",
+   "source": "Hearing Review",
+   "url": "https://hearingreview.com/inside-hearing/people/starkey-cto-dr-achin-bhowmik-elected-fellow-of-the-national-academy-of-inventors"
+  },
+  {
+   "cat": "live",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-11",
+   "title": "Permanent Demo Room for dBTechnologies Opens in Florida",
+   "take": "ORLANDO – dBTechnologies USA announced that a demo room in Orlando hosted by Etnia Trading Corporation has opened to give integrators, dealers, and end users a place to hear VIO line arrays, point-source loudspeakers, subwoofers, and stage monitors in a working production setup.",
+   "source": "FOH",
+   "url": "https://fohonline.com/newsroom/news/permanent-demo-room-for-dbtechnologies-opens-in-florida/"
+  },
+  {
+   "cat": "software",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-11",
+   "title": "Universal Audio Announces UA Universe : Opens LUNA DAW to Community-Built Music Tools",
+   "take": "Universal Audio (UA) , has announced the public beta of UA Universe , a new platform ...",
+   "source": "Sonicstate",
+   "url": "https://sonicstate.com/news/2026/12/11/universal-audio-announces-ua-universe/"
+  },
+  {
+   "cat": "industry",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-11",
+   "title": "Exclusive: Universal Music Fires Back Against Johnny Gill’s ‘Meritless’ Emergency Restraining Order Motion and Wider Termination Push",
+   "take": "Right on cue, Universal Music Group (UMG) has fired back against longtime New Edition member Johnny Gill’s emergency restraining order motion as well as his overarching copyright termination push.",
+   "source": "Digital Music News",
+   "url": "https://www.digitalmusicnews.com/2026/12/11/johnny-gill-umg-lawsuit/"
+  },
+  {
+   "cat": "industry",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-11",
+   "title": "Universal Music Group and Temasek to form $800m joint venture to invest in music catalogs from Greater China",
+   "take": "Strait Music is the latest rights-buying JV between a major and a financial investor, following Sony's venture with GIC and Warner's with Bain Capital. Source",
+   "source": "Music Business Worldwide",
+   "url": "https://www.musicbusinessworldwide.com/universal-music-group-and-temasek-to-form-800m-joint-venture-to-invest-in-music-catalogs-from-greater-china/"
+  },
+  {
+   "cat": "software",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-11",
+   "title": "Free Ableton Instruments Capture The Sound Of The Rare Reverbophone",
+   "take": "Mike Longo of Expanding Sound has created two free Ableton Live instruments from recordings of a Reverbophone, a movable plate-reverb microphone that captures room sound with microphones mounted on its vibrating plate.… Read More Free Ableton Instruments Capture The Sound Of The Rare Reverbophone",
+   "source": "Synthtopia",
+   "url": "https://www.synthtopia.com/content/2026/12/11/free-ableton-instruments-capture-the-sound-of-the-rare-reverbophone/",
+   "free": true
+  },
+  {
+   "cat": "gear",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-11",
+   "title": "QOTSA’s Troy Van Leeuwen on why he loves a battle-scarred guitar: “I can’t have anything nice”",
+   "take": "Collector-grade guitars? Troy Van Leeuwen doesn’t sweat it. His guitars are played hard, if they break, they get put back together again",
+   "source": "MusicRadar",
+   "url": "https://www.musicradar.com/artists/troy-van-leeuwen-on-why-he-likes-a-guitar-with-scars"
+  },
+  {
+   "cat": "post",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-11",
+   "title": "Filmstro PRO for Mac Released – Adaptive Music with Keyframes in a Native Desktop App",
+   "take": "Filmstro has released a native Mac app for its adaptive music library. You shape each track with Momentum, Depth and Power keyframes, in sync with your picture. Here is what it does, what it costs, and a 20% code for CineD readers.",
+   "source": "CineD",
+   "url": "https://www.cined.com/filmstro-pro-for-mac-desktop-app/"
+  }
+ ],
+ "craft": {
+  "body": "The HSE findings are a useful mirror: most failures were not missing earplugs but plugs worn badly, taken out mid-shift or so effective that people could not hear alarms. A roll-down foam plug that is only half inserted can give a fraction of its labelled rating.\n\nBefore a loud shift, fit plugs properly (roll, pull the ear up and back, hold until expanded) and do a quick check: your own voice should sound boomy and the room noticeably duller. Then confirm you can still hear comms and the venue alarm. For mixing, a custom moulded set with flat filters keeps the balance honest at a lower level, and lets you leave them in all day.",
+  "title": "Check your plugs, not just your levels"
+ }
+}

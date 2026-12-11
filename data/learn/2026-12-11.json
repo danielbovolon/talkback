@@ -1,0 +1,171 @@
+{
+ "key": "2026-12-11",
+ "label": "Fri 11 Dec 2026",
+ "generated": "2026-12-11T23:02:01+01:00",
+ "auto": true,
+ "lesson": {
+  "title": "Balanced and unbalanced lines, and DI boxes",
+  "topic": "Electronics and signal flow",
+  "level": "core",
+  "summary": "A balanced line carries signal on two conductors with equal impedances to ground, plus a separate shield, so interference that hits both conductors equally is rejected at a differential input. An unbalanced line uses one conductor and the shield as the return. A DI box converts a high-impedance unbalanced source into a low-impedance balanced signal for a mic input.",
+  "body": "In an unbalanced connection the shield carries both the signal return and any interference or ground current. Any voltage dropped along the shield adds directly to the signal. That is why unbalanced lines are kept short and are prone to hum. A balanced connection has two signal conductors, hot (pin 2) and cold (pin 3), plus a shield (pin 1). The receiving input amplifies only the difference between hot and cold. Noise picked up equally on both conductors, called common-mode noise, cancels. How well it cancels is the common-mode rejection ratio (CMRR), quoted in dB.\n\nWhat makes a line balanced is equal impedance from each conductor to ground, not equal and opposite signals. An impedance-balanced output drives signal on pin 2 only and ties pin 3 to ground through a resistor matching pin 2's output impedance. It still rejects interference perfectly well. Symmetrical signals simply add headroom. Transformer-balanced inputs and outputs give galvanic isolation as well, which can break ground loops.\n\nA DI (direct injection) box solves a different problem. Guitars, basses and many keyboards have high source impedances and unbalanced outputs. Long cables add capacitance that, with a high source impedance, forms a low-pass filter: 20 kΩ driving 1.5 nF of cable gives a corner around 5 kHz. A DI presents a high input impedance to the instrument and delivers a low-impedance balanced signal at roughly mic level. A passive DI uses a step-down transformer: a 12:1 turns ratio drops voltage by about 21.6 dB and reflects the load impedance up by 144 times. An active DI uses an amplifier, usually powered by phantom power or a battery, and typically offers an input impedance around 1 MΩ.\n\nOn stage, a DI lets you run a bass or keyboard down a long multicore with mic channels. In the studio it gives a clean DI track alongside the amp mic for reamping. Most DIs also have a ground-lift switch and a thru jack to feed the amp. In post and field work, DIs and line-to-mic transformers isolate a client's laptop or a venue feed from your recorder and cut hum.",
+  "keyPoints": [
+   "Balanced = equal impedances to ground on hot and cold.",
+   "The differential input rejects common-mode noise; CMRR measures how well.",
+   "Impedance-balanced outputs are still balanced connections.",
+   "Unbalanced lines carry signal return on the shield, so they pick up hum.",
+   "Passive DI: step-down transformer; active DI: powered, high input impedance.",
+   "A transformer's impedance ratio is the square of its turns ratio."
+  ],
+  "sayIt": "I'm running your keyboard through a DI so it can travel the length of the stage without picking up hum or losing top end.",
+  "inPractice": "Plug a passive bass into a line input through 10 m of instrument cable, then through a DI at the bass with a long mic cable to the desk. Compare top end and hum; then try the DI's ground lift if there is any buzz.",
+  "mistake": "Many believe balanced means two opposite-polarity copies of the signal. Rejection depends on matched impedances to ground; a line with signal on only one leg can still be fully balanced.",
+  "terms": [
+   {
+    "term": "Balanced line",
+    "def": "Two signal conductors with equal impedances to ground, received by a differential input."
+   },
+   {
+    "term": "Common-mode noise",
+    "def": "Interference that appears equally on both conductors of a balanced line."
+   },
+   {
+    "term": "CMRR",
+    "def": "Common-mode rejection ratio: how strongly an input rejects common-mode signals, in dB."
+   },
+   {
+    "term": "Impedance-balanced output",
+    "def": "An output driving one leg while the other has matching impedance to ground but no signal."
+   },
+   {
+    "term": "DI box",
+    "def": "A device converting a high-impedance unbalanced source to a low-impedance balanced output."
+   },
+   {
+    "term": "Ground lift",
+    "def": "A switch that breaks the shield connection between input and output grounds to stop ground-loop hum."
+   }
+  ]
+ },
+ "quiz": {
+  "questions": [
+   {
+    "level": "advanced",
+    "topic": "Impedance",
+    "q": "A passive DI has a 12:1 step-down transformer. By roughly how much does it reduce the signal voltage?",
+    "options": [
+     "About 10.8 dB",
+     "About 12 dB",
+     "About 43.2 dB",
+     "About 21.6 dB"
+    ],
+    "answer": 3,
+    "explain": "Voltage ratio is 12, and 20·log10(12) ≈ 21.6 dB. Using 10·log gives 10.8 dB, and confusing the turns ratio with the impedance ratio gives 43.2 dB."
+   },
+   {
+    "level": "advanced",
+    "topic": "Impedance",
+    "q": "An instrument with a 20 kΩ source impedance drives 10 m of cable with 150 pF per metre. Treating it as a simple RC low-pass, roughly where is the −3 dB point?",
+    "options": [
+     "About 53 kHz",
+     "About 5.3 kHz",
+     "About 530 Hz",
+     "About 16 kHz"
+    ],
+    "answer": 1,
+    "explain": "C = 10 × 150 pF = 1.5 nF, and f = 1/(2π × 20,000 × 1.5×10⁻⁹) ≈ 5.3 kHz. That audible roll-off is why long unbalanced instrument cables sound dull."
+   },
+   {
+    "level": "advanced",
+    "topic": "Gain staging",
+    "q": "How many dB higher is professional line level (+4 dBu) than consumer line level (−10 dBV)?",
+    "options": [
+     "About 2.2 dB",
+     "About 11.8 dB",
+     "About 14 dB",
+     "About 16.2 dB"
+    ],
+    "answer": 1,
+    "explain": "−10 dBV = −10 + 2.2 = −7.8 dBu, so the gap is 4 − (−7.8) ≈ 11.8 dB. Subtracting the numbers directly gives 14 dB and ignores the different references."
+   },
+   {
+    "level": "intermediate",
+    "topic": "Balanced lines",
+    "q": "How is an active DI box usually powered?",
+    "options": [
+     "By phantom power from the mic preamp or by an internal battery",
+     "By the instrument's pickup signal",
+     "By the speaker output of the amp",
+     "It needs no power at all"
+    ],
+    "answer": 0,
+    "explain": "An active DI contains an amplifier and needs power, normally phantom or a battery. A passive DI uses only a transformer."
+   },
+   {
+    "level": "intermediate",
+    "topic": "Synthesis",
+    "q": "Which carrier-to-modulator ratio gives an inharmonic, bell-like FM spectrum?",
+    "options": [
+     "1:1.414",
+     "1:1",
+     "1:2",
+     "2:1"
+    ],
+    "answer": 0,
+    "explain": "Non-integer ratios put sidebands at frequencies that are not multiples of a common fundamental. Integer ratios give harmonic spectra."
+   },
+   {
+    "level": "intermediate",
+    "topic": "Gain staging",
+    "q": "Which quantities use 20·log10 rather than 10·log10 when expressed in decibels?",
+    "options": [
+     "Power and intensity",
+     "Power and voltage",
+     "Voltage and sound pressure",
+     "Intensity and sound pressure"
+    ],
+    "answer": 2,
+    "explain": "Power and intensity are proportional to the square of voltage or pressure, so 20·log for field quantities gives the same dB change as 10·log for power."
+   },
+   {
+    "level": "basic",
+    "topic": "Balanced lines",
+    "q": "How many signal conductors does a balanced audio line use, not counting the shield?",
+    "options": [
+     "One",
+     "Three",
+     "Two",
+     "Four"
+    ],
+    "answer": 2,
+    "explain": "A balanced line has hot and cold conductors plus a shield. Star-quad cable uses four wires, but they are paired into two conductors."
+   },
+   {
+    "level": "basic",
+    "topic": "EQ & filters",
+    "q": "Why does a linear-phase EQ add latency?",
+    "options": [
+     "Its symmetric impulse response needs samples from before and after each point, so the output must be delayed",
+     "It runs at a higher sample rate internally",
+     "It uses analogue modelling, which is slow to compute",
+     "It waits for the next audio buffer to check for clipping"
+    ],
+    "answer": 0,
+    "explain": "A linear-phase filter's impulse response extends equally before and after its centre. To produce the 'before' part, the plugin has to hold the signal back by half the filter length."
+   },
+   {
+    "level": "basic",
+    "topic": "Psychoacoustics",
+    "q": "What is it called when a loud sound makes a quieter sound at a nearby frequency inaudible?",
+    "options": [
+     "Phase cancellation",
+     "The precedence effect",
+     "The proximity effect",
+     "Masking"
+    ],
+    "answer": 3,
+    "explain": "Masking is a hearing effect: the quieter sound is still in the signal, but the ear cannot detect it. Phase cancellation, by contrast, physically removes energy from the signal."
+   }
+  ]
+ }
+}
