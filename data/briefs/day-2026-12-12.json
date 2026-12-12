@@ -1,0 +1,320 @@
+{
+ "period": "day",
+ "key": "2026-12-12",
+ "label": "Sat 12 Dec 2026",
+ "range": "10 Dec – 12 Dec 2026",
+ "generated": "2026-12-12T21:48:57+01:00",
+ "auto": true,
+ "headline": "Today's sound headlines",
+ "lead": "30 new stories from 15 sound and audio news sources over the last 48 hours, including Sound On Sound, Production Expert, ProSoundWeb, FOH, TV Technology and 10 more. This edition is assembled automatically from the outlets' own feeds: titles and summaries are theirs, sorted into sections. Open a story for the full article.",
+ "items": [
+  {
+   "cat": "software",
+   "signal": 2,
+   "auto": true,
+   "date": "2026-12-12",
+   "title": "AAFmonger: Free AAF to Pro Tools Conform Tool for 2026",
+   "take": "AAFmonger matches your edit to the original production recordings and builds a Pro Tools session directly from the source audio.",
+   "source": "Production Expert",
+   "url": "https://www.production-expert.com/production-expert-1/aafmonger-aaf-to-pro-tools-session-free-tool-from-loudness-films",
+   "free": true
+  },
+  {
+   "cat": "software",
+   "signal": 2,
+   "auto": true,
+   "date": "2026-12-12",
+   "title": "Universal Audio reveal UA Universe beta",
+   "take": "Now available as a public beta, UA Universe is a new platform that allows users to build, share and discover custom tools for the company’s free DAW software.",
+   "source": "Sound On Sound",
+   "url": "https://www.soundonsound.com/news/universal-audio-reveal-ua-universe-beta"
+  },
+  {
+   "cat": "live",
+   "signal": 2,
+   "auto": true,
+   "date": "2026-12-11",
+   "title": "Sugar Group Opens New Genelec-Equipped Galleria Studios In Milan",
+   "take": "Dolby Atmos room has a 7.1.4 system comprising three 8380A coaxial main monitors for left, center and right, eight 8340A monitors for surround and overhead, and a 7382A subwoofer.",
+   "source": "ProSoundWeb",
+   "url": "https://www.prosoundweb.com/sugar-group-opens-new-genelec-equipped-galleria-studios-in-milan/"
+  },
+  {
+   "cat": "gear",
+   "signal": 2,
+   "auto": true,
+   "date": "2026-12-12",
+   "title": "Christmas Guitar Gear Wishlist: 5 Dream Products I’d Love to Own",
+   "take": "This is my Christmas guitar gear wishlist. If money were no object, all of these products would be coming down my chimney on Christmas morning.",
+   "source": "Gearnews",
+   "url": "https://www.gearnews.com/christmas-guitar-gear-5-dream-products-id-love/"
+  },
+  {
+   "cat": "software",
+   "signal": 2,
+   "auto": true,
+   "date": "2026-12-12",
+   "title": "Markus Guentner on memory, Moll Reworks, and slow computers",
+   "take": "“I never tried to make anyone feel melancholic, joyful or anything else. Everyone connects their own story to the music” – in two sentences, Markus Guentner suggests the source of both the popularity and mystery behind his music.",
+   "source": "CDM",
+   "url": "https://cdm.link/markus-guentner-on-memory-moll-reworks-and-slow-computers/"
+  },
+  {
+   "cat": "live",
+   "signal": 2,
+   "auto": true,
+   "date": "2026-12-11",
+   "title": "Playout, FAST and Cloud Workflows: Where International Buyers Really Are in Their Decisions",
+   "take": "Cloud playout and FAST aren't difficult to sell overseas; they're difficult to sell overseas the way they're sold in the U.S.",
+   "source": "TV Technology",
+   "url": "https://www.tvtechnology.com/insights/opinion/playout-fast-and-cloud-workflows-where-international-buyers-really-are-in-their-decisions"
+  },
+  {
+   "cat": "plugins",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-11",
+   "title": "The Crow Hill Company releases Bell Drifts, a FREE Christmas-inspired addition to Vaults",
+   "take": "The Crow Hill Company has released Bell Drifts, a free Christmas-inspired addition to Vaults. The Vaults series has been around for a while now, and we have a fairly good idea of what to expect from any new release.",
+   "source": "Bedroom Producers Blog",
+   "url": "https://bedroomproducersblog.com/2026/12/11/crow-hill-bell-drifts/",
+   "free": true
+  },
+  {
+   "cat": "live",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-11",
+   "title": "Regietek Deploys Coda Audio System for Stage at Festival of Humanity",
+   "take": "PARIS – For the Festival of Humanity (Fête de l’Humanité) that ran from Sept. 11-13, 2026 near Paris, RegieTek supplied a Coda Audio ViFORCE system for the Josephine Baker Stage, where Kerry James, Trinix, and Superbus, among others, performed.",
+   "source": "FOH",
+   "url": "https://fohonline.com/featured/regietek-deploys-coda-audio-system-for-stage-at-festival-of-humanity/"
+  },
+  {
+   "cat": "instruments",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-11",
+   "title": "Infinite Sustain Cinematic Piano : Sampleson releases Stretchable, a 45,340-mile-long grand piano",
+   "take": "Sampleson has announced the release of Stretchable , which they describe as a modele...",
+   "source": "Sonicstate",
+   "url": "https://sonicstate.com/news/2026/12/11/infinite-sustain-cinematic-piano-/"
+  },
+  {
+   "cat": "plugins",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-12",
+   "title": "StudioPort lets you run VST3 and AU plugins on iOS",
+   "take": "StudioPort is a new app that lets you run desktop VST3 and AU plugins on iOS (iPhone/iPad) through code emulation. One of the primary advantages of using iOS over Android for mobile music production is [...]",
+   "source": "Synth Anatomy",
+   "url": "https://synthanatomy.com/2026/12/studioport-lets-you-run-vst3-and-au-plugins-on-ios.html"
+  },
+  {
+   "cat": "plugins",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-12",
+   "title": "D’Orchestra Is A Free Crumar Performer String Machine Plugin",
+   "take": "Fangtooth Instruments’ free D’Orchestra recreates a vintage Crumar Performer string machine with 49 sampled keys, three blendable channels, extensive modulation and a built-in effects rack.… Read More D’Orchestra Is A Free Crumar Performer String Machine Plugin",
+   "source": "Synthtopia",
+   "url": "https://www.synthtopia.com/content/2026/12/12/dorchestra-is-a-free-crumar-performer-string-machine-plugin/",
+   "free": true
+  },
+  {
+   "cat": "gear",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-12",
+   "title": "A Man Called Adam reflect on spawning Balearic house with their 1991 club classic",
+   "take": "A Man Called Adam tell us how they formed, how their approach to music-making has evolved and how the landscape of Teesside continues to inspire them",
+   "source": "MusicRadar",
+   "url": "https://www.musicradar.com/artists/theres-a-sort-of-mad-ambition-to-that-record-we-were-like-vampires-working-through-the-night-a-man-called-adam-reflect-on-spawning-balearic-house-with-their-1990-club-classic"
+  },
+  {
+   "cat": "software",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-12",
+   "title": "Gotye Sues Doechii, Universal Music, and Top Dawg Over Unauthorized ‘Anxiety’ Sample: ‘As Straight-Forward a Case of Copyright Infringement as They Come’",
+   "take": "Sample first, license later? Gotye is suing Universal Music, Top Dawg, and Doechii for allegedly sampling “Somebody That I Used to Know” in “Anxiety” without authorization.",
+   "source": "Digital Music News",
+   "url": "https://www.digitalmusicnews.com/2026/12/11/gotye-doechii-anxiety-lawsuit/"
+  },
+  {
+   "cat": "post",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-11",
+   "title": "Free High-Speed Filmmaking Course on MZed – Lesson 1: Same-Day Super Slow Motion at 670 fps",
+   "take": "Our free MZed course High-Speed Filmmaking is online, and Lesson 1 is ready to watch. In about 27 minutes, I take you through a real shoot at a tennis club in Vienna, where a Pixboom Spark on a motion control robot filmed club players in super slow motion, and every player got a clip of their own…",
+   "source": "CineD",
+   "url": "https://www.cined.com/free-high-speed-filmmaking-course-mzed-lesson-1-same-day-super-slow-motion-670-fps/",
+   "free": true
+  },
+  {
+   "cat": "industry",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-11",
+   "title": "Coachella owner AEG explores IPO at potential $20 billion valuation (report)",
+   "take": "Some of those people said AEG could seek a valuation of around $20 billion, according to the report. Source",
+   "source": "Music Business Worldwide",
+   "url": "https://www.musicbusinessworldwide.com/coachella-owner-aeg-explores-ipo-at-potential-20-billion-valuation-report/"
+  },
+  {
+   "cat": "gear",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-11",
+   "title": "Grammy-Nominated Engineer Giovanni “Blu” Rottier Streamlines Studio With Focusrite",
+   "take": "ISA C8X audio interface is now the centerpiece of his personal studio, replacing several pieces of outboard equipment with a single interface.",
+   "source": "ProSoundWeb",
+   "url": "https://www.prosoundweb.com/grammy-nominated-engineer-giovanni-blu-rottier-streamlines-studio-with-focusrite/"
+  },
+  {
+   "cat": "live",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-11",
+   "title": "mediaSaaS Debuts Enterprise Edit to Enhance Broadcast Production Workflows",
+   "take": "Launching with Grass Valley Framelight X integration, the solution supports Adobe Premiere and DaVinci Resolve, allowing editors to interact with production workflows",
+   "source": "TV Technology",
+   "url": "https://www.tvtechnology.com/infrastructure/cloud/mediasaas-debuts-enterprise-edit-to-enhance-broadcast-production-workflows"
+  },
+  {
+   "cat": "live",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-11",
+   "title": "L-Acoustics Named Official Sound Partner of New Nissan Stadium",
+   "take": "NASHVILLE – The Tennessee Titans named L-Acoustics the official professional audio partner of Nissan Stadium and the Tennessee Titans. An L-Acoustics K2 system, installed by the Nashville office of Clair Global will cover the entire seating bowl when the enclosed venue opens in spring 2027.",
+   "source": "FOH",
+   "url": "https://fohonline.com/featured/l-acoustics-named-official-sound-partner-of-new-nissan-stadium/"
+  },
+  {
+   "cat": "post",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-11",
+   "title": "Creating Drones: Atmospheric Sound Design",
+   "take": "We discuss creating drones and explore some interesting and exciting tools specifically designed for a more immersive approach to sound creation.",
+   "source": "Gearnews",
+   "url": "https://www.gearnews.com/creating-drones-synth/"
+  },
+  {
+   "cat": "post",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-11",
+   "title": "NoiseWorks Audio Announces VoiceAssist 2.0 : Update for the vocal and dialogue editing plugin delivers an improved design and more",
+   "take": "NoiseWorks Audio has announced the release of VoiceAssist 2.0 , the second major ver...",
+   "source": "Sonicstate",
+   "url": "https://sonicstate.com/news/2026/12/11/-noiseworks-audio-announces-voiceassist-20/"
+  },
+  {
+   "cat": "instruments",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-12",
+   "title": "Carousel Is A Six-Voice Round-Robin Synthesizer Built Around Daisy Seed",
+   "take": "Laboratory 0 is developing Carousel, a six-voice round-robin hardware synthesizer built around Electrosmith Daisy Seed, with multitimbral MIDI, per-voice editing and one-button patch generation.… Read More Carousel Is A Six-Voice Round-Robin Synthesizer Built Around Daisy Seed",
+   "source": "Synthtopia",
+   "url": "https://www.synthtopia.com/content/2026/12/12/carousel-is-a-six-voice-round-robin-synthesizer-built-around-daisy-seed/"
+  },
+  {
+   "cat": "industry",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-12",
+   "title": "MPA Honors Michael Eavis, Alexi Cory-Smith, Victor Finn, and Peter Knight Jr.",
+   "take": "The Music Publishers Association honors Sir Michael Eavis, Alexi Cory-Smith, Victor Finn, and Peter Knight Jr. at its annual Christmas Lunch on Thursday, December 10.",
+   "source": "Digital Music News",
+   "url": "https://www.digitalmusicnews.com/2026/12/11/mpa-honors-2026/"
+  },
+  {
+   "cat": "gear",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-11",
+   "title": "“I like to work in my house”: Richie Sambora extols the virtues of recording an album in his kitchen",
+   "take": "He’s cut one there with Bob Rock and Robbie Krieger",
+   "source": "MusicRadar",
+   "url": "https://www.musicradar.com/artists/guitarists/when-we-would-work-at-capitol-records-i-would-put-a-shirt-and-tie-on-every-day-now-i-like-to-work-in-my-house-richie-sambora-extols-the-virtues-of-recording-an-album-in-his-kitchen"
+  },
+  {
+   "cat": "ai",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-11",
+   "title": "YouTube Takes a Stand Against AI-Generated Music – No Subscription Payouts, Singing Voice Detection and AI Labels",
+   "take": "YouTube has become the latest platform to take a stand against AI-generated music. Fully AI-generated tracks no longer earn money from music subscriptions on YouTube, a new tool scans the platform for AI clones of participating artists’ singing voices, and recommendations now favor music made by…",
+   "source": "CineD",
+   "url": "https://www.cined.com/youtube-takes-a-stand-against-ai-generated-music-no-subscription-payouts-singing-voice-detection-and-ai-labels/"
+  },
+  {
+   "cat": "software",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-11",
+   "title": "CRUX: a flagship multi-engine Synthesizer for iOS and macOS",
+   "take": "CRUX by Marek Dendes is a new flagship multi-engine synthesizer for iOS and macOS, with multiple synthesis engines, multi-samples, and more. Currently, the App Store review process feels like a lottery: an app can take [...]",
+   "source": "Synth Anatomy",
+   "url": "https://synthanatomy.com/2026/12/crux-a-flagship-multi-engine-synthesizer-for-ios-and-macos.html"
+  },
+  {
+   "cat": "live",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-11",
+   "title": "dBTechnologies Opens New Demo Room In Orlando",
+   "take": "Facility designed to provide integrators, dealers, and end users with a year-round opportunity to evaluate loudspeaker systems for live production and installed sound applications.",
+   "source": "ProSoundWeb",
+   "url": "https://www.prosoundweb.com/dbtechnologies-opens-new-demo-room-in-orlando/"
+  },
+  {
+   "cat": "live",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-11",
+   "title": "Inside MrBeast's Control Room: How The Real-Life Hunger Games Was Filmed",
+   "take": "32 backpacks captured the action of MrBeast’s Hunger Games in Real Life",
+   "source": "TV Technology",
+   "url": "https://www.tvtechnology.com/insights/case-studies/inside-mrbeasts-control-room-how-the-real-life-hunger-games-was-filmed"
+  },
+  {
+   "cat": "live",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-11",
+   "title": "Scilla Opens in Dallas with a 1 Sound Loudspeaker System",
+   "take": "DALLAS – At Scilla, a restaurant that Duro Hospitality opened last summer, sound is an integral part of the guest experience and the overall design of the space. NX A/V installed a new 1 Sound system that includes Cannon C4, Cannon C8, Level L35, WSUB45, SUB28 and SUB12 enclosures.",
+   "source": "FOH",
+   "url": "https://fohonline.com/newsroom/news/scilla-opens-in-dallas-with-a-1-sound-loudspeaker-system/"
+  },
+  {
+   "cat": "plugins",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-11",
+   "title": "Modbap Launches Tape Theory Tape Emulation : Single knob plug-in offers the changing condition of a tape machine",
+   "take": "Modbap , an independent developer of Eurorack modules and audio plug-ins, has announced ...",
+   "source": "Sonicstate",
+   "url": "https://sonicstate.com/news/2026/12/11/modbap-launches-tape-theory-tape-emulation-plug-in/"
+  },
+  {
+   "cat": "instruments",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-11",
+   "title": "Jam Pedals Zenotron Is a Multi-Effects Pedal Designed With Jamiroquai’s Matt Johnson",
+   "take": "Chorus, delay and distortion combine in Jam Pedals Zenotron, an analog multi-effects stompbox for guitars, synths and studio use.",
+   "source": "Gearnews",
+   "url": "https://www.gearnews.com/jam-pedals-zenotron-synth/"
+  }
+ ],
+ "craft": {
+  "body": "When your calendar is full, every extra job you accept at an old rate pushes out work you could have priced properly. Busy periods are when clients accept a rate rise most easily, because the alternative is waiting for someone else to be free.\n\nUpdate your rate card for new clients, keep existing clients informed in writing with a date, and make the quote say exactly what is included: number of revision rounds, stem and alt-mix versions, loudness passes and turnaround. Anything beyond that is billed. It protects your income and your ears, because unpaid extra passes are also extra hours of listening.",
+  "title": "Price the busy season, not the quiet one"
+ }
+}

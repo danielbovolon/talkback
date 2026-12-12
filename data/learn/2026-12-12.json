@@ -1,0 +1,166 @@
+{
+ "key": "2026-12-12",
+ "label": "Sat 12 Dec 2026",
+ "generated": "2026-12-12T21:48:57+01:00",
+ "auto": true,
+ "lesson": {
+  "title": "Linear-phase vs minimum-phase EQ",
+  "topic": "Phase, polarity and time",
+  "level": "deeper",
+  "summary": "A minimum-phase EQ, like any analogue EQ, shifts phase wherever it changes gain, but adds no latency and puts all of its ringing after the input. A linear-phase EQ delays every frequency by the same amount, so it adds no phase distortion, at the cost of latency and ringing that starts before the sound it is filtering (pre-ringing).",
+  "body": "Every analogue EQ and most digital ones are minimum-phase. In a minimum-phase filter, the phase response is fixed by the magnitude response: wherever the gain changes, the phase shifts, and where the response is flat, it does not. Different frequencies come out with slightly different delays. The output never comes before the input, so the only ringing is after the event. The filter adds no latency beyond the system's normal buffer, which is why it is the right choice for tracking, live mixing and monitoring.\n\nA linear-phase EQ is built as a finite impulse response (FIR) filter with a symmetric impulse response. Every frequency is delayed by the same time, so the waveform shape is kept and only the tone changes. A symmetric FIR of N taps delays everything by (N − 1)/2 samples. That delay is the plugin's latency. A filter reporting 3072 samples of latency at 48 kHz is 64 ms late. The DAW's delay compensation hides this on playback, but it makes the plugin useless for live monitoring.\n\nThe symmetric impulse response also means that any ringing appears equally before and after the main peak. This is pre-ringing. It grows with the narrowness, depth and steepness of the EQ move and with lower frequencies, because those filters need longer impulse responses. A steep linear-phase high-pass or a narrow low-frequency cut on a kick or snare can produce an audible swell or 'suck' before each hit. Ears are much less forgiving of energy before a transient than after it, because post-ringing is masked by the transient itself.\n\nChoose by the job. Use linear-phase when you EQ one of several correlated signals and must not change their phase relationship. Examples are a snare top mic against its bottom mic, the mid or side of an M/S signal, a band in a multiband split, or parallel paths that will be summed again. In mastering it is also used for gentle broad moves. Use minimum-phase for steep or narrow corrective moves on transient material, for anything live, and whenever latency matters. On dialogue, a minimum-phase high-pass is usually the cleaner choice, because pre-ringing on plosives and footsteps is easy to hear.",
+  "keyPoints": [
+   "Minimum-phase: phase shift only where the gain changes, no latency, ringing only after the event.",
+   "Linear-phase: equal delay at all frequencies, so no phase distortion.",
+   "Symmetric FIR latency = (N − 1)/2 samples; 3072 samples at 48 kHz is 64 ms.",
+   "Pre-ringing grows with steep, narrow and low-frequency moves.",
+   "Use linear-phase on correlated or parallel signals; minimum-phase for live work and transients."
+  ],
+  "sayIt": "This EQ keeps the timing of every frequency identical, but it needs a little time to work, so we use it in the mix rather than while you are recording.",
+  "inPractice": "Put a steep 80 Hz high-pass on a dry snare, first in minimum-phase mode and then in linear-phase mode, and compare. Zoom in on the waveform and you will see energy appear before each hit in linear-phase mode; listen for the soft swell that comes with it.",
+  "mistake": "Many people assume linear-phase EQ is always higher quality. It only removes phase shift; it adds latency and pre-ringing, and on transient material a minimum-phase EQ often sounds cleaner.",
+  "terms": [
+   {
+    "term": "Minimum-phase filter",
+    "def": "A filter whose phase shift is fixed by its magnitude response and whose output never comes before its input. All analogue EQs are minimum-phase."
+   },
+   {
+    "term": "Linear-phase filter",
+    "def": "A filter that delays all frequencies by the same time, so the waveform shape is kept. In audio it is built as a symmetric FIR filter."
+   },
+   {
+    "term": "Pre-ringing",
+    "def": "Filter ringing that appears before a transient. It comes from the symmetric impulse response of a linear-phase filter."
+   },
+   {
+    "term": "Group delay",
+    "def": "The time delay a filter gives to each frequency. It is constant for a linear-phase filter and varies with frequency for a minimum-phase one."
+   },
+   {
+    "term": "Delay compensation",
+    "def": "The DAW feature that delays other tracks by a plugin's reported latency so everything stays in time."
+   }
+  ]
+ },
+ "quiz": {
+  "questions": [
+   {
+    "level": "advanced",
+    "topic": "Delay & time",
+    "q": "A symmetric FIR linear-phase filter has 8191 taps and runs at 96 kHz. What latency does it add?",
+    "options": [
+     "About 85.3 ms (8191 samples)",
+     "About 42.7 ms (4095 samples)",
+     "About 21.3 ms (2048 samples)",
+     "None, because FIR filters have no feedback"
+    ],
+    "answer": 1,
+    "explain": "A symmetric FIR delays the signal by (N − 1)/2 samples: (8191 − 1)/2 = 4095 samples, and 4095 / 96 000 ≈ 42.7 ms. The trap is to count the whole filter length as the delay."
+   },
+   {
+    "level": "advanced",
+    "topic": "EQ & filters",
+    "q": "A narrow linear-phase cut at 60 Hz has an impulse response that keeps ringing for about 30 ms after its main peak. When does the ringing start?",
+    "options": [
+     "Exactly at the main peak, as with any filter",
+     "About 15 ms before the main peak",
+     "About 30 ms before the main peak, because the impulse response is symmetric",
+     "About 60 ms before the main peak"
+    ],
+    "answer": 2,
+    "explain": "A linear-phase FIR has a symmetric impulse response, so whatever rings after the peak also rings before it, by the same time. That pre-ringing is what you hear as a swell before transients."
+   },
+   {
+    "level": "advanced",
+    "topic": "Acoustics",
+    "q": "Using the critical-distance estimate dc ≈ 0.057·√(Q·V/RT60), what is dc for an omni source (Q = 1) in a 500 m³ room with an RT60 of 1.0 s?",
+    "options": [
+     "About 0.6 m",
+     "About 1.3 m",
+     "About 2.5 m",
+     "About 5.7 m"
+    ],
+    "answer": 1,
+    "explain": "√500 ≈ 22.4, and 0.057 × 22.4 ≈ 1.27 m. A source with Q = 4 would double it to about 2.5 m, since dc scales with √Q."
+   },
+   {
+    "level": "intermediate",
+    "topic": "EQ & filters",
+    "q": "You want to EQ a snare top mic without changing how it sums with the snare bottom mic. Which EQ type keeps the phase relationship between the two unchanged?",
+    "options": [
+     "Linear-phase EQ, with delay compensation on",
+     "Minimum-phase EQ with a high Q",
+     "Minimum-phase EQ with a low Q",
+     "Any EQ, as long as you flip the polarity of the bottom mic"
+    ],
+    "answer": 0,
+    "explain": "Linear-phase EQ delays all frequencies equally, and delay compensation removes that delay, so only the level changes. Any minimum-phase move changes phase around the band and alters how the two mics sum."
+   },
+   {
+    "level": "intermediate",
+    "topic": "Live sound",
+    "q": "Why do gradient cardioid sub arrays usually need EQ on the front response?",
+    "options": [
+     "Because the rear sub adds +6 dB at every frequency",
+     "Because the subs face backwards",
+     "Because the front sum falls away at low frequencies where the spacing is a small fraction of a wavelength",
+     "Because delay creates harmonic distortion"
+    ],
+    "answer": 2,
+    "explain": "At low frequencies the inverted rear sub arrives almost in time with the front sub, so they partly cancel in front too. The front sum peaks near d = λ/4."
+   },
+   {
+    "level": "intermediate",
+    "topic": "Digital audio",
+    "q": "A digital mixer receives AES3 from a converter, but the mixer is set to its internal clock and is not locked to the converter. What do you most likely hear?",
+    "options": [
+     "A constant hum at the sample rate",
+     "Periodic clicks or drop-outs as samples slip",
+     "A steady loss of high frequencies",
+     "Nothing, because AES3 carries its own sample rate"
+    ],
+    "answer": 1,
+    "explain": "Two free-running clocks are never exactly equal, so the receiver eventually has to drop or repeat samples, which gives clicks. AES3 carries a clock, but the receiver must be set to follow it."
+   },
+   {
+    "level": "basic",
+    "topic": "EQ & filters",
+    "q": "Which EQ type is the better choice on a live vocal channel, where latency must be as low as possible?",
+    "options": [
+     "Linear-phase EQ",
+     "Long FIR EQ",
+     "Minimum-phase EQ",
+     "Any mastering EQ in high-quality mode"
+    ],
+    "answer": 2,
+    "explain": "Minimum-phase EQ adds no latency beyond the system buffer. Linear-phase EQ adds tens of milliseconds, which a performer hears as a slap in their monitors."
+   },
+   {
+    "level": "basic",
+    "topic": "Microphones",
+    "q": "What is proximity effect?",
+    "options": [
+     "A loss of high frequencies when the mic is far away",
+     "A rise in bass response when a directional mic is close to the source",
+     "Distortion from a source that is too loud",
+     "Feedback when a mic is near a loudspeaker"
+    ],
+    "answer": 1,
+    "explain": "Directional mics respond partly to pressure gradient, and close to a source that gradient carries extra low-frequency energy. The result is more bass at short distances."
+   },
+   {
+    "level": "basic",
+    "topic": "Digital audio",
+    "q": "When converting a 96 kHz file to 48 kHz, what must the sample-rate converter remove first?",
+    "options": [
+     "Content above 24 kHz, the new Nyquist frequency",
+     "Content below 20 Hz",
+     "Content above 48 kHz",
+     "Every second bit of the word length"
+    ],
+    "answer": 0,
+    "explain": "Anything above the new Nyquist frequency (half of 48 kHz) would alias back into the audio band. So the converter low-pass filters before it reduces the rate."
+   }
+  ]
+ }
+}
