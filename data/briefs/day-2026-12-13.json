@@ -1,0 +1,169 @@
+{
+ "period": "day",
+ "key": "2026-12-13",
+ "label": "Sun 13 Dec 2026",
+ "range": "11 Dec – 13 Dec 2026",
+ "generated": "2026-12-13T20:59:12+01:00",
+ "auto": true,
+ "headline": "Today's sound headlines",
+ "lead": "15 new stories from 8 sound and audio news sources over the last 48 hours, including Sound On Sound, CineD, Gearnews, Sonicstate, Synthtopia and 3 more. This edition is assembled automatically from the outlets' own feeds: titles and summaries are theirs, sorted into sections. Open a story for the full article.",
+ "items": [
+  {
+   "cat": "science",
+   "signal": 2,
+   "auto": true,
+   "date": "2026-12-13",
+   "title": "Astronomers discover a record-breaking pair of supermassive black holes",
+   "take": "NASA’s Chandra X-ray Observatory has helped uncover the closest confirmed pair of supermassive black holes from the first two billion years of cosmic history. Separated by just 570 light-years, the two giants could eventually collide and merge, shedding light on how enormous black holes grow.",
+   "source": "ScienceDaily (acoustics)",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261209235644.htm"
+  },
+  {
+   "cat": "plugins",
+   "signal": 2,
+   "auto": true,
+   "date": "2026-12-13",
+   "title": "EarPark from Audified",
+   "take": "Audified's latest utility plug-in offers a way for users to manage their listening time in an effort to avoid ear fatigue, and includes some built-in tools for helping 'reset' their ears.",
+   "source": "Sound On Sound",
+   "url": "https://www.soundonsound.com/news/earpark-audified"
+  },
+  {
+   "cat": "instruments",
+   "signal": 2,
+   "auto": true,
+   "date": "2026-12-13",
+   "title": "5 Great Vintage ‘Toy’ Synths That Punched Above Their Weight",
+   "take": "A big price tag and brand don't always mean a synth is better. Sometimes, so-called toy synths have what it takes!",
+   "source": "Gearnews",
+   "url": "https://www.gearnews.com/5-vintage-toy-synths/"
+  },
+  {
+   "cat": "plugins",
+   "signal": 2,
+   "auto": true,
+   "date": "2026-12-13",
+   "title": "Relic grows to 22 FREE effects with a new tape machine and leveling amp",
+   "take": "Tube saturation and echoes are the latest additions to Relic, RiverFlux Audio’s growing collection of free effects. Version 0.5.5 adds the RF-37 tape machine and RF-3A leveling amplifier, bringing the bundle to 22 plugins.",
+   "source": "Bedroom Producers Blog",
+   "url": "https://bedroomproducersblog.com/2026/12/13/relic-tape-machine/",
+   "free": true
+  },
+  {
+   "cat": "instruments",
+   "signal": 2,
+   "auto": true,
+   "date": "2026-12-12",
+   "title": "midiphy LoopA v3 - Expandable Expression Sequencer for Eurorack : New Monster Modular Sequencer",
+   "take": "You might have heard of midiphy; they design Eurorack gear like <a href=\"https://modulargr...",
+   "source": "Sonicstate",
+   "url": "https://sonicstate.com/news/2026/12/12/midiphy-loopa-v3-expandable-expression-sequencer-for-eurorack/"
+  },
+  {
+   "cat": "instruments",
+   "signal": 2,
+   "auto": true,
+   "date": "2026-12-13",
+   "title": "JoySynth Turns Your Game Controller Into A Music Workstation",
+   "take": "Eric Polley’s JoySynth 1.1.1 turns a game controller into a music workstation, adding customizable sound controls, expanded drum arranging, guided tutorials and two music-learning games.… Read More JoySynth Turns Your Game Controller Into A Music Workstation",
+   "source": "Synthtopia",
+   "url": "https://www.synthtopia.com/content/2026/12/13/joysynth-turns-your-game-controller-into-a-music-workstation/"
+  },
+  {
+   "cat": "post",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-13",
+   "title": "OpenAI GPT-6.3 Astra Released – Native Video and Audio Understanding, Storyboard-Based Video Editing, Persistent Mode",
+   "take": "OpenAI’s new flagship model, GPT-6.3 Astra, no longer needs a transcript or a pile of still frames to understand footage: it watches and listens to video and audio directly. OpenAI also says the model is substantially better at creating and editing video and follows storyboards more closely.",
+   "source": "CineD",
+   "url": "https://www.cined.com/openai-gpt-6-3-astra-video-audio-understanding-storyboard-editing/"
+  },
+  {
+   "cat": "industry",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-11",
+   "title": "The Game Awards Reinforce Music’s Crucial Role in Video Gaming",
+   "take": "The Game Awards’ 2026 edition set a new viewership record with 25% more viewers than last year. Numerous major music reveals reinforce the vital overlap between the two industries.",
+   "source": "Digital Music News",
+   "url": "https://www.digitalmusicnews.com/2026/12/11/the-game-awards-music-whos-who/"
+  },
+  {
+   "cat": "plugins",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-13",
+   "title": "Universal Audio launches UA Universe public beta for LUNA",
+   "take": "Developer Universal Audio has launched the UA Universe public beta for LUNA. Universal Audio has launched the public beta of UA Universe, a new platform for creating, sharing, and discovering custom tools for LUNA.",
+   "source": "Bedroom Producers Blog",
+   "url": "https://bedroomproducersblog.com/2026/12/13/universal-audio-universe-luna/"
+  },
+  {
+   "cat": "plugins",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-13",
+   "title": "Keyspike, Amped Omni Free, DBridge: Free Plugins of the Week",
+   "take": "Keyspike is a secret weapon for drums, Amped Omni Free features 3 essential guitar amps, and DBridge models a diode bridge compressor: Free Plugins of the Week!",
+   "source": "Gearnews",
+   "url": "https://www.gearnews.com/keyspike-free-plugins/",
+   "free": true
+  },
+  {
+   "cat": "software",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-13",
+   "title": "Steve Reich’s Electric Counterpoint On M-VAVE FM-1",
+   "take": "Steve Reich’s Electric Counterpoint is performed on an M-VAVE FM-1 running Shrub firmware, with MIDI control from Cubase.… Read More Steve Reich’s Electric Counterpoint On M-VAVE FM-1",
+   "source": "Synthtopia",
+   "url": "https://www.synthtopia.com/content/2026/12/13/steve-reichs-electric-counterpoint-on-m-vave-fm-1/"
+  },
+  {
+   "cat": "industry",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-12",
+   "title": "The New York Times to Acquire Letterboxd – Platform Stays Free, Founders Stay On, Base Remains in New Zealand",
+   "take": "The film world’s favorite place to log, rate and argue about movies is about to get a new owner. The New York Times Company has agreed to buy Letterboxd in an all-cash deal worth $330 million, its biggest acquisition since The Athletic.",
+   "source": "CineD",
+   "url": "https://www.cined.com/new-york-times-to-acquire-letterboxd-stays-free-founders-stay-new-zealand/",
+   "free": true
+  },
+  {
+   "cat": "industry",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-11",
+   "title": "Universal Music and Singapore’s Temasek Unveil $800 Million+ ‘Strait Music’ Catalog JV Targeting IP ‘From Greater China and the Chinese Diaspora’",
+   "take": "Universal Music Group (UMG) and Singapore’s Temasek are officially set to pursue catalog investments across “Greater China and the Chinese diaspora” via Strait Music, a JV with approximately $800 million in initial equity funding.",
+   "source": "Digital Music News",
+   "url": "https://www.digitalmusicnews.com/2026/12/11/universal-music-temasek-strait-music/"
+  },
+  {
+   "cat": "instruments",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-13",
+   "title": "Noaidi Is An Open-Hardware 32-Voice FPGA Synthesizer (First Look)",
+   "take": "Noaidi is a 32-voice virtual-analog synthesizer built around an FPGA, with eight oscillator elements and dual filters per voice. Its hardware designs, firmware and sound engine are open.… Read More Noaidi Is An Open-Hardware 32-Voice FPGA Synthesizer (First Look)",
+   "source": "Synthtopia",
+   "url": "https://www.synthtopia.com/content/2026/12/13/noaidi-is-an-open-hardware-32-voice-fpga-synthesizer-first-look/"
+  },
+  {
+   "cat": "live",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-12",
+   "title": "Circuit Happy Introduces Missing Link Packs For Wireless Studio Sync",
+   "take": "Circuit Happy’s three Missing Link bundles combine its wireless Ableton Link desktop and Eurorack hardware to synchronize separate rigs, modular cases and hybrid studios, with a 15% saving over individual purchases.… Read More Circuit Happy Introduces Missing Link Packs For Wireless Studio Sync",
+   "source": "Synthtopia",
+   "url": "https://www.synthtopia.com/content/2026/12/12/circuit-happy-introduces-missing-link-packs-for-wireless-studio-sync/"
+  }
+ ],
+ "craft": {
+  "body": "Integrated loudness tells you the whole programme hits -23 LUFS, but not whether viewers can follow the words. A quiet, dynamic film can pass the target while dialogue sits far below the explosions, and that is the mix that comes back with complaints or gets squashed by a broadcaster's processor.\n\nOn your next mix, measure dialogue loudness on its own alongside the full programme and note the gap. Agree a target range with the client before the final, keep the loudest effects in proportion to the words rather than to the meter, and listen once at a low living-room level. It is quicker than a remix after QC.",
+  "title": "Meter the dialogue, not just the mix"
+ }
+}
