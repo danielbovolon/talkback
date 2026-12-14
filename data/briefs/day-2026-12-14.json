@@ -1,0 +1,318 @@
+{
+ "period": "day",
+ "key": "2026-12-14",
+ "label": "Mon 14 Dec 2026",
+ "range": "11 Dec – 14 Dec 2026",
+ "generated": "2026-12-14T23:48:43+01:00",
+ "auto": true,
+ "headline": "Today's sound headlines",
+ "lead": "30 new stories from 15 sound and audio news sources over the last 72 hours, including Sound On Sound, Production Expert, ProSoundWeb, FOH, TV Technology and 10 more. This edition is assembled automatically from the outlets' own feeds: titles and summaries are theirs, sorted into sections. Open a story for the full article.",
+ "items": [
+  {
+   "cat": "live",
+   "signal": 2,
+   "auto": true,
+   "date": "2026-12-14",
+   "title": "L-Acoustics Out Front On The Weeknd’s “After Hours til Dawn Tour”",
+   "take": "FOH engineer Derek Brener worked with Source Intelligence voice processing in tandem with a Britannia Row-supplied main system utilizing L Series loudspeakers and more.",
+   "source": "ProSoundWeb",
+   "url": "https://www.prosoundweb.com/l-acoustics-out-front-on-the-weeknds-after-hours-til-dawn-tour/"
+  },
+  {
+   "cat": "software",
+   "signal": 2,
+   "auto": true,
+   "date": "2026-12-14",
+   "title": "Orchestral Tools announce Eclectic DAW & Berlin Contextual Orchestra",
+   "take": "Available now as a public beta, Eclectic comes packed with intelligent assistive tools that aim to make quick work of creating orchestral templates and turning ideas into full arrangements, and features tight integration with Berlin Contextual Orchestra, a new resource-conscious alternative to…",
+   "source": "Sound On Sound",
+   "url": "https://www.soundonsound.com/news/orchestral-tools-announce-eclectic-daw-berlin-contextual-orchestra"
+  },
+  {
+   "cat": "post",
+   "signal": 2,
+   "auto": true,
+   "date": "2026-12-14",
+   "title": "Sound Radix POWAIR 2 Review - Delta Duck, Mastering Grade Limiter, And More",
+   "take": "For those who know, Sound Radix’s dynamics toolkit has become nothing short of indispensable. With a number of new innovations and improvements, the company’s extensive mixing and mastering mecca promises even more to cement its modern classic status. We explore the new features.",
+   "source": "Production Expert",
+   "url": "https://www.production-expert.com/production-expert-1/sound-radix-powair-2-review-delta-duck-mastering-grade-limiter-and-more"
+  },
+  {
+   "cat": "science",
+   "signal": 2,
+   "auto": true,
+   "date": "2026-12-14",
+   "title": "Diamonds aren’t forever at eight times the speed of sound",
+   "take": "Scientists blasted a diamond composite with aluminum projectiles traveling roughly 6,500 miles per hour and discovered an astonishing transformation. Within microseconds, portions of the diamond converted into graphite, which helped absorb and dissipate the energy of the impact.",
+   "source": "ScienceDaily (acoustics)",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261213035434.htm"
+  },
+  {
+   "cat": "software",
+   "signal": 2,
+   "auto": true,
+   "date": "2026-12-14",
+   "title": "Supercritical Redshift 6: 2.0 Firmware Update Brings Delta Wave DCO Engine",
+   "take": "The Supercritical Redshift 6 gets a new update to 2.0, which introduces a new Delta Wave DCO Engine!",
+   "source": "Gearnews",
+   "url": "https://www.gearnews.com/supercritical-redshift-6-from-modular-to-desktop/"
+  },
+  {
+   "cat": "live",
+   "signal": 2,
+   "auto": true,
+   "date": "2026-12-14",
+   "title": "Harman Professional Names Manjunath Kambalimath Sales Leader for India and SAARC",
+   "take": "INDIA — Harman Professional Solutions appointed Manjunath Kambalimath Sales Leader for India and SAARC. In this expanded role, Manjunath will lead the Professional Solutions sales organization across India and SAARC, with responsibility for driving business growth, strengthening customer and…",
+   "source": "FOH",
+   "url": "https://fohonline.com/newsroom/on-the-move/harman-professional-names-manjunath-kambalimath-sales-leader-for-india-and-saarc/"
+  },
+  {
+   "cat": "science",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-14",
+   "title": "Study Finds Streaming Services Increasingly Compete on Ad-Supported Scale",
+   "take": "Digital i’s “Global Streaming Report Q3 2026” also points to competition for the time of existing viewers",
+   "source": "TV Technology",
+   "url": "https://www.tvtechnology.com/platform/streaming/study-finds-streaming-services-increasingly-compete-on-ad-supported-scale"
+  },
+  {
+   "cat": "software",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-14",
+   "title": "Supercritical Redshift 6 V.2 Adds New Engine : Demon Core Delta Engine (video)",
+   "take": "Timo from Supercritical came to visit for a look at Redshift 6 V.20 firmware, which...",
+   "source": "Sonicstate",
+   "url": "https://sonicstate.com/news/2026/12/14/supercritical-redshift-6-v2-adds-new-engine/"
+  },
+  {
+   "cat": "plugins",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-14",
+   "title": "Blend two guitar cabinets for FREE with fedDSP’s loadNgo",
+   "take": "loadNgo is fedDSP’s new free cabinet IR processor, with two slots for blending cabinet sounds. We’ve covered the developer’s SHI saturation pedal earlier this year. loadNgo covers more ground, though.",
+   "source": "Bedroom Producers Blog",
+   "url": "https://bedroomproducersblog.com/2026/12/14/feddsp-loadngo/",
+   "free": true
+  },
+  {
+   "cat": "industry",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-14",
+   "title": "The Tricks You Need to Know to Get Your Money Out of the Mechanical Licensing Collective (The MLC)",
+   "take": "Your song can be correctly submitted to The MLC and still go unpaid. Here’s how to find the missing mechanical royalties, correct the record, document your claim, and get paid. The following article comes from longtime DMN partner Word Collections.",
+   "source": "Digital Music News",
+   "url": "https://www.digitalmusicnews.com/2026/12/14/tricks-money-mechanical-licensing-collective-the-mlc/"
+  },
+  {
+   "cat": "instruments",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-14",
+   "title": "DWGS-8000 Turns the M-VAVE FM-1 Into A DW-8000-Style Synth",
+   "take": "Conte Audio Lab’s free DWGS-8000 firmware transforms the M-VAVE FM-1 into an eight-voice digital-waveform synth, with 512 programs, an arpeggiator, Euclidean sequencing and a browser-based editor.… Read More DWGS-8000 Turns the M-VAVE FM-1 Into A DW-8000-Style Synth",
+   "source": "Synthtopia",
+   "url": "https://www.synthtopia.com/content/2026/12/14/dwgs-8000-turns-the-m-vave-fm-1-into-a-dw-8000-style-synth/"
+  },
+  {
+   "cat": "speakers",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-14",
+   "title": "OSEE Mega 15S4 Now Available – 15.4-Inch Multiview Monitor With Six Inputs and Vertical Mode",
+   "take": "Three months after its first showing at IBC 2026, the OSEE Mega 15S4 is now on sale. The 15.4-inch production monitor takes three HDMI 2.0 and three 3G-SDI feeds, shows up to four of them at once, and can run its multiview layouts in portrait orientation for vertical productions.",
+   "source": "CineD",
+   "url": "https://www.cined.com/osee-mega-15s4-now-available-15-4-inch-multiview-monitor-six-inputs-vertical-mode/"
+  },
+  {
+   "cat": "plugins",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-14",
+   "title": "AUM 1.5: Kymatica’s brilliant audio mixer app now supports MIDI clock receive",
+   "take": "Kymatica AUM 1.5: the new update of the brilliant audio mixer and plugin hub for iOS now supports MIDI clock receive. For many years, the iPad has been my hub for live performances. The iPad [...]",
+   "source": "Synth Anatomy",
+   "url": "https://synthanatomy.com/2026/12/kymatica-aum-1-5-kymatica-s-brilliant-audio-mixer-now-supports-midi-clock-receive.html"
+  },
+  {
+   "cat": "instruments",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-14",
+   "title": "“A small but more-than-capable keyboard controller”: Akai Pro MPK Mini Plus II review",
+   "take": "Akai Pro’s MPK Mini Plus II works with pretty much every DAW, including MPC 3.0 and standalone MPC hardware",
+   "source": "MusicRadar",
+   "url": "https://www.musicradar.com/music-tech/controllers/akai-pro-mpk-mini-plus-ii-review"
+  },
+  {
+   "cat": "software",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-14",
+   "title": "Gotye sues Doechii, UMG, and Top Dawg for at least $10 million over ‘Anxiety’ sample, claiming he has ‘not received a single dollar’",
+   "take": "Capitol's clearance agency first contacted Gotye's label two days before \"Anxiety\" was released, according to the complaint, and no license was ever finalized. Source",
+   "source": "Music Business Worldwide",
+   "url": "https://www.musicbusinessworldwide.com/gotye-sues-doechii-umg-and-top-dawg-for-at-least-10-million-over-anxiety-sample-claiming-he-has-not-received-a-single-dollar/"
+  },
+  {
+   "cat": "ai",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-14",
+   "title": "QuickLink Introduces StudioPro AiCL Control Framework",
+   "take": "Combines centralized production management, customizable operator interfaces, graphics tools and AI-enabled automation through three modules.",
+   "source": "ProSoundWeb",
+   "url": "https://www.prosoundweb.com/quicklink-introduces-studiopro-aicl-control-framework/"
+  },
+  {
+   "cat": "ai",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-14",
+   "title": "Dreamtonics Adds 4 New Solo Strings To Instrument X With Orchestral Strings Collection 2",
+   "take": "Dreamtonics has announced Orchestral Strings Collection 2, a set of four new solo string instruments for its Instrument X neural acoustic modelling platform.",
+   "source": "Production Expert",
+   "url": "https://www.production-expert.com/production-expert-1/dreamtonics-adds-4-new-solo-strings-to-instrument-x-with-orchestral-strings-collection-2"
+  },
+  {
+   "cat": "plugins",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-14",
+   "title": "PSPaudioware reintroduce PSP N20",
+   "take": "PSP N20 v1.1 builds on the legacy of PSP Nitro and the original N20 plug-in, combining their sound and character with modern platform compatibility and some additional bells and whistles.",
+   "source": "Sound On Sound",
+   "url": "https://www.soundonsound.com/news/pspaudioware-reintroduce-psp-n20"
+  },
+  {
+   "cat": "live",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-14",
+   "title": "Meyer Sound Promotes Katie Murphy Khulusi to VP of Engineering",
+   "take": "BERKELEY, CA – Meyer Sound has promoted Katie Murphy Khulusi to vice president of engineering, a newly created position leading the company’s global engineering organization.",
+   "source": "FOH",
+   "url": "https://fohonline.com/newsroom/on-the-move/meyer-sound-promotes-katie-murphy-khulusi-to-vp-of-engineering/"
+  },
+  {
+   "cat": "ai",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-14",
+   "title": "BIA: Local Advertising Will Top $187 Billion in 2027",
+   "take": "Broadcasters face competition from changing viewing habits, AI-driven search",
+   "source": "TV Technology",
+   "url": "https://www.tvtechnology.com/business/bia-local-advertising-will-top-usd187-billion-in-2027"
+  },
+  {
+   "cat": "instruments",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-14",
+   "title": "Best Samplers, Grooveboxes and Drum Machines of 2026: Our Top 5",
+   "take": "With several fantastic new releases, 2026 was a great year for groove machines! We check out the best samplers, grooveboxes, and drum machines of the year.",
+   "source": "Gearnews",
+   "url": "https://www.gearnews.com/best-samplers-grooveboxes-drum-machines-2026/"
+  },
+  {
+   "cat": "instruments",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-14",
+   "title": "VORLAN brings FM, wavetables, and granular sampling together in a FREE synth",
+   "take": "AdHd Audio Tools’ new hybrid synthesizer VORLAN is available as a free download, with optional donations. It combines classic oscillator waveforms with wavetable, granular, and six-operator FM synthesis.",
+   "source": "Bedroom Producers Blog",
+   "url": "https://bedroomproducersblog.com/2026/12/14/vorlan-adhd/",
+   "free": true
+  },
+  {
+   "cat": "instruments",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-14",
+   "title": "Zenotron from Matt Johnson & JAM Pedals : Fully analog true stereo effects unit",
+   "take": "What could be a better demo for an effects pedal than having Matt Johnson of Jamiroquai show it off. The reason ...",
+   "source": "Sonicstate",
+   "url": "https://sonicstate.com/news/2026/12/14/zenotron-from-matt-johnson-jam-pedals/"
+  },
+  {
+   "cat": "industry",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-14",
+   "title": "Tomorrowland Thailand Clocks an Impressive 150,000 Attendees and Confirms Return in 2027",
+   "take": "Tomorrowland confirms its return to Thailand in 2027 after its inaugural event in the country drew in around 150,000 attendees across three days. Tomorrowland held its inaugural full-scale Asian edition over the weekend at Wisdom Valley near Pattaya, Thailand.",
+   "source": "Digital Music News",
+   "url": "https://www.digitalmusicnews.com/2026/12/14/tomorrowland-thailand-attendees-2026/"
+  },
+  {
+   "cat": "instruments",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-14",
+   "title": "eMOTION Recreates The Vintage Movement Systems MCS-II Drum Machine",
+   "take": "eMOTION recreates the vintage Movement Systems MCS-II drum machine as a Windows and Linux application, complete with original firmware, a new sequencer ROM and customizable sample voices.… Read More eMOTION Recreates The Vintage Movement Systems MCS-II Drum Machine",
+   "source": "Synthtopia",
+   "url": "https://www.synthtopia.com/content/2026/12/14/emotion-movement-systems-mcs-ii-drum-machine-emulator/"
+  },
+  {
+   "cat": "instruments",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-14",
+   "title": "Roland Jupiter-08 review: Jupiter-8 in mini boutique format, but with drawbacks",
+   "take": "Review: The Roland Jupiter-08 brings the Jupiter-8 to the Boutique format, with more voices and capabilities—but also a fair share of drawbacks. In October 2015, Roland released the first three synthesizers in its Boutique series [...]",
+   "source": "Synth Anatomy",
+   "url": "https://synthanatomy.com/2026/12/roland-jupiter-08-review-jupiter-8-in-mini-boutique-format-but-with-drawbacks.html"
+  },
+  {
+   "cat": "gear",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-14",
+   "title": "“People were mad”: Bring Me The Horizon’s Oli Sykes on why he made his ‘rock is dead’ comments",
+   "take": "His 2019 experience at All Points East changed his mind",
+   "source": "MusicRadar",
+   "url": "https://www.musicradar.com/artists/bands/people-were-mad-bring-me-the-horizons-oli-sykes-on-why-he-made-his-2019-rock-is-dead-comments"
+  },
+  {
+   "cat": "plugins",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-14",
+   "title": "OCTOPUS CINEMA Colori Released – Build GPU Video Tools From a Text Prompt, Real-Time in Premiere",
+   "take": "OCTOPUS CINEMA, the small UK company behind the OCTOPUS16 camera prototype and the RAW Studio plugin, has released Colori, an app that turns a text prompt into a GPU-accelerated video tool with its own sliders, color pickers and drop-down menus.",
+   "source": "CineD",
+   "url": "https://www.cined.com/octopus-cinema-colori-released-build-gpu-video-tools-from-a-text-prompt-real-time-in-premiere/"
+  },
+  {
+   "cat": "industry",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-14",
+   "title": "Rancho Humilde asks judge to reverse Fuerza Regida’s ‘seven-year rule’ win, or let it appeal immediately",
+   "take": "Rancho also wants a court order stopping the band from taking music it has already recorded to another distributor while the case continues. Source",
+   "source": "Music Business Worldwide",
+   "url": "https://www.musicbusinessworldwide.com/rancho-humilde-asks-judge-to-reverse-fuerza-regidas-seven-year-rule-win-or-let-it-appeal-immediately/"
+  },
+  {
+   "cat": "live",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-14",
+   "title": "NSCA Releases 2026 Compensation & Benefits Report",
+   "take": "Survey data from 115 North American integrators provides benchmarks for salaries, employee benefits, staffing and workplace policies across 46 integration industry positions.",
+   "source": "ProSoundWeb",
+   "url": "https://www.prosoundweb.com/nsca-releases-2026-compensation-benefits-report/"
+  }
+ ],
+ "craft": {
+  "body": "New hardware usually forces a new operating system, and audio software is always the last to catch up. Treat your working machine like a show system: no OS updates in the middle of a project, and no new computer for a paid session until you have run a full session on it.\n\nKeep a one-page list of every driver, plugin, licence manager and control-surface app you depend on, and check it against each vendor's compatibility page before any upgrade. Keep the old machine set up until the new one has finished a real job. Clients never see the upgrade, only the session that wouldn't open.",
+  "title": "Freeze your OS during a job"
+ }
+}

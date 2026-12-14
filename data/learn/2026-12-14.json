@@ -1,0 +1,167 @@
+{
+ "key": "2026-12-14",
+ "label": "Mon 14 Dec 2026",
+ "generated": "2026-12-14T23:48:43+01:00",
+ "auto": true,
+ "lesson": {
+  "title": "Clocking, jitter and sample-rate conversion",
+  "topic": "Digital audio",
+  "level": "deeper",
+  "summary": "Every digital audio device needs a sample clock, and devices that exchange digital audio must share one clock or their sample rates will drift apart. Jitter is short-term variation in the timing of that clock; it only degrades audio at the moments of conversion. Sample-rate conversion recalculates a signal at a new rate, filtering to the new Nyquist limit.",
+  "body": "When digital devices pass audio to each other, they must run at exactly the same rate. One device is the master and every other device follows it, through word clock on 75 Ω coaxial cable, through the clock embedded in an AES3 or ADAT stream, or from a video reference such as black burst or tri-level sync. If two devices each run on their own crystal, their rates differ by a few parts per million. At 48 kHz, a 20 ppm difference adds up to 1728 samples, or 36 ms, in 30 minutes. The receiver must then drop or repeat samples, and you hear periodic clicks. Daisy-chained word clock should be terminated in 75 Ω at the last device, or reflections can make the clock unreliable.\n\nJitter is the random or periodic wobble in the timing of each clock edge. Interface jitter on a cable only matters if it causes data errors. It does not change the samples themselves. Sampling jitter at the ADC or DAC does matter, because a sample taken or played at the wrong moment has the wrong value. For a full-scale sine, the best possible signal-to-noise ratio is SNR = −20·log10(2π·f·tj), where tj is the RMS jitter. At 1 kHz with 1 ns of jitter, that is about 104 dB. At 20 kHz it falls to about 78 dB. Good converters use a phase-locked loop (PLL) to clean up an incoming clock. Independent tests have shown that an external master clock rarely improves a good converter's internal clock, and can make it slightly worse.\n\nSample-rate conversion (SRC) rebuilds the signal at a new rate. When going down, it must low-pass filter below the new Nyquist frequency to stop aliasing. 96 kHz to 48 kHz is a simple 2:1 ratio. 48 kHz to 44.1 kHz is a ratio of 147/160. Synchronous SRC works between rates locked to the same clock. Asynchronous SRC (ASRC) also tracks two independent clocks, which is how many digital inputs accept an unlocked source.\n\nIn film and TV, sample rate and speed are linked. Pull-down slows audio by 0.1% (a factor of 1000/1001) to follow picture running at 23.976 or 29.97 fps. A 60-minute 48 kHz take played at 48 000/1.001 Hz lasts 60 minutes 3.6 seconds. On location, keep recorder and camera on the same project rate and frame rate, and jam timecode. In the studio, choose one clock master and check every device reports it is locked.",
+  "keyPoints": [
+   "One master clock; every other device locks to it.",
+   "Unlocked devices drift: 20 ppm at 48 kHz is 36 ms in 30 minutes.",
+   "Only jitter at the ADC or DAC degrades the audio.",
+   "Jitter-limited SNR = −20·log10(2π·f·tj).",
+   "Downward SRC must filter below the new Nyquist frequency.",
+   "Pull-up and pull-down change speed by 0.1% (1000/1001)."
+  ],
+  "sayIt": "All the digital gear has to tick to the same clock, otherwise the audio slowly slips out of step and starts to click.",
+  "inPractice": "Before the next multi-device session, draw the clock chain on paper: name the master, then check each device's lock indicator and sample-rate display. Leave a 10-minute test recording running and listen for clicks at the end before you commit to the take.",
+  "mistake": "People often buy an external master clock expecting better sound from one converter. A good converter usually performs best on its own internal clock; an external clock exists to keep several devices in step.",
+  "terms": [
+   {
+    "term": "Word clock",
+    "def": "A square-wave clock at the sample rate, sent on 75 Ω coaxial cable, used to lock digital devices together."
+   },
+   {
+    "term": "Jitter",
+    "def": "Short-term variation in the timing of clock edges. It degrades audio only at the point of conversion."
+   },
+   {
+    "term": "PLL",
+    "def": "Phase-locked loop: a circuit that locks a local oscillator to an incoming clock and filters out much of its jitter."
+   },
+   {
+    "term": "ASRC",
+    "def": "Asynchronous sample-rate converter: converts between two clocks that are not locked to each other."
+   },
+   {
+    "term": "Pull-down",
+    "def": "Slowing audio by 0.1% (1000/1001) to match picture running at 23.976 or 29.97 fps."
+   }
+  ]
+ },
+ "quiz": {
+  "questions": [
+   {
+    "level": "advanced",
+    "topic": "Digital audio",
+    "q": "A 60-minute production take recorded at 48 kHz is pulled down by 0.1% (played at 48 000/1.001 Hz). How long does it now play?",
+    "options": [
+     "About 59 minutes 56.4 seconds",
+     "About 60 minutes 0.36 seconds",
+     "About 60 minutes 36 seconds",
+     "About 60 minutes 3.6 seconds"
+    ],
+    "answer": 3,
+    "explain": "Slowing by a factor of 1.001 stretches the duration by the same factor: 3600 s × 1.001 = 3603.6 s. Pull-down makes audio play longer, not shorter."
+   },
+   {
+    "level": "advanced",
+    "topic": "Digital audio",
+    "q": "Using SNR = −20·log10(2π·f·tj), what is the best signal-to-noise ratio for a full-scale 20 kHz sine sampled with 1 ns RMS jitter?",
+    "options": [
+     "About 104 dB",
+     "About 60 dB",
+     "About 96 dB",
+     "About 78 dB"
+    ],
+    "answer": 3,
+    "explain": "2π × 20 000 × 1×10⁻⁹ ≈ 1.26×10⁻⁴, and −20·log10 of that is about 78 dB. The 104 dB figure is the result at 1 kHz: the effect of jitter grows with frequency."
+   },
+   {
+    "level": "advanced",
+    "topic": "Microphone technique",
+    "q": "In an M/S pair, the mid is a cardioid and the side is a figure-8 with its positive lobe facing left. Both are at equal gain. A source sits exactly 90° to the left. Using L = M + S and R = M − S, what do you get?",
+    "options": [
+     "L is about 9.5 dB louder than R, and R is in opposite polarity",
+     "Only the left channel carries signal; R is silent",
+     "L and R are equal in level and polarity",
+     "R is about 9.5 dB louder than L"
+    ],
+    "answer": 0,
+    "explain": "At 90°, the cardioid gives 0.5 and the figure-8 gives 1. So L = 1.5 and R = 0.5 − 1 = −0.5. The ratio is 3, or 20·log10(3) ≈ 9.5 dB, and R is negative."
+   },
+   {
+    "level": "intermediate",
+    "topic": "Digital audio",
+    "q": "Where does clock jitter actually degrade the audio signal?",
+    "options": [
+     "At the analogue-to-digital and digital-to-analogue conversion points",
+     "During every digital transfer between devices, even when no data errors occur",
+     "Only when files are copied between drives",
+     "Only in the DAW's mix engine"
+    ],
+    "answer": 0,
+    "explain": "Jitter changes when a sample is taken or reproduced, so it affects the analogue signal only at conversion. In a digital transfer, the numbers are the same as long as no errors occur."
+   },
+   {
+    "level": "intermediate",
+    "topic": "Dynamics",
+    "q": "Why do gates offer hysteresis?",
+    "options": [
+     "To add a short delay before the gate opens",
+     "So the gate closes at a lower level than it opens, and does not chatter on signals near the threshold",
+     "To filter the sidechain signal",
+     "To limit how much the gate attenuates"
+    ],
+    "answer": 1,
+    "explain": "With one threshold, a decaying note that hovers around it makes the gate open and close rapidly. Hysteresis separates the open and close points to stop this. The range control, not hysteresis, sets the attenuation."
+   },
+   {
+    "level": "intermediate",
+    "topic": "Psychoacoustics",
+    "q": "The A-weighting curve was originally based on approximately which equal-loudness contour?",
+    "options": [
+     "The 0 phon threshold contour",
+     "The 80 phon contour",
+     "The 40 phon contour",
+     "The 100 phon contour"
+    ],
+    "answer": 2,
+    "explain": "A-weighting approximates the ear's response at low levels around 40 phon. That is why it underestimates the loudness of bass at high levels."
+   },
+   {
+    "level": "basic",
+    "topic": "Digital audio",
+    "q": "In a studio with several interconnected digital devices, how many should act as the clock master?",
+    "options": [
+     "One",
+     "Two, for redundancy",
+     "Every device with a word-clock output",
+     "None; each device should use its internal clock"
+    ],
+    "answer": 0,
+    "explain": "One device sets the timing and every other device follows it. Two masters, or devices on internal clocks, will drift apart and cause clicks."
+   },
+   {
+    "level": "basic",
+    "topic": "Synthesis",
+    "q": "In FM synthesis, which control most directly makes the sound brighter?",
+    "options": [
+     "The carrier's output level",
+     "The amplitude envelope release",
+     "The modulation index (modulator level)",
+     "The polarity of the carrier"
+    ],
+    "answer": 2,
+    "explain": "Raising the index pushes energy into more sidebands, which brightens the tone."
+   },
+   {
+    "level": "basic",
+    "topic": "Dynamics",
+    "q": "How does a downward expander differ from a compressor?",
+    "options": [
+     "It turns down signals above its threshold, reducing dynamic range",
+     "It raises signals below its threshold, reducing dynamic range",
+     "It only changes the frequency balance",
+     "It turns down signals below its threshold, increasing dynamic range"
+    ],
+    "answer": 3,
+    "explain": "A compressor acts above the threshold and reduces dynamic range. A downward expander acts below the threshold and makes quiet parts quieter."
+   }
+  ]
+ }
+}
