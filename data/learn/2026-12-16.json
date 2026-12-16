@@ -1,0 +1,167 @@
+{
+ "key": "2026-12-16",
+ "label": "Wed 16 Dec 2026",
+ "generated": "2026-12-16T02:17:46+01:00",
+ "auto": true,
+ "lesson": {
+  "title": "Stereo mic techniques compared",
+  "topic": "Microphones",
+  "level": "core",
+  "summary": "Stereo mic techniques create an image from level differences, time differences or both. Coincident pairs (XY, Blumlein, M/S) use level only and fold to mono cleanly. Spaced pairs (AB, Decca Tree) use time differences and give more spaciousness, at the cost of mono compatibility. Near-coincident pairs (ORTF) combine the two.",
+  "body": "Coincident pairs place two capsules as close together as possible, so sound reaches both at the same time. XY uses two cardioids angled between about 90° and 135°. Blumlein uses two figure-8s at 90°. It picks up the rear as strongly as the front, so the room becomes part of the sound. Sources in the side quadrants come out in opposite polarity in the two channels. Sources behind the pair appear mirrored, so rear-left is heard on the right. Because coincident pairs have no time differences, the mono sum has no comb filtering.\n\nM/S uses a forward-facing mid mic (often a cardioid) and a sideways figure-8. You decode it as L = M + S and R = M − S, with the positive lobe of the figure-8 facing left. Raising S widens the image; muting S leaves pure mono from the mid mic. Width can be set after the recording, which is why M/S is common on location for film and TV. An M/S shotgun fits on a single boom pole, and the mid channel alone is a usable mono track.\n\nSpaced pairs (AB) use two mics, usually omnis, from about 40 cm to a few metres apart. Time differences create the image and give a strong sense of space. Omnis also tend to have better low-frequency extension than directional mics. Summed to mono, the time differences turn into comb filtering. With 60 cm spacing, a source fully to one side arrives 1.75 ms later at the far mic, which puts the first mono notch near 286 Hz. The Decca Tree is a spaced array of three omnis. Left and right are about 2 m apart, with a centre mic forward of them. It is placed above and behind the conductor and is standard for orchestral film scoring, often with outrigger mics.\n\nNear-coincident pairs mix the two cues. ORTF uses two cardioids 17 cm apart at 110°. The largest time difference is about 0.5 ms. NOS uses 30 cm and 90°. In practice, use XY or M/S when mono compatibility matters, as in broadcast, dialogue ambiences and overheads that may fold down. Use AB or a Decca Tree for large, natural rooms. Use ORTF as a dependable all-rounder on drums, choirs and ensembles.",
+  "keyPoints": [
+   "Coincident (XY, Blumlein, M/S): level differences only, clean mono sum.",
+   "Spaced (AB, Decca): time differences, spacious, comb filtering in mono.",
+   "ORTF: cardioids 17 cm apart at 110°; NOS: 30 cm at 90°.",
+   "M/S decode: L = M + S, R = M − S; width is adjustable afterwards.",
+   "Blumlein hears the rear fully and mirrors it left to right.",
+   "Decca Tree: three omnis, standard for orchestral film scoring."
+  ],
+  "sayIt": "We are using two mics arranged so the recording keeps where everything sits from left to right, and it will still sound right if someone plays it in mono.",
+  "inPractice": "On your next room or ambience recording, set up an M/S pair and a 60 cm AB pair side by side. Fold both to mono and compare: the M/S pair should only lose width, while the AB pair will change in tone as well.",
+  "mistake": "A common belief is that wider spacing always means a better stereo image. Too wide an AB pair leaves a 'hole in the middle', and any spacing adds comb filtering when the mix folds to mono.",
+  "terms": [
+   {
+    "term": "Coincident pair",
+    "def": "Two capsules placed at the same point, so the stereo image comes from level differences only."
+   },
+   {
+    "term": "Spaced pair (AB)",
+    "def": "Two mics, usually omnis, set apart so the stereo image comes mainly from time differences."
+   },
+   {
+    "term": "ORTF",
+    "def": "A near-coincident pair of cardioids 17 cm apart, angled at 110°."
+   },
+   {
+    "term": "M/S",
+    "def": "Mid-side: a forward mid mic and a sideways figure-8, decoded as L = M + S and R = M − S."
+   },
+   {
+    "term": "Decca Tree",
+    "def": "Three spaced omnis, with the centre mic forward of the left and right pair, used mainly for orchestras."
+   }
+  ]
+ },
+ "quiz": {
+  "questions": [
+   {
+    "level": "advanced",
+    "topic": "Microphone technique",
+    "q": "In a Blumlein pair (two figure-8s at 90°, pointing 45° left and 45° right), a source sits behind the pair at 135° to the left. Where does it appear in the stereo image?",
+    "options": [
+     "Hard right, in opposite polarity",
+     "Hard left, in normal polarity",
+     "In the centre",
+     "It is not picked up at all"
+    ],
+    "answer": 0,
+    "explain": "That source is 90° from the left mic's axis, which is its null. It is directly on the rear lobe of the right mic, which picks it up fully but with inverted polarity. Blumlein mirrors the rear: rear-left is heard on the right."
+   },
+   {
+    "level": "advanced",
+    "topic": "Microphone technique",
+    "q": "An AB pair of omnis is 60 cm apart. A source is fully to one side, along the line joining the mics (c = 343 m/s). Summed to mono, where is the first comb-filter notch?",
+    "options": [
+     "About 572 Hz",
+     "About 143 Hz",
+     "About 1.75 kHz",
+     "About 286 Hz"
+    ],
+    "answer": 3,
+    "explain": "The path difference is 0.6 m, which is 0.6 / 343 = 1.75 ms. The first notch is at 1/(2t) = 1 / (2 × 0.00175) ≈ 286 Hz. The trap is to use 1/t, which gives the first peak above zero, not the notch."
+   },
+   {
+    "level": "advanced",
+    "topic": "Digital audio",
+    "q": "Using SNR ≈ 6.02·N + 1.76 dB for a full-scale sine wave, what is the theoretical signal-to-quantisation-noise ratio of 16-bit audio?",
+    "options": [
+     "About 98.1 dB",
+     "About 96.3 dB",
+     "About 90.3 dB",
+     "About 144.5 dB"
+    ],
+    "answer": 0,
+    "explain": "6.02 × 16 + 1.76 ≈ 98.1 dB. The common 96 dB figure is just 6.02 × 16 and leaves out the 1.76 dB term for a sine; 144 dB belongs to 24-bit."
+   },
+   {
+    "level": "intermediate",
+    "topic": "Microphone technique",
+    "q": "What is the standard ORTF configuration?",
+    "options": [
+     "Two cardioids 30 cm apart, angled at 90°",
+     "Two cardioids 17 cm apart, angled at 110°",
+     "Two omnis 17 cm apart, pointing forward",
+     "Two figure-8s at the same point, angled at 90°"
+    ],
+    "answer": 1,
+    "explain": "ORTF was set by French broadcasting: 17 cm and 110°. 30 cm at 90° is NOS, and coincident figure-8s at 90° are Blumlein."
+   },
+   {
+    "level": "intermediate",
+    "topic": "Microphones",
+    "q": "Ideally, how far below its on-axis level is a cardioid at 90° off-axis?",
+    "options": [
+     "3 dB",
+     "10 dB",
+     "6 dB",
+     "20 dB"
+    ],
+    "answer": 2,
+    "explain": "An ideal cardioid follows 0.5 + 0.5·cos θ. At 90°, cos θ = 0, so the response is 0.5, which is −6 dB."
+   },
+   {
+    "level": "intermediate",
+    "topic": "Immersive",
+    "q": "Why can the same Atmos master play correctly on both a 7.1.4 room and a 5.1.2 room?",
+    "options": [
+     "The master contains a separate pre-mixed version for every layout",
+     "Object positions are metadata, and the renderer computes speaker feeds for the layout in use",
+     "Atmos only uses the bed, which is the same in every room",
+     "The consumer codec converts everything to stereo first"
+    ],
+    "answer": 1,
+    "explain": "Objects carry position metadata, not fixed channel assignments, so the renderer maps them to whatever speakers exist."
+   },
+   {
+    "level": "basic",
+    "topic": "Microphone technique",
+    "q": "What mainly creates the stereo image in a spaced AB pair of omnis?",
+    "options": [
+     "Differences in polar pattern between the two mics",
+     "Differences in arrival time between the two mics",
+     "Polarity inversion of one mic",
+     "The figure-8 side signal"
+    ],
+    "answer": 1,
+    "explain": "Omnis pick up nearly equal levels from most directions, so the image comes mainly from the time it takes sound to reach the farther mic."
+   },
+   {
+    "level": "basic",
+    "topic": "RF & wireless",
+    "q": "What is intermodulation in a wireless system?",
+    "options": [
+     "Interference from mains wiring",
+     "Audio feedback between a mic and a wedge",
+     "New frequencies created when two or more signals mix in a non-linear stage",
+     "Loss of signal caused by a body blocking the antenna"
+    ],
+    "answer": 2,
+    "explain": "Non-linear circuits mix carriers and produce sums and differences of their multiples, which can land on channels in use."
+   },
+   {
+    "level": "basic",
+    "topic": "Microphones",
+    "q": "On a typical large-diaphragm mic, how does sound arriving from the side usually compare with on-axis sound?",
+    "options": [
+     "It is duller, with less high-frequency content",
+     "It is brighter, with more high-frequency content",
+     "It has more low-frequency content but identical highs",
+     "It is identical apart from level"
+    ],
+    "answer": 0,
+    "explain": "At high frequencies the diaphragm and body are large compared with the wavelength, so off-axis highs partly cancel. Off-axis sound is usually duller and less even."
+   }
+  ]
+ }
+}

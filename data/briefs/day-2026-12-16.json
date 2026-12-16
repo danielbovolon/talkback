@@ -1,0 +1,321 @@
+{
+ "period": "day",
+ "key": "2026-12-16",
+ "label": "Wed 16 Dec 2026",
+ "range": "14 Dec – 16 Dec 2026",
+ "generated": "2026-12-16T02:17:46+01:00",
+ "auto": true,
+ "headline": "Today's sound headlines",
+ "lead": "30 new stories from 15 sound and audio news sources over the last 48 hours, including Sound On Sound, Production Expert, ProSoundWeb, FOH, TPi and 10 more. This edition is assembled automatically from the outlets' own feeds: titles and summaries are theirs, sorted into sections. Open a story for the full article.",
+ "items": [
+  {
+   "cat": "gear",
+   "signal": 2,
+   "auto": true,
+   "date": "2026-12-15",
+   "title": "Arturia launch Mix Vocals",
+   "take": "Created in collaboration with multi-platinum producer and mixer Yoad Nevo, Mix Vocals brings together a collection of the most commonly used vocal-processing tools and arranges them in a simple, intuitive interface.",
+   "source": "Sound On Sound",
+   "url": "https://www.soundonsound.com/news/arturia-launch-mix-vocals"
+  },
+  {
+   "cat": "post",
+   "signal": 2,
+   "auto": true,
+   "date": "2026-12-15",
+   "title": "How To Get The Right Drum Part Using Toontrack Superior Drummer 3",
+   "take": "Toontrack’s virtual drummer might have astonishing sounds that convince, but even these cannot succeed without the right the right part. Here we show how to get exactly the right performance to fire into Toontrack’s superior drum experience.",
+   "source": "Production Expert",
+   "url": "https://www.production-expert.com/production-expert-1/how-to-get-the-right-drum-part-using-toontrack-superior-drummer-3"
+  },
+  {
+   "cat": "live",
+   "signal": 2,
+   "auto": true,
+   "date": "2026-12-15",
+   "title": "HARMAN Professional Names Manjunath Kambalimath Sales Leader For India & SAARC",
+   "take": "Leading regional sales operations, working with customers, channel partners, and internal teams to support business development and strengthen the company's presence across the region.",
+   "source": "ProSoundWeb",
+   "url": "https://www.prosoundweb.com/harman-professional-names-manjunath-kambalimath-sales-leader-for-india-saarc/"
+  },
+  {
+   "cat": "software",
+   "signal": 2,
+   "auto": true,
+   "date": "2026-12-16",
+   "title": "AKAI MPC 3.11: Convert Audio to MIDI in Real Time and Loads More",
+   "take": "Another MPC update already?! AKAI MPC 3.11 converts audio to MIDI - even live, turns loops into drum kits automatically, and loads more.",
+   "source": "Gearnews",
+   "url": "https://www.gearnews.com/akai-mpc-3-synth/"
+  },
+  {
+   "cat": "instruments",
+   "signal": 2,
+   "auto": true,
+   "date": "2026-12-16",
+   "title": "IK Releases TONEX Tube Screamer Collection : Kicking off the Parametric Collection Range",
+   "take": "IK Multimedia tells us that they are ushering in the next phase of TONEX Parametric ...",
+   "source": "Sonicstate",
+   "url": "https://sonicstate.com/news/2026/12/16/-ik-releases-tonex-tube-screamer-collection/"
+  },
+  {
+   "cat": "hearing",
+   "signal": 2,
+   "auto": true,
+   "date": "2026-12-15",
+   "title": "Orecchio Acquires Eargo, Lexie, Nuheara, and Nura Assets to Relaunch as Global OTC Self-Fitting Hearing Aid Platform",
+   "take": "Australian hearing tech company Orecchio has acquired the global assets of Eargo, Lexie, Nuheara, and Nura to relaunch as a self-fitting OTC platform, restoring support for roughly 250,000 U.S. customers following a five-month service disruption.",
+   "source": "Hearing Review",
+   "url": "https://hearingreview.com/hearing-products/hearing-aids/otc/orecchio-acquires-eargo-lexie-nuheara-and-nura-assets-to-relaunch-as-global-otc-self-fitting-hearing-aid-platform"
+  },
+  {
+   "cat": "live",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-15",
+   "title": "Sinclair Taps Todd Ricke to Lead San Antonio Stations",
+   "take": "Former Chattanooga, Tenn., GM will lead WOAI, KABB and CW35",
+   "source": "TV Technology",
+   "url": "https://www.tvtechnology.com/business/people/sinclair-taps-todd-ricke-to-lead-san-antonio-stations"
+  },
+  {
+   "cat": "live",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-15",
+   "title": "K-array Powers HUGEL and Peggy Gou During Miami Art Week",
+   "take": "MIAMI BEACH, FL – During Art Basel, DRVCS Productions took over the beach behind The National Hotel with a 42-box Firenze system built for three nights of major electronic music. HUGEL’s Make The Girls Dance – On The Beach kicked off the run (Dec.",
+   "source": "FOH",
+   "url": "https://fohonline.com/featured/k-array-powers-hugel-and-peggy-gou-during-miami-art-week/"
+  },
+  {
+   "cat": "live",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-15",
+   "title": "Regietek Deploys CODA Audio ViFORCE for Benefit of Humanity",
+   "take": "The annual three-day Fête de l’Humanité (Festival of Humanity) is France’s largest popular cultural gathering. Founded as a fundraiser for its operations by the French newspaper l’Humanité in 1930, the first event attracted around a thousand people, a number that has grown steadily over the decades…",
+   "source": "TPi",
+   "url": "https://www.tpimagazine.com/regietek-deploys-coda-audio-viforce-for-benefit-of-humanity/"
+  },
+  {
+   "cat": "plugins",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-15",
+   "title": "The 11 most unusual FREE VST plugins of 2026",
+   "take": "There are way too many plugins out there these days, but most of them do something we’ve already seen done a dozen, if not hundreds, of times. So, let’s make things more interesting and take a look at some of the best weird, unusual, and experimental plugins released this year.",
+   "source": "Bedroom Producers Blog",
+   "url": "https://bedroomproducersblog.com/2026/12/15/unusual-free-plugins-2026/",
+   "free": true
+  },
+  {
+   "cat": "instruments",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-16",
+   "title": "RedSynth Pad Turns Photos Into A Synthesizer For iPhone, iPad And Mac",
+   "take": "RedSynth Pad turns photos into playable synthesizers on iPhone, iPad and Mac, with MIDI and AUv3 support, 3D sound spaces, sculpting tools and built-in loops, drums and sampling.… Read More RedSynth Pad Turns Photos Into A Synthesizer For iPhone, iPad And Mac",
+   "source": "Synthtopia",
+   "url": "https://www.synthtopia.com/content/2026/12/15/redsynth-pad-turns-photos-into-a-synthesizer-for-iphone-ipad-and-mac/"
+  },
+  {
+   "cat": "software",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-15",
+   "title": "mwedmark fm1-d50: a Roland D-50 firmware for the M-VAVE FM-1",
+   "take": "mwedmark has released the fm1-d50, a new custom firmware that brings the Roland D-50 to the M-VAVE FM-1 Synthesizer. The FM-1 has been the talk of the year. Over the last three. months, hundreds of [...]",
+   "source": "Synth Anatomy",
+   "url": "https://synthanatomy.com/2026/12/mwedmark-fm1-d50-a-roland-d-50-firmware-for-the-m-vave-fm-1.html"
+  },
+  {
+   "cat": "gear",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-15",
+   "title": "Grunge and blues? Jared James Nichols explains why there is a common thread between them",
+   "take": "Nichols explains how his trademark Blues Power style borrows from Jerry Cantrell and Muddy Waters alike",
+   "source": "MusicRadar",
+   "url": "https://www.musicradar.com/artists/jared-james-nichols-on-what-grunge-and-blues-have-in-common"
+  },
+  {
+   "cat": "ai",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-15",
+   "title": "Google launches Lyria 4: An AI music model ‘built to work like a collaborator in the studio’",
+   "take": "Google's newest music model plans each song before it generates a note, so users can rewrite a single verse or rework one instrument without starting over. Source",
+   "source": "Music Business Worldwide",
+   "url": "https://www.musicbusinessworldwide.com/google-launches-lyria-4-an-ai-music-model-built-to-work-like-a-collaborator-in-the-studio/"
+  },
+  {
+   "cat": "post",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-15",
+   "title": "CineD Cameras of the Year 2026 – Sony FX5, Sony a7R VI, Nikon Z70, DJI Osmo Pocket 4P and HONOR Magic9 Pro Max",
+   "take": "Here at CineD, we are continuing our tradition of picking the tools that impressed us most. This year, we chose winners in five categories: compact cinema camera, full-frame hybrid, APS-C hybrid, all-rounder, and mobile phone.",
+   "source": "CineD",
+   "url": "https://www.cined.com/cined-cameras-of-the-year-2026-sony-fx5-sony-a7r-vi-nikon-z70-dji-osmo-pocket-4p-and-honor-magic9-pro-max/"
+  },
+  {
+   "cat": "speakers",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-15",
+   "title": "Electro-Voice Debuts Weatherized EVS-210-FW Subwoofer",
+   "take": "First model in a new subwoofer family is intended to complement the company's installation loudspeakers, including the SXi Series, LRC column systems and EVC Series.",
+   "source": "ProSoundWeb",
+   "url": "https://www.prosoundweb.com/electro-voice-debuts-weatherized-evs-210-fw-subwoofer/"
+  },
+  {
+   "cat": "software",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-15",
+   "title": "Acon Digital Releases Mix & Mastering Suite 2, Equalize 3 And Free Acoustica 8.1 Update",
+   "take": "Acon Digital has announced Mix & Mastering Suite 2, the first product built on its new Analogue Precision processing technology, alongside Equalize 3 and a free Acoustica 8.1 update. The three releases cover the stretch from mix bus to finished master.",
+   "source": "Production Expert",
+   "url": "https://www.production-expert.com/production-expert-1/acon-digital-releases-mix-mastering-suite-2-equalize-3-and-free-acoustica-81-update",
+   "free": true
+  },
+  {
+   "cat": "ai",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-15",
+   "title": "Perfect Corp. announce YouCam Muse AI Music Video Challenge",
+   "take": "Perfect Corp. are inviting songwriters and creators around the globe to turn one of their original song into a music video for the YouCam Muse AI Music Video Challenge.",
+   "source": "Sound On Sound",
+   "url": "https://www.soundonsound.com/news/perfect-corp-announce-youcam-muse-ai-music-video-challenge"
+  },
+  {
+   "cat": "instruments",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-16",
+   "title": "UVI Release Toy Suite 2 : The ultimate musical toy collection features 500 toys",
+   "take": "UVI has released Toy Suite 2 , the new edition of its musical toy collection, with 5...",
+   "source": "Sonicstate",
+   "url": "https://sonicstate.com/news/2026/12/16/-uvi-release-toy-suite-2/"
+  },
+  {
+   "cat": "live",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-15",
+   "title": "Broadcast Management Group’s DC-4 Mobile Studio Hits the Road",
+   "take": "New Washington-based studio van supports live TV interviews, satellite and virtual media tours and more",
+   "source": "TV Technology",
+   "url": "https://www.tvtechnology.com/production/remote-production/broadcast-management-groups-dc-4-mobile-studio-hits-the-road"
+  },
+  {
+   "cat": "industry",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-15",
+   "title": "ISE 2027: Get Your Free Tickets for the Tech Show Today!",
+   "take": "Integrated Systems Europe (ISE) in Barcelona is one of the largest tech shows for the AV industry. You can already register for ISE 2027 for free!",
+   "source": "Gearnews",
+   "url": "https://www.gearnews.com/ise-2027-register/",
+   "free": true
+  },
+  {
+   "cat": "live",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-15",
+   "title": "DAD Adds MILAN and Extended DADlink to Thunder | Core, Penta, AX32 Products",
+   "take": "Digital Audio Denmark [DAD] announces that AVB MILAN Ethernet connectivity is now available for the brand’s world-class audio interfaces, including the Thunder | Core series, Penta series, and AX32 via a new 64 channel AVB MILAN Card",
+   "source": "FOH",
+   "url": "https://fohonline.com/blogs/new-gear/dad-adds-milan-and-extended-dadlink-to-thunder-core-penta-ax32-products/"
+  },
+  {
+   "cat": "industry",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-15",
+   "title": "Production Futures to launch Switched On campaign at ISE 2027",
+   "take": "Building on last year’s takeover success, and as part of a wider programme of discussions, Production Futures will use ISE’s Live Events Stage to launch its new Switched On campaign, in a bid to widen access to backstage careers for the next generation.",
+   "source": "TPi",
+   "url": "https://www.tpimagazine.com/production-futures-to-launch-switched-on-campaign-at-ise-2027/"
+  },
+  {
+   "cat": "software",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-15",
+   "title": "Nefoxya releases Resonant Grand, a FREE physically modeled piano for macOS and Windows",
+   "take": "From Nefoxya comes Resonant Grand, a free physically modelled piano for macOS and Windows. Resonant Grand is a physically modelled concert grand piano with 18 presets, adjustable microphones, mechanical controls, and a built-in recorder.",
+   "source": "Bedroom Producers Blog",
+   "url": "https://bedroomproducersblog.com/2026/12/15/nefoxya-resonant-grand/",
+   "free": true
+  },
+  {
+   "cat": "hearing",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-15",
+   "title": "AHRF Awards $587,126 for 11 Hearing and Balance Studies in 2027 Grant Cycle",
+   "take": "The American Hearing Research Foundation has awarded $587,126 to fund 11 new studies investigating hearing loss, tinnitus, vestibular function, and fall prevention in older adults.",
+   "source": "Hearing Review",
+   "url": "https://hearingreview.com/hearing-loss/tinnitus/ahrf-awards-587126-for-11-hearing-and-balance-studies-in-2027-grant-cycle"
+  },
+  {
+   "cat": "plugins",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-16",
+   "title": "Acustica Audio Releases VISTA, A Free Audio Measurement Laboratory",
+   "take": "Acustica Audio’s free VISTA application measures and compares plugins and hardware processors, with automated analysis, detailed visualizations, scripted workflows and exportable results for developers and producers.… Read More Acustica Audio Releases VISTA, A Free Audio Measurement Laboratory",
+   "source": "Synthtopia",
+   "url": "https://www.synthtopia.com/content/2026/12/15/acustica-audio-releases-vista-a-free-audio-measurement-laboratory/",
+   "free": true
+  },
+  {
+   "cat": "plugins",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-15",
+   "title": "Soundforce SFC-5 V3: a MIDI controller for Prophet-5 plugins",
+   "take": "Soundforce SFC-5 V3 is the third version of its MIDI controller, bringing the hands-on Prophet-5 experience to Synthesizer plugins. For many years, the Dutch one-man boutique manufacturer Soundforce has offered MIDI controllers designed to operate [...]",
+   "source": "Synth Anatomy",
+   "url": "https://synthanatomy.com/2026/12/soundforce-sfc-5-v3-a-midi-controller-for-prophet-5-plugins.html"
+  },
+  {
+   "cat": "plugins",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-15",
+   "title": "IK Multimedia expands Tonex ecosystem with Tube Screamers and holy-grail Dumble plugins",
+   "take": "The Tonex plugin universe expands with Parametric Tone Models of classic Tube Screamers, a pair of Dumble Overdrive Specials, and two iconic studio compressors",
+   "source": "MusicRadar",
+   "url": "https://www.musicradar.com/guitars/ik-multimedia-tube-screamer-tonex-collection-double-special-collection"
+  },
+  {
+   "cat": "industry",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-15",
+   "title": "Vydia founder and CEO Roy LaManna exits; Co-Presidents Jenna Gaudio and Mark Gorman to lead gamma-owned company",
+   "take": "LaManna launched the distribution platform in 2013 and sold it to Larry Jackson's gamma in December 2022 Source",
+   "source": "Music Business Worldwide",
+   "url": "https://www.musicbusinessworldwide.com/evydia-founder-and-ceo-roy-lamanna-exits-co-presidents-jenna-gaudio-and-mark-gorman-to-lead-gamma-owned-company/"
+  },
+  {
+   "cat": "post",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-15",
+   "title": "Flying with Batteries in 2027 – New IATA Rules Cap Power Banks at 100 Wh and Spares at 18",
+   "take": "From January 1, 2027, the new 68th edition of IATA’s Dangerous Goods Regulations changes how airlines treat the batteries in your camera bag. Power banks above 100 Wh are out completely, two power banks per person is the maximum, and the general allowance for spare batteries drops from 20 to 18.",
+   "source": "CineD",
+   "url": "https://www.cined.com/flying-with-batteries-2027-iata-power-banks-100-wh-18-spare-batteries/"
+  }
+ ],
+ "craft": {
+  "body": "Steinberg's old download pages are gone, and new Macs only run macOS 27. Both are reminders that a session file is only half an archive: you also need the exact software that opens it. When you close a project, save the DAW installer version, the plugin installers and any interface drivers it used, with a short text note listing versions and licences.\n\nKeep one older machine or a bootable drive on a known-good OS for recalls, and test a restore from your archive once a year. Clients rarely ask for a recall when it is convenient, and 'the vendor took the download down' is not an answer they want to hear.",
+  "title": "Archive the installers, not just the sessions"
+ }
+}
