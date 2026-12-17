@@ -1,0 +1,320 @@
+{
+ "period": "day",
+ "key": "2026-12-17",
+ "label": "Thu 17 Dec 2026",
+ "range": "15 Dec – 17 Dec 2026",
+ "generated": "2026-12-17T12:44:12+01:00",
+ "auto": true,
+ "headline": "Today's sound headlines",
+ "lead": "30 new stories from 16 sound and audio news sources over the last 48 hours, including Sound On Sound, Production Expert, ProSoundWeb, FOH, TPi and 11 more. This edition is assembled automatically from the outlets' own feeds: titles and summaries are theirs, sorted into sections. Open a story for the full article.",
+ "items": [
+  {
+   "cat": "software",
+   "signal": 2,
+   "auto": true,
+   "date": "2026-12-17",
+   "title": "Do Audio Professionals Care About Stem Separators? The Poll Results",
+   "take": "Four in five readers use stem separation, but only one in five uses it weekly. Check what they use it for and whether they'd miss it if their DAW dropped it.",
+   "source": "Production Expert",
+   "url": "https://www.production-expert.com/production-expert-1/do-audio-professionals-care-about-stem-separators-the-poll-results"
+  },
+  {
+   "cat": "gear",
+   "signal": 2,
+   "auto": true,
+   "date": "2026-12-17",
+   "title": "IK Multimedia launch Tonex Tube Screamer Collection",
+   "take": "Tonex Tube Screamer Collection delivers painstaking emulations of five sought-after versions of the classic pedal, and offers them as both Parametric Tone Models and a set of 60 V2 Tone Models.",
+   "source": "Sound On Sound",
+   "url": "https://www.soundonsound.com/news/ik-multimedia-launch-tonex-tube-screamer-collection"
+  },
+  {
+   "cat": "live",
+   "signal": 2,
+   "auto": true,
+   "date": "2026-12-16",
+   "title": "Yan Fook Church Standardizes Audio With Allen & Heath Across Campus In Hong Kong",
+   "take": "Church's 20-story worship center outfitted with dLive, SQ, Qu, AHM and ME platforms across multiple worship and event spaces.",
+   "source": "ProSoundWeb",
+   "url": "https://www.prosoundweb.com/yan-fook-church-standardizes-audio-with-allen-heath-across-campus-in-hong-kong/"
+  },
+  {
+   "cat": "instruments",
+   "signal": 2,
+   "auto": true,
+   "date": "2026-12-17",
+   "title": "Polyend Drums: Now Shipping and in Stock at Thomann!",
+   "take": "Polyend Drums has everything: analog and digital synthesis, samples and a state-of-the-art sequencer. A worthy competitor to the mighty TR-1000?",
+   "source": "Gearnews",
+   "url": "https://www.gearnews.com/polyend-drums-drum-machine/"
+  },
+  {
+   "cat": "instruments",
+   "signal": 2,
+   "auto": true,
+   "date": "2026-12-17",
+   "title": "PatchFLIP: Pittsburgh Modular SV-1v Instrument : Recreation of the classic desktop voice (video)",
+   "take": "We're looking at the Lifeforms SV-1V - Pittsburgh Modular's software version of the Lifeforms deskto...",
+   "source": "Sonicstate",
+   "url": "https://sonicstate.com/news/2026/12/17/patchflip-pittsburgh-modular-sv-1v-instrument/"
+  },
+  {
+   "cat": "live",
+   "signal": 2,
+   "auto": true,
+   "date": "2026-12-17",
+   "title": "Neutrik Americas Names Shadath Shahid as Eastern Regional Sales Manager",
+   "take": "Neutrik has named Shadath Shahid as Eastern Regional Sales Manager. Shahid brings more than 20 years of experience in audio-visual technology, engineering, broadcast, product management, and technical sales to the organization.",
+   "source": "FOH",
+   "url": "https://fohonline.com/newsroom/on-the-move/neutrik-americas-names-shadath-shahid-as-eastern-regional-sales-manager/"
+  },
+  {
+   "cat": "software",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-17",
+   "title": "The most ridiculous Reason effects just came back from the dead, for free",
+   "take": "You'd think all effects are basically the same. They're not. Take the work of Airraid Audio, like Mutagen, a kamikaze cocktail of layered multiband distortion and modulation capable of destroying sounds and lives. Airraid's unique gems inexplicably disappeared from the shop for years.",
+   "source": "CDM",
+   "url": "https://cdm.link/airraid-for-free/",
+   "free": true
+  },
+  {
+   "cat": "live",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-16",
+   "title": "Shadath Shahid Joins Neutrik Americas as Eastern Regional Sales Manager",
+   "take": "20-year broadcast and pro AV veteran will lead East Coast sales and partner support",
+   "source": "TV Technology",
+   "url": "https://www.tvtechnology.com/business/people/shadath-shahid-joins-neutrik-americas-as-eastern-regional-sales-manager"
+  },
+  {
+   "cat": "hearing",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-16",
+   "title": "Dual Sensory Impairment: Clinical Insights and Perspectives",
+   "take": "To prevent more serious issues from developing, HCPs can help patients experiencing loss of both hearing and vision by providing early detection and management.",
+   "source": "Hearing Review",
+   "url": "https://hearingreview.com/hearing-loss/health-wellness/dual-sensory-impairment-clinical-insights-and-perspectives"
+  },
+  {
+   "cat": "instruments",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-16",
+   "title": "SampleScience releases FREE Kaleodoscopic Sounds virtual instrument",
+   "take": "SampleScience makes some really cool stuff, mostly inspired by lo-fi recordings, vintage synths, and old gear. If you’re into that sort of sound, definitely check out his new free synth, Kaleodoscopic Sounds.",
+   "source": "Bedroom Producers Blog",
+   "url": "https://bedroomproducersblog.com/2026/12/16/kaleodoscopic-sounds/",
+   "free": true
+  },
+  {
+   "cat": "live",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-16",
+   "title": "zactrack ACADEMY publishes free e-book on live performance tracking",
+   "take": "The Art of Tracking is a comprehensive guide to Real-Time Location Systems (RTLS) in the performing arts. Across seven chapters and more than 150 pages, the book follows a simple question: Why use tracking at all?",
+   "source": "TPi",
+   "url": "https://www.tpimagazine.com/zactrack-academy-publishes-free-e-book-on-live-performance-tracking/",
+   "free": true
+  },
+  {
+   "cat": "ai",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-17",
+   "title": "CP+ 2027 Detailed – Largest Edition Yet, Video Talks and 200 Years of Photography",
+   "take": "CP+ 2027 is shaping up to be the biggest edition of Japan’s camera and imaging show so far, guys. The organizers have just shared the full program, and next to more than 1,000 booths, there is a lot here for video shooters: around 800 talk sessions, AI-themed sessions, and a special project that…",
+   "source": "CineD",
+   "url": "https://www.cined.com/cp-2027-detailed-largest-edition-yet-video-talks-and-200-years-of-photography/"
+  },
+  {
+   "cat": "industry",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-17",
+   "title": "Thomann and Fender both claim progress made in legal battle over Stratocaster copyright",
+   "take": "All eyes were on Düsseldorf as preliminary court hearing indicates Strat body is eligible for copyright protections",
+   "source": "MusicRadar",
+   "url": "https://www.musicradar.com/guitars/fender-and-thomann-issue-statements-after-preliminary-court-hearing-on-stratocaster-copyright-case"
+  },
+  {
+   "cat": "instruments",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-17",
+   "title": "iceGear Mochizuki 2.0 Expands To Six Oscillators With Wavetable And Rompler Engines",
+   "take": "iceGear Mochizuki 2.0 adds two oscillator slots, wavetable and rompler engines, per-oscillator envelopes and new arpeggiator modes to the multi-engine AUv3 synthesizer for iOS and Apple Silicon Mac.… Read More iceGear Mochizuki 2.0 Expands To Six Oscillators With Wavetable And Rompler Engines",
+   "source": "Synthtopia",
+   "url": "https://www.synthtopia.com/content/2026/12/16/icegear-mochizuki-2-0-expands-to-six-oscillators-with-wavetable-and-rompler-engines/"
+  },
+  {
+   "cat": "instruments",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-17",
+   "title": "Nyström HUM 2: multi-timbral multi-engine sensory synth is available now",
+   "take": "Nyström HUM 2, announced at SB 2026, is a multi-timbral, multi-engine, sensory, polyphonic Synthesizer: it’s available now It’s available At Superbooth 2026, Albert Florén of Nyström Instruments introduced HUM 2, the successor to the HUM [...]",
+   "source": "Synth Anatomy",
+   "url": "https://synthanatomy.com/2026/12/nystrom-hum-2-multi-timbral-synthesizer-combines-generative-sequencing-with-sensory.html"
+  },
+  {
+   "cat": "industry",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-16",
+   "title": "Superfans, Spotify, and Sabrina Carpenter: 7 things I learned from Sir Lucian Grainge.",
+   "take": "Tim's Take: A recap of MBW's exclusive public interview with the Chairman and CEO of Universal Music Group Source",
+   "source": "Music Business Worldwide",
+   "url": "https://www.musicbusinessworldwide.com/7-things-i-learned-from-sir-lucian-grainge/"
+  },
+  {
+   "cat": "speakers",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-16",
+   "title": "Win: Genelec 8010A monitors",
+   "take": "Genelec are inviting studio users to complete a survey detailing how they produce, mix and monitor their music, and one lucky entrant will receive a pair of the company’s ever-popular 8010A monitors.",
+   "source": "Sound On Sound",
+   "url": "https://www.soundonsound.com/news/win-genelec-8010a-monitors"
+  },
+  {
+   "cat": "plugins",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-16",
+   "title": "Plugin Station - The Latest Update And What UAD Users Need To Know",
+   "take": "If you’ve ever felt like your system is drowning in plugin clutter that you never use, or that it’s impossible to update -anything without breaking something, Plugin Station is for you.",
+   "source": "Production Expert",
+   "url": "https://www.production-expert.com/production-expert-1/plugin-station-the-latest-update-and-what-uad-users-need-to-know"
+  },
+  {
+   "cat": "live",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-16",
+   "title": "Genelec Helps Set The Scene At Hotel Skáld Akureyri In Icelend",
+   "take": "Venue incorporates literary themes into its interiors, with the audio system, headed by Smart IP loudspeakers, providing coverage for background music and live events.",
+   "source": "ProSoundWeb",
+   "url": "https://www.prosoundweb.com/genelec-helps-set-the-scene-at-hotel-skald-akureyri-in-icelend/"
+  },
+  {
+   "cat": "gear",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-17",
+   "title": "SSL 360 V2.2.12: Mixer-Like Control for Your Audio Interface",
+   "take": "In its latest update, SSL 360 adds integration for the SSL 12 and SSL 18 audio interfaces, covering a wide range of functions on the UF8 and UF1.",
+   "source": "Gearnews",
+   "url": "https://www.gearnews.com/ssl-360-studio/"
+  },
+  {
+   "cat": "instruments",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-17",
+   "title": "SoundForce Introduces SFC-5 V : A hardware controller for Prophet-5 software synths",
+   "take": "SoundForce has introduced the SFC-5 V3 , the third version of its USB MIDI controlle...",
+   "source": "Sonicstate",
+   "url": "https://sonicstate.com/news/2026/12/17/-soundforce-introduces-sfc-5-v/"
+  },
+  {
+   "cat": "science",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-16",
+   "title": "Survey Finds Viewers Are Overwhelmed by Streaming Choices",
+   "take": "CableTV.com research also found watching local channels via an antenna was the least-cited source of daily viewing",
+   "source": "TV Technology",
+   "url": "https://www.tvtechnology.com/platform/streaming/survey-finds-viewers-are-overwhelmed-by-streaming-choices"
+  },
+  {
+   "cat": "hearing",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-16",
+   "title": "Study: Professional Hearing Aid Fitting Yields Significantly Better Outcomes Than Self-Fitting",
+   "take": "A randomized trial published in Nature Communications reveals that patients who received professional fitting support for their hearing aids reported substantially greater benefits and improved quality of life compared to those who fitted the devices themselves.",
+   "source": "Hearing Review",
+   "url": "https://hearingreview.com/hearing-loss/patient-care/hearing-fittings/study-professional-hearing-aid-fitting-yields-significantly-better-outcomes-than-self-fitting"
+  },
+  {
+   "cat": "live",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-16",
+   "title": "Lawo AoIP Infrastructure Powers the New Academy of Music Campus in Poland",
+   "take": "BYDGOSZCZ, Poland – The new campus of the Feliks Nowowiejski Academy of Music in Bydgoszcz, Poland, features a campus-wide audio infrastructure based on Lawo’s IP technology.",
+   "source": "FOH",
+   "url": "https://fohonline.com/featured/lawo-aoip-infrastructure-powers-the-new-academy-of-music-campus-in-poland/"
+  },
+  {
+   "cat": "plugins",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-16",
+   "title": "The 9 best FREE guitar plugins of 2026",
+   "take": "My guitar playing (if you can call it that) is pretty much limited to the occasional riff and a very basic solo. However, I absolutely love using virtual guitar effects for sound design.",
+   "source": "Bedroom Producers Blog",
+   "url": "https://bedroomproducersblog.com/2026/12/16/guitar-plugins-2026/",
+   "free": true
+  },
+  {
+   "cat": "post",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-17",
+   "title": "SmallRig AA and AAA Rechargeable Lithium Batteries Released – Stable 1.5V Output, USB-C Charging, 8-Slot Charging Case",
+   "take": "SmallRig recently released two lines of rechargeable lithium AA and AAA batteries with a stable 1.5V output. The first is an eight-cell AA kit with 2130mAh cells and a charging case that takes 15W over USB-C and charges all eight cells at once.",
+   "source": "CineD",
+   "url": "https://www.cined.com/smallrig-aa-aaa-rechargeable-lithium-batteries-stable-1-5v-usb-c-charging-case/"
+  },
+  {
+   "cat": "plugins",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-17",
+   "title": "DroloFX Kanopi: a dual stereo granular looper pedal with Butterfly Effects",
+   "take": "DroloFX Kanopi is a new creative dual-stereo granular looper pedal with built-in effects, made in collaboration with Butterfly Effects. In most cases, music tech products—whether it’s a Synthesizer, an effect, or a plugin—are developed by [...]",
+   "source": "Synth Anatomy",
+   "url": "https://synthanatomy.com/2026/12/drolofx-kanopi-a-dual-stereo-granular-looper-pedal-with-butterfly-effects.html"
+  },
+  {
+   "cat": "ai",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-17",
+   "title": "Native Instruments Opens Maschine+ to Custom VSTs, Scripting & AI Control",
+   "take": "Native Instruments’ Maschine+ 2.4.0 update adds third-party Linux VST support, custom Lua scripts and interfaces, an MCP server for AI control, and SSH root access for developers.… Read More Native Instruments Opens Maschine+ to Custom VSTs, Scripting & AI Control",
+   "source": "Synthtopia",
+   "url": "https://www.synthtopia.com/content/2026/12/16/native-instruments-maschine-plus-2-4-custom-vst-scripting-ai-control/"
+  },
+  {
+   "cat": "gear",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-16",
+   "title": "Ritchie Blackmore’s tone in one pedal? Crazy Tube Circuits’ unveils cheat code for Deep Purple fans",
+   "take": "All the mojo of a vintage 200-watt Marshall paired with circuits inspired by a Hornby Skewes treble booster and AIWA preamp, this is a ser",
+   "source": "MusicRadar",
+   "url": "https://www.musicradar.com/guitars/crazy-tube-circuits-flight-recorder-pedal"
+  },
+  {
+   "cat": "software",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-16",
+   "title": "UMG’s Capitol aims for ‘amicable resolution’ in Gotye vs. Doechii dispute, as Top Dawg Entertainment claims it learned sample hadn’t been paid for only after reading the lawsuit",
+   "take": "Capitol says it is working to 'honor the agreed clearance terms.' Source",
+   "source": "Music Business Worldwide",
+   "url": "https://www.musicbusinessworldwide.com/umgs-capitol-aims-for-amicable-resolution-in-gotye-vs-doechii-dispute-as-top-dawg-entertainment-claims-it-learned-sample-hadnt-been-paid-for-only-after-reading-the-lawsuit/"
+  }
+ ],
+ "craft": {
+  "body": "This week's dialogue debate comes down to one habit: judge the final mix on the system your audience will use. Before you print, play the key scenes on a TV or laptop at couch distance, at a normal home level, with captions off, and note every line you have to strain for.\n\nFix those on the dialogue, not with a blanket boost: a little more level on the line, less music or effects under it, or less compression on the bed. Keep a cheap TV or small speaker permanently wired into your monitor controller so this check costs you two minutes, not a trip to the living room.",
+  "title": "Do the last check where the audience listens"
+ }
+}
