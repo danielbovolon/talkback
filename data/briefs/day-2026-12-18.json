@@ -1,0 +1,318 @@
+{
+ "period": "day",
+ "key": "2026-12-18",
+ "label": "Fri 18 Dec 2026",
+ "range": "16 Dec – 18 Dec 2026",
+ "generated": "2026-12-18T12:24:41+01:00",
+ "auto": true,
+ "headline": "Today's sound headlines",
+ "lead": "30 new stories from 18 sound and audio news sources over the last 48 hours, including Sound On Sound, Production Expert, ProSoundWeb, FOH, TPi and 13 more. This edition is assembled automatically from the outlets' own feeds: titles and summaries are theirs, sorted into sections. Open a story for the full article.",
+ "items": [
+  {
+   "cat": "plugins",
+   "signal": 2,
+   "auto": true,
+   "date": "2026-12-18",
+   "title": "Tape Theory from Modbap",
+   "take": "Modbap have just introduced the third plug-in in their oneTHNG series, and as its name suggests, its focus is on tape emulation.",
+   "source": "Sound On Sound",
+   "url": "https://www.soundonsound.com/news/tape-theory-modbap"
+  },
+  {
+   "cat": "software",
+   "signal": 2,
+   "auto": true,
+   "date": "2026-12-18",
+   "title": "Avid Pro Tools Import Audio Issue With Latest macOS Updates",
+   "take": "Avid has posted an urgent announcement confirming an issue importing audio in Pro Tools when running the latest macOS updates: macOS Sequoia 15.8.4, macOS Tahoe 26.7.4, and macOS Golden Gate 27.3. We have the details.",
+   "source": "Production Expert",
+   "url": "https://www.production-expert.com/production-expert-1/avid-pro-tools-import-audio-issue-with-latest-macos-updates"
+  },
+  {
+   "cat": "live",
+   "signal": 2,
+   "auto": true,
+   "date": "2026-12-17",
+   "title": "Henderson Names Kevin Butler Senior Acoustics Consulting Manager",
+   "take": "Veteran of the company since 2013 focusing on building owners with large, multi-site portfolios, including healthcare systems, higher education campuses, performing arts and venue operators, and corporate workplaces.",
+   "source": "ProSoundWeb",
+   "url": "https://www.prosoundweb.com/henderson-names-kevin-butler-senior-acoustics-consulting-manager/"
+  },
+  {
+   "cat": "live",
+   "signal": 2,
+   "auto": true,
+   "date": "2026-12-18",
+   "title": "Introducing loudbox",
+   "take": "View this post on Instagram A post shared by loudbox (@loudboxlive) Can you tell us a little bit about the foundation of loudbox? Jeremy Lechterman (JL): “loudbox is the result of a deep love of storytelling, collaboration, and creating moments that inspire awe.",
+   "source": "TPi",
+   "url": "https://www.tpimagazine.com/introducing-loudbox/"
+  },
+  {
+   "cat": "live",
+   "signal": 2,
+   "auto": true,
+   "date": "2026-12-18",
+   "title": "Wavy Industries Beacon : Wireless MIDI with sub 1ms latency",
+   "take": "Wavy Industries have announced what they're calling 'ultra-portable ...",
+   "source": "Sonicstate",
+   "url": "https://sonicstate.com/news/2026/12/18/wavy-industries-beacon-/"
+  },
+  {
+   "cat": "plugins",
+   "signal": 2,
+   "auto": true,
+   "date": "2026-12-18",
+   "title": "29 great new sound effects libraries: Electric zaps, dry thunder, underwater soundscapes & much more",
+   "take": "Explore 29 new sound effects libraries, including electric zaps, dry thunder at five distances, guillotines, creature vocals, an army voice plugin, and more:",
+   "source": "A Sound Effect",
+   "url": "https://www.asoundeffect.com/29-new-sound-effects-libraries-electric-zaps-dry-thunder/"
+  },
+  {
+   "cat": "instruments",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-18",
+   "title": "Colorful Tracking Gear: Adding Character In The Recording Phase",
+   "take": "We explore a selection of colorful tracking gear that can add harmonic texture and detail to your vocals, guitars, synths, and drums while recording.",
+   "source": "Gearnews",
+   "url": "https://www.gearnews.com/colorful-tracking-gear-studio/"
+  },
+  {
+   "cat": "live",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-18",
+   "title": "House Democrat Tells Netflix to ‘Cut The Crap,’ Commit to Free World Cup Access",
+   "take": "Rep. Pat Ryan of New York made the demand to co-CEOs of Netflix and the head of FIFA",
+   "source": "TV Technology",
+   "url": "https://www.tvtechnology.com/regulatory-legal/house-democrat-tells-netflix-to-cut-the-crap-commit-to-free-world-cup-access-cup",
+   "free": true
+  },
+  {
+   "cat": "software",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-17",
+   "title": "On FBK’s new release, the techno sound of endurance",
+   "take": "Resistance is a funny thing in music. For whatever politics and substance we wrap around the tracks with text or context or the larger act of being, the riddle in the production is how to encode the message in the sound. FBK's latest techno outing simply exudes resistance, defiance, and survival.",
+   "source": "CDM",
+   "url": "https://cdm.link/fbk-defiance/"
+  },
+  {
+   "cat": "plugins",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-17",
+   "title": "The best paid plugins that became FREE in 2026",
+   "take": "I bought bx_console N a couple of years ago during one of Plugin Alliance’s sales, and I’ve used it quite a bit since then. The same goes for PolyMax by UAD. One more thing they have in common, besides being one of my all-time favorite plugin purchases, is that they’re now 100% free.",
+   "source": "Bedroom Producers Blog",
+   "url": "https://bedroomproducersblog.com/2026/12/17/plugins-that-went-free-2026/",
+   "free": true
+  },
+  {
+   "cat": "live",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-17",
+   "title": "Coda Audio Very Much Alive for Day of the Dead in New York Times Square",
+   "take": "NEW YORK – Audio Duran deployed a Coda Audio system supplied by Eastern Stage Productions to meet the challenges of a celebration of Dia De Los Muertos (Day of the Dead) in Times Square. More details from Coda Audio (www.codaaudio.com): On Oct.",
+   "source": "FOH",
+   "url": "https://fohonline.com/featured/coda-audio-very-much-alive-for-day-of-the-dead-in-new-york-times-square/"
+  },
+  {
+   "cat": "hearing",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-17",
+   "title": "Phonak Government Services Sponsors 322 Veterans’ Wreaths Through Wreaths Across America",
+   "take": "Phonak Government Services has sponsored 322 veterans' wreaths to honor fallen service members at five cemeteries near its Aurora, Ill., headquarters.",
+   "source": "Hearing Review",
+   "url": "https://hearingreview.com/inside-hearing/industry-news/phonak-government-services-sponsors-322-veterans-wreaths-through-wreaths-across-america"
+  },
+  {
+   "cat": "gear",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-18",
+   "title": "“Masters of their craft”: Jam and Lewis to be honoured by Recording Academy during Grammys week",
+   "take": "Duo have had sixteen US Number Ones",
+   "source": "MusicRadar",
+   "url": "https://www.musicradar.com/artists/producers-engineers/masters-of-their-craft-jimmy-jam-and-terry-lewis-to-be-honoured-by-recording-academy-during-grammys-week"
+  },
+  {
+   "cat": "post",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-18",
+   "title": "Voigtländer SEPTON 40mm F2 for Leica M Announced – 23.2mm Short, 120g",
+   "take": "Cosina adds a Leica M-mount version of the Voigtländer SEPTON 40mm F2 Aspherical: 23.2mm long, 120g, 39mm filters, coming January 2027.",
+   "source": "CineD",
+   "url": "https://www.cined.com/voigtlander-septon-40mm-f2-for-leica-m-announced-23-2mm-short-120g/"
+  },
+  {
+   "cat": "industry",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-18",
+   "title": "National Consumers League Presses Disclosure of Great Divide Act Supporters’ Ties to Live Nation",
+   "take": "The National Consumers League cautioned the Senate about the lack of transparency surrounding ticket reform advocates’ connections to Live Nation. These ties come to light amid another push for ticket resale caps in Massachusetts.",
+   "source": "Digital Music News",
+   "url": "https://www.digitalmusicnews.com/2026/12/17/ncl-live-nation-ties-to-resale-act/"
+  },
+  {
+   "cat": "instruments",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-18",
+   "title": "Harmony Hands Lets Kids Make Music With Hand Gestures",
+   "take": "Harmony Hands turns an iPhone, iPad or computer camera into a gesture-controlled musical instrument for children, with six sounds, beat loops, recording tools and on-device hand tracking.… Read More Harmony Hands Lets Kids Make Music With Hand Gestures",
+   "source": "Synthtopia",
+   "url": "https://www.synthtopia.com/content/2026/12/17/harmony-hands-lets-kids-make-music-with-hand-gestures/"
+  },
+  {
+   "cat": "software",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-18",
+   "title": "Fingerlab Phynth: an FM synth for iOS/macOS with a physics and Aphex Twin twist",
+   "take": "Fingerlab Phynth is a new playful FM Synthesizer app and AUv3 plugin for iOS and macOS with a physics and Aphex Twin twist. The French developer Fingerlab has a fondness for physics. With Musycs2, they [...]",
+   "source": "Synth Anatomy",
+   "url": "https://synthanatomy.com/2026/12/fingerlab-phynth-an-fm-synth-for-ios-macos-with-a-physics-and-aphex-twin-twist.html"
+  },
+  {
+   "cat": "industry",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-17",
+   "title": "Live Nation and Ticketmaster ask court to let them appeal BOTS Act ruling now, arguing it ‘will shape the obligations of every company that operates an online ticket marketplace’",
+   "take": "The companies want the Ninth Circuit to decide whether multi-account buying counts as circumvention. Source",
+   "source": "Music Business Worldwide",
+   "url": "https://www.musicbusinessworldwide.com/live-nation-and-ticketmaster-ask-court-to-let-them-appeal-bots-act-ruling-now-arguing-it-will-shape-the-obligations-of-every-company-that-operates-an-online-ticket-marketplace/"
+  },
+  {
+   "cat": "software",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-17",
+   "title": "ProChase Locks External Video Playback To Any DAW That Sends MIDI Time Code",
+   "take": "Palma Studio has announced ProChase, an external video player for Windows and macOS. It reads MIDI Time Code (MTC) from your DAW and plays picture locked to the session. It's designed for sound-for-picture work in DAWs that don't have their own video track.",
+   "source": "Production Expert",
+   "url": "https://www.production-expert.com/production-expert-1/prochase-locks-external-video-playback-to-any-daw-that-sends-midi-time-code"
+  },
+  {
+   "cat": "software",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-17",
+   "title": "Extron Updates Graphical User Interface (GUI) Design Guide",
+   "take": "The revised resource covers interface organization, touchscreen layouts, navigation and design practices for AV control systems.",
+   "source": "ProSoundWeb",
+   "url": "https://www.prosoundweb.com/extron-updates-graphical-user-interface-gui-design-guide/"
+  },
+  {
+   "cat": "gear",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-17",
+   "title": "Acon Digital release Mix & Mastering Suite 2",
+   "take": "Said to “reengineer how digital audio is processed”, Acon Digital's new tech has apparently produced 25–44 dB less aliasing than 8× oversampling in the company’s own tests, as well as only requiring around a third of the processing power.",
+   "source": "Sound On Sound",
+   "url": "https://www.soundonsound.com/news/acon-digital-release-mix-mastering-suite-2"
+  },
+  {
+   "cat": "live",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-18",
+   "title": "MA Lighting and Ambersphere to host a three day event for aspiring programmers",
+   "take": "Ambersphere and MA Lighting look forward to January where both companies will host a 3-day programming experience, culminating in participants showcasing their work to a room full of industry experts and potential future employers.",
+   "source": "TPi",
+   "url": "https://www.tpimagazine.com/ma-lighting-and-ambersphere-to-host-a-three-day-event-for-aspiring-programmers/"
+  },
+  {
+   "cat": "instruments",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-18",
+   "title": "Selected Ambient Words: Aphex Twin and the Portal to Acid Cornwall : Authorized Biography coming in 2027",
+   "take": "It's just been announced that an <a href=\"https://www.waterstones.com/book/selected-ambient-words/john-doran/97813996...",
+   "source": "Sonicstate",
+   "url": "https://sonicstate.com/news/2026/12/18/aphex-twin-authorized-biography-coming-in-2027-/"
+  },
+  {
+   "cat": "gear",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-17",
+   "title": "The Best DJ Gear of 2026: 5 of the Top Turntables, Controllers and Mixers",
+   "take": "Whether you’re a seasoned pro or just getting started, you want the best you can get. This is the best DJ gear of 2026.",
+   "source": "Gearnews",
+   "url": "https://www.gearnews.com/the-best-dj-gear-of-2026-dj/"
+  },
+  {
+   "cat": "live",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-17",
+   "title": "Gray Media, Sinclair to Swap Stations in 6 Markets",
+   "take": "Neither broadcaster will pay cash considerations, with FCC approval expected in the first half of 2027",
+   "source": "TV Technology",
+   "url": "https://www.tvtechnology.com/business/gray-media-sinclair-to-swap-stations-in-6-markets"
+  },
+  {
+   "cat": "live",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-17",
+   "title": "Mix3 Sound Solves Feedback Challenges at Centro de Esperanza Familiar Church with EAW AC6 Columns",
+   "take": "MIAMI GARDENS, FL – Before its sound upgrade, Centro de Esperanza Familiar Church dealt with feedback during services because its loudspeakers sat close to the pastor.",
+   "source": "FOH",
+   "url": "https://fohonline.com/featured/mix3-sound-solves-feedback-challenges-at-centro-de-esperanza-familiar-church-with-eaw-ac6-columns/"
+  },
+  {
+   "cat": "plugins",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-17",
+   "title": "Native Instruments’ Skanner XT synth is down to $5 at Plugin Boutique",
+   "take": "Native Instruments’ Skanner XT is a cool sound design instrument that uses two oscillators to scan back and forth through a sample. The synth normally costs $49, but you can get it for $5 at Plugin Boutique until January 4th. Well, this was quite a blast from the past for me.",
+   "source": "Bedroom Producers Blog",
+   "url": "https://bedroomproducersblog.com/2026/12/17/native-instruments-skanner-xt-deal/"
+  },
+  {
+   "cat": "hearing",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-16",
+   "title": "Cilcare Receives Clinical Trial Authorization for CIL001 Phase 1b/2a Study Targeting Cochlear Synaptopathy",
+   "take": "Cilcare has received European Clinical Trial Authorization to begin the Phase 1b/2a Respland study evaluating CIL001, a novel injectable treatment targeting cochlear synaptopathy in patients with type 2 diabetes.",
+   "source": "Hearing Review",
+   "url": "https://hearingreview.com/inside-hearing/research/cilcare-receives-clinical-trial-authorization-for-cil001-phase-1b-2a-study-targeting-cochlear-synaptopathy"
+  },
+  {
+   "cat": "gear",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-18",
+   "title": "“How does one write the biography of a character who doesn’t exist?”: Aphex Twin is getting an authorized biography for the first time",
+   "take": "John Doran's Selected Ambient Words: Aphex Twin and the Portal to Acid Cornwall will be published in late 2027",
+   "source": "MusicRadar",
+   "url": "https://www.musicradar.com/artists/how-does-one-write-the-biography-of-a-character-who-doesnt-exist-aphex-twin-is-getting-an-authorized-biography-for-the-first-time"
+  },
+  {
+   "cat": "post",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-18",
+   "title": "Google Flow Agent Makes 60-Second Multi-Shot Videos, Lyria 4 Adds Song Editing",
+   "take": "Google has rebuilt the agent inside Google Flow, and it now plans, generates, scores and edits multi-shot videos up to 60 seconds in a single chat thread.",
+   "source": "CineD",
+   "url": "https://www.cined.com/google-flow-agent-makes-60-second-multi-shot-videos-lyria-4-adds-song-editing/"
+  }
+ ],
+ "craft": {
+  "title": "Know what still works when the cloud is down",
+  "body": "This week a hearing-aid maker's outage stopped fittings and apps, and new free plugins arrived tied to a vendor account. Both are fine until the server you depend on is unavailable on the day you need it.\n\nOnce a quarter, take your main laptop offline and open a typical session: note which plugins, licences and apps fail, and fix the ones that would stop a job. Keep offline licence files where vendors offer them, keep installers for the versions you actually use, and know how long each account-based licence works without checking in."
+ }
+}
