@@ -1,0 +1,171 @@
+{
+ "key": "2026-12-19",
+ "label": "Sat 19 Dec 2026",
+ "generated": "2026-12-19T11:49:47+01:00",
+ "auto": true,
+ "lesson": {
+  "title": "Reverb and delay design",
+  "topic": "Processing",
+  "level": "core",
+  "summary": "Artificial reverb and delay are built from delayed copies of a signal. Pre-delay sets the gap before the reverb starts, early reflections suggest the size and shape of the space, and decay time and damping set how long the tail lasts and how its tone changes. In a delay, feedback sets how quickly the repeats die away.",
+  "body": "In a real room, the direct sound arrives first, then a set of early reflections, then a dense, decaying tail. Reverb plugins copy this structure. Pre-delay sets the gap between the direct sound and the start of the reverb. In concert-hall acoustics, the gap before the first reflection is called the initial time delay gap. Sound travels about 34 cm per millisecond, so a reflection with 6.86 m of extra path arrives 20 ms after the direct sound. Longer pre-delay keeps a vocal or dialogue line clear of its reverb, and makes a space feel larger without a longer tail.\n\nEarly reflections, roughly the first 50 to 80 ms, tell the ear about the size and shape of the space and the source's position in it. Decay time is usually given as RT60, the time for the tail to fall by 60 dB. Damping makes high frequencies die away faster than low ones, as air and soft surfaces do in real rooms. More damping gives a darker, more natural tail that sits behind the mix. Many reverbs also have a bass multiplier for the decay at low frequencies. Diffusion sets how quickly the echoes blur into a smooth tail.\n\nA feedback delay sends part of its output back to its input. With feedback gain g, each repeat is 20·log10(g) dB below the last. At 50% (g = 0.5) each repeat is about 6 dB down, so it takes about 10 repeats to fall 60 dB. With a 375 ms delay that is about 3.7 s. Gain at or above 1 never decays and runs away. Short delays with feedback form a feedback comb filter with resonant peaks every 1/t Hz. A 5 ms loop rings at 200, 400, 600 Hz and so on, which is the metallic tone of flanging and of a badly tuned reverb. Algorithmic reverbs avoid this by mixing many such loops of unrelated lengths, as in Schroeder designs and feedback delay networks.\n\nIn practice, set the pre-delay first, then the decay, then the damping. For music, delay times are often set to tempo: a quarter note at 100 BPM is 600 ms. In post, match a reverb to the location by its early reflections and decay, and use damping so ADR sits with production dialogue. Live, keep reverb tails short in reverberant venues, because the room adds its own decay.",
+  "keyPoints": [
+   "Pre-delay: gap before the reverb; about 2.9 ms per metre of extra path.",
+   "Early reflections give size, shape and position cues.",
+   "RT60 is the time for the tail to fall by 60 dB.",
+   "Damping shortens the high-frequency decay.",
+   "Each repeat falls by 20·log10(g) dB; g = 0.5 gives about 6 dB per repeat.",
+   "A short feedback loop rings at multiples of 1/t."
+  ],
+  "sayIt": "The gap before the reverb lets your voice speak clearly first, and then the space blooms behind it.",
+  "inPractice": "On a dry vocal, set a plate to 2 s decay and sweep the pre-delay from 0 to 60 ms. Note where the words stay clear but the space still feels joined to the voice, then adjust the damping until the tail stops competing with the consonants.",
+  "mistake": "People often lengthen the decay to make a space sound bigger, and the mix turns muddy. Pre-delay and early reflections convey size more cleanly; keep the tail only as long as the tempo or scene allows.",
+  "terms": [
+   {
+    "term": "Pre-delay",
+    "def": "The time between the direct sound and the start of the reverb."
+   },
+   {
+    "term": "Early reflections",
+    "def": "The first distinct reflections, roughly within 50–80 ms, which give cues about the size and shape of a space."
+   },
+   {
+    "term": "RT60",
+    "def": "The time it takes for the reverb tail to decay by 60 dB."
+   },
+   {
+    "term": "Damping",
+    "def": "A control that makes high frequencies decay faster than low frequencies."
+   },
+   {
+    "term": "Feedback",
+    "def": "The part of a delay's output fed back to its input, which sets how many repeats you hear."
+   },
+   {
+    "term": "Initial time delay gap",
+    "def": "In concert-hall acoustics, the time between the direct sound and the first reflection."
+   }
+  ]
+ },
+ "quiz": {
+  "questions": [
+   {
+    "level": "advanced",
+    "topic": "Reverb & delay",
+    "q": "A delay is set to 375 ms with 50% feedback (each repeat at half the amplitude of the last). Roughly how long does it take for the repeats to fall by 60 dB?",
+    "options": [
+     "About 1.9 seconds",
+     "About 0.75 seconds",
+     "About 3.7 seconds",
+     "About 7.5 seconds"
+    ],
+    "answer": 2,
+    "explain": "Each repeat is 20·log10(0.5) ≈ −6 dB, so 60 dB needs about 10 repeats. 10 × 375 ms ≈ 3.7 s. The trap is to treat 50% as a 3 dB drop per repeat."
+   },
+   {
+    "level": "advanced",
+    "topic": "Reverb & delay",
+    "q": "A 5 ms delay is fed back on itself with high positive feedback. At which frequencies does it resonate?",
+    "options": [
+     "100 Hz, 300 Hz, 500 Hz and so on",
+     "5 kHz only",
+     "200 Hz, 400 Hz, 600 Hz and so on",
+     "500 Hz, 1 kHz, 1.5 kHz and so on"
+    ],
+    "answer": 2,
+    "explain": "A feedback comb filter reinforces frequencies whose period fits the loop a whole number of times: f = n/t = n × 200 Hz. The odd-multiple series at 100, 300, 500 Hz is where a negative-feedback loop would peak."
+   },
+   {
+    "level": "advanced",
+    "topic": "Immersive",
+    "q": "You change a dialogue object's binaural render mode from Mid to Near. What changes when the mix plays on a 7.1.4 speaker system?",
+    "options": [
+     "Nothing: the setting only affects the binaural headphone render",
+     "The object moves closer to the centre speaker",
+     "The object gets less reverb in all speakers",
+     "The object is routed to the bed instead"
+    ],
+    "answer": 0,
+    "explain": "Binaural render mode is metadata used only by the headphone renderer. Speaker playback ignores it, so check it on headphones."
+   },
+   {
+    "level": "intermediate",
+    "topic": "Delay & time",
+    "q": "A song runs at 100 BPM. What delay time gives a quarter-note echo?",
+    "options": [
+     "300 ms",
+     "600 ms",
+     "450 ms",
+     "1.2 s"
+    ],
+    "answer": 1,
+    "explain": "One beat is 60 / 100 = 0.6 s. The other options are an eighth note (300 ms), a dotted eighth (450 ms) and a half note (1.2 s)."
+   },
+   {
+    "level": "intermediate",
+    "topic": "Live sound",
+    "q": "In a gradient cardioid sub pair, how is the rear sub set compared with the front sub?",
+    "options": [
+     "Polarity reversed and delayed by the spacing divided by c",
+     "Same polarity and no delay",
+     "Same polarity and 10 dB quieter",
+     "Polarity reversed with no delay"
+    ],
+    "answer": 0,
+    "explain": "Delay lines up the arrivals behind the array, and the polarity flip makes them cancel there."
+   },
+   {
+    "level": "intermediate",
+    "topic": "Psychoacoustics",
+    "q": "You balance a mix at a very low monitoring level, then play it loud. What usually happens and why?",
+    "options": [
+     "It sounds thinner, because the ear is less sensitive to treble at high levels",
+     "Nothing, because the ear's frequency response doesn't depend on level",
+     "Bass and extreme treble sound louder than you intended, because the ear's sensitivity at the extremes rises faster with level than in the midrange",
+     "The stereo image narrows, because ILD cues shrink at high levels"
+    ],
+    "answer": 2,
+    "explain": "Equal-loudness contours (ISO 226) are much steeper at low frequencies and quiet levels. At low volume you push up the lows to compensate, so they come out too big when played loud."
+   },
+   {
+    "level": "basic",
+    "topic": "Reverb & delay",
+    "q": "What does RT60 describe?",
+    "options": [
+     "The time before the first reflection arrives",
+     "The time it takes for the reverb to decay by 60 dB",
+     "The reverb level 60 ms after the direct sound",
+     "The time it takes for the reverb to build to full level"
+    ],
+    "answer": 1,
+    "explain": "RT60 is the standard measure of decay time: how long the sound takes to fall by 60 dB after the source stops."
+   },
+   {
+    "level": "basic",
+    "topic": "Live sound",
+    "q": "In an end-fire sub array, which way do the subwoofers face?",
+    "options": [
+     "Alternately forwards and backwards",
+     "All towards the audience",
+     "All towards the stage",
+     "Sideways, towards the walls"
+    ],
+    "answer": 1,
+    "explain": "All end-fire elements face forward with the same polarity. Only spacing and delay create the directivity."
+   },
+   {
+    "level": "basic",
+    "topic": "Synthesis",
+    "q": "Which basic oscillator waveform contains only odd harmonics?",
+    "options": [
+     "Sawtooth",
+     "Sine",
+     "Square",
+     "White noise"
+    ],
+    "answer": 2,
+    "explain": "A square wave contains only odd harmonics, falling at 1/n. A sawtooth contains all harmonics, a sine has none, and noise has no harmonic series at all."
+   }
+  ]
+ }
+}

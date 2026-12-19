@@ -1,0 +1,321 @@
+{
+ "period": "day",
+ "key": "2026-12-19",
+ "label": "Sat 19 Dec 2026",
+ "range": "17 Dec – 19 Dec 2026",
+ "generated": "2026-12-19T11:49:47+01:00",
+ "auto": true,
+ "headline": "Today's sound headlines",
+ "lead": "30 new stories from 18 sound and audio news sources over the last 48 hours, including Sound On Sound, Production Expert, ProSoundWeb, FOH, TV Technology and 13 more. This edition is assembled automatically from the outlets' own feeds: titles and summaries are theirs, sorted into sections. Open a story for the full article.",
+ "items": [
+  {
+   "cat": "plugins",
+   "signal": 2,
+   "auto": true,
+   "date": "2026-12-19",
+   "title": "6 Free PSP Plugins for 2026: EQ, Reverb, Delay, Metering",
+   "take": "This week, from our free plugins page, we are profiling 6 free plugins from PSPaudioware: a classic British EQ, chamber reverb, piano reverb, step delay, 31-band spectrum analyser, and stereo XY analyser.",
+   "source": "Production Expert",
+   "url": "https://www.production-expert.com/production-expert-1/6-free-psp-plugins-for-2026-eq-reverb-delay-metering",
+   "free": true
+  },
+  {
+   "cat": "instruments",
+   "signal": 2,
+   "auto": true,
+   "date": "2026-12-19",
+   "title": "Studiomood introduce VolumeKeys",
+   "take": "Studiomood’s latest release aims to tackle a common problem faced by Mac users, and allows the volume shortcut keys on their keyboard to take control over the level of Core Audio output devices.",
+   "source": "Sound On Sound",
+   "url": "https://www.soundonsound.com/news/studiomood-introduce-volumekeys"
+  },
+  {
+   "cat": "live",
+   "signal": 2,
+   "auto": true,
+   "date": "2026-12-18",
+   "title": "Digital Audio Denmark Adds AVB MILAN & Extended DADlink Functionality To Three Product Series",
+   "take": "Update for Thunder | Core, Penta and AX32 audio interfaces includes a new 64-channel AVB MILAN card along with revised DADman control software and device firmware.",
+   "source": "ProSoundWeb",
+   "url": "https://www.prosoundweb.com/digital-audio-denmark-adds-avb-milan-extended-dadlink-functionality-to-three-product-series/"
+  },
+  {
+   "cat": "science",
+   "signal": 2,
+   "auto": true,
+   "date": "2026-12-18",
+   "title": "Scientists reveal the hidden cost of losing weight too quickly",
+   "take": "Losing weight too quickly could mean sacrificing more than just unwanted fat. Researchers discovered that protein accounted for more than twice the proportion of early weight loss in men following a severely calorie-restricted diet compared with a more moderate diet.",
+   "source": "ScienceDaily (hearing)",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261216074037.htm"
+  },
+  {
+   "cat": "post",
+   "signal": 2,
+   "auto": true,
+   "date": "2026-12-18",
+   "title": "Engineers create revolutionary new sound technology that could transform music",
+   "take": "Researchers have developed a revolutionary speaker technology that manipulates sound waves in the air to produce rich, immersive audio effects without moving parts. The innovation could open up an entirely new frontier in music production and performance.",
+   "source": "ScienceDaily (acoustics)",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261217005658.htm"
+  },
+  {
+   "cat": "live",
+   "signal": 2,
+   "auto": true,
+   "date": "2026-12-19",
+   "title": "Tunisia’s Fabrika Festival Featured KV2 Audio Systems",
+   "take": "MONASTIR, Tunisia – The 14th annual Fabrika Festival, which ran from Nov. 5-9, 2026 at a new location in Tunisia, featured three stages, all of which were equipped with KV2 Audio systems.",
+   "source": "FOH",
+   "url": "https://fohonline.com/featured/tunisias-fabrika-festival-featured-kv2-audio-systems/"
+  },
+  {
+   "cat": "plugins",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-18",
+   "title": "Get Universal Audio’s $99 Topline Vocal Tune for FREE through December 31",
+   "take": "You can get Topline Vocal Tune, Universal Audio’s $99 real-time pitch-correction plugin, for free through December 31. It’s that time of year when we’ve come to expect deals like this one.",
+   "source": "Bedroom Producers Blog",
+   "url": "https://bedroomproducersblog.com/2026/12/18/universal-audio-topline-vocal-tune/",
+   "free": true
+  },
+  {
+   "cat": "software",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-18",
+   "title": "Native Instruments Massive XL Update Brings MPE to the Bass Monster – And Now Half Price!",
+   "take": "Native Instruments updates Massive XL with MPE, a faster preset generator and more. Plus it’s 55% off right now.",
+   "source": "Gearnews",
+   "url": "https://www.gearnews.com/native-instruments-massive-xl-synth/"
+  },
+  {
+   "cat": "instruments",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-18",
+   "title": "Baby Audio made an open grid for connecting their DSP, and it’s free now",
+   "take": "BA-Connect is an \"open-world\" playground for combining pattern makers, sound sources, drums, synths, granular sources, modulation, and a deep collection of Baby Audio's effects.",
+   "source": "CDM",
+   "url": "https://cdm.link/baby-audio-made-an-open-grid-for-connecting-their-dsp-and-its-free-now/",
+   "free": true
+  },
+  {
+   "cat": "live",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-18",
+   "title": "Starkey and Med-El Expand DualSync Partnership to Android Users",
+   "take": "Starkey and Med-El have expanded their DualSync partnership to bring synchronized bimodal wireless audio streaming to Android users.",
+   "source": "Hearing Review",
+   "url": "https://hearingreview.com/hearing-products/hearing-aids/starkey-and-med-el-expand-dualsync-partnership-to-android-users"
+  },
+  {
+   "cat": "live",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-18",
+   "title": "Tegna Names John Treviño GM of WBNS Columbus",
+   "take": "Will continue on as GM of station group’s WKYC Cleveland",
+   "source": "TV Technology",
+   "url": "https://www.tvtechnology.com/business/people/tegna-names-john-trevino-as-gm-of-wbns-columbus"
+  },
+  {
+   "cat": "instruments",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-18",
+   "title": "Merry Synthmas 2026! Obscure Holiday Classics : More obscure synth ditties for your festivities",
+   "take": "For the past few holiday seasons I've been covering obscure Christmas songs t...",
+   "source": "Sonicstate",
+   "url": "https://sonicstate.com/news/2026/12/18/merry-synthmas-2026-obscure-holiday-classics/"
+  },
+  {
+   "cat": "instruments",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-19",
+   "title": "It’s mono, yo! Converts Sample Packs To Mono For Hardware Samplers",
+   "take": "It's mono, yo! is an open-source Mac utility that batch-converts WAV and AIFF samples to mono, preserving folder structures and offering control over format, bit depth and sample rate.… Read More It’s mono, yo! Converts Sample Packs To Mono For Hardware Samplers",
+   "source": "Synthtopia",
+   "url": "https://www.synthtopia.com/content/2026/12/18/its-mono-yo-converts-sample-packs-to-mono-for-hardware-samplers/"
+  },
+  {
+   "cat": "plugins",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-19",
+   "title": "Klevgrand OneShot2: drum sampler plugin taken to the next level with motion – now for iPadOS",
+   "take": "Klevgrand OneShot2 is the next generation of its drum sampler plugin for macOS and Windows, featuring an all-new motion engine and more. Update: Klevgrand OneShot2 is now available for iPadOS for $19,99 on the Apple [...]",
+   "source": "Synth Anatomy",
+   "url": "https://synthanatomy.com/2026/12/klevgrand-oneshot2-drum-sampler-plugin.html"
+  },
+  {
+   "cat": "industry",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-19",
+   "title": "EMPIRE Sues Create Music Group Over Lucki’s Early Catalog, Claiming Exclusive Rights to Four Releases",
+   "take": "The legal tangle around Lucki just picked up a second front. EMPIRE Distribution filed a federal complaint on December 17 against Create Music Group, Inc. and Create Capital Holdings, LLC in the Central District of California.",
+   "source": "Digital Music News",
+   "url": "https://www.digitalmusicnews.com/2026/12/18/empire-create-lawsuit-rapper-lucki-recordings/"
+  },
+  {
+   "cat": "industry",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-18",
+   "title": "Universal sues mushroom coffee brand Ryze over ‘hundreds’ of unlicensed uses of its music in social media ads",
+   "take": "The lawsuit is the latest in a series of cases brought by music companies against brands over music used in social media marketing. Source",
+   "source": "Music Business Worldwide",
+   "url": "https://www.musicbusinessworldwide.com/universal-music-sues-mushroom-coffee-brand-ryze-over-hundreds-of-unlicensed-uses-of-its-music-in-social-media-ads/"
+  },
+  {
+   "cat": "live",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-18",
+   "title": "“Heartbroken”: Sex Pistols cancel final dates of their (final?) tour",
+   "take": "Steve Jones hasn’t recovered in time",
+   "source": "MusicRadar",
+   "url": "https://www.musicradar.com/artists/shows-festivals/heartbroken-sex-pistols-cancel-final-dates-of-their-final-tour"
+  },
+  {
+   "cat": "ai",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-18",
+   "title": "From Course to Daily Practice: Philip Bloom’s Filmmaking Masterclass App Launches",
+   "take": "Philip Bloom’s MZed course “Filmmaking for Photographers” is now an app. Philip Bloom’s Filmmaking Masterclass cuts the course into 54 short lessons and puts them into a personal daily plan, with shooting exercises and an AI coach that gives feedback on the footage you upload.",
+   "source": "CineD",
+   "url": "https://www.cined.com/from-course-to-daily-practice-philip-blooms-filmmaking-masterclass-app-launches/"
+  },
+  {
+   "cat": "live",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-18",
+   "title": "DirectOut Handles PA Processing For Rick Astley’s “Swinging Christmas” At Royal Albert Hall In London",
+   "take": "A PRODIGY.MP served as the central processor in the system drive rack, connecting the front of house Yamaha RIVAGE PM5 console with the venue’s d&b audiotechnik PA.",
+   "source": "ProSoundWeb",
+   "url": "https://www.prosoundweb.com/directout-handles-pa-processing-for-rick-astleys-swining-christmas-at-royal-albert-hall-in-london/"
+  },
+  {
+   "cat": "ai",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-18",
+   "title": "Braus From Forte: AI Workers That Handle The Session Admin Inside Your DAW",
+   "take": "Forte is known for their automated mix prep and stem delivery. With Braus, they're going one step further by providing AI workers that can run Pro Tools, Logic Pro, Ableton Live and Fender Studio Pro (formerly Studio One) on your Mac with a simple set of instructions.",
+   "source": "Production Expert",
+   "url": "https://www.production-expert.com/production-expert-1/braus-from-forte-ai-workers-that-handle-the-session-admin-inside-your-daw"
+  },
+  {
+   "cat": "ai",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-17",
+   "title": "SOS For Artists launch Release Plan",
+   "take": "Driven by direct artist feedback, the new streamlined tier combines LANDR’s Grammy-trusted AI mastering with unlimited global distribution — and you keep 100% of your royalties.",
+   "source": "Sound On Sound",
+   "url": "https://www.soundonsound.com/news/sos-artists-launch-release-plan"
+  },
+  {
+   "cat": "live",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-19",
+   "title": "DAD Enhances Thunder | Core, Penta and AX32 Product Lines",
+   "take": "Copenhagen, Denmark-based Digital Audio Denmark [DAD] noted that AVB MILAN Ethernet connectivity is now available for the brand’s audio interfaces, including the Thunder | Core series, Penta series, and AX32 via a new 64 channel AVB MILAN Card and free corresponding updates to the brand’s DADman…",
+   "source": "FOH",
+   "url": "https://fohonline.com/blogs/new-gear/dad-enhances-thunder-core-penta-and-ax32-product-lines/"
+  },
+  {
+   "cat": "hearing",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-18",
+   "title": "Amplifon Earns Historic Brand of National Interest Designation in Italy",
+   "take": "The official designation recognizes Amplifon's 75-year industrial heritage in Italy.",
+   "source": "Hearing Review",
+   "url": "https://hearingreview.com/inside-hearing/industry-news/amplifon-earns-historic-brand-of-national-interest-designation-in-italy"
+  },
+  {
+   "cat": "instruments",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-18",
+   "title": "Best Software Synths of 2026",
+   "take": "Vibe coding hasn’t killed the plugin industry yet. These are the best software synths of 2026 - and boy do they sound amazing.",
+   "source": "Gearnews",
+   "url": "https://www.gearnews.com/best-software-synths-of-2026-synth/"
+  },
+  {
+   "cat": "plugins",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-18",
+   "title": "IK Multimedia’s $99.99 LO-FI Punch plugin is FREE with a newsletter signup",
+   "take": "Sign up for IK Multimedia’s newsletter, and you can get LO-FI Punch, the company’s lo-fi multi-effect plugin, for free. If you go straight to the LO-FI Punch product page, you’ll see the regular $99.99 price.",
+   "source": "Bedroom Producers Blog",
+   "url": "https://bedroomproducersblog.com/2026/12/18/ik-multimedias-lofi-punch/",
+   "free": true
+  },
+  {
+   "cat": "live",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-18",
+   "title": "4TheWall, BirdDog Join AIMS Alliance",
+   "take": "Companies join a growing roster of members focused on driving IPMX adoption",
+   "source": "TV Technology",
+   "url": "https://www.tvtechnology.com/infrastructure/ip-networking/4thewall-birddog-join-aims-alliance"
+  },
+  {
+   "cat": "instruments",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-18",
+   "title": "An Interview with Blue Lantern Modules : Flavio & Onion's New Digital Modules",
+   "take": "Something interesting is happening at https://www.bluelanternstore.com/</...",
+   "source": "Sonicstate",
+   "url": "https://sonicstate.com/news/2026/12/18/an-interview-with-blue-lantern-modules/"
+  },
+  {
+   "cat": "plugins",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-19",
+   "title": "Mewlure Is A Free One-Knob Ambient Reverb Plug-In",
+   "take": "Cat Psychedelia’s free Mewlure ambient reverb uses one DIVE control to shape space, decay and pitch movement, with 36 presets, fine-tuning controls, and AU and VST3 support for macOS and Windows.… Read More Mewlure Is A Free One-Knob Ambient Reverb Plug-In",
+   "source": "Synthtopia",
+   "url": "https://www.synthtopia.com/content/2026/12/18/mewlure-is-a-free-one-knob-ambient-reverb-plug-in/",
+   "free": true
+  },
+  {
+   "cat": "plugins",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-19",
+   "title": "Unfiltered Audio Haze: a creative FX plugin for multimodal sonic explorations – now for iOS",
+   "take": "Unfiltered Audio Haze is a creative FX plugin for macOS and Win, featuring tape, granular, and spectral modes for deep sonic exploration Update: Haze is now available for iOS on the Apple App Store at [...]",
+   "source": "Synth Anatomy",
+   "url": "https://synthanatomy.com/2026/12/unfiltered-audio-haze-a-creative-fx-plugin-for-multimodal-sonic-explorations.html"
+  },
+  {
+   "cat": "industry",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-19",
+   "title": "Today in Social Media Copyright Lawsuits: Universal Music Sues Mushroom Coffee Maker Ryze Over ‘Hundreds of Unauthorized Uses of Its Music’",
+   "take": "Today in social media copyright lawsuits: Universal Music Group (UMG) has slapped mushroom coffee company Ryze with an infringement complaint for allegedly using protected music in Instagram and TikTok promo videos without authorization.",
+   "source": "Digital Music News",
+   "url": "https://www.digitalmusicnews.com/2026/12/18/universal-music-ryze-lawsuit/"
+  }
+ ],
+ "craft": {
+  "body": "This month's alliance of SFX libraries is a reminder that field recordings and designed sounds have real value, including as AI training data.\n\nKeep a simple register of your original recordings: date, place, gear, and who holds rights. When you deliver sounds to a client, say in writing whether they get a licence for this production only or full ownership. It is the same discipline the big libraries use, scaled to one person.",
+  "title": "Treat your own recordings as assets"
+ }
+}
