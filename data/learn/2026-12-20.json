@@ -1,0 +1,167 @@
+{
+ "key": "2026-12-20",
+ "label": "Sun 20 Dec 2026",
+ "generated": "2026-12-20T11:53:26+01:00",
+ "auto": true,
+ "lesson": {
+  "title": "Dolby Atmos: beds, objects and re-renders",
+  "topic": "Film and post",
+  "level": "deeper",
+  "summary": "Dolby Atmos mixes combine beds, which are channel-based stems tied to fixed speaker positions, with objects, which are audio plus position metadata. A renderer turns both into speaker feeds or a binaural headphone signal at playback, so one master can play on many speaker layouts.",
+  "body": "A bed is a channel-based stem, up to 7.1.2: L, R, C, LFE, two side surrounds, two rear surrounds and two top surrounds. Each bed channel goes to a fixed place. Beds suit ambiences, music stems and anything you would mix in channels anyway. The LFE channel exists only in a bed. An object is a mono signal with metadata, mainly X, Y and Z position and size. It has no fixed speaker. The renderer works out which speakers play it, based on the layout in the room.\n\nThe Dolby Atmos Renderer accepts 128 inputs. A typical session uses one 7.1.2 bed (10 channels), which leaves 118 objects. Every extra bed costs inputs: two 7.1.2 beds leave 108. Dialogue is often kept as objects or in the bed centre, depending on the facility and the deliverable. Because the speaker feeds are computed at playback, the same master plays on 7.1.4, 9.1.6 or a soundbar. The master is delivered as an ADM BWF file or a Dolby Atmos master file set. Consumer codecs such as Dolby Digital Plus with Joint Object Coding use spatial coding, which groups objects into a smaller number of elements.\n\nHeadphones get a binaural render. Each object has a binaural render mode: Off, Near, Mid or Far. This setting only changes the headphone render. It does nothing to speaker playback. Near keeps a sound close to the head; Far adds more distance and room. Check the binaural render on real headphones, because many listeners will hear the mix that way.\n\nThe renderer can also make channel-based re-renders, such as 7.1, 5.1 and 2.0. Trim and downmix controls set how heights and surrounds fold into smaller layouts. A standard Lo/Ro stereo downmix (ITU-R BS.775) adds the centre and surrounds to left and right at −3 dB. Lt/Rt instead matrix-encodes surround information for a decoder. Re-renders are where problems appear: dialogue masked by folded-down effects, phasey height content, or a loudness change. Listen to every re-render you deliver and measure its loudness separately.",
+  "keyPoints": [
+   "Bed = channels at fixed positions, up to 7.1.2; object = mono audio + position metadata.",
+   "Renderer: 128 inputs. One 7.1.2 bed (10 ch) leaves 118 objects.",
+   "LFE exists only in a bed; objects have no LFE send.",
+   "Binaural render mode (Off/Near/Mid/Far) affects headphones only.",
+   "Re-renders (5.1, 2.0) depend on trim and downmix settings: always listen to them.",
+   "Lo/Ro stereo adds centre and surrounds at −3 dB."
+  ],
+  "sayIt": "In Atmos, some sounds are locked to channels and others carry their own position, so the same mix adapts to cinemas, living rooms and headphones.",
+  "inPractice": "On your next Atmos mix, solo the 2.0 re-render for a dialogue-heavy scene and compare it with the 7.1.4 playback. Note where effects mask speech and adjust the trims or the object balance, then re-measure loudness on each deliverable.",
+  "mistake": "Assuming the binaural setting also changes the speaker mix. It only changes the headphone render, so judge Near/Mid/Far on headphones, not on the room speakers.",
+  "terms": [
+   {
+    "term": "Bed",
+    "def": "Channel-based stem (up to 7.1.2) with each channel tied to a fixed speaker position."
+   },
+   {
+    "term": "Object",
+    "def": "Mono audio plus metadata (position, size) that the renderer places at playback."
+   },
+   {
+    "term": "Renderer",
+    "def": "Software or hardware that turns beds and object metadata into speaker or headphone feeds."
+   },
+   {
+    "term": "Re-render",
+    "def": "A channel-based version (e.g. 5.1, 2.0) generated from the Atmos mix."
+   },
+   {
+    "term": "ADM BWF",
+    "def": "Broadcast WAV file carrying audio plus Audio Definition Model metadata; a common Atmos master format."
+   }
+  ]
+ },
+ "quiz": {
+  "questions": [
+   {
+    "level": "advanced",
+    "topic": "Immersive",
+    "q": "A Dolby Atmos Renderer session has 128 inputs. You create two 7.1.2 beds, one for music and one for effects. How many objects are left?",
+    "options": [
+     "118",
+     "108",
+     "112",
+     "126"
+    ],
+    "answer": 1,
+    "explain": "Each 7.1.2 bed uses 10 inputs, so 128 − 20 = 108. The trap is remembering '118 objects' as a fixed number; it is only true with a single 7.1.2 bed."
+   },
+   {
+    "level": "advanced",
+    "topic": "Immersive",
+    "q": "In a 5.1 re-render, a dialogue line sits only in the centre channel and peaks at −10 dBFS. With a standard Lo/Ro downmix that adds the centre at −3 dB, what is its peak in the left output?",
+    "options": [
+     "−10 dBFS",
+     "−16 dBFS",
+     "−7 dBFS",
+     "−13 dBFS"
+    ],
+    "answer": 3,
+    "explain": "The centre feeds each side at −3 dB, so −10 − 3 = −13 dBFS. On stereo speakers the two equal feeds rebuild a phantom centre."
+   },
+   {
+    "level": "advanced",
+    "topic": "Live sound",
+    "q": "A two-sub end-fire pair is spaced 1.0 m and delayed correctly for the front (c = 343 m/s). Near which frequency is rear cancellation deepest?",
+    "options": [
+     "About 43 Hz",
+     "About 86 Hz",
+     "About 172 Hz",
+     "About 343 Hz"
+    ],
+    "answer": 1,
+    "explain": "Behind, the arrivals differ by 2d = 2 m. That is half a wavelength when λ = 4 m, so f = 343 / 4 ≈ 86 Hz."
+   },
+   {
+    "level": "intermediate",
+    "topic": "Immersive",
+    "q": "A sound designer wants a sub-heavy explosion to feed the LFE channel in an Atmos mix. Where must that LFE content go?",
+    "options": [
+     "Into an object with its size set to maximum",
+     "Into an object placed at floor height",
+     "Into the LFE channel of a bed",
+     "Into the binaural render with mode set to Far"
+    ],
+    "answer": 2,
+    "explain": "Only beds have an LFE channel. Objects have no LFE send, though bass management may still route their low end to subwoofers in playback."
+   },
+   {
+    "level": "intermediate",
+    "topic": "Acoustics",
+    "q": "What is the main difference between a diffuser and an absorber?",
+    "options": [
+     "A diffuser removes energy; an absorber spreads it",
+     "A diffuser scatters reflections in many directions; an absorber turns energy into heat",
+     "Diffusers only work below 100 Hz",
+     "They are the same thing with different names"
+    ],
+    "answer": 1,
+    "explain": "Diffusers keep the energy in the room but break up strong reflections. Absorbers reduce the reflected energy."
+   },
+   {
+    "level": "intermediate",
+    "topic": "Balanced lines",
+    "q": "An output drives signal on pin 2 only. Pin 3 carries no signal but connects to ground through a resistor equal to pin 2's output impedance. Feeding a balanced input, what do you have?",
+    "options": [
+     "A balanced connection that rejects common-mode noise",
+     "An unbalanced connection with no noise rejection",
+     "A connection that will lose 6 dB and reject nothing",
+     "A short circuit on pin 3"
+    ],
+    "answer": 0,
+    "explain": "Noise rejection depends on equal impedances to ground, not on signal symmetry. This impedance-balanced design is common and works well."
+   },
+   {
+    "level": "basic",
+    "topic": "Immersive",
+    "q": "What is a Dolby Atmos object?",
+    "options": [
+     "A fixed channel in the bed",
+     "A reverb return used for height",
+     "A stereo stem printed for delivery",
+     "Audio plus metadata, such as position and size, that the renderer places at playback"
+    ],
+    "answer": 3,
+    "explain": "An object is not tied to a speaker. Its metadata tells the renderer where to place it in whatever layout is used."
+   },
+   {
+    "level": "basic",
+    "topic": "Connectors",
+    "q": "On a balanced XLR connection wired to the common AES/IEC standard, what does pin 2 carry?",
+    "options": [
+     "Shield or ground",
+     "The hot (+) signal",
+     "The cold (−) signal",
+     "Phantom power only"
+    ],
+    "answer": 1,
+    "explain": "Pin 1 is shield, pin 2 hot and pin 3 cold. Phantom power is carried equally on pins 2 and 3 relative to pin 1, not on a separate pin."
+   },
+   {
+    "level": "basic",
+    "topic": "Acoustics",
+    "q": "What does an absorption coefficient of 1.0 mean at a given frequency?",
+    "options": [
+     "All the sound energy hitting the surface is reflected",
+     "Half the sound energy is absorbed",
+     "The surface diffuses all the sound",
+     "All the sound energy hitting the surface is absorbed"
+    ],
+    "answer": 3,
+    "explain": "α ranges from 0 (all reflected) to 1 (all absorbed) and changes with frequency."
+   }
+  ]
+ }
+}

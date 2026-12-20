@@ -1,0 +1,321 @@
+{
+ "period": "day",
+ "key": "2026-12-20",
+ "label": "Sun 20 Dec 2026",
+ "range": "18 Dec – 20 Dec 2026",
+ "generated": "2026-12-20T11:53:26+01:00",
+ "auto": true,
+ "headline": "Today's sound headlines",
+ "lead": "30 new stories from 11 sound and audio news sources over the last 48 hours, including Sound On Sound, ProSoundWeb, FOH, TV Technology, Gearnews and 6 more. This edition is assembled automatically from the outlets' own feeds: titles and summaries are theirs, sorted into sections. Open a story for the full article.",
+ "items": [
+  {
+   "cat": "software",
+   "signal": 2,
+   "auto": true,
+   "date": "2026-12-20",
+   "title": "Sonuscore update Lux Orchestral Strings",
+   "take": "Sonuscore’s renowned Lux Orchestral Strings library has just received a free update that introduces some new content and a set of workflow and editing tools that promise to make it faster than ever to build and recall a string setup.",
+   "source": "Sound On Sound",
+   "url": "https://www.soundonsound.com/news/sonuscore-update-lux-orchestral-strings"
+  },
+  {
+   "cat": "live",
+   "signal": 2,
+   "auto": true,
+   "date": "2026-12-18",
+   "title": "KV2 Audio Covers Three Stages At Fabrika Festival In Tunisia",
+   "take": "Local production partners Stage Production and SF Events supplied sound reinforcement systems for the event, including VHD2.0 enclosures and more for the main stage.",
+   "source": "ProSoundWeb",
+   "url": "https://www.prosoundweb.com/kv2-audio-covers-three-stages-at-fabrika-festival-in-tunisia/"
+  },
+  {
+   "cat": "plugins",
+   "signal": 2,
+   "auto": true,
+   "date": "2026-12-20",
+   "title": "STIMMVERK, VORLAN, loadNgo: Free Plugins of the Week",
+   "take": "STIMMVERK brings Kraftwerk's robot voices to your DAW, VORLAN is a multi-engine synth, and loadNgo lets you mix and match IRs: Free Plugins of the Week!",
+   "source": "Gearnews",
+   "url": "https://www.gearnews.com/stimmverk-free-plugins/",
+   "free": true
+  },
+  {
+   "cat": "live",
+   "signal": 2,
+   "auto": true,
+   "date": "2026-12-19",
+   "title": "60th CMA Awards’ Lead Vocalists Perform with Shure Axient",
+   "take": "NASHVILLE – At the 60th annual CMA Awards, held at Nashville’s Bridgestone Arena on Nov. 18, ATK/Clair Global provided the Shure Axient Digital wireless system and handheld mics, which supported the night’s performances from the Dolly Parton tribute at the show’s opening along with the performances…",
+   "source": "FOH",
+   "url": "https://fohonline.com/featured/60th-cma-awards-lead-vocalists-perform-with-shure-axient/"
+  },
+  {
+   "cat": "plugins",
+   "signal": 2,
+   "auto": true,
+   "date": "2026-12-19",
+   "title": "The 8 best FREE reverb plugins of 2026",
+   "take": "2026 was an unusually busy year for plugins overall, but I think we’re especially spoiled when it comes to free reverb plugins.",
+   "source": "Bedroom Producers Blog",
+   "url": "https://bedroomproducersblog.com/2026/12/19/free-reverbs-2026/",
+   "free": true
+  },
+  {
+   "cat": "live",
+   "signal": 2,
+   "auto": true,
+   "date": "2026-12-18",
+   "title": "Netflix Makes Its World Cup Win Official",
+   "take": "Streamer promises to \"provide free access to in-person watch parties through partnerships with community organizations and commercial establishments\"",
+   "source": "TV Technology",
+   "url": "https://www.tvtechnology.com/business/netflix-makes-its-world-cup-win-official"
+  },
+  {
+   "cat": "instruments",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-19",
+   "title": "MICROWAVE//SAMPLER Brings Beatmaking And Scratching To iPhone And iPad",
+   "take": "MICROWAVE//SAMPLER is an iPhone and iPad beatmaking app combining sample chopping, stem separation, performance effects and touch-controlled scratching, with recorded gestures integrated into its arrangement timeline.… Read More MICROWAVE//SAMPLER Brings Beatmaking And Scratching To iPhone And iPad",
+   "source": "Synthtopia",
+   "url": "https://www.synthtopia.com/content/2026/12/19/microwave-sampler-brings-beatmaking-and-scratching-to-iphone-and-ipad/"
+  },
+  {
+   "cat": "gear",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-19",
+   "title": "“The versatility of the EAD is extremely impressive, with applications across the board”: Yamaha EAD20 review",
+   "take": "Yamaha expands on its Electronic Acoustic Drum range for the second time in 2026 with a feature-packed new addition",
+   "source": "MusicRadar",
+   "url": "https://www.musicradar.com/drums/drum-gear/yamaha-ead20-review"
+  },
+  {
+   "cat": "instruments",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-19",
+   "title": "Daisy Audio Seed3 Dev Kits: build hardware synths & effects as easily as patching a software modular",
+   "take": "Daisy Audio Seed3 Dev Kits let you build your own synths and effects like patching a software modular synthesizer. In October, I wrote about the new Daisy Audio Seed3 Dev Kits (full details below), which [...]",
+   "source": "Synth Anatomy",
+   "url": "https://synthanatomy.com/2026/12/daisy-audio-seed3-dev-kits-three-open-hardware-platforms-for-your-custom-synths-modules-and-pedals.html"
+  },
+  {
+   "cat": "industry",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-19",
+   "title": "Latest Music Industry Hires: FBMM, Vydia/gamma, BMG, Big Loud, Breakaway, See Tickets, The Team, Hekta Music Group, More",
+   "take": "Here’s a recap of recent music industry hires and in-house promotions as of December 18th, 2026. If you have a job shuffle to share, we’re all ears. Send us a note to news@digitalmusicnews.com. If you’d like to post a job on our Job Board, just send us a request to noah@digitalmusicnews.com.",
+   "source": "Digital Music News",
+   "url": "https://www.digitalmusicnews.com/2026/12/18/music-industry-hires-dec-18-2026/"
+  },
+  {
+   "cat": "industry",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-18",
+   "title": "The MBW Podcast: Sir Lucian Grainge, Reservoir, Frank Sinatra, Moneyballing",
+   "take": "It's available to watch/listen to right here, or on your favorite podcast platform now (Spotify, YouTube, Apple Podcasts, etc.) Source",
+   "source": "Music Business Worldwide",
+   "url": "https://www.musicbusinessworldwide.com/the-mbw-podcast-sir-lucian-grainge-reservoir-frank-sinatra-and-moneyballing/"
+  },
+  {
+   "cat": "post",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-18",
+   "title": "Baltic Studios Engineer Digby Smith Utilizing NUGEN Audio For Dolby Atmos Mixing",
+   "take": "Employs Halo Upmix software to isolate effects from stereo signals and position them within the immersive sound field.",
+   "source": "ProSoundWeb",
+   "url": "https://www.prosoundweb.com/baltic-studios-engineer-digby-smith-utilizing-nugen-audio-for-dolby-atmos-mixing/"
+  },
+  {
+   "cat": "live",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-19",
+   "title": "Shure Axient Digital PSM Powers IEMs at the Latin Grammy Awards",
+   "take": "LAS VEGAS – At the Latin Grammy Awards on Nov. 12 at MGM Grand Garden Arena, broadcast on Univision, Shure technology helped artists, mixers and broadcast engineers deliver a show with dozens of wireless performances across multiple genres.",
+   "source": "FOH",
+   "url": "https://fohonline.com/featured/shure-axient-digital-psm-powers-iems-at-the-latin-grammy-awards/"
+  },
+  {
+   "cat": "instruments",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-19",
+   "title": "Mad Filter 2 adds a step sequencer and goes FREE for Christmas",
+   "take": "The new step sequencer in Mad Filter 2 lets you turn a sustained chord into a rhythmic pattern with different types of filter modulation. Rast Sound is giving away the full version of the filter plugin (regularly €79) for three weeks as a Christmas gift.",
+   "source": "Bedroom Producers Blog",
+   "url": "https://bedroomproducersblog.com/2026/12/19/mad-filter-2-free/",
+   "free": true
+  },
+  {
+   "cat": "gear",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-19",
+   "title": "What is the Future of Guitar?",
+   "take": "This week I discuss some of my thoughts on the future of the guitar. Could it become even better?",
+   "source": "Gearnews",
+   "url": "https://www.gearnews.com/what-is-the-future-of-guitar/"
+  },
+  {
+   "cat": "live",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-18",
+   "title": "Read What the FCC Commissioners Said About the Ownership Order",
+   "take": "\"The FCC should be making it easier, not harder, for them to fulfill that obligation\"",
+   "source": "TV Technology",
+   "url": "https://www.tvtechnology.com/regulatory-legal/fcc/read-what-the-fcc-commissioners-said-about-the-ownership-order"
+  },
+  {
+   "cat": "plugins",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-19",
+   "title": "Chroma Audio Announces Free Chroma Pocket Groovebox And Plugin Collection",
+   "take": "Chroma Audio has announced Chroma Pocket, a free eight-track browser and mobile groovebox, alongside a Windows collection of plugins and additional free audio effects for music production.… Read More Chroma Audio Announces Free Chroma Pocket Groovebox And Plugin Collection",
+   "source": "Synthtopia",
+   "url": "https://www.synthtopia.com/content/2026/12/19/chroma-audio-announces-free-chroma-pocket-groovebox-and-plugin-collection/",
+   "free": true
+  },
+  {
+   "cat": "instruments",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-19",
+   "title": "Baby Audio BA-Connect: a modular synth playground without the virtual Eurorack look and feel",
+   "take": "Baby Audio BA-Connect is a new modular synthesizer playground for macOS and Windows, without the look and feel of a virtual Eurorack – now in free public beta. Modular Synthesizer plugins are booming. Just last [...]",
+   "source": "Synth Anatomy",
+   "url": "https://synthanatomy.com/2026/12/baby-audio-ba-connect-modular-synth-playground-without-the-virtual-eurorack-look-and-feel.html"
+  },
+  {
+   "cat": "hearing",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-19",
+   "title": "The story of melancholy classic Handbags and Gladrags, with new insight from the man who wrote it",
+   "take": "After countless covers and its memorable use as the opening credits of The Office (UK), Handbags and Gladrags has become a cherished song - but as its writer Mike d’Abo tells us, his Manfred Mann bandmates were less than impressed when first hearing it",
+   "source": "MusicRadar",
+   "url": "https://www.musicradar.com/artists/singers-songwriters/the-song-is-a-comment-its-a-sermon-on-materialism-the-story-of-melancholy-classic-handbags-and-gladrags-with-new-insight-from-the-man-who-wrote-it"
+  },
+  {
+   "cat": "industry",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-18",
+   "title": "Chuck Schumer Presses StubHub to Reverse Arbitration Changes While Threatening FTC Probe",
+   "take": "Senate Democratic Leader Chuck Schumer (D-NY) has demanded that StubHub reverse new terms of service that he says make it harder and costlier for customers to seek relief. He warned that he will ask the Federal Trade Commission (FTC) to investigate if the company refuses.",
+   "source": "Digital Music News",
+   "url": "https://www.digitalmusicnews.com/2026/12/18/chuck-schumer-statement-stubhub-arbitration-changes/"
+  },
+  {
+   "cat": "industry",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-18",
+   "title": "EMPIRE sues Create Music Group over Lucki recordings, alleging willful copyright infringement",
+   "take": "Create, which is majority-owned by its founders, completed a fundraise of more than USD $450 million in equity and debt in March, at a valuation of USD $2.2 billion Source",
+   "source": "Music Business Worldwide",
+   "url": "https://www.musicbusinessworldwide.com/empire-sues-create-music-group-over-lucki-recordings-alleging-willful-copyright-infringement/"
+  },
+  {
+   "cat": "live",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-18",
+   "title": "Domo Broadcast Systems Announces Leadership Transition",
+   "take": "Stuart and Helen Brown retiring at the end of the year, with Tony Northmore appointed as broadcast sales engineer.",
+   "source": "ProSoundWeb",
+   "url": "https://www.prosoundweb.com/domo-broadcast-systems-announces-leadership-transition/"
+  },
+  {
+   "cat": "hearing",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-18",
+   "title": "Ear-Goes Earplugs",
+   "take": "Ear-Goes is a line of ear plugs with filters that reduce sound frequencies evenly without simply blocking out sound like old-fashioned ear plugs.",
+   "source": "FOH",
+   "url": "https://fohonline.com/blogs/new-gear/ear-goes-earplugs/"
+  },
+  {
+   "cat": "gear",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-18",
+   "title": "Best Christmas Guitar Songs: 5 Riffs to Jingle Your Bells",
+   "take": "The best Christmas guitar songs are subjective to your own tastes. However, here are 5 picks that are undeniably great fun to play on guitar.",
+   "source": "Gearnews",
+   "url": "https://www.gearnews.com/best-christmas-guitar-songs-5-riffs/"
+  },
+  {
+   "cat": "instruments",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-18",
+   "title": "Get W.A. Production’s Bass House Burst sample pack FREE with a coupon",
+   "take": "W.A. Production’s Bass House Burst sample pack comes with 60 MIDI loops, so you can play the riffs with your favorite synth. Use the coupon code BHB100 to get the $29.90 pack for free. A big thank you to BPB reader javieremanuelg for sharing the coupon code with our community.",
+   "source": "Bedroom Producers Blog",
+   "url": "https://bedroomproducersblog.com/2026/12/18/wa-bass-house-burst/",
+   "free": true
+  },
+  {
+   "cat": "instruments",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-19",
+   "title": "Steinberg Cubasis 3.9 Adds Stem Separation, Tape Saturation And A New Arpeggiator",
+   "take": "Steinberg Cubasis 3.9 adds up-to-six-part stem separation, AUv3 MIDI Learn, a tape saturation effect and a new Arpeggiator, alongside MediaBay improvements and support for iOS 27 and iPhone Duo.… Read More Steinberg Cubasis 3.9 Adds Stem Separation, Tape Saturation And A New Arpeggiator",
+   "source": "Synthtopia",
+   "url": "https://www.synthtopia.com/content/2026/12/19/steinberg-cubasis-3-9-adds-stem-separation-tape-saturation-and-a-new-arpeggiator/"
+  },
+  {
+   "cat": "software",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-19",
+   "title": "Numerical Audio DAWless: a clip launcher groovebox for iPadOS",
+   "take": "Numerical Audio DAWless is not a DAW but a clip launcher groovebox for iPadOS with built-in instruments and effects plus AUv3 plugin hosting. A veritable flood of new releases has hit the App Store over [...]",
+   "source": "Synth Anatomy",
+   "url": "https://synthanatomy.com/2026/12/numerical-audio-dawless-a-clip-launcher-groovebox-for-ipados.html"
+  },
+  {
+   "cat": "industry",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-18",
+   "title": "Who’s Really Behind the Ticket Pricing War? After Live Nation Ties Surface, I.M.P. Calls Out the National Consumer League’s Calls for Transparency",
+   "take": "Washington DC-based independent promoter I.M.P.’s Audrey Schaefer has hit back at the National Consumers League after it questioned the ties between ticket-reform advocates and Live Nation. Schaefer retorts that the NCL has long been funded by the resale industry it claims to police.",
+   "source": "Digital Music News",
+   "url": "https://www.digitalmusicnews.com/2026/12/18/ncl-vs-niva-audrey-schaefer-arguments-transparency/"
+  },
+  {
+   "cat": "industry",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-18",
+   "title": "Kanye West and Marshall Jefferson settle lawsuit over uncleared Move Your Body sample",
+   "take": "Dispute had been drawn out for over four years",
+   "source": "MusicRadar",
+   "url": "https://www.musicradar.com/artists/producers-engineers/kanye-west-settles-lawsuit-over-uncleared-move-your-body-sample"
+  },
+  {
+   "cat": "live",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-18",
+   "title": "Big Thief’s Engineers Get Big Assist from DiGiCo Quantum326 Pulse",
+   "take": "BROOKLYN, NY – On their 2026 Somersault Slide 360 tour, Big Thief visited venues in the UK/Europe and North America. Longtime DiGiCo users Alice Wilder and Aleda Deroche built a solid yet fluid workflow at FOH and monitors using Quantum326 Pulse consoles supplied by Worley Sound.",
+   "source": "FOH",
+   "url": "https://fohonline.com/featured/big-thiefs-engineers-get-big-assist-from-digico-quantum326-pulse/"
+  }
+ ],
+ "craft": {
+  "body": "October's lesson is that a new Mac decides which macOS you run, and your DAW vendor decides whether that is supported. Before buying any machine for client work, list every piece of software and hardware in your chain (DAW, plugins, interface drivers, iLok, control surfaces) and check each against the OS the machine ships with.\n\nIf anything is not qualified, either buy an older model that can still run your current OS, or keep your existing machine as the main rig until the chain catches up. A new laptop that cannot open a client's session is not an upgrade.",
+  "title": "Don't let a new computer choose your OS"
+ }
+}
