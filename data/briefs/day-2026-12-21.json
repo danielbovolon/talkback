@@ -1,0 +1,323 @@
+{
+ "period": "day",
+ "key": "2026-12-21",
+ "label": "Mon 21 Dec 2026",
+ "range": "18 Dec – 21 Dec 2026",
+ "generated": "2026-12-21T14:05:55+01:00",
+ "auto": true,
+ "headline": "Today's sound headlines",
+ "lead": "30 new stories from 13 sound and audio news sources over the last 72 hours, including Sound On Sound, Production Expert, ProSoundWeb, FOH, CineD and 8 more. This edition is assembled automatically from the outlets' own feeds: titles and summaries are theirs, sorted into sections. Open a story for the full article.",
+ "items": [
+  {
+   "cat": "industry",
+   "signal": 2,
+   "auto": true,
+   "date": "2026-12-21",
+   "title": "Solid State Logic To Showcase Latest Developments At ISE 2027",
+   "take": "Will present its live sound, broadcast and music production platforms. including developments across SSL Live, System T and the new Odyssey Future Analogue console.",
+   "source": "ProSoundWeb",
+   "url": "https://www.prosoundweb.com/solid-state-logic-previews-audio-platforms-at-ise-2027/"
+  },
+  {
+   "cat": "post",
+   "signal": 2,
+   "auto": true,
+   "date": "2026-12-21",
+   "title": "An Audio Mixer For Final Cut Pro, And It's Free",
+   "take": "FCP Mixer Pro puts faders, VCAs, automation and sidechain ducking inside Final Cut Pro, free. See how the ducking works and what Mac you need to run it.",
+   "source": "Production Expert",
+   "url": "https://www.production-expert.com/production-expert-1/i-built-a-mixer-for-final-cut-pro-and-its-free",
+   "free": true
+  },
+  {
+   "cat": "instruments",
+   "signal": 2,
+   "auto": true,
+   "date": "2026-12-21",
+   "title": "GS Music announce the Bree6 Four Octave Edition",
+   "take": "GS Music have just introduced a new version of their six-voice polysynth that comes equipped with a four-octave keyboard.",
+   "source": "Sound On Sound",
+   "url": "https://www.soundonsound.com/news/gs-music-announce-bree6-four-octave-edition"
+  },
+  {
+   "cat": "instruments",
+   "signal": 2,
+   "auto": true,
+   "date": "2026-12-21",
+   "title": "Best Eurorack Synth Modules of 2026 : Most popular vids, best sellers & community favourites",
+   "take": "DivKid is here to run down the best eurorack sy...",
+   "source": "Sonicstate",
+   "url": "https://sonicstate.com/news/2026/12/21/best-eurorack-synthesiser-modules-of-2026/"
+  },
+  {
+   "cat": "gear",
+   "signal": 2,
+   "auto": true,
+   "date": "2026-12-21",
+   "title": "Templo Devices 4 Track: The Portastudio Reborn?",
+   "take": "The Templo Devices 4 Track is a portable multitrack recorder and looper inspired by the home recording revolution of the late 1970s and early 1980s.",
+   "source": "Gearnews",
+   "url": "https://www.gearnews.com/templo-devices-4-track-studio/"
+  },
+  {
+   "cat": "software",
+   "signal": 2,
+   "auto": true,
+   "date": "2026-12-21",
+   "title": "Watch an exploration of Push 3’s hidden sensing — and tech overwhelm",
+   "take": "What do investigations of the Push 3's sensors, reflections on nourishing creativity versus the latest tech, and The X-Files have in common? Watch this video essay to find out.",
+   "source": "CDM",
+   "url": "https://cdm.link/push-3-the-truth-is-out-there/"
+  },
+  {
+   "cat": "plugins",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-20",
+   "title": "Another chance to get Mastering The Mix’s £59 BASSROOM EQ for FREE",
+   "take": "Mastering The Mix’s £59 low-end EQ plugin, BASSROOM, is free again. To claim the plugin during the October giveaway, you had to trigger a pop-up on the REFERENCE product page. This time around, there’s a signup form right on the SEIDS giveaway page linked below.",
+   "source": "Bedroom Producers Blog",
+   "url": "https://bedroomproducersblog.com/2026/12/20/mastering-the-mix-bassroom-free-2/",
+   "free": true
+  },
+  {
+   "cat": "live",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-18",
+   "title": "Theatr Clwyd Upgrades with EM Acoustics",
+   "take": "MOLD, Flintshire, North East Wales – After a £50 million refurbishment and years of renting P.A. systems, Theatr Clwyd has chosen an EM Acoustics Reference Series system to futureproof its Moondance main house, delivering clarity, consistency and confidence for every production.",
+   "source": "FOH",
+   "url": "https://fohonline.com/featured/theatr-clwyd-upgrades-with-em-acoustics/"
+  },
+  {
+   "cat": "gear",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-21",
+   "title": "Templo Devices' 4 Track is a vintage-inspired multitrack recorder with Portastudio vibes",
+   "take": "A portable digital recorder with analogue preamps and tape-style effects, 4 Track also doubles as a looper and audio interface",
+   "source": "MusicRadar",
+   "url": "https://www.musicradar.com/music-tech/templo-devices-4-track-is-a-vintage-inspired-multitrack-recorder-with-portastudio-vibes"
+  },
+  {
+   "cat": "industry",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-21",
+   "title": "Make That Two New Social Media Copyright Suits: Universal Music Sues Dressmaker Jovani Fashion for ‘Unabashedly Infringing’ Its Rights",
+   "take": "Make that two new social media copyright lawsuits: In addition to suing mushroom coffee company Ryze, Universal Music is also litigating against dressmaker Jovani Fashion over the allegedly unauthorized use of music in TikTok and Instagram promo videos.",
+   "source": "Digital Music News",
+   "url": "https://www.digitalmusicnews.com/2026/12/21/universal-music-jovani-lawsuit/"
+  },
+  {
+   "cat": "post",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-21",
+   "title": "NANLITE mr-1 Introduced – Rear-Camera Selfie Light With Wide-Angle Mirror",
+   "take": "NANLITE has just introduced the mr-1, a tiny magnetic LED light for smartphones with a clever twist: a built-in wide-angle mirror that lets you frame yourself while shooting with the phone’s rear camera.",
+   "source": "CineD",
+   "url": "https://www.cined.com/nanlite-mr-1-introduced-rear-camera-selfie-light-with-wide-angle-mirror/"
+  },
+  {
+   "cat": "instruments",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-21",
+   "title": "Portable Synth Turns Android Phones Into A Four-Engine Pocket Studio",
+   "take": "Unfire Audio’s Portable Synth combines Analog, FM, Glass and Sample sound engines with a step sequencer and six-track recorder in an Android music-making app that works offline and exports WAV files.… Read More Portable Synth Turns Android Phones Into A Four-Engine Pocket Studio",
+   "source": "Synthtopia",
+   "url": "https://www.synthtopia.com/content/2026/12/20/portable-synth-turns-android-phones-into-a-four-engine-pocket-studio/"
+  },
+  {
+   "cat": "software",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-21",
+   "title": "Audiothingies MicroMonsta 2 digital synth: firmware 3.1 brings more wavetables, two delays and more",
+   "take": "Audiothingies MicroMonsta 2: the popular French bi-timbral digital 3-oscillator Synthesizer just got another update: firmware 3.1 adds more + custom wavetables, two delays, and more. In early November, Audiothingies released firmware 3.0 for the MicroMonsta [...]",
+   "source": "Synth Anatomy",
+   "url": "https://synthanatomy.com/2026/12/audiothingies-micromonsta-2-desktop-dual-poly-digital-synthesizer.html"
+  },
+  {
+   "cat": "live",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-21",
+   "title": "Shure Deployed In Support Of CMA Awards Performances",
+   "take": "Audio team deployed a mix of AD2 and ADX2 transmitters, along with four host microphones fitted with KSM11 capsules as well as PSM 1000 IEM systems.",
+   "source": "ProSoundWeb",
+   "url": "https://www.prosoundweb.com/shure-deployed-in-support-of-cma-awards-performances/"
+  },
+  {
+   "cat": "plugins",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-21",
+   "title": "Free UA Vocal Pitch Correction Plug-In : Universal Audio gives away Topline Vocal Tune for the holidays",
+   "take": "Universal Audio Inc. (UA) is offering music makers a holiday gift: both Native and versions of its U...",
+   "source": "Sonicstate",
+   "url": "https://sonicstate.com/news/2026/12/21/free-ua-vocal-pitch-correction-plug-in/",
+   "free": true
+  },
+  {
+   "cat": "plugins",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-20",
+   "title": "The Black Hole Sun Guitar Tone: How to Sound like Chris Cornell",
+   "take": "The Black Hole Sun guitar tone can be achieved with plugins, on a budget with gear, and by going all in. We'll show you how!",
+   "source": "Gearnews",
+   "url": "https://www.gearnews.com/the-black-hole-sun-guitar-tone-1/"
+  },
+  {
+   "cat": "live",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-18",
+   "title": "Solotech and L-Acoustics Support a Premier League First",
+   "take": "BIRMINGHAM, UK – Aston Villa’s new Sports Illustrated Warehouse is a 3,500-capacity entertainment venue adjacent to the soccer team’s Villa Park stadium home.",
+   "source": "FOH",
+   "url": "https://fohonline.com/featured/solotech-and-l-acoustics-support-a-premier-league-first/"
+  },
+  {
+   "cat": "plugins",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-18",
+   "title": "Noiz Audio’s FREE Micrograph plugin stretches audio up to 32x in real time",
+   "take": "I use time stretching a lot for sound design. I tried Noiz Audio’s new free plugin, Micrograph, and it’s very handy for getting time-stretching effects instantly in your DAW. Unfortunately, it’s currently Windows-only.",
+   "source": "Bedroom Producers Blog",
+   "url": "https://bedroomproducersblog.com/2026/12/18/noiz-audio-micrograph/",
+   "free": true
+  },
+  {
+   "cat": "live",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-21",
+   "title": "\"Isn’t the point just to move people?”: Olivia Rodrigo’s bandmates on her tour guitar solo",
+   "take": "“To me, it kind of redefines the meaning of a guitar solo,” says Arianna Powell",
+   "source": "MusicRadar",
+   "url": "https://www.musicradar.com/artists/the-world-of-lead-guitar-traditionally-has-been-very-gatekept-by-men-isnt-the-point-just-to-move-people-olivia-rodrigos-guitar-solo-on-her-unraveled-tour-could-leave-a-lasting-impression-say-her-bandmates"
+  },
+  {
+   "cat": "post",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-21",
+   "title": "Lomography Joseph Petzval 35 T/1.7 Cine Lens Announced – PL Mount, Seven Swirl Levels, Focus-Coupled Bokeh Control",
+   "take": "Lomography has just taken its Petzval look to the professional set. The Lomography Petzval cine lens, officially the Joseph Petzval 35 T/1.7 Bokeh Control Cine Lens, is a PL-mount prime with a dedicated ring that dials the famous swirl through seven levels without shifting focus, even in the middle…",
+   "source": "CineD",
+   "url": "https://www.cined.com/lomography-joseph-petzval-35-t-1-7-cine-lens-announced-pl-mount-seven-swirl-levels-focus-coupled-bokeh-control/"
+  },
+  {
+   "cat": "industry",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-21",
+   "title": "Frankie Valli, ‘Otherworldly’ Voice of the Four Seasons, Dead at 92",
+   "take": "Frankie Valli, the legendary singer with an impressive four-octave vocal range, has died at the age of 92. New Jersey native Frankie Valli, whose “otherworldly” vocal range led the Four Seasons to the top of the charts in the 1960s, has passed away after a brief hospitalization in Los Angeles.",
+   "source": "Digital Music News",
+   "url": "https://www.digitalmusicnews.com/2026/12/20/frankie-valli-obituary/"
+  },
+  {
+   "cat": "plugins",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-21",
+   "title": "KeySolutions Sounds Adds MPE To Traveler Synth And Releases Free KeyView Metering Plug-In",
+   "take": "KeySolutions Sounds Traveler 1.3 adds per-note MPE control, new presets and effects, while KeyView brings oscilloscope, loudness, stereo and VU metering tools to the company’s customers.… Read More KeySolutions Sounds Adds MPE To Traveler Synth And Releases Free KeyView Metering Plug-In",
+   "source": "Synthtopia",
+   "url": "https://www.synthtopia.com/content/2026/12/20/keysolutions-sounds-adds-mpe-to-traveler-synth-and-releases-free-keyview-metering-plug-in/",
+   "free": true
+  },
+  {
+   "cat": "gear",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-20",
+   "title": "Templo Devices 4 Track: a modern take on the vintage Portastudio multitrack recorders",
+   "take": "Templo Devices 4 Track is a new battery-powered multitrack recorder and looper inspired by the legendary vintage Portastudio devices. Even though we have all sorts of modern, high-resolution recording options available today, vintage recording equipment [...]",
+   "source": "Synth Anatomy",
+   "url": "https://synthanatomy.com/2026/12/templo-devices-4-track-a-modern-take-on-the-vintage-portastudio-multitrack-recorders.html"
+  },
+  {
+   "cat": "post",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-21",
+   "title": "AtlasIED Helps Restore Clarity At Historic St. Mary Catholic Church In Oklahoma",
+   "take": "Audio upgrade at the 104-year-old church in Guthrie utilizes Aimline ALX-D digitally steerable column arrays and an Atmosphere AZMP8-D providing audio processing, amplification, and network connectivity",
+   "source": "ProSoundWeb",
+   "url": "https://www.prosoundweb.com/atlasied-aimline-atmosphere-restore-clarity-at-historic-st-mary-catholic-church-in-oklahoma/"
+  },
+  {
+   "cat": "instruments",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-21",
+   "title": "Sample-Based Choir Sings Your Lyrics : Vienna Symphonic Library releases Vienna Lyrics Choir – Tenors",
+   "take": "The Vienna Symphonic Library has announced the release of Vienna Lyrics Choir – Tenors</stro...",
+   "source": "Sonicstate",
+   "url": "https://sonicstate.com/news/2026/12/21/sample-based-choir-sings-your-lyrics/"
+  },
+  {
+   "cat": "live",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-18",
+   "title": "DirectOut PRODIGY.MP Anchors Drive Rack for Rick Astley’s Swinging Christmas at Royal Albert Hall",
+   "take": "DirectOut PRODIGY.MP Anchors Drive Rack for Rick Astley’s Swinging Christmas at the Royal Albert Hall",
+   "source": "FOH",
+   "url": "https://fohonline.com/newsroom/international-news/directout-prodigy-mp-anchors-drive-rack-for-rick-astleys-swinging-christmas-at-royal-albert-hall/"
+  },
+  {
+   "cat": "software",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-18",
+   "title": "Digital Digger is a FREE sampling app that splits songs into six stems",
+   "take": "With Digital Digger, you can isolate the vocals or an instrument in a song (whether it’s an audio file or a YouTube link), loop the section you want to sample, and save just that bit to your sample library. It’s a new free standalone sampling app for macOS and Windows that honestly blew me away.",
+   "source": "Bedroom Producers Blog",
+   "url": "https://bedroomproducersblog.com/2026/12/18/digital-digger-free/",
+   "free": true
+  },
+  {
+   "cat": "gear",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-21",
+   "title": "\"It’s not free. Grow a brain”: Vinnie Vincent lashes out at fans querying an album of demos for $250",
+   "take": "It's the ex-Kiss man's latest unusual album release strategy...",
+   "source": "MusicRadar",
+   "url": "https://www.musicradar.com/artists/guitarists/if-you-want-my-music-its-gonna-cost-you-period-its-not-free-grow-a-brain-vinnie-vincent-lashes-out-at-fans-querying-an-album-of-demos-for-usd250",
+   "free": true
+  },
+  {
+   "cat": "post",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-21",
+   "title": "Frame.io Upload Links Introduced – Freelancers and Clients Send Files Without an Account",
+   "take": "Frame.io has just added Upload Links, a way to collect footage, audio and documents from people who are not on your account. You create a link from a folder, send it out, and whatever the other side uploads lands right in that folder, with the folder structure intact.",
+   "source": "CineD",
+   "url": "https://www.cined.com/frame-io-upload-links-introduced-freelancers-and-clients-send-files-without-an-account/"
+  },
+  {
+   "cat": "industry",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-21",
+   "title": "Taylor Swift Vanity Fair Writer Reveals She Fled Home Amid ‘Nightmare’ Harassment",
+   "take": "Enraged Taylor Swift fans have harassed Vanity Fair writer May Jeong to the point that she was forced to flee her home in the middle of the night, while a private security guard was hired for her protection.",
+   "source": "Digital Music News",
+   "url": "https://www.digitalmusicnews.com/2026/12/20/taylor-swift-vanity-fair-writer-fled-home/"
+  }
+ ],
+ "craft": {
+  "body": "This week a court protected a performer's voice, and a commercial model learned to clone one from ten seconds of audio. Dialogue stems, ADR sessions and VO takes on your drives are now raw material for cloning.\n\nKeep voice recordings in folders shared only with the people who need them, remove public links when a job ends, and write into your contracts that the material may not be used to train or clone a voice without the performer's written consent. It costs nothing, and it is the kind of care actors and clients remember.",
+  "title": "Treat every voice you record as someone's identity"
+ }
+}

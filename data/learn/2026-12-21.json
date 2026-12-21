@@ -1,0 +1,162 @@
+{
+ "key": "2026-12-21",
+ "label": "Mon 21 Dec 2026",
+ "generated": "2026-12-21T14:05:55+01:00",
+ "auto": true,
+ "lesson": {
+  "title": "Cardioid sub arrays and end-fire",
+  "topic": "Live sound",
+  "level": "deeper",
+  "summary": "Subwoofers are almost omnidirectional, so arrays use spacing, delay and sometimes polarity inversion to add in front and cancel behind. The two common forms are the gradient (cardioid) pair and the end-fire line.",
+  "body": "A single sub radiates nearly equally in all directions, because its wavelengths are much larger than the box. To steer it you need more than one source. You set delay and polarity so the sources add in one direction and cancel in another. All the maths comes from path difference: sound travels about 0.343 m per millisecond, so a spacing d corresponds to a time of d/c.\n\nIn a gradient pair, a rear sub sits a distance d behind the front sub, with its polarity reversed and a delay of d/c. Behind the array, the front sub's sound has to travel the extra distance d, so it arrives at the same moment as the delayed rear sub. Equal level and opposite polarity cancel. In front, the rear sub's sound arrives 2d/c late and inverted. At the frequency where d is a quarter wavelength, that delay is half a period, so the inversion turns it back into addition: about +6 dB. At low frequencies the front sum falls, so gradient arrays usually need EQ. Where d is half a wavelength, the front sum cancels. With d = 0.86 m that happens near 200 Hz, usually above the sub band.\n\nIn an end-fire line, all subs face the audience with normal polarity. They are spaced along the throw axis, often around 1 m, and each sub further forward is delayed by d/c relative to the one behind it. In front, every wavefront arrives together and adds. Behind, adjacent subs arrive 2d/c apart, so the sum cancels at some frequencies and only partly at others. For two subs, the deepest rear cancellation is where 2d is half a wavelength, f = c/4d: about 86 Hz for 1 m. More elements widen the rear rejection range.\n\nIn practice, rear rejection is never perfect across the whole band. It depends on matched boxes, accurate delays and temperature. Measure behind the array, at the stage or the mix position, and check the front response at the audience. Cardioid subs reduce low-frequency build-up on stage and help keep the low end out of microphones and monitors.",
+  "keyPoints": [
+   "Delay per metre: d/c, about 2.92 ms per metre at 343 m/s.",
+   "Gradient pair: rear sub inverted and delayed by d/c; cancels behind.",
+   "End-fire: all same polarity, each forward sub delayed by d/c; adds in front.",
+   "Two-element end-fire rear null: f = c/4d (≈86 Hz at 1 m).",
+   "Rejection is frequency-dependent: always measure front and back."
+  ],
+  "sayIt": "We arrange and delay the subs so the bass adds up towards the audience and cancels on stage, which keeps the stage cleaner and the mix tighter.",
+  "inPractice": "When you set up a two-box end-fire, set the front box delay to spacing ÷ 343 in milliseconds, then measure with a mic 5 m behind and 5 m in front. Note the frequency of the deepest rear null and compare it with c/4d.",
+  "mistake": "Thinking end-fire needs a polarity flip like a gradient pair. End-fire uses only spacing and delay; the polarity inversion belongs to the gradient (cardioid) arrangement.",
+  "terms": [
+   {
+    "term": "Gradient array",
+    "def": "Front sub plus a rear sub with reversed polarity and delay d/c, cancelling behind."
+   },
+   {
+    "term": "End-fire array",
+    "def": "Subs in a line along the throw axis, delayed so their outputs add in front."
+   },
+   {
+    "term": "Path difference",
+    "def": "Difference in distance travelled by two sounds; divided by c it gives the time difference."
+   },
+   {
+    "term": "Rear rejection",
+    "def": "How much lower the level is behind an array than in front, at a given frequency."
+   }
+  ]
+ },
+ "quiz": {
+  "questions": [
+   {
+    "level": "advanced",
+    "topic": "Live sound",
+    "q": "An end-fire array has four subs in a line, each 1.2 m apart (c = 343 m/s). The rear sub has no delay. What delay does the frontmost sub need?",
+    "options": [
+     "3.5 ms",
+     "7.0 ms",
+     "10.5 ms",
+     "14.0 ms"
+    ],
+    "answer": 2,
+    "explain": "The frontmost sub is 3 × 1.2 = 3.6 m ahead, and 3.6 / 343 ≈ 10.5 ms. The trap is counting four gaps instead of three."
+   },
+   {
+    "level": "advanced",
+    "topic": "Live sound",
+    "q": "A gradient cardioid pair has the rear sub 0.86 m behind the front sub, inverted and delayed by d/c (c = 343 m/s). In front of the array, near which frequency does the sum cancel?",
+    "options": [
+     "About 100 Hz",
+     "About 50 Hz",
+     "About 400 Hz",
+     "About 200 Hz"
+    ],
+    "answer": 3,
+    "explain": "In front, the rear sub arrives 2d/c late and inverted. When 2d equals one full wavelength (d = λ/2), the inversion causes cancellation: 343 / 1.72 ≈ 200 Hz."
+   },
+   {
+    "level": "advanced",
+    "topic": "Acoustics",
+    "q": "A porous panel plus its air gap reaches 0.20 m from a rigid wall (c = 343 m/s). Using the quarter-wavelength rule, down to roughly what frequency does it work well?",
+    "options": [
+     "About 215 Hz",
+     "About 860 Hz",
+     "About 1.7 kHz",
+     "About 430 Hz"
+    ],
+    "answer": 3,
+    "explain": "λ/4 = 0.20 m means λ = 0.80 m, so f = 343 / 0.80 ≈ 429 Hz. Below that, absorption falls off gradually."
+   },
+   {
+    "level": "intermediate",
+    "topic": "Live sound",
+    "q": "Why do gradient cardioid sub arrays usually need EQ on the front response?",
+    "options": [
+     "Because the rear sub adds +6 dB at every frequency",
+     "Because the subs face backwards",
+     "Because the front sum falls away at low frequencies where the spacing is a small fraction of a wavelength",
+     "Because delay creates harmonic distortion"
+    ],
+    "answer": 2,
+    "explain": "At low frequencies the inverted rear sub arrives almost in time with the front sub, so they partly cancel in front too. The front sum peaks near d = λ/4."
+   },
+   {
+    "level": "intermediate",
+    "topic": "RF & wireless",
+    "q": "How many two-transmitter third-order products (of the 2f1 − f2 type) do 4 transmitters produce?",
+    "options": [
+     "4",
+     "6",
+     "8",
+     "12"
+    ],
+    "answer": 3,
+    "explain": "Each ordered pair gives one product: N(N − 1) = 4 × 3 = 12. The trap is counting unordered pairs (6), but each pair makes two products."
+   },
+   {
+    "level": "intermediate",
+    "topic": "Gain staging",
+    "q": "What RMS voltage corresponds to the professional line level of +4 dBu?",
+    "options": [
+     "About 1.23 V",
+     "0.775 V",
+     "1.0 V",
+     "About 1.58 V"
+    ],
+    "answer": 0,
+    "explain": "0 dBu is 0.775 V RMS, so +4 dBu = 0.775 × 10^(4/20) ≈ 1.23 V. 1.0 V is 0 dBV, and 1.58 V would be +4 dBV. Mixing up dBu and dBV is the usual trap."
+   },
+   {
+    "level": "basic",
+    "topic": "Live sound",
+    "q": "Roughly how far does sound travel in air in 2.9 ms?",
+    "options": [
+     "About 0.1 m",
+     "About 2.9 m",
+     "About 10 m",
+     "About 1 m"
+    ],
+    "answer": 3,
+    "explain": "At about 343 m/s, sound covers about 0.343 m per millisecond, so 2.9 ms ≈ 1 m."
+   },
+   {
+    "level": "basic",
+    "topic": "Microphone technique",
+    "q": "From which direction does a cardioid microphone pick up the least sound?",
+    "options": [
+     "From the front (0°)",
+     "From directly behind (180°)",
+     "From the side (90°)",
+     "Equally from all directions"
+    ],
+    "answer": 1,
+    "explain": "A cardioid's single null is at the rear, 180°. Supercardioids and hypercardioids have their nulls off to the rear sides, which matters when placing wedges."
+   },
+   {
+    "level": "basic",
+    "topic": "Loudness",
+    "q": "What does a change of 1 LU correspond to?",
+    "options": [
+     "1 dB",
+     "3 dB",
+     "10% loudness",
+     "0.5 dB"
+    ],
+    "answer": 0,
+    "explain": "Loudness Units are on a decibel scale: a change of 1 LU is a level change of 1 dB."
+   }
+  ]
+ }
+}
