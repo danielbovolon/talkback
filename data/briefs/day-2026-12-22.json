@@ -1,0 +1,322 @@
+{
+ "period": "day",
+ "key": "2026-12-22",
+ "label": "Tue 22 Dec 2026",
+ "range": "20 Dec – 22 Dec 2026",
+ "generated": "2026-12-22T13:46:02+01:00",
+ "auto": true,
+ "headline": "Today's sound headlines",
+ "lead": "30 new stories from 13 sound and audio news sources over the last 48 hours, including Sound On Sound, Production Expert, ProSoundWeb, FOH, TV Technology and 8 more. This edition is assembled automatically from the outlets' own feeds: titles and summaries are theirs, sorted into sections. Open a story for the full article.",
+ "items": [
+  {
+   "cat": "post",
+   "signal": 2,
+   "auto": true,
+   "date": "2026-12-22",
+   "title": "Audio Pros' Products Of 2026: Monitors, Reverb, Immersive FX",
+   "take": "Naming their standout audio products from 2026, the Experts’ perfect picks once again present an enormous range of audio items.",
+   "source": "Production Expert",
+   "url": "https://www.production-expert.com/production-expert-1/audio-pros-products-of-2026-monitors-reverb-immersive-fx"
+  },
+  {
+   "cat": "gear",
+   "signal": 2,
+   "auto": true,
+   "date": "2026-12-22",
+   "title": "Panorama Labs release Panomatrix",
+   "take": "Panomatrix is centred around a processing matrix that allows users to apply dynamics and saturation processing to both the Mid and Sides element of a stereo signal, as well as its transient and sustain components.",
+   "source": "Sound On Sound",
+   "url": "https://www.soundonsound.com/news/panorama-labs-release-panomatrix"
+  },
+  {
+   "cat": "science",
+   "signal": 2,
+   "auto": true,
+   "date": "2026-12-21",
+   "title": "Pan Acoustics Delivers At Teaching & Events Space At Brunel University In West London",
+   "take": "150-capacity room at the Michael Stirling building equipped with Pan Beam PB08-D loudspeakers in support of applications such as staff and student briefings, applicant presentations, guest talks, and employer workshops.",
+   "source": "ProSoundWeb",
+   "url": "https://www.prosoundweb.com/pan-acoustics-delivers-at-teaching-events-space-brunel-university-in-west-london/"
+  },
+  {
+   "cat": "instruments",
+   "signal": 2,
+   "auto": true,
+   "date": "2026-12-22",
+   "title": "Terra - A New Kind of Drum Synth : Neutone distil hundreds of hits into continuous maps",
+   "take": "Neutone are based in Japan, and have been on the cutting edge of music te...",
+   "source": "Sonicstate",
+   "url": "https://sonicstate.com/news/2026/12/22/terra-a-new-kind-of-drum-synth/"
+  },
+  {
+   "cat": "software",
+   "signal": 2,
+   "auto": true,
+   "date": "2026-12-22",
+   "title": "1010music bento – New Beta Firmware Brings Further Enhancements",
+   "take": "The bento just keeps on growing as a new beta firmware adds more features to make this already powerful unit even more so!",
+   "source": "Gearnews",
+   "url": "https://www.gearnews.com/1010music-bento-synths/"
+  },
+  {
+   "cat": "live",
+   "signal": 2,
+   "auto": true,
+   "date": "2026-12-22",
+   "title": "Dante Multicast Explained",
+   "take": "In his Nov. 2026 “On the Digital Edge” column, Steve La Cerra offered some tips for improving the performance of a Dante network. Part of that discussion was using unicast vs. multicast for data traffic management. With his Dec. 2026 column, he takes a closer look at those two options.",
+   "source": "FOH",
+   "url": "https://fohonline.com/blogs/tip-of-the-week/dante-multicast-explained-2/"
+  },
+  {
+   "cat": "live",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-21",
+   "title": "PR Veteran Jim Weiss Retires from Scripps",
+   "take": "Former Turner Broadcasting, AMC spokesman to shift to consulting projects",
+   "source": "TV Technology",
+   "url": "https://www.tvtechnology.com/business/people/pr-veteran-jim-weiss-retires-from-scripps"
+  },
+  {
+   "cat": "ai",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-21",
+   "title": "ClearCast Introduces AI-Powered Listening Aids Designed to Isolate Human Speech",
+   "take": "Chicago-based ClearCast has launched a line of FDA-registered, AI-powered listening aids designed to isolate human speech and suppress background noise in challenging acoustic environments. Available in behind-the-ear and neckband form factors, the devices are meant to be worn only when needed.",
+   "source": "Hearing Review",
+   "url": "https://hearingreview.com/hearing-products/amplification/assistive-devices/clearcast-introduces-ai-powered-listening-aids-designed-to-isolate-human-speech"
+  },
+  {
+   "cat": "software",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-21",
+   "title": "Free BLEASS Spectral Gate on Mac, Windows, Linux, and iOS",
+   "take": "The beautifully designed lineup from BLEASS, across desktop and mobile, continues to blossom. Today, you can grab a free spectral gate -- band-by-band transformation of an input signal. It's out now as a VST3, AU, and AAX plug-in, with iOS on its way soon (nudge, nudge, Apple App Store).",
+   "source": "CDM",
+   "url": "https://cdm.link/free-bleass-spectral-gate/",
+   "free": true
+  },
+  {
+   "cat": "instruments",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-21",
+   "title": "Build a guitar rig around your NAM captures with Aurora DSP DriveThru FREE",
+   "take": "DriveThru FREE is Aurora DSP’s new modular guitar and bass rig. Don’t let the price at the top of the product page confuse you. That’s the price for DriveThru PRO, but it took me a few moments to realize there’s a fully functional version at the bottom of the same page.",
+   "source": "Bedroom Producers Blog",
+   "url": "https://bedroomproducersblog.com/2026/12/21/aurora-drivethru-free/",
+   "free": true
+  },
+  {
+   "cat": "post",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-22",
+   "title": "Sony Drops Tamron Takeover Bid – Lens Maker Stays Independent",
+   "take": "Sony has withdrawn its proposal to buy Tamron and turn the Japanese lens maker into a wholly owned subsidiary. Tamron stays an independent company that builds lenses for Sony, Nikon, Canon, and FUJIFILM cameras, while Sony remains one of its biggest shareholders with roughly 15%.",
+   "source": "CineD",
+   "url": "https://www.cined.com/sony-drops-tamron-takeover-bid-lens-maker-stays-independent/"
+  },
+  {
+   "cat": "gear",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-22",
+   "title": "How Neil Young created his biggest hit – with love in his heart and an ache in his back",
+   "take": "“Two passes, and it was finished. It took less than two hours to record that song”",
+   "source": "MusicRadar",
+   "url": "https://www.musicradar.com/artists/best-of-2026-neil-sat-in-the-control-room-and-played-it-we-looked-at-each-other-and-we-both-knew-it-was-a-number-one-record-it-was-incredible-how-neil-young-created-his-biggest-hit-with-love-in-his-heart-and-an-ache-in-his-back-clone"
+  },
+  {
+   "cat": "instruments",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-22",
+   "title": "CLOCKstep:MULTI 2.0 Adds Assisted Beat Matching For MIDI And Eurorack",
+   "take": "JMK Music Pedals’ CLOCKstep:MULTI is a hardware hub for synchronizing DAWs, MIDI instruments and Eurorack gear. Version 2.0 adds Tempo Match and improved tools for following live drummers.… Read More CLOCKstep:MULTI 2.0 Adds Assisted Beat Matching For MIDI And Eurorack",
+   "source": "Synthtopia",
+   "url": "https://www.synthtopia.com/content/2026/12/21/clockstepmulti-2-0-adds-assisted-beat-matching-for-midi-and-eurorack/"
+  },
+  {
+   "cat": "live",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-21",
+   "title": "Vienna Symphonic Library Announces New Lyrics Choir – Tenors",
+   "take": "First release in a planned four-part collection is a sample-based choir instrument that allows users to enter lyrics and perform them in English, German or Latin.",
+   "source": "ProSoundWeb",
+   "url": "https://www.prosoundweb.com/vienna-symphonic-library-announces-new-lyrics-choir-tenors/"
+  },
+  {
+   "cat": "software",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-21",
+   "title": "Sound Radix MuteØmatic Studio: Talkback And Cue Mix Routing In Your DAW",
+   "take": "Offering a complete studio communication system for your DAW, MuteØmatic Studio sets out to turbo-boost talkback for smoother sessions. Here we load it into our session to explore what exactly what it can do for better communication for everyone in the studio.",
+   "source": "Production Expert",
+   "url": "https://www.production-expert.com/production-expert-1/sound-radix-mutematic-studio-talkback-and-cue-mix-routing-in-your-daw"
+  },
+  {
+   "cat": "gear",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-21",
+   "title": "Out of the Box Audio reveal the Stereo Program Tube Equalizer",
+   "take": "Out of the Box Audio's new Pultec-inspired outboard boasts stereo operation and full DAW recall.",
+   "source": "Sound On Sound",
+   "url": "https://www.soundonsound.com/news/out-box-audio-reveal-stereo-program-tube-equalizer"
+  },
+  {
+   "cat": "instruments",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-22",
+   "title": "New Music Cartridge for Game Boy : Designed in Tokyo for GBC & DMG models",
+   "take": "A new kickstarte...",
+   "source": "Sonicstate",
+   "url": "https://sonicstate.com/news/2026/12/22/music-cartridge-for-game-boy/"
+  },
+  {
+   "cat": "live",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-22",
+   "title": "Legendary FOH Engineer Buford Jones Publishes Autobiography",
+   "take": "Buford Jones, the award-winning FOH engineer and educator has released his autobiography, “Mama Bakes the Cake and I Serve It: Fifty Years Behind the Console with Rock and Roll's Greatest Artists.\"",
+   "source": "FOH",
+   "url": "https://fohonline.com/blogs/new-gear/legendary-foh-engineer-buford-jones-publishes-biography/"
+  },
+  {
+   "cat": "instruments",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-22",
+   "title": "Acustica Audio BOY-8: Eight Huge Voices of Pinstripe Power",
+   "take": "Acustica Audio is back with another software synthesizer emulation, this time taking on the big Oberheim polys with BOY-8.",
+   "source": "Gearnews",
+   "url": "https://www.gearnews.com/acustica-audio-boy-8-synth/"
+  },
+  {
+   "cat": "live",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-21",
+   "title": "Samba Names Arthur Stein as CFO",
+   "take": "15-year B2B tech finance veteran tasked with accelerating viewing data provider’s growth",
+   "source": "TV Technology",
+   "url": "https://www.tvtechnology.com/business/people/samba-names-arthur-stein-as-cfo"
+  },
+  {
+   "cat": "hearing",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-21",
+   "title": "Study Explores How Altitude and Ear Canal Temperature Influence Hearing Aid Acoustics",
+   "take": "New research presented at the 191st meeting of the Acoustical Society of America reveals that altitude and ear canal temperature gradients can significantly impact hearing aid acoustic output and perceived loudness for travelers.",
+   "source": "Hearing Review",
+   "url": "https://hearingreview.com/inside-hearing/research/study-explores-how-altitude-and-ear-canal-temperature-influence-hearing-aid-acoustics"
+  },
+  {
+   "cat": "plugins",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-21",
+   "title": "Magnetic Matter is the FREE saturation plugin RiverFlux Audio",
+   "take": "A few weeks ago, RiverFlux Audio showed off some of the plugins they’d developed but never released. Many viewers asked for Magnetic Matter, so RiverFlux decided to release the saturation plugin for free.",
+   "source": "Bedroom Producers Blog",
+   "url": "https://bedroomproducersblog.com/2026/12/21/magnetic-matter-riverflux/",
+   "free": true
+  },
+  {
+   "cat": "industry",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-22",
+   "title": "“Is that worth going to court for $100,000 in legal fees?”: Christmas Wrapping writer has the hump",
+   "take": "“Is that worth going to court for $100,000 in legal fees?”",
+   "source": "MusicRadar",
+   "url": "https://www.musicradar.com/artists/singers-songwriters/christmas-wrapping-writer-has-the-hump-with-gwen-stefani-over-shake-the-snow-globe"
+  },
+  {
+   "cat": "gear",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-22",
+   "title": "SplitRig 1.1.13 Released – Better Bluetooth Mic Sound for the Free iPhone Dual Camera App",
+   "take": "SplitRig, the free app that records the front and rear iPhone cameras into one video, has just been updated to version 1.1.13.",
+   "source": "CineD",
+   "url": "https://www.cined.com/splitrig-1-1-13-released-better-bluetooth-mic-sound-for-the-free-iphone-dual-camera-app/",
+   "free": true
+  },
+  {
+   "cat": "plugins",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-22",
+   "title": "Fovea Acoustics Releases Free LensVox Vocal Effects Plugin",
+   "take": "LensVox combines reverb, tempo-synced delay and stereo ambience in a free vocal plugin. Its three effects automatically duck while a singer performs and rise in the gaps between phrases.… Read More Fovea Acoustics Releases Free LensVox Vocal Effects Plugin",
+   "source": "Synthtopia",
+   "url": "https://www.synthtopia.com/content/2026/12/21/fovea-acoustics-releases-free-lensvox-vocal-effects-plugin/",
+   "free": true
+  },
+  {
+   "cat": "live",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-21",
+   "title": "Church Sound Podcast, Episode 156: Drum Compression",
+   "take": "Tips and tricks for properly deploying compression – which can be helpful in controlling dynamic range – so that drums fit properly in the mix.",
+   "source": "ProSoundWeb",
+   "url": "https://www.prosoundweb.com/church-sound-podcast-episode-156-drum-compression/"
+  },
+  {
+   "cat": "plugins",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-22",
+   "title": "Free Waves Plugin For The Holidays : Curves Equator resonance suppressor is free for a limited time",
+   "take": "Waves are giving away Curves Equator for three days only. They describe it as ...",
+   "source": "Sonicstate",
+   "url": "https://sonicstate.com/news/2026/12/22/free-waves-plugin-for-the-holidays/",
+   "free": true
+  },
+  {
+   "cat": "ai",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-21",
+   "title": "Gracenote, Jascent Introduce AI-Powered Video Intelligence Platform",
+   "take": "Patform leverages Gracenote’s metadata to enhance and structure scene-level attributes",
+   "source": "TV Technology",
+   "url": "https://www.tvtechnology.com/platform/streaming/gracenote-jascent-introduce-ai-powered-video-intelligence-platform"
+  },
+  {
+   "cat": "post",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-21",
+   "title": "‘Celestia’ Opens at St. John’s Cathedral in Denver with FLUX:: SPAT Revolution",
+   "take": "DENVER – Celestia, a large-scale immersive AV experience presented inside St. John’s Cathedral in Denver, features a 19.1 immersive soundscape with FLUX:: SPAT Revolution.",
+   "source": "FOH",
+   "url": "https://fohonline.com/featured/celestia-opens-at-st-johns-cathedral-in-denver-with-flux-spat-revolution/"
+  },
+  {
+   "cat": "gear",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-21",
+   "title": "5 Ways to Spot Bad NAM Captures Before You Download",
+   "take": "NAM Captures - there are so many! Almost 1 million at TONE3000! How do you tell good ones from bad ones? We've got a few tips!",
+   "source": "Gearnews",
+   "url": "https://www.gearnews.com/5-ways-to-spot-bad-nam-captures-before-you-download/"
+  }
+ ],
+ "craft": {
+  "body": "Two stories this week point the same way. The Frankfurt court decided a lyrics case on sworn evidence of a human draft, and Reservoir's suits turn on what was copied into training data. In both, records decided the argument.\n\nMake it routine: keep dated drafts, session notes saying who played, wrote or generated each part, and the exact tool and version for anything AI-assisted. Store them with the project backup, and put a line in your contracts about whether recordings may be used to train AI. It costs minutes per session and can be worth a lot later.",
+  "title": "Keep a paper trail of who made what"
+ }
+}
