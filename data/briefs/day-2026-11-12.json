@@ -1,318 +1,282 @@
 {
- "period": "day",
- "key": "2026-11-12",
- "label": "Thu 12 Nov 2026",
- "range": "10 Nov – 12 Nov 2026",
- "generated": "2026-11-12T14:49:19+01:00",
- "auto": true,
- "headline": "Today's sound headlines",
- "lead": "30 new stories from 17 sound and audio news sources over the last 48 hours, including Sound On Sound, Production Expert, ProSoundWeb, FOH, TV Technology and 12 more. This edition is assembled automatically from the outlets' own feeds: titles and summaries are theirs, sorted into sections. Open a story for the full article.",
+ "craft": {
+  "body": "A pure-tone audiogram measures the quietest tones you can hear in a quiet booth. It can look normal while you already struggle to follow dialogue in a busy room. That is the gap NAL-NL3's new module targets, and it is common in people with years of loud shows and long mix days.\n\nAsk for a speech-in-noise test, such as QuickSIN or a digits-in-noise test, at your next check, and keep the results with your audiograms so you can compare year to year. Treat a 96–97 dBA arena show, like the Florence tour this week, as a dose to plan: wear your plugs whenever you are not actively judging the mix, and keep monitoring levels in the studio moderate the next day.",
+  "title": "Test your hearing in noise, not just in silence"
+ },
+ "generated": "2026-11-12T08:40:00+01:00",
+ "headline": "64 channels from one sphere",
  "items": [
   {
-   "cat": "software",
-   "signal": 2,
-   "auto": true,
-   "date": "2026-11-12",
-   "title": "Neural DSP Releases NanOS 2.3.0 Offering New Effects & Metronome",
-   "take": "Update adds five effects, a metronome with customizable practice settings and improvements to the accompanying Cortex Cloud mobile app.",
-   "source": "ProSoundWeb",
-   "url": "https://www.prosoundweb.com/neural-dsp-releases-nanos-2-3-0-offering-new-effects-metronome/?utm_source=rss&utm_medium=rss&utm_campaign=neural-dsp-releases-nanos-2-3-0-offering-new-effects-metronome"
-  },
-  {
-   "cat": "software",
-   "signal": 2,
-   "auto": true,
-   "date": "2026-11-12",
-   "title": "Why Cloning Pro Tools Is Not a Protest: Our Verdict",
-   "take": "Open-source clones of Pro Tools and Adobe apps are being celebrated. We examine the ethics, the copyright questions, and what professionals are paying for.",
-   "source": "Production Expert",
-   "url": "https://www.production-expert.com/production-expert-1/why-cloning-pro-tools-is-not-a-protest-our-verdict"
-  },
-  {
-   "cat": "gear",
-   "signal": 2,
-   "auto": true,
-   "date": "2026-11-12",
-   "title": "UVI release Twin 88 Keys",
-   "take": "UVI’s latest release combines a concert grand with a vintage electric piano in a single instrument, and kits users out with an array of tools that make it possible to blend and shape the distinct samples into new and interesting sounds.",
-   "source": "Sound On Sound",
-   "url": "https://www.soundonsound.com/news/uvi-release-twin-88-keys"
-  },
-  {
-   "cat": "instruments",
-   "signal": 2,
-   "auto": true,
-   "date": "2026-11-12",
-   "title": "Reading Rainbow, the Buchla synth’s “MARF,” and a prototype’s live debut",
-   "take": "Hold on for a wormhole between different nerd universes. Steve Horelick, the prolific composer behind the music for Reading Rainbow, meets the classic Buchla 200, meets a new prototype of an official recreation of the Multiple Arbitrary Function Generator (MARF). Also, Star Trek.",
-   "source": "CDM",
-   "url": "https://cdm.link/reading-rainbow-buchla-marf-steve-horelick/"
-  },
-  {
-   "cat": "software",
-   "signal": 2,
-   "auto": true,
-   "date": "2026-11-12",
-   "title": "Void Enemy releases Plenitude, a FREE synthesizer for macOS and Windows",
-   "take": "Void Enemy has released Plenitude, a free virtual analog synthesizer with three oscillators, a modulation matrix, and built-in effects for macOS and Windows. Plenitude started during Covid as Marco’s personal project, mostly out of boredom.",
-   "source": "Bedroom Producers Blog",
-   "url": "https://bedroomproducersblog.com/2026/11/12/void-enemy-plenitude/",
-   "free": true
-  },
-  {
-   "cat": "live",
-   "signal": 2,
-   "auto": true,
-   "date": "2026-11-12",
-   "title": "CES Honors LG's Signature OLED, Wallpaper TVs",
-   "take": "In addition to video displays, LG won CES2027 Innovation Awards art tech, gaming & eSports and home appliances",
-   "source": "TV Technology",
-   "url": "https://www.tvtechnology.com/events/ces-honors-lgs-signature-oled-wallpaper-tvs"
-  },
-  {
-   "cat": "gear",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-11-12",
-   "title": "Tone King Royce: AC-voiced Tube Preamp",
-   "take": "The Tone King Royce is a dual channel tube preamp based on the classic '60s AC amp tone",
-   "source": "Gearnews",
-   "url": "https://www.gearnews.com/tone-king-royce-ac-voiced-tube-preamp/"
-  },
-  {
-   "cat": "plugins",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-11-12",
-   "title": "Freqport Announces Availability Of FreqLift : Dynamics, harmonics, and sound enhancement in one plug-in",
-   "take": "Freqport describes FreqLift as framing next-generation dynamics, harmonics, and...",
-   "source": "Sonicstate",
-   "url": "https://sonicstate.com/news/2026/11/12/freqport-announces-availability-of-freqlift/"
-  },
-  {
+   "breakthrough": true,
    "cat": "post",
-   "signal": 1,
-   "auto": true,
    "date": "2026-11-11",
-   "title": "Lucas Museum of Narrative Art Opens with Meyer Sound Systems",
-   "take": "LOS ANGELES – The Lucas Museum of Narrative Art, which opened Sept. 22 in Los Angeles’ Exposition Park, includes two theaters with identical systems supporting 5.1, 7.1, and Dolby Atmos formats. Designed by Sandhill Media, the sound systems make use of Meyer Sound Acheron cinema loudspeakers.",
-   "source": "FOH",
-   "url": "https://fohonline.com/newsroom/news/lucas-museum-of-narrative-art-opens-with-meyer-sound-systems/"
-  },
-  {
-   "cat": "gear",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-11-11",
-   "title": "Blackmagic Ambisonic Microphone",
-   "take": "Blackmagic Design has announced the Blackmagic Ambisonic Microphone. According to the company, it is the world’s first 7th-order ambisonic microphone with 108 MEMS microphones and a built-in spatial encoder, allowing capture of spatial audio over a single USB-C cable The microphone consists of 108…",
-   "source": "Newsshooter (audio)",
+   "deep": "Most ambisonic mics engineers use are first order: four capsules, giving four channels (Sennheiser AMBEO, RØDE NT-SF1). Higher-order arrays have existed (Zylia's ZM-1 is third order with 19 capsules), but 7th order means 64 channels, (7+1)². Higher order gives much sharper spatial resolution, so sources stay pinned in place on playback instead of smearing. It also gives more freedom to steer virtual mics in post. Doing this needs many closely spaced capsules and a processor to encode them, which is why MEMS parts make sense here.\n\nBlackmagic says it records into Fairlight Live, a macOS Ambisonic Recorder app and the URSA Cine Immersive camera for Apple Immersive video. A USB-to-SMPTE 2110 converter is planned for broadcast.\n\nWhat is not yet published matters: sample rate, channel ordering and normalisation (AmbiX/ACN-SN3D or otherwise), self-noise and wind handling. MEMS capsules are usually noisier than good small-diaphragm condensers, so quiet ambiences are the real test. For VR, installation and immersive ambience work it could replace a first-order mic plus a multitrack recorder, but wait for noise and format specs before booking it on a job.",
+   "signal": 3,
+   "source": "Newsshooter",
+   "take": "Blackmagic has announced the Ambisonic Microphone: 108 MEMS capsules in an aluminium body, with an onboard processor that encodes to 7th-order ambisonics in real time. It outputs 64 channels of 32-bit audio and takes power over a single USB-C cable. It is listed at US$1,909 and due in December.",
+   "title": "Blackmagic's 108-capsule ambisonic mic records 7th order over one USB-C cable",
+   "todo": "Before planning post around it, ask Blackmagic or your dealer for the sample rate, the ambisonic channel convention and the self-noise figure.",
    "url": "https://www.newsshooter.com/2026/11/11/blackmagic-ambisonic-microphone/"
   },
   {
-   "cat": "hearing",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-11-11",
-   "title": "Yeasound Launches Robin CIC60, an OTC Completely-in-Canal Hearing Aid with Bluetooth Streaming",
-   "take": "Yeasound’s new FDA-regulated Robin CIC60 combines an ultra-compact, completely-in-canal design with Bluetooth streaming and case-mounted controls.",
-   "source": "Hearing Review",
-   "url": "https://hearingreview.com/hearing-products/hearing-aids/otc/yeasound-launches-robin-cic60-an-otc-completely-in-canal-hearing-aid-with-bluetooth-streaming"
-  },
-  {
-   "cat": "ai",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-11-12",
-   "title": "Matt Bellamy thinks that \"Instagram-type\" guitarists are the future",
-   "take": "He also wants to incorporate AI into a guitar",
-   "source": "MusicRadar",
-   "url": "https://www.musicradar.com/artists/guitarists/matt-bellamy-thinks-that-instagram-type-guitarists-are-the-future-they-have-this-new-way-of-monetising-what-they-do"
-  },
-  {
-   "cat": "gear",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-11-12",
-   "title": "Blackmagic Ambisonic Microphone Announced – 7th Order Ambisonics, 108 MEMS Microphones, Single USB-C Cable",
-   "take": "Blackmagic Design has announced the Blackmagic Ambisonic Microphone, a 7th order ambisonic microphone with 108 digital MEMS capsules in a faceted metal sphere.",
-   "source": "CineD",
-   "url": "https://www.cined.com/blackmagic-ambisonic-microphone-announced-7th-order-ambisonics-108-mems-microphones-single-usb-c-cable/"
-  },
-  {
    "cat": "industry",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-11-12",
-   "title": "Coachella’s 2027 Stacked Lineup Revealed — Dua Lipa, Tame Impala, SZA, Madonna, Phoebe Bridgers , Daddy Yankee Among the Bevy of Big Names",
-   "take": "The Coachella 2027 lineup has been announced, with Dua Lipa, Tame Impala, and SZA headlining Friday, Saturday, and Sunday on both weekends in April.",
+   "date": "2026-11-10",
+   "deep": "Until now the big AI-music cases have been framed as labels against AI companies over copying. This argument opens a second question: who inside the music business owns the right to say yes to training. If old contracts do not clearly assign it, artists, and in some cases producers and others with contractual rights, could have a claim to a share or a veto.\n\nNothing has been decided. This was an argument in a discovery conference, not a ruling, and the judge has not interpreted any contract. The labels say no one has shown they lack the rights. A joint report on further discovery disputes is due about a week after the hearing.\n\nFor a freelance engineer the practical point is about your own paperwork now, not old catalogues. Most work-for-hire, mixing and production agreements say nothing about machine learning. If a client contract assigns 'all rights in all media now known or later devised', that wording is what labels will rely on. If you take points or royalties, it is worth knowing whether an AI-licensing deal would count as income you share in.",
+   "signal": 3,
    "source": "Digital Music News",
-   "url": "https://www.digitalmusicnews.com/2026/11/11/coachella-2027-lineup-revealed/"
+   "take": "At a discovery conference in UMG v. Suno, Suno's lawyers argued that many Universal and Sony artist agreements, some dating to the 1980s, never anticipated AI. They said it is unclear whether the labels hold the right to license those recordings for training. The majors' counsel disputed this, and the court set further discovery steps, including disclosure of which works are already licensed to AI platforms.",
+   "title": "Suno argues old artist contracts may not give the majors AI-training rights",
+   "todo": "Check your standard mixing or production agreement for any clause on AI or machine-learning use of your work, and add one if it is silent.",
+   "url": "https://www.digitalmusicnews.com/2026/11/10/umg-v-suno-discovery-dispute/"
   },
   {
-   "cat": "software",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-11-12",
-   "title": "Elastic OSC: iOS/Android polysynth with MI algorithms: update 2.2 with mod animations, better MIDI & more",
-   "take": "Elastic OSC is the latest Synthesizer app from developer Oliver Greschke that takes the Mutable Instruments algorithms on a wild, modulating trip. Elastic OSC is one of my favorite synthesizers on iOS from the last [...]",
-   "source": "Synth Anatomy",
-   "url": "https://synthanatomy.com/2026/11/elastic-osc-review-ios-polysynth-takes-the-mutable-instruments-algorithms-on-a-wild-trip.html"
-  },
-  {
-   "cat": "ai",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-11-12",
-   "title": "Elvis Presley Enterprises is putting Tennessee’s ELVIS Act to the test in its voice-imitation lawsuit against Suno",
-   "take": "Elvis Presley Enterprises sued Suno in California on Friday (November 6) Source",
-   "source": "Music Business Worldwide",
-   "url": "https://www.musicbusinessworldwide.com/elvis-presley-enterprises-is-putting-tennessees-elvis-act-to-the-test-in-its-voice-imitation-lawsuit-against-suno/"
-  },
-  {
-   "cat": "instruments",
-   "signal": 1,
-   "auto": true,
+   "breakthrough": true,
+   "cat": "speakers",
    "date": "2026-11-11",
-   "title": "Schmidt Eight Voice Polyphonic Software Synthesizer Now Available",
-   "take": "Schmidt Synthesizer has introduced Schmidt Vi, a software recreation of its flagship analog synthesizer, bringing its four-oscillator architecture, five-filter signal path and extensive modulation capabilities to digital music production.… Read More Schmidt Eight Voice Polyphonic Software…",
-   "source": "Synthtopia",
-   "url": "https://www.synthtopia.com/content/2026/11/11/schmidt-eight-voice-polyphonic-software-synthesizer-now-available/"
+   "deep": "Loudspeaker magnets lose strength as they heat. In a PA or monitor driver pushed hard for hours, the voice coil and motor warm up, the field in the gap weakens and sensitivity drops. That is one part of power compression, alongside the rising resistance of the hot voice coil. Neodymium is strong but sensitive to heat and depends on supply from China. Ferrite is cheap but heavy and also loses flux when hot.\n\nIron nitride is made from iron and nitrogen, so it avoids rare earths entirely. Niron gives a remanence coefficient of −0.04%/°C, much flatter than common magnet grades. The 120°C comparison is modelled, not measured in a running speaker, and the figures come from Niron and its partners. Production at Niron's Minnesota plant is due to scale up to 1,500 tonnes a year from late 2027.\n\nIf independent tests confirm it, drivers that hold their sensitivity when hot would make long, loud shows more consistent, especially the low end, where compression shows first. The supply-chain side may matter just as much for prices of pro drivers.",
+   "signal": 3,
+   "source": "audioXpress",
+   "take": "Niron Magnetics' iron-nitride (FeN) magnet was named a CES 2027 honoree, in the vehicle category. audioXpress reports figures from Niron's AES 2026 paper: in simulation at 120°C, gap flux fell 10.3% with ferrite and 7.1% with neodymium, but by under 1% with FeN. FaitalPRO 8\" and 10\" pro woofers (300 W AES, 91 dB sensitivity, 65 mm voice coils) already use it.",
+   "title": "Rare-earth-free iron-nitride magnets: almost no flux loss with heat, already in FaitalPRO woofers",
+   "url": "https://audioxpress.com/news/niron-magnetics-named-ces-2027-innovation-awards-honoree-for-rare-earth-free-iron-nitride-magnets"
   },
   {
-   "cat": "live",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-11-12",
-   "title": "New System At Cultural Center Stadium In China Headed By Electro-Voice & Dynacord",
-   "take": "60,000-seat outdoor venue in Guangzhou that hosts a range of events outfitted with new system utilizing X1i fixed-installation line arrays and more driven by IPX power amplifiers.",
-   "source": "ProSoundWeb",
-   "url": "https://www.prosoundweb.com/new-system-at-cultural-center-stadium-in-china-headed-by-electro-voice-dynacord/?utm_source=rss&utm_medium=rss&utm_campaign=new-system-at-cultural-center-stadium-in-china-headed-by-electro-voice-dynacord"
+   "breakthrough": true,
+   "cat": "hearing",
+   "date": "2026-11-10",
+   "deep": "The new part for engineers is the Minimum Hearing Loss module. It is for people whose audiograms look normal or near-normal but who struggle to follow speech in noise. It prescribes at least 3–4 dB of insertion gain from 1 to 4 kHz, where the standard prescription gives 0 dB for a normal audiogram. That is the first time a mainstream fitting rule has treated 'normal test, can't hear in noise' as something to fit.\n\nIn a clinical rollout study, 44 clinicians at 33 Australian sites did 263 fittings, and about 60% found NL3 easier than NL2 for new fittings. The article also cites studies finding 64–80% of fittings done without real-ear measurement miss their targets.\n\nMany engineers with long noise histories fit that profile: a clean-looking audiogram but trouble in loud restaurants or on busy shoots. A speech-in-noise test, not just pure tones, shows it.",
+   "signal": 2,
+   "source": "Hearing Review",
+   "take": "Australia's NAL has released NAL-NL3, the successor to NAL-NL2 from 2011, which more than 70 companies use. Gain targets were optimised over thousands of simulated fittings and trained into a deep neural network. A Comfort in Noise module cut average speech loudness by about 30–35% while keeping intelligibility in noise comparable.",
+   "title": "NAL-NL3 hearing-aid prescription adds a mode for normal audiograms that struggle in noise",
+   "todo": "At your next hearing check, ask for a speech-in-noise test and real-ear measurement if a device is ever fitted.",
+   "url": "https://hearingreview.com/hearing-products/testing-equipment/fitting-equipment/nal-nl3-advancing-hearing-aid-prescription-for-modern-clinical-practice"
   },
   {
-   "cat": "post",
-   "signal": 1,
-   "auto": true,
+   "cat": "plugins",
    "date": "2026-11-11",
-   "title": "Kaizen Audio Axis Upmixer And Vortex Downmixer First Look",
-   "take": "Kaizen Audio offer a range of plug-ins and tools for audio post. Among them are AXIS Upmixer and Vortex Downmixer. Designed to upmix stereo to 9.1.6 Dolby Atmos, AXIS creates upmixes which Kaizen claim fold back down to stereo with a perfect null.",
+   "deep": "Upmixers matter when stereo library music or archive material has to sit in a 5.1 or Atmos deliverable. The risk is that the upmix no longer folds back to what the composer approved. AXIS's Downmix Lock is meant to guarantee the stereo fold-down equals the original, and the reviewer confirmed a null in Classic, Focus, Modern and Immersive modes. Extreme mode does not null.\n\nVORTEX is a fold-down checker and renderer using ITU-R BS.775 defaults, with LoRo or LtRt stereo. The reviewer measured residue around −120 dBFS against Kaizen's claimed −155 dB. It runs at zero latency by default.\n\nThe reviewer rates them competitive with Penteo and Nugen's Halo tools. The 53 ms latency is compensated by Pro Tools but rules AXIS out of live monitoring paths.",
+   "signal": 2,
    "source": "Production Expert",
+   "take": "Production Expert tested Kaizen Audio's AXIS (€199), which upmixes stereo to formats up to 9.1.6, and VORTEX (€99), which folds 5.1–9.1.6 down to smaller formats, stereo or mono. AXIS's Downmix Lock nulled back to the source in four of five modes; it has a fixed 2,560-sample latency (53.3 ms at 48 kHz). Both include two seats with no iLok.",
+   "title": "Kaizen AXIS upmixer and VORTEX downmixer: nulling fold-downs at a lower price",
+   "todo": "If you deliver stereo cues inside 5.1 stems, run a fold-down null test on your current upmixer.",
    "url": "https://www.production-expert.com/production-expert-1/kaizen-audio-axis-upmixer-and-vortex-downmixer-first-look"
   },
   {
-   "cat": "plugins",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-11-11",
-   "title": "Modbap release Wax Theory",
-   "take": "The second member of Modbap's all-new plug-in family has now arrived, and this time around, the company have drawn their inspiration from vinyl records.",
-   "source": "Sound On Sound",
-   "url": "https://www.soundonsound.com/news/modbap-release-wax-theory"
-  },
-  {
-   "cat": "plugins",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-11-12",
-   "title": "Analog Obsession releases MasterTone, a FREE Baxandall EQ plugin",
-   "take": "Analog Obsession has released MasterTone, a free Baxandall EQ plugin for macOS and Windows. Here’s a developer who was delivering quality freebies long before the current AI wave.",
-   "source": "Bedroom Producers Blog",
-   "url": "https://bedroomproducersblog.com/2026/11/12/analog-obsession-mastertone/",
-   "free": true
-  },
-  {
-   "cat": "gear",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-11-12",
-   "title": "Blackmagic Design Announces Blackmagic Ambisonic Microphone",
-   "take": "New 7th order ambisonic microphone features 108 MEMS microphones and a built in spatial encoder, allowing capture of spatial audio over a single USB-C cable",
-   "source": "TV Technology",
-   "url": "https://www.tvtechnology.com/production/live-production/blackmagic-design-announces-blackmagic-ambisonic-microphone"
-  },
-  {
-   "cat": "gear",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-11-12",
-   "title": "Epiphone EDS-1275 Doubleneck: Back & Upgraded for 2026",
-   "take": "The Epiphone EDS-1275 Doubleneck is back and has been upgraded for the latest release",
-   "source": "Gearnews",
-   "url": "https://www.gearnews.com/epiphone-eds-1275-doubleneck/"
-  },
-  {
-   "cat": "gear",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-11-12",
-   "title": "Acustica Releases SKY SA-1A : Recreation of the SA-1A tube opto compressor, in collaboration with Stam Audio",
-   "take": "Acustica describes their new SKY SA-1A as the faithful plugin recreation of th...",
-   "source": "Sonicstate",
-   "url": "https://sonicstate.com/news/2026/11/12/acustica-releases-sky-sa-1a-/"
-  },
-  {
-   "cat": "live",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-11-11",
-   "title": "2026 MTV Video Music Awards Supported by Shure",
-   "take": "LOS ANGELES – The 2026 MTV Video Music Awards, broadcast live and streamed on CBS, Paramount+ and MTV from the Peacock Theater on Sept. 27, got an audio assist from Shure technologies including Axient Digital, KSM11 microphones and PSM 1000 IEMs.",
-   "source": "FOH",
-   "url": "https://fohonline.com/featured/2026-mtv-video-music-awards-supported-by-shure/"
-  },
-  {
-   "cat": "hearing",
-   "signal": 1,
-   "auto": true,
+   "cat": "industry",
    "date": "2026-11-10",
-   "title": "Amplifon Americas Discloses Security Incident Affecting Patient and Member Data",
-   "take": "The managed hearing care network is notifying affected individuals and offering complimentary credit monitoring services, highlighting ongoing cybersecurity risks within the audiology ecosystem.",
-   "source": "Hearing Review",
-   "url": "https://hearingreview.com/inside-hearing/industry-news/amplifon-americas-discloses-security-incident-affecting-patient-and-member-data"
-  },
-  {
-   "cat": "plugins",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-11-12",
-   "title": "\"Have you ever played a piano that’s 14 feet tall? Now you can\": 5 new plugins you need to know about",
-   "take": "Nils Frahm's supersized piano tops our regular shortlist of new releases that deserve a place in your plugin folder",
-   "source": "MusicRadar",
-   "url": "https://www.musicradar.com/music-tech/have-you-ever-played-a-piano-thats-14-feet-tall-now-you-can-5-new-plugins-you-need-to-know-about"
-  },
-  {
-   "cat": "post",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-11-12",
-   "title": "NANLITE Rapid Square, Rectangular and Octagonal Softboxes Announced – Bowens Mount, Eggcrate Included, Plus a 10cm NANLUX Diffusion Ball",
-   "take": "NANLITE has added three umbrella-style softboxes to its Rapid line: the Rapid 90 Square, the Rapid 100×70 Rectangular and the Rapid 120 Octagonal.",
-   "source": "CineD",
-   "url": "https://www.cined.com/nanlite-rapid-square-rectangular-and-octagonal-softboxes-announced-bowens-mount-eggcrate-included-plus-a-10cm-nanlux-diffusion-ball/"
+   "deep": "Under US copyright law, a transfer of an exclusive right must be in writing and signed by the owner or the owner's authorised agent. The judge accepted that e-signatures can work, but found no evidence the producer agreed to that specific document. The case was dismissed with prejudice; whether either song infringed was never decided. The plaintiff's lawyer says they will appeal.\n\nMarketplaces for beats, stems, sample packs and sound effects often generate licences automatically. This ruling shows that an auto-generated document may not hold up if the creator never signed it. That affects buyers who think they hold exclusive rights, and sellers who think they have granted them.",
+   "signal": 2,
+   "source": "Music Business Worldwide",
+   "take": "A US federal judge dismissed a copyright suit over Flo Milli's 'Never Lose Me'. The plaintiff had bought a 10-year exclusive licence to a beat for $200 on the Traktrain marketplace in 2019. The licence document was signed by the marketplace, not by the producer, so the court found no valid exclusive licence and no standing to sue.",
+   "title": "A $200 'exclusive' beat licence failed in court because the producer never signed it",
+   "todo": "For any exclusive licence you buy or sell through a platform, keep a copy signed by the actual rights owner, not only the platform receipt.",
+   "url": "https://www.musicbusinessworldwide.com/judge-throws-out-copyright-lawsuit-over-flo-millis-never-lose-me-ruling-producer-never-signed-plaintiffs-200-exclusive-beat-license/"
   },
   {
    "cat": "ai",
+   "date": "2026-11-10",
+   "deep": "Most dialogue-separation tools work on a single channel and rely on models trained to recognise speech. GLIMPSE instead uses the time and level differences between several mics, the same physics as beamforming, so it can focus on a position in space rather than a type of sound. More mics, spaced further apart, work better.\n\nIt is a developer API, not a plugin, and no price or end-user product has been announced. Its first market appears to be forensic audio.\n\nFor location sound the idea is interesting because a typical scene already has several mics: boom, lavs and sometimes plants. If tools like this reach post software, those multiple tracks could be used together to dig out dialogue rather than picking the least-bad one.",
+   "signal": 2,
+   "source": "Sonic State",
+   "take": "Shown at ADC26 in Bristol, GLIMPSE isolates a chosen source from recordings made with any array of two or more mics, combining acoustic modelling of the array with AI. The demo used a three-mic phone to isolate a talker about 5 m away over music playing much closer. It works offline, faster than real time, and is licensed as an API; a streaming version is planned for next year.",
+   "title": "Wave Sciences GLIMPSE uses mic-array geometry to pull one voice out of a noisy room",
+   "url": "https://sonicstate.com/news/2026/11/10/adc26-wave-sciences-glimpse/"
+  },
+  {
+   "cat": "plugins",
+   "date": "2026-11-11",
+   "signal": 2,
+   "source": "Gearnews",
+   "take": "Universal Audio's emulation of the 1971 Cooper Time Cube, the 'garden hose' mechanical delay, is now a native plugin for any DAW. It offers up to 2.5 s of delay with tempo sync, per-channel delay, decay, pan and level, filtering on the wet signal and a sidechain for ducking. Gearnews reports a 53% introductory discount; the shop widget showed €47.",
+   "title": "UA's Cooper Time Cube delay runs natively, no UAD hardware needed",
+   "url": "https://www.gearnews.com/universal-audio-cooper-time-cube-studio/"
+  },
+  {
+   "cat": "ai",
+   "date": "2026-11-10",
+   "deep": "C2PA started in photos and video as a way to show where content came from. Applied to audio, it would let a DAW or plugin record at bounce time what was used: which instruments, which tools, which parts were generated. That goes beyond a single 'AI or not' label.\n\nNo DAW has announced support yet, and the system only works if tools along the chain write and preserve the manifests. Re-encoding by platforms often strips metadata, which is why the soft binding exists.\n\nFor engineers there are two angles. Clients may soon ask for provenance-signed deliverables, especially for sync and library music. It could also become a way to carry engineer and producer credits with the file, which metadata has so far handled badly.",
+   "signal": 2,
+   "source": "Sonic State",
+   "take": "At ADC26, Universal Music presented an open provenance system based on the C2PA standard, with Roland and AI For Music as partners. A compatible tool signs a manifest into the WAV or MP3 at export, listing the track's 'ingredients' and which ones used AI; watermarking or fingerprinting can recover it if the metadata is stripped. The standard is free to join, and more than 300 products already conform.",
+   "title": "UMG shows C2PA provenance for music: signed records of what went into a track and which parts used AI",
+   "url": "https://sonicstate.com/news/2026/11/10/adc26-c2pa-cryptographic-music-provenance/"
+  },
+  {
+   "cat": "live",
+   "date": "2026-11-11",
+   "deep": "Object-based reinforcement places each vocal in the system according to where the performer stands, using delay and level matrixing so the audience localises to the stage, not the nearest speaker. With tracking tags, that follows the cast without an operator.\n\nOutdoors with a noise limit, this has a practical advantage: when voices localise correctly, they can be intelligible at lower overall level. That matters at venues near homes, like many summer stages in the Alps. The article does not name the speaker brand, consoles or wireless, so it is a design case study rather than a spec sheet.",
+   "signal": 2,
+   "source": "ProSoundWeb",
+   "take": "For 'Grease' at the 3,000-seat open-air Thunerseespiele, audiopool's designers used a 64-channel TiMax SoundHub with more than 40 outputs. Eight main PA stacks hide under a net at the stage edge, with surround, delay and in-set localisation speakers, and TiMax TrackerD4 tags on about 30 performers move each voice's image automatically. Flown gear was restricted and noise limits are strict because of nearby homes.",
+   "title": "'Grease' on a Swiss lakeside: TiMax tracks 30 performers under strict noise limits",
+   "url": "https://www.prosoundweb.com/timax-shapes-sound-design-for-grease-at-thunerseespiele-in-switzerland/"
+  },
+  {
+   "cat": "live",
+   "date": "2026-11-11",
+   "signal": 2,
+   "source": "FOH",
+   "take": "FOH engineer Brad Madix ran a Clair Cohesion system: 16 CO12 per side for mains and sides, 12 CO10 per side as rear hangs, six flown CP218 II+ subs per side in cardioid and three ground CP218 per side in ULF mode. He says the show typically runs about 96–97 dBA. Britannia Row supplied the European leg, which used CO10 instead of CO12 on the thrust.",
+   "title": "Florence + the Machine's arena rig, with the show level stated: about 96–97 dBA",
+   "url": "https://fohonline.com/newsroom/news/florence-the-machine-everybody-scream-tour-backed-by-cohesion/"
+  },
+  {
+   "cat": "gear",
+   "date": "2026-11-11",
+   "free": true,
+   "signal": 2,
+   "source": "Gearnews",
+   "take": "A free update for Yamaha's MGX mixers adds Recall Safe, password Console Lock, GEQ linking for stereo pairs and FLEX12GEQ, which lets you use any 12 of 31 graphic-EQ bands on the stereo and mix outputs (44.1 or 48 kHz only). The CC1 controller's ControlCenter 2.0 adds profile editing and better Cubase and Nuendo monitor control. More updates are due in early 2027.",
+   "title": "Yamaha MGX mixers gain recall safe, console lock and a flexible 12-band GEQ",
+   "url": "https://www.gearnews.com/yamaha-urx-cc1-studio/"
+  },
+  {
+   "cat": "plugins",
+   "date": "2026-11-11",
+   "free": true,
    "signal": 1,
-   "auto": true,
-   "date": "2026-11-12",
-   "title": "Nvidia Moves to Quash ‘Burdensome’ UMG v. Suno Deposition Subpoena, Says It’s Already Produced Over 6,300 Documents",
-   "take": "The third-party subpoena disputes aren’t finished in UMG v. Suno: Now, Nvidia is firing back against the non-Warner majors’ demand for information about its investment in the AI music platform, said platform’s possible impact on the industry, and more.",
+   "source": "KVR Audio",
+   "take": "Preamble models the input stage of a bucket-brigade delay pedal without the delay. Input level sets saturation and compression, autogain keeps output matched, and filters act on the wet path only. It runs as VST3, AU, CLAP and AAX on Windows, macOS and Linux, and needs a free account.",
+   "title": "Free: Reasonable Audio Preamble models a BBD pedal's input stage, with AAX and Linux",
+   "url": "https://www.kvraudio.com/news/reasonable-audio-releases-preamble---free-preamp-distortion-plug-in-aax-au-clap-and-vst3-69753"
+  },
+  {
+   "cat": "plugins",
+   "date": "2026-11-11",
+   "free": true,
+   "signal": 1,
+   "source": "Noizefield",
+   "take": "8DM8 uses HRTF processing with Static, Motion and Orbit modes, elevation, and room and colour controls; movement cycles run from 1 to 120 s or sync to tempo. It comes as VST3 on Mac, Windows and Linux plus AU, with a Windows standalone that renders files to stereo WAV. It is binaural only, not a bed or object workflow.",
+   "title": "Free: Leit Audio 8DM8 binaural panner moves sources around the head",
+   "url": "https://www.noizefield.com/news/leit-audios-8dm8-brings-free-8d-spatial-audio-to-your-daw"
+  },
+  {
+   "cat": "live",
+   "date": "2026-11-11",
+   "signal": 1,
+   "source": "TV Technology",
+   "take": "Euro TV Production replaced the mc²36 Classic in its OB truck with an mc²36 MkII All-in-One with built-in HOME server, three A__mic8 IP stageboxes and VSM control kept in place. The desk offers up to 384 processing channels and works with ST 2110, AES67 and RAVENNA. The old console moves to other productions.",
+   "title": "Austrian OB firm Euro TV moves to a Lawo mc²36 MkII and keeps its show data",
+   "url": "https://www.tvtechnology.com/production/remote-production/euro-tv-upgrades-ob-vehicle-with-lawo-console"
+  },
+  {
+   "cat": "ai",
+   "date": "2026-11-11",
+   "signal": 1,
    "source": "Digital Music News",
+   "take": "Universal and Sony want testimony from Nvidia's venture arm about its due diligence on Suno's training data and its view of the legal risk. Nvidia filed to quash, saying it is a passive investor and has already produced 6,324 documents. Discovery in the case is now reaching investors.",
+   "title": "Nvidia fights a subpoena asking what its investors knew about Suno's training data",
    "url": "https://www.digitalmusicnews.com/2026/11/11/nvidia-suno-umg-subpoena-quash-motion/"
   },
   {
    "cat": "plugins",
+   "date": "2026-11-11",
    "signal": 1,
-   "auto": true,
-   "date": "2026-11-12",
-   "title": "Pittsburgh Modular Microvolt 3901: the 3900 semi-modular synth returns as a plugin (desktop/iPadOS)",
-   "take": "Pittsburgh Modular goes software with the Microvolt 3901, a desktop and iPadOS emulation of the Microvolt 3900 semi-modular synth plus extras. Update: out now for iPadOS! Pittsburgh Modular, led by Richard Nicol, is a US-based [...]",
-   "source": "Synth Anatomy",
-   "url": "https://synthanatomy.com/2026/11/pittsburgh-modular-microvolt-3901-the-3900-semi-modular-synth-returns-as-a-plugin-desktop-ipados.html"
+   "source": "Noizefield",
+   "take": "Annie puts tube saturation inside the compressor's loop and offers two compressor models, each switchable between feedback and feed-forward. It has L/R or M/S operation, attack from 0.1 ms, a sidechain high-pass up to 300 Hz, level-matched A/B and a ZL mode with one sample of latency. VST3, AU and AAX on Mac; VST3 and AAX on Windows.",
+   "title": "Lemur Audio Annie: $39 bus compressor with M/S and a one-sample-latency mode",
+   "url": "https://www.noizefield.com/news/lemur-audio-annie-bus-compressor-with-tube-saturation"
+  },
+  {
+   "cat": "post",
+   "date": "2026-11-11",
+   "signal": 1,
+   "source": "Meyer Sound",
+   "take": "Each of the two identical theatres at the Lucas Museum of Narrative Art in Los Angeles uses five Acheron 100 screen channels, two HMS-15 wides, 26 HMS-12 surrounds and overheads, six 2100-LFC for LFE and eight USW-210P for bass management. One booth also runs 35 mm film. It is a useful reference when specifying screening rooms.",
+   "title": "Lucas Museum's two Atmos theatres: a full Meyer box list",
+   "url": "https://meyersound.com/news/lucas-museum-of-narrative-art/"
+  },
+  {
+   "cat": "industry",
+   "date": "2026-11-11",
+   "signal": 1,
+   "source": "ProSoundWeb",
+   "take": "Reggio Emilia's RCF reports Chinese rulings against a Taobao seller of unauthorised loudspeakers and a seller of enclosures with fake RCF markings. In a design-patent case, the defendants agreed to stop and to drop their bid to invalidate the patent. Models and damages were not reported; RCF advises buying only from authorised dealers.",
+   "title": "RCF wins more rulings in China against fake loudspeakers",
+   "todo": "When buying used RCF boxes, check the serials against RCF's authenticity page.",
+   "url": "https://www.prosoundweb.com/rcf-strengthens-global-brand-protection-with-further-legal-outcomes/"
+  },
+  {
+   "cat": "live",
+   "date": "2026-11-11",
+   "signal": 1,
+   "source": "MusicRadar",
+   "take": "The four-channel DJM-A7 has two output tone controls, Smokey/Bright for the highs and Smooth/Punchy for the lows, which AlphaTheta pitches as a way for DJs to adapt to a room. It costs €1,599. House engineers should know there is now a voicing control after the mixer that can change how a tuned system sounds.",
+   "title": "AlphaTheta DJM-A7 club mixer adds 'Master Texture' output voicing",
+   "url": "https://www.musicradar.com/music-tech/mixers/alphathetas-djm-a7-is-a-4-channel-dj-mixer-that-can-be-tuned-to-suit-the-room-its-in"
+  },
+  {
+   "breakthrough": true,
+   "cat": "science",
+   "date": "2026-11-11",
+   "deep": "Most acoustic metamaterials are built from a repeated cell, which limits the range of behaviour one structure can have. Here the beams vary in size from microns to centimetres, set by two parameters: starting thickness and how fast it shrinks. That gives a new way to tune stiffness across scales.\n\nNo acoustic or vibration measurements were reported, so this is a materials result for now. The audio relevance would come later, in isolation mounts and absorbers or lenses that need different behaviour at different scales. Treat it as a method to watch rather than something that changes a studio or venue build today.",
+   "signal": 1,
+   "source": "EurekAlert (MIT)",
+   "take": "A Nature paper from MIT, Northeastern and Utrecht describes metamaterials designed as branching networks rather than repeating unit cells. The 3D-printed polymer samples were more resilient than lattice and honeycomb designs in drop and compression tests. Acoustic lenses are mentioned only as a possible application.",
+   "title": "MIT's network metamaterials replace repeating lattices, with acoustic lenses a proposed use",
+   "url": "https://www.eurekalert.org/news-releases/1151316"
+  },
+  {
+   "cat": "craft",
+   "date": "2026-11-11",
+   "free": true,
+   "signal": 1,
+   "source": "Production Expert",
+   "take": "Production Expert suggests naming every bounce as artist, project and song plus a 24-hour date-time stamp (YYYY-MM-DD-HHMM), with optional initials. A macOS Shortcut set up as a Quick Action can copy the stamp to the clipboard. The same habit works for post stems and delivery revisions.",
+   "title": "Time-stamp your mix versions so nobody plays the wrong one",
+   "url": "https://www.production-expert.com/production-expert-1/how-to-name-mix-versions-so-nobody-plays-the-wrong-one"
+  },
+  {
+   "cat": "plugins",
+   "date": "2026-11-10",
+   "signal": 1,
+   "source": "KVR Audio",
+   "take": "Polygraph tracks chords, bends and re-plucks from a normal guitar input and outputs MIDI, with a Lead mode that sends pitch bend or MPE. The look-ahead is about 70 ms: the DAW compensates when recording, but live monitoring will feel late. It runs on Windows, macOS and Linux and costs €129.99 until 31 December, then €199.99.",
+   "title": "DirektDSP Polygraph turns polyphonic guitar into MIDI, with about 70 ms of look-ahead",
+   "url": "https://www.kvraudio.com/news/direktdsp-releases-polygraph---real-time-audio-to-midi-plugin-for-windows-macos-linux-au-clap-and-vst3-69718"
+  },
+  {
+   "cat": "software",
+   "date": "2026-11-11",
+   "free": true,
+   "signal": 1,
+   "source": "KVR Audio",
+   "take": "GenuineSoundware's free MIDI-AXE combines a colour-coded MIDI monitor with a SysEx view, a routing matrix, a SysEx librarian, a MIDI Clock and MTC monitor and generator, and auto-reconnect for USB devices. The MTC tools are handy for checking sync between machines on a session.",
+   "title": "Free MIDI-AXE: MIDI monitor, router and MTC generator for Mac and Windows",
+   "url": "https://www.kvraudio.com/news/genuinesoundware-releases-midi-axe---free-midi-monitor-router-and-toolbox-for-windows-and-macos-69755"
   }
  ],
- "craft": {
-  "body": "Tools like VoxSplit and FFT can now get things out of a recording that used to be impossible. That makes it easy to forget that every separation is a guess at what was there. Always keep the untouched original on its own track or playlist, and print the separated result next to it, not in its place. Judge the result in the mix at the playback level and on the system it will be heard on, not soloed on headphones. Artefacts that disappear in context are fine, and ones that only show up in the mix are not.\n\nWrite down which tool, version and profile you used in the session notes or clip names. If the editor, mixer or QC flags something weeks later, you can repeat the process or undo it in minutes instead of guessing.",
-  "title": "Treat separation as a destructive edit"
- }
+ "key": "2026-11-12",
+ "label": "Thu 12 Nov 2026",
+ "lead": "Blackmagic announced a 7th-order ambisonic mic that sends 64 channels over a single USB-C cable for under $2,000, a big step down in cost for high-resolution spatial capture. In the Suno case, the AI company argued that old artist contracts may not give labels the right to license recordings for training, a question that reaches into every engineer's own paperwork. Rare-earth-free iron-nitride magnets, already in FaitalPRO woofers, promise drivers that barely lose flux when hot. Hearing science brought a new fitting rule for people with normal audiograms who struggle in noise.",
+ "period": "day",
+ "radar": [
+  {
+   "date": "2026-11-19",
+   "note": "Free online session at 18:30 CET on why helical antennas hold IEM links better than paddles as performers move.",
+   "title": "RF Venue webinar: circular polarisation for IEMs",
+   "url": "https://www.prosoundweb.com/rf-venue-presenting-live-online-session-this-month-why-circular-polarization-matters-for-iems/"
+  },
+  {
+   "note": "Due about a week after the 10 Nov conference; watch for which works the majors say are already licensed to AI platforms.",
+   "title": "UMG v. Suno joint discovery report",
+   "url": "https://www.digitalmusicnews.com/2026/11/10/umg-v-suno-discovery-dispute/",
+   "when": "About 17 Nov"
+  },
+  {
+   "note": "Look for the sample-rate, format and noise specs before ordering.",
+   "title": "Blackmagic Ambisonic Microphone ships",
+   "url": "https://www.newsshooter.com/2026/11/11/blackmagic-ambisonic-microphone/",
+   "when": "December"
+  },
+  {
+   "date": "2026-12-31",
+   "note": "DirektDSP's audio-to-MIDI plugin goes from €129.99 to €199.99.",
+   "title": "Polygraph intro price ends",
+   "url": "https://www.kvraudio.com/news/direktdsp-releases-polygraph---real-time-audio-to-midi-plugin-for-windows-macos-linux-au-clap-and-vst3-69718"
+  }
+ ],
+ "range": "10–12 Nov 2026"
 }

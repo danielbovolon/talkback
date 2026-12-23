@@ -1,319 +1,277 @@
 {
- "period": "day",
- "key": "2026-12-10",
- "label": "Thu 10 Dec 2026",
- "range": "8 Dec – 10 Dec 2026",
- "generated": "2026-12-10T21:57:46+01:00",
- "auto": true,
- "headline": "Today's sound headlines",
- "lead": "30 new stories from 17 sound and audio news sources over the last 48 hours, including Sound On Sound, Production Expert, ProSoundWeb, FOH, TPi and 12 more. This edition is assembled automatically from the outlets' own feeds: titles and summaries are theirs, sorted into sections. Open a story for the full article.",
+ "craft": {
+  "body": "Today's royalty and copyright stories all lead to one question: can you show which parts of a record people made and which a tool made? Label policy, distributors and societies such as SIAE will soon ask, and memory fades fast.\n\nAt the end of each session, add three lines to the project folder: who performed and edited, which AI or assistive tools touched the audio (separation, repair, tuning, mastering assistants), and on which tracks. Keep raw takes and the session file next to the bounce. It takes two minutes and turns a future dispute into a quick email.",
+  "title": "Write down who did what, while you still remember"
+ },
+ "generated": "2026-12-10T07:40:00+01:00",
+ "headline": "Separation goes live, royalties pick sides",
  "items": [
   {
-   "cat": "plugins",
-   "signal": 2,
-   "auto": true,
-   "date": "2026-12-10",
-   "title": "fedDSP Releases New loadNgo Dual-Cabinet IR Plugin",
-   "take": "Processor combines two independent cabinet slots with impulse response blending, dynamic low-frequency control, ambience and additional tone-shaping tools.",
-   "source": "ProSoundWeb",
-   "url": "https://www.prosoundweb.com/feddsp-releases-new-loadngo-dual-cabinet-ir-plugin/"
-  },
-  {
-   "cat": "gear",
-   "signal": 2,
-   "auto": true,
-   "date": "2026-12-10",
-   "title": "Dreamtonics release Instrument X: Orchestral Strings Collection 2",
-   "take": "The first expansion for Instrument X complements the existing ensembles with a set of four solo string instruments.",
-   "source": "Sound On Sound",
-   "url": "https://www.soundonsound.com/news/dreamtonics-release-instrument-x-orchestral-strings-collection-2"
+   "cat": "ai",
+   "date": "2026-12-09",
+   "deep": "Stem separation has been an offline post tool until now: you render, wait and fix artefacts by hand. Pro Tools, Bitwig and FL Studio added it this autumn, but all of them work on files. Doing it inside 11 ms puts it in the same latency range as a digital console's processing, so it can sit in a live broadcast chain.\n\nThe first uses named are captioning, transcription and localisation, where a clean voice feed matters more than artefact-free audio. For a sports or event mix, a separated dialogue stem also means you can feed commentary-only or crowd-only versions to different outputs, or keep speech clear for captions while the crowd stays loud on air.\n\nWhat is missing is evidence. There are no published listening tests, no figures for artefacts on shouting or overlapping voices, and no word on how it behaves when the crowd is louder than the speaker. Treat it as a broadcast utility to test, not a replacement for a good mic close to the mouth.",
+   "signal": 3,
+   "source": "TV Tech",
+   "take": "Telos Alliance is the first partner to put AudioShake's Dialogue RT into its MXL library of real-time tools. It splits speech from crowd noise, PA bleed and ambience in a live mix and outputs the dialogue as its own stem, with a separate background stream. AudioShake quotes 11 ms end-to-end latency. It runs on Telos's Linux-based DMF platform, on-premises, in the cloud or hybrid, which handles SDI, AES, MADI, NDI, Dante, ST 2110 and Livewire. No price or release date was given.",
+   "title": "AudioShake Dialogue RT brings live dialogue separation to broadcast at 11 ms",
+   "todo": "If you mix live events with captioning or streaming, ask your broadcast partner whether a separated dialogue feed would help, and request a demo before trusting it on air.",
+   "url": "https://www.tvtechnology.com/production/telos-alliance-integrates-audioshake-dialogue-rt"
   },
   {
    "cat": "post",
-   "signal": 2,
-   "auto": true,
-   "date": "2026-12-10",
-   "title": "NUGEN VisLM 3: Stems Mode, LDR and QC Reports Explained",
-   "take": "NUGEN Audio recently released VisLM 3, a major update to their highly popular loudness meter. VisLM 3 gains a number of new features including stem monitoring within a single instance of the plugin, channel support up to 9.1.6, Loudness to Dialog Ratio measurement, timestamped notes,QC report…",
+   "date": "2026-12-08",
+   "deep": "Turnover prep is unpaid time on most indie jobs. Picture editors cut with dialogue, temp music and effects mixed on the same few tracks, and an assistant or the dialogue editor spends hours splitting them before real work starts. Templates and scripts help only when clip names are consistent, which they rarely are.\n\nThe new part is the fallback: when names fail, an on-device classifier decides by listening, and the app tells you why it chose each category. Overlapping clips on the same channel are trimmed to their handles and joined with editable 2–48 frame crossfades; longer overlaps are left for you to decide. Exports include new Pro Tools sessions (Pro Tools 2025.06+ via its scripting interface), DAWproject for Nuendo, Cubase and Bitwig, REAPER projects and WAV folders.\n\nLimits: a 527-class model will confuse production effects with dialogue, and a temp score cue with design. Check every category before cutting, and keep the original AAF as the reference for conform.",
+   "signal": 3,
    "source": "Production Expert",
-   "url": "https://www.production-expert.com/production-expert-1/nugen-vislm-3-stems-mode-ldr-and-qc-reports-explained"
+   "take": "Kraxton Labs' Session Architect reorganises AAF 1.1 and 1.2 files from Pro Tools, Media Composer, Premiere, Resolve and Nuendo clip by clip into Dialogue, Music, Effects, Backgrounds and Foley tracks, plus custom categories. It reads clip names and field-recorder metadata, and when those are unclear a local audio model trained on 527 sound classes listens and shows its reasoning. It never moves a clip in time or changes source files. $299 until 31 December (then $399), lifetime licence, 10-day trial; macOS 13.3+ and Windows 10.",
+   "title": "Session Architect sorts picture-editor AAFs into DX, MX, FX, BG and Foley",
+   "todo": "Run the trial on the AAF from your last finished film and compare its split against the one you made by hand.",
+   "url": "https://www.production-expert.com/production-expert-1/kraxton-labs-session-architect-organises-music-multitracks-and-post-aafs-into-mix-ready-sessions-1"
   },
   {
-   "cat": "plugins",
-   "signal": 2,
-   "auto": true,
-   "date": "2026-12-10",
-   "title": "Plugins for Software Synths: Supercharge Your Synth Plugins",
-   "take": "We explore a selection of plugins for software synths that can turn even basic stock synth plugins into sound creation powerhouses in your DAW.",
-   "source": "Gearnews",
-   "url": "https://www.gearnews.com/plugins-for-software-synths-studio/"
-  },
-  {
-   "cat": "live",
-   "signal": 2,
-   "auto": true,
-   "date": "2026-12-10",
-   "title": "Fubo Launches on PlayStation 4 and 5",
-   "take": "U.S. users now can stream virtual pay TV provider’s sports, news and entertainment lineup",
-   "source": "TV Technology",
-   "url": "https://www.tvtechnology.com/platform/streaming/fubo-launches-on-playstation-4-and-5"
-  },
-  {
-   "cat": "software",
-   "signal": 2,
-   "auto": true,
-   "date": "2026-12-10",
-   "title": "Remembering La Monte Young – Drone, Repetition, and Inner Being",
-   "take": "La Monte Young's death this week marks the loss of a musical imagination that moved so many in our wider music community, including students, collaborators, and friends. At any age, those people leave a void. Our hearts go out to you. Here's a remembrance to add to the many heartfelt memorials.",
-   "source": "CDM",
-   "url": "https://cdm.link/remembering-la-monte-young/"
-  },
-  {
-   "cat": "plugins",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-12-10",
-   "title": "DAWJunkie releases DSS-130SE, a FREE Yamaha PSS-130-inspired synth plugin",
-   "take": "From developer DAWJunkie comes DSS-130SE, a free Yamaha PSS-130-inspired synth plugin. It’s always nice when DAWJunkie drops a new release. Whether it’s Super Duper Basses, Jack Johnsynth, or Drumbo Jr, a DAWJunkie plugin is always fun, hassle-free, and ready to use right away.",
-   "source": "Bedroom Producers Blog",
-   "url": "https://bedroomproducersblog.com/2026/12/10/dawjunkie-dss-130se-2/",
-   "free": true
-  },
-  {
-   "cat": "instruments",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-12-10",
-   "title": "The 30 Best Electronic Albums of 2026 : Pitchfork picks plus lists from DJ Mag & Bandcamp",
-   "take": "It's now the time for all the best of 2026 lists, and topping the bill is <a href=\"https://pitchfork.com/story/the-30...",
-   "source": "Sonicstate",
-   "url": "https://sonicstate.com/news/2026/12/10/the-30-best-electronic-albums-of-2026/"
-  },
-  {
-   "cat": "live",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-12-10",
-   "title": "Phase 3 Concepts brings dystopia to Miami’s Factory Town",
-   "take": "Over Halloween weekend, Phase 3 Concepts took over Miami’s Factory Town for Hocus Pocus, turning the industrial venue into the inner workings of a dystopian computer.",
-   "source": "TPi",
-   "url": "https://www.tpimagazine.com/phase-3-concepts-brings-dystopia-to-miamis-factory-town/"
-  },
-  {
-   "cat": "hearing",
-   "signal": 1,
-   "auto": true,
+   "cat": "industry",
    "date": "2026-12-09",
-   "title": "MAAIA Should Be Judged by Triage, Not Turf",
-   "take": "The Medicare Audiology Access and Improvement Act (MAAIA) is the most consequential piece of audiology legislation in a generation. It is also widely misunderstood—including within the profession. The author presents his perspective on why it's so important.",
-   "source": "Hearing Review",
-   "url": "https://hearingreview.com/inside-hearing/legislation/maaia-should-be-judged-by-triage-not-turf"
+   "deep": "YouTube, Tidal and now the largest label are moving the same way: fully synthetic tracks earn less or nothing, and human work is paid from the subscription pool. Grainge did not give a timetable, but MBW reads his remarks as a signal for the next round of licence talks with Spotify, Apple and others.\n\nNobody has defined where 'fully AI' ends. Most records now use some AI somewhere: stem separation, pitch correction, a mastering assistant, a cleaned-up dialogue line. If royalties are tiered, that line will be drawn by label policy, distributor metadata and detection software, not by engineers.\n\nFor anyone who records, mixes or produces, the practical effect is that proof of human work starts to carry money. Session files, raw takes, dated track sheets and credits are what a label or distributor will ask for if a release is questioned.",
+   "signal": 3,
+   "source": "Music Business Worldwide",
+   "take": "Speaking at Capitol Studios on 8 December in MBW's new live interview series, UMG chief Sir Lucian Grainge said the pro-rata model treats AI filler the same as the biggest songs and rewards mass production. He said the structure of UMG's agreements with streaming services has to change, and repeated that platforms could pay more for human-made music and less for fully AI tracks. He applauded YouTube's 4 December decision to drop fully AI tracks from subscription payouts. He put the number of tracks on services at about 325 million.",
+   "title": "Universal's Grainge says streaming deals 'have to change' to favour human music",
+   "todo": "Add a short 'who did what, with which tools' note to every project archive you deliver from now on.",
+   "url": "https://www.musicbusinessworldwide.com/sir-lucian-grainges-message-for-dsps-premium-music-is-worth-more-than-325-million-other-pieces-of-stuff/"
+  },
+  {
+   "breakthrough": true,
+   "cat": "science",
+   "date": "2026-12-09",
+   "deep": "In ordinary gases like air, only compression shocks can form: the louder, faster part of a wave catches up with the front and steepens it, which is what you hear as an N-wave sonic boom. Theory says that in some dense vapours made of large molecules the sound speed behaves the opposite way near a critical point, so expansion fronts steepen instead. Building conditions stable enough to see it took a custom high-temperature rig.\n\nThis has no direct use in audio. The applications named are compact heat-to-power systems, waste-heat recovery and high-temperature heat pumps. ScienceAlert gives no figure for the size of the pressure drop.\n\nIt matters as physics: a textbook rule about nonlinear sound, that real shocks always compress, now has a confirmed exception, and the modelling tools behind it are the same ones used for shocks in loudspeaker horns and high-level ducts.",
+   "signal": 2,
+   "source": "ScienceAlert",
+   "take": "A Delft University of Technology team led by Piero Colonna reports in Nature the first laboratory observation of a rarefaction shock wave, a shock that drops pressure instead of raising it, predicted by Bethe and Zel'dovich in the 1940s. They used siloxane D6 vapour at up to about 370 °C and 9.3 bar in a 3 m shock tube. The wave ran at about 50 m/s against a local sound speed of 45.7 m/s, reaching Mach 1.2 in one test.",
+   "title": "Delft physicists create the first 'inverted sonic boom' in the lab",
+   "url": "https://www.sciencealert.com/after-more-than-80-years-physicists-have-finally-created-a-bizarre-inverted-sonic-boom"
   },
   {
    "cat": "live",
-   "signal": 1,
-   "auto": true,
    "date": "2026-12-09",
-   "title": "WMSA White Paper Warns Against Further Loss of UHF Frequencies",
-   "take": "WASHINGTON, DC – The 15th Americas Spectrum Management Conference (ASMC 2026) took place in Washington, DC Dec. 6-7. The Wireless Microphone Spectrum Alliance (WMSA) delivered a white paper urging against further losses to available spectrum in the TV-UHF band (470-608 MHz).",
+   "deep": "Most stageboxes commit you to one network: Dante for live rigs, ST 2110 for broadcast plants. A box that switches per port lets a rental company send the same unit to a concert one week and an OB truck the next, or feed both worlds at once on a hybrid show.\n\nST 2022-7 means each stream travels on two separate networks and the receiver uses whichever packets arrive, so a switch failure does not drop audio. NMOS registration lets a broadcast control system find and route the box automatically.\n\nThe article gives no prices or latency figures. Check which consoles can control the preamp gain in each mode before relying on remote control.",
+   "signal": 2,
+   "source": "TV Tech",
+   "take": "Firmware V1.1 for Stagetec's 8-, 16- and 32-channel AXIO stageboxes lets each audio-over-IP port be set to Dante or AES67/ST 2110 in the web interface, alongside MADI. It adds ST 2022-7 redundancy over two independent networks, NMOS IS-04/IS-05, Lawo HOME control and PTP and stream monitoring. Consoles from other makers can control the preamps.",
+   "title": "Stagetec AXIO stageboxes switch each port between Dante and ST 2110",
+   "url": "https://www.tvtechnology.com/infrastructure/ip-networking/stagetec-releases-version-1-1-firmware-for-axio-stagebox"
+  },
+  {
+   "cat": "post",
+   "date": "2026-12-08",
+   "deep": "In an Atmos session, moving a whole ambience or a multichannel effect usually means either a lot of object panning or bouncing to objects first. A bed-level mover treats a 7.1.2 rain or a 5.1 car-by as one thing to turn, push away or lift, which is how sound editors tend to think about them.\n\nThe Doppler and distance controls are the creative part: a 5.1 spaceship can sweep and pitch-shift as one unit. Watch the downmix: rotating a bed moves content between channels with different fold-down weights, so check stereo and 5.1 renders after big moves.",
+   "signal": 2,
+   "source": "Production Expert",
+   "take": "Hydra, the first product from supervising sound editor Jeff Pitts' Third Channel, rotates, positions, spreads and adds distance, height and Doppler to an entire multichannel bed without breaking it into objects, with a filter and a level-reactive control. AAX, AU and VST3, macOS 12.6+ only (Windows planned), Pro Tools 2023.6+ for AAX, physical iLok key required. $300 perpetual, 14-day trial.",
+   "title": "Third Channel Hydra moves a whole 5.1 to 9.1.6 bed as one group",
+   "url": "https://www.production-expert.com/production-expert-1/third-channel-hydra-moves-a-whole-51-to-916-bed-as-one-group"
+  },
+  {
+   "cat": "post",
+   "date": "2026-12-09",
+   "deep": "EDLs still turn up for conform and recut work, especially on documentary and archive jobs where the picture house never made an AAF. Turning one into a session by hand is slow and error-prone.\n\nThe catch is the upload. Even with deletion after conversion, sending an EDL of an unreleased film to a third-party server may break an NDA. EDLs hold reel names, clip names and timecode, not media, but check the contract before using it on confidential work.",
+   "free": true,
+   "signal": 2,
+   "source": "Production Expert",
+   "take": "Sound editor Roy Noy of Films at 59 built EDL2PTX, a free web tool that converts CMX 3600 and Avid EDLs to and from Pro Tools .ptx files, with a cut-preview table. There is no account or watermark; limits are 5 MB for EDLs and 30 MB for .ptx, and it was tested with Pro Tools 2026.4. Files are sent over HTTPS to Google Cloud in London and deleted after conversion.",
+   "title": "Free: EDL2PTX converts CMX and Avid EDLs to Pro Tools sessions in a browser",
+   "todo": "Read your current NDAs for any clause on cloud tools before uploading project files to free web converters.",
+   "url": "https://www.production-expert.com/production-expert-1/edl2ptx-free-edl-to-pro-tools-converter"
+  },
+  {
+   "cat": "live",
+   "date": "2026-12-08",
+   "deep": "The paper asks US regulators to keep 470–608 MHz as the core band, demand strong evidence before any further reallocation, ease Part 74 licensing (now tied to a 50-mic threshold) and treat 1.2 and 1.4 GHz as additions only, not replacements.\n\nThis is a US fight, but the same argument shapes Europe, where 470–694 MHz is shared with digital TV and its future after 2030 is still being decided ahead of WRC-27. If the US loses channels, makers will design future systems for narrower bands, and that affects what European rental stock looks like in a few years.",
+   "signal": 2,
    "source": "FOH",
+   "take": "The Wireless Microphone Spectrum Alliance, with more than 660 members, presented a white paper at ASMC 2026 in Washington on 6–7 December. It says 23 TV channels remain for wireless audio in 470–608 MHz and an April 2026 proposal could remove 9. More than 350 low-power mics ran at the 2026 Super Bowl, and some ENG requests were refused. In its survey, 88.1% of users rely on the band for more than half their work.",
+   "title": "US wireless-mic users warn against losing more UHF spectrum",
    "url": "https://fohonline.com/newsroom/news/wmsa-white-paper-warns-against-further-loss-of-uhf-frequencies/"
   },
   {
-   "cat": "live",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-12-10",
-   "title": "MusiCares expands Resilience on the Road initiative for touring professionals, as Irving Azoff, Marty Hom and Coran Capshaw lead advisory group",
-   "take": "Artists backing the initiative include Bruno Mars, Dave Matthews Band, Demi Lovato, Karol G, LCD Soundsystem, Leon Bridges, Matchbox Twenty, Nikki Glaser, Reba McEntire, Red Hot Chili Peppers, Rita Wilson, Taylor Hanson, and Tool, with more to be announced. Source",
-   "source": "Music Business Worldwide",
-   "url": "https://www.musicbusinessworldwide.com/musicares-expands-resilience-on-the-road-initiative-for-touring-professionals-as-irving-azoff-marty-hom-and-coran-capshaw-lead-advisory-group/"
+   "cat": "industry",
+   "date": "2026-12-09",
+   "deep": "This is the clearest recent statement of where Italy's main collecting society stands. SIAE registers works by human authors; if fully synthetic works are kept out, the question for anyone writing or producing with AI tools is how much human input a registration needs, and SIAE has not set a test.\n\nFor composers and producers registered with SIAE, the safe practice is the same as elsewhere: keep project files, drafts and dated notes that show your own contribution, and be ready to describe which tools did what.",
+   "signal": 2,
+   "source": "AGI",
+   "take": "At a University of Salerno debate on AI and human creativity, SIAE director general Matteo Fedeli said SIAE had surveyed all 126,000 of its authors and found a lot of fear of the unknown. He warned against training AI on protected works without permission and said fully AI-generated works should not get copyright, while mixed human and AI works fall into many shades of grey. FIMI's Enzo Mazza called AI fundamental to the sector and asked for copyright law and the EU AI Act to be applied for transparency and fair pay.",
+   "title": "SIAE: fully AI-made works should get no copyright",
+   "url": "https://www.agi.it/spettacolo/news/2026-12-09/mogol-intelligenza-artificiale-musica-40363409/"
   },
   {
    "cat": "ai",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-12-10",
-   "title": "Getty Loses UK Appeal in Stability Copyright Infringement Dispute, Calls for Stronger Gen AI Transparency Requirements",
-   "take": "The UK’s Court of Appeal has sided with Stability AI in its copyright legal battle against Getty Images, determining in part that the latter’s “claim for secondary infringement cannot succeed.” Judge Richard Arnold rejected Getty’s appeal in a 54-page judgment, with which two other appellate judges…",
+   "date": "2026-12-08",
+   "deep": "Most generative music tools run in the cloud, under terms that are unclear about who owns the result. This one runs on your own machine, with open weights and an explicit statement that Google claims nothing in what you generate. That makes it usable in a session without sending client audio anywhere.\n\nLatency is the limit. It produces 40 ms frames from input that is 320 ms old, and about 160 ms goes to processing on a Mac. That is fine for a jam or a sketch, not for tight live playing. There are no published evaluation results yet.\n\nGoogle's hosted Lyria RealTime API shuts down on 15 December, so anything built on it needs to move.",
+   "free": true,
+   "signal": 2,
+   "source": "The Music Tech",
+   "take": "Google's Magenta team released Magenta RealTime 3, which listens to live input such as a guitar, a voice or DAW output and plays a bass, drum or other part in a style set by a text or audio prompt. It runs offline in the free HelloA2A app on fast Apple Silicon Macs (M2 Max, M3 Max, M4 Pro or better). Code is Apache 2.0, weights CC BY 4.0, and Google claims no rights in outputs. It was trained on about 71,000 hours of mostly instrumental stock music.",
+   "title": "Google's Magenta RealTime 3 jams along live, locally and open-licensed",
+   "url": "https://themusic.tech/news/google-magenta-realtime-3-live-ai-accompaniment"
+  },
+  {
+   "cat": "industry",
+   "date": "2026-12-09",
+   "deep": "Digital Music News links the cuts to Spotify's move toward AI, including plans described by co-CEO Söderström for an 'agentic' platform with AI mixing tools. That link is the outlet's reading, not Spotify's statement.\n\nFor engineers the relevance is indirect: the largest streaming service is reorganising around automated listening, tagging and possibly remixing. Delivery metadata, loudness and stems are likely to matter more, not less, as machines handle more of what happens to a master after it leaves you.",
+   "signal": 2,
    "source": "Digital Music News",
-   "url": "https://www.digitalmusicnews.com/2026/12/10/getty-stability-appeal-decision/"
+   "take": "Spotify is cutting about 400 roles, roughly 5% of some 7,000 staff, across product, advertising, subscriptions and regional teams, with about 250 more expected in 2027 after works-council consultation. The Netherlands office closes and German engineering shrinks, with work consolidated in Stockholm, London, São Paulo, New York, Singapore and Los Angeles. The co-CEOs called it a reorganisation for the biggest shift in audio since piracy and mobile.",
+   "title": "Spotify cuts about 400 jobs and plans 250 more in 2027",
+   "url": "https://www.digitalmusicnews.com/2026/12/09/spotify-chops-400-jobs-christmas/"
   },
   {
-   "cat": "instruments",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-12-10",
-   "title": "Waldorf Blofeld Gets Final Orange Edition As Production Ends",
-   "take": "Waldorf is ending Blofeld production with a limited orange edition of 600 desktop and keyboard instruments, featuring an inverted display and the Desktop model’s included Sample License.… Read More Waldorf Blofeld Gets Final Orange Edition As Production Ends",
-   "source": "Synthtopia",
-   "url": "https://www.synthtopia.com/content/2026/12/10/waldorf-blofeld-gets-final-orange-edition-as-production-ends/"
-  },
-  {
-   "cat": "plugins",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-12-10",
-   "title": "“Ferocious fun”: Odeholm Audio Slam Amp Review",
-   "take": "Odeholm Audio’s first signature plugin sees it pairing with Slaughter To Prevail guitarist Jack Simmons for a breakdown-primed amp sim that goes for the jugular",
-   "source": "MusicRadar",
-   "url": "https://www.musicradar.com/music-tech/plugins/odeholm-audio-slam-amp"
-  },
-  {
-   "cat": "instruments",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-12-10",
-   "title": "Drizzlet Hygrostat: create your own custom Beads texture synth module in your browser",
-   "take": "Drizzlet Hygrostat is a new web-based editor that lets you create a custom Mutable Instruments Beads texture synth right in your browser. This summer, Rubato Audio released Plaits Palette, a web-based editor that lets you [...]",
-   "source": "Synth Anatomy",
-   "url": "https://synthanatomy.com/2026/12/drizzlet-hygrostat-create-your-own-custom-beads-texture-synth-module-in-your-browser.html"
-  },
-  {
-   "cat": "software",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-12-10",
-   "title": "Sony FX3 & FX6 Get Open Gate Via Hack | Nikon Z70 With 8K RAW | Camera Shipments to China Halve – Focus Check ep146",
-   "take": "Sony still doesn’t offer open gate on the FX3 – so the community did it themselves. Arcane Lantern, a hack that patches settings in the camera’s memory instead of flashing firmware, now unlocks 3:2 full-sensor recording on the a7 IV, FX3, FX30 and FX6, and a 5.7K mode at 24p on the a7 IV at up to…",
-   "source": "CineD",
-   "url": "https://www.cined.com/sony-fx3-fx6-get-open-gate-via-hack-nikon-z70-with-8k-raw-camera-shipments-to-china-halve-focus-check-ep146/"
+   "cat": "industry",
+   "date": "2026-12-08",
+   "deep": "Awards rules do not bind anyone legally, but they set expectations. A songwriting award that bans any AI-generated content is stricter than YouTube's or Tidal's line, which targets fully AI tracks.\n\nThe unanswered part matters to engineers: is a separated stem, an AI-repaired vocal or an AI-suggested chord 'AI-generated material'? Until the Academy says, writers entering will want clear records of which tools touched a song.",
+   "signal": 2,
+   "source": "Music Business Worldwide",
+   "take": "The Ivors Academy has replaced its 2026 rule, which required at least 90% human authorship, with an outright ban on works containing AI-generated material. It applies to the 72nd Ivors on 20 May 2027 at Grosvenor House. The announcement does not define 'AI-generated material' or say whether assistive tools count.",
+   "title": "Ivor Novello Awards will exclude any work containing AI-generated material",
+   "url": "https://www.musicbusinessworldwide.com/uks-ivors-songwriter-awards-bar-works-containing-ai-generated-material-replacing-90-human-authorship-rule/"
   },
   {
    "cat": "speakers",
-   "signal": 1,
-   "auto": true,
    "date": "2026-12-10",
-   "title": "Road Test: Alcons Audio GR20 Loudspeaker & GB181 Subwoofer",
-   "take": "Evaluating a recently released full-range loudspeaker with a pro-ribbon high-frequency driver along with a single 18-inch subwoofers.",
-   "source": "ProSoundWeb",
-   "url": "https://www.prosoundweb.com/road-test-alcons-audio-gr20-loudspeaker-gb181-subwoofer/"
+   "deep": "A thermoacoustic speaker has no diaphragm: an alternating current heats and cools a film with almost no heat capacity, and the air next to it expands and contracts. That is why these films can be transparent, flexible or printed onto surfaces, and why they keep appearing in 'surfaces become speakers' headlines.\n\nThe review is useful because it lists the limits plainly. Efficiency is tiny (one cited figure is about 5 × 10⁻⁵), films run at about 90–100 °C at half a watt, pure AC drive comes out at double the frequency so a DC bias is needed, and output at low and mid frequencies is weak. One stretchable textile version lost about 40 dB at 50% strain.\n\nFor now these are ultrasound and treble sources for sensors, haptics and novelty displays, not monitors or installation speakers. If you see a pitch for 'invisible speakers' built this way, ask for a full-range response curve.",
+   "signal": 2,
+   "source": "Micro and Nano Systems Letters (Springer)",
+   "take": "An open-access review in Micro and Nano Systems Letters by Eunhwan Jo of Kumoh National Institute of Technology surveys speakers that make sound by rapidly heating air with thin films of carbon nanotubes, graphene or MXene. Cited results include 110 dB at 8 cm near 40 kHz and 85 dB at 15 kHz from 0.6 W. Drive voltages have dropped from tens of volts to under 5 V, and transparent films reach 85–93% light transmittance.",
+   "title": "Review: thermoacoustic 'no moving parts' speakers are still treble devices",
+   "url": "https://link.springer.com/article/10.1186/s40486-026-00277-1"
+  },
+  {
+   "cat": "hearing",
+   "date": "2026-12-09",
+   "signal": 1,
+   "source": "Hearing Health & Technology Matters",
+   "take": "Serenity Medical received an FDA investigational device exemption for 'Shepherd SOUND', described as the first US randomised controlled trial of venous sinus stenting for severe one-sided pulsatile tinnitus caused by a narrowed vein. Enrolment numbers, sites and endpoints were not given. It does not apply to the noise-induced tinnitus common among audio workers.",
+   "title": "FDA clears a randomised trial of a stent for pulsatile tinnitus",
+   "url": "https://hearinghealthmatters.org/hearing-news-watch/2026/serenity-medical-pulsatile-tinnitus-trial/"
+  },
+  {
+   "cat": "ai",
+   "date": "2026-12-08",
+   "signal": 1,
+   "source": "Digital Music News",
+   "take": "In the case now covering 20 named plaintiffs and an Illinois biometric-privacy claim, Suno argues that its system strips artist names from prompts and turns them into genre descriptions, that using a name as style shorthand is not 'public use', and that musical style cannot be protected. An earlier motion to dismiss was denied; there is no ruling on this one.",
+   "title": "Suno asks again to dismiss Jason Isbell's voice-rights class action",
+   "url": "https://www.digitalmusicnews.com/2026/12/08/suno-jason-isbell-lawsuit-move-to-dismiss/"
+  },
+  {
+   "cat": "ai",
+   "date": "2026-12-09",
+   "signal": 1,
+   "source": "The Music Tech",
+   "take": "New details on Tidal's removals: detection comes from Ircam Amplify, AI-assisted songs that are not solely AI output stay up, and deliveries whose metadata says a track was made only with AI are rejected. About 27 million tracks, 6.3% of the catalogue and 94% of them from Suno, are tagged as fully AI; Tidal expects about 29 million to be gone by early 2027.",
+   "title": "Tidal names Ircam Amplify as its AI detector and counts 27 million AI tracks",
+   "url": "https://themusic.tech/news/tidal-starts-deleting-ai-songs-suno"
+  },
+  {
+   "cat": "industry",
+   "date": "2026-12-09",
+   "signal": 1,
+   "source": "CMU",
+   "take": "The Music Fights Fraud Alliance published nine recommendations on know-your-customer checks, content provenance, metadata, enforcement, incident response and data sharing, which will become an operating standard for members. CMU notes AI voice clones being used to pass uploads off as known artists. Expect distributors to ask for cleaner metadata and provenance on deliveries.",
+   "title": "Anti-fraud alliance turns nine recommendations into a membership standard",
+   "url": "https://completemusicupdate.com/music-industrys-anti-fraud-alliance-announces-nine-recommendations-that-will-become-an-operating-standard-for-membership/"
+  },
+  {
+   "cat": "industry",
+   "date": "2026-12-08",
+   "signal": 1,
+   "source": "Music Business Worldwide",
+   "take": "Will Page's annual estimate puts label income at $31.04 bn (up 6.4%), collecting-society income for songwriters at $15.89 bn (up 16.7%) and publishers' direct income at $4.19 bn (down 11.3%, which he attributes to the MLC joining CISAC). Sweden's STIM had the best export-to-import ratio.",
+   "title": "Will Page: music copyright worth $51.1 billion in 2025, up 7.6%",
+   "url": "https://www.musicbusinessworldwide.com/global-value-of-music-copyright-hits-51-1b-in-2025-as-growth-accelerates-to-7-6-says-new-will-page-report/"
+  },
+  {
+   "cat": "industry",
+   "date": "2026-12-09",
+   "signal": 1,
+   "source": "Digital Music News",
+   "take": "Concord, UMPG divisions and ABKCO filed a third amended complaint in their case against Anthropic, naming CEO Dario Amodei and co-founder Benjamin Mann personally. It cites documents unsealed in other litigation and alleges downloading of pirated books including songbook titles, lyric reproduction in outputs and removal of copyright information during training. These are allegations; no ruling has been reported.",
+   "title": "Publishers' amended complaint names Anthropic's CEO in lyrics case",
+   "url": "https://www.digitalmusicnews.com/2026/12/09/concord-anthropic-book-torrenting-amodei/"
+  },
+  {
+   "cat": "instruments",
+   "date": "2026-12-09",
+   "signal": 1,
+   "source": "Synth Anatomy",
+   "take": "Two mono and two stereo channels, each with EQ, pan, FX send, mute and cue. Built-in delay and tape or BBD-style reverb, a master compressor and a resonant DJ filter; an external send/return can replace the internal effects. 5-pin MIDI in for delay sync, USB-C, two headphone outs. $849 / €779, available now.",
+   "title": "Erica Synths Bullfrog Mix: a four-channel performance mixer with send/return",
+   "url": "https://synthanatomy.com/2026/12/erica-synths-bullfrog-mix-4-channel-performance-mixer-with-built-in-fxs.html"
+  },
+  {
+   "cat": "instruments",
+   "date": "2026-12-09",
+   "signal": 1,
+   "source": "Gearnews",
+   "take": "The revised S-4 sculpting sampler raises storage from 4 GB to 14 GB, with redesigned rotary controls for finer adjustment. €999 on pre-order with no firm ship date. Gearnews does not say whether existing units can be upgraded.",
+   "title": "Torso S-4 gets 14 GB of storage and finer controls",
+   "url": "https://www.gearnews.com/torso-electronics-s4-synth/"
+  },
+  {
+   "cat": "gear",
+   "date": "2026-12-09",
+   "signal": 1,
+   "source": "Gearnews",
+   "take": "Four reverb engines, a granular 'Haze' delay, four hold/freeze modes including preset morphing, pre-delay, tape-style drift and a tone control built as a low-pass gate. Stereo TRS in and out, expression input, TRS MIDI in and a headphone out. Pre-order at €289, shipping in one to two weeks.",
+   "title": "Endorphin.es Pacific: a €289 stereo ambient reverb with freeze and MIDI",
+   "url": "https://www.gearnews.com/endorphin-es-pacific-dream-amplifier-synth/"
+  },
+  {
+   "cat": "plugins",
+   "date": "2026-12-09",
+   "free": true,
+   "signal": 1,
+   "source": "CDM",
+   "take": "Drift uses a Lorenz attractor, a chaotic system, to modulate pitch, filter, flanger, level and pan, like wind turbulence. Mono and stereo versions in AU, VST3 and AAX on macOS, Windows and Linux. Useful for unsettled ambiences and organic movement in sound design.",
+   "title": "Free: Sinevibes Drift 3 turbulence effect, with AAX and Linux",
+   "url": "https://cdm.link/sinevibes-drift-plug-in-free/"
   },
   {
    "cat": "post",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-12-10",
-   "title": "NoiseWorks VoiceAssist 2.0 Adds Editable Module Lanes And A Faster Clean",
-   "take": "NoiseWorks Audio has today announced VoiceAssist 2.0, the second major version of its vocal and dialogue editing plugin. The update is aimed at editors cleaning up voice recordings against the clock.",
-   "source": "Production Expert",
-   "url": "https://www.production-expert.com/production-expert-1/noiseworks-voiceassist-20-adds-editable-module-lanes-and-a-faster-clean"
-  },
-  {
-   "cat": "ai",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-12-10",
-   "title": "LANDR launch Fair Trade AI Access",
-   "take": "Fair Trade AI Access rolls LANDR's opt-in AI licensing programme out to users of other distribution services without them needing to switch to LANDR or give up ownership of their material.",
-   "source": "Sound On Sound",
-   "url": "https://www.soundonsound.com/news/landr-launch-fair-trade-ai-access"
-  },
-  {
-   "cat": "instruments",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-12-10",
-   "title": "An Affordable Tube Synthesizer?! Plus Moog Trivia Cards, More: Synth Journal",
-   "take": "Eternal Engine’s Apparatus Mini may be the most affordable boutique tube synthesizer ever. That and much more in this week’s Synth Journal.",
-   "source": "Gearnews",
-   "url": "https://www.gearnews.com/an-affordable-tube-synthesizer-synth-journal/"
-  },
-  {
-   "cat": "live",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-12-10",
-   "title": "Parks: Monthly Pay TV Spend Drops 17% Since 2022",
-   "take": "Virtual MVPD subscribers on average now pay $69 per month",
-   "source": "TV Technology",
-   "url": "https://www.tvtechnology.com/platform/streaming/parks-monthly-pay-tv-spend-drops-17-percent-since-2022"
-  },
-  {
-   "cat": "instruments",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-12-10",
-   "title": "Project 1000: World Record Attempt : 1000 Track DJ set from James Hype",
-   "take": "Here's a dream DJ set for anyone with a short attention span, with 1000 tracks mixed together in under 2 hours by Jam...",
-   "source": "Sonicstate",
-   "url": "https://sonicstate.com/news/2026/12/10/project-1000-world-record-attempt/"
-  },
-  {
-   "cat": "software",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-12-10",
-   "title": "Keyspike is a FREE multiband drum gate and envelope shaper for Windows and macOS",
-   "take": "Keyspike, Kohina Audio’s first plugin, is a free multiband envelope shaper and gate for Windows and macOS that lets you draw how each part of a drum hit opens and fades away. To get it, select €0 on the product page and enter your email address.",
-   "source": "Bedroom Producers Blog",
-   "url": "https://bedroomproducersblog.com/2026/12/10/keyspike-drum-shaper/",
-   "free": true
-  },
-  {
-   "cat": "live",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-12-10",
-   "title": "repat.ch: the new marketplace for used live event gear",
-   "take": "What was the inspiration and idea behind the creation of repat.ch? “I’ve been running a sound and lighting company for over 30 years, and selling used gear has always been a real headache. You must list every item, take photos, write the descriptions, and then find the right place to post them.",
-   "source": "TPi",
-   "url": "https://www.tpimagazine.com/repat-ch-the-new-marketplace-for-used-live-event-gear/"
-  },
-  {
-   "cat": "plugins",
-   "signal": 1,
-   "auto": true,
    "date": "2026-12-09",
-   "title": "Otherworldly undulating winds in Sinevibes Drift plug-in — free",
-   "take": "The winds of the Lorenz attractors are blowing again. Drift is a gorgeous, evolving wind turbulence simulator made into a fine-tuned audio effect. And Sinevibes is giving it away for free on macOS, Windows, and Linux.",
-   "source": "CDM",
-   "url": "https://cdm.link/sinevibes-drift-plug-in-free/",
-   "free": true
-  },
-  {
-   "cat": "speakers",
    "signal": 1,
-   "auto": true,
-   "date": "2026-12-08",
-   "title": "Soundworks of Virginia Using Linea Research 48M Series at Monitors",
-   "take": "RICHMOND, VA – Linea Research’s 48M Series is now powering the monitor fleet at Soundworks of Virginia. The compay invested in eight of the eight-channel amplifiers to drive 32 bi-amped mixes for its proprietary SW2 stage monitors.",
-   "source": "FOH",
-   "url": "https://fohonline.com/newsroom/news/soundworks-of-virginia-using-linea-research-48m-series-at-monitors/"
-  },
-  {
-   "cat": "industry",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-12-10",
-   "title": "Warner’s ADA promotes Catherine Nicholls to GM of ANZ, hires ex-Believe exec Mashannoad Rinthamat to lead Southeast Asia",
-   "take": "Nicholls, a 13-year ADA veteran, will be based in Melbourne, while Rinthamat will run the Southeast Asia business from Bangkok. Source",
-   "source": "Music Business Worldwide",
-   "url": "https://www.musicbusinessworldwide.com/warners-ada-promotes-catherine-nicholls-to-gm-of-anz-hires-ex-believe-exec-mashannoad-rinthamat-to-lead-southeast-asia/"
-  },
-  {
-   "cat": "instruments",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-12-10",
-   "title": "Behringer MINI POPS 7 Brings Classic Oxygène Drum Machine Back",
-   "take": "Behringer’s MINI POPS 7 recreates the classic Korg rhythm machine with 13 analog drum voices, a 16-step sequencer, 32 patterns, nine independent outputs and built-in distortion.… Read More Behringer MINI POPS 7 Brings Classic Oxygène Drum Machine Back",
-   "source": "Synthtopia",
-   "url": "https://www.synthtopia.com/content/2026/12/10/behringer-mini-pops-7-brings-classic-oxygene-drum-machine-back/"
-  },
-  {
-   "cat": "industry",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-12-10",
-   "title": "Fleetwood Mac’s Lindsey Buckingham Signs to Independent Label Secretly Canadian Ahead of New Solo Album",
-   "take": "Fleetwood Mac guitarist, songwriter, and producer Lindsey Buckingham signs with independent label Secretly Canadian ahead of a new solo album. Today, Lindsey Buckingham announced his signing with the independent label Secretly Canadian.",
-   "source": "Digital Music News",
-   "url": "https://www.digitalmusicnews.com/2026/12/10/secretly-canadian-lindsey-buckingham-signing/"
+   "source": "A Sound Effect",
+   "take": "A Sound Effect's round-up includes Sonik Sound Library's South Sudan set (ambisonics plus stereo, 5.1 and 7.1.2 decodes, 185 min, $99), a 2005 Ford Mustang at 32-bit/192 kHz (237 sounds, $77) and SunBoat's Greek island ambiences (125 min, $49).",
+   "title": "18 new SFX libraries, including ambisonic South Sudan field recordings",
+   "url": "https://www.asoundeffect.com/18-new-sound-effects-libraries-south-sudan-sci-fi-gongs/"
   }
  ],
- "craft": {
-  "body": "Most freelance money problems start in documents signed in a hurry: deal memos, letters of direction, split sheets, assignment forms. Before you sign, look for three things: who pays you and from what, whether you keep the right to check the numbers (audit or inspection rights), and any 'release' or 'waiver' wording that settles claims you don't yet know about.\n\nIf a form is called 'standard' and 'unchangeable', ask for the alternative anyway. As the Sony case shows, one may already exist. Keep a dated copy of every version you were sent and the one you signed, and save your royalty statements so a mismatch can be spotted years later.",
-  "title": "Read the paperwork that pays you"
- }
+ "key": "2026-12-10",
+ "label": "Thu 10 Dec 2026",
+ "lead": "AI source separation crossed into live broadcast this week: Telos is adding AudioShake's Dialogue RT, which pulls speech out of a crowd mix in 11 ms. For post, Session Architect sorts picture-editor AAFs into dialogue, music, effects, backgrounds and Foley before the first edit, and a free browser tool turns EDLs into Pro Tools sessions. On the money side, Universal's Lucian Grainge says streaming deals must change to pay human music more, SIAE says fully AI works should get no copyright, and the Ivors now ban AI material outright. In science, Delft physicists made the first 'inverted' sonic boom.",
+ "period": "day",
+ "radar": [
+  {
+   "date": "2026-12-13",
+   "note": "The €32.45 offer price on the separation plugin ends on 13 December.",
+   "title": "zplane Peel Stems 2.1 sale ends",
+   "url": "https://www.production-expert.com/production-expert-1/zplane-peel-stems-21-adds-individual-outputs-for-each-separated-stem"
+  },
+  {
+   "date": "2026-12-15",
+   "note": "Runs 15–17 December; lay-language papers and hearing research releases should follow.",
+   "title": "Acoustical Society of America meeting, Baltimore",
+   "url": "https://acoustics.org/asa-invites-media-to-acoustics-meeting-in-baltimore-dec-15-17/"
+  },
+  {
+   "date": "2026-12-15",
+   "note": "Tools built on the hosted API stop working; Magenta RealTime 3 is the local replacement.",
+   "title": "Google's Lyria RealTime API shuts down",
+   "url": "https://themusic.tech/news/google-magenta-realtime-3-live-ai-accompaniment"
+  },
+  {
+   "date": "2026-12-18",
+   "note": "A court deadline that could show how prompts naming artists are handled.",
+   "title": "Udio must hand Sony a sample of prompt and output logs"
+  }
+ ],
+ "range": "8–10 Dec 2026"
 }

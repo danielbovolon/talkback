@@ -1,166 +1,169 @@
 {
+ "generated": "2026-12-08T07:02:04+01:00",
  "key": "2026-12-08",
  "label": "Tue 8 Dec 2026",
- "generated": "2026-12-08T17:48:25+01:00",
- "auto": true,
  "lesson": {
-  "title": "Masking and equal-loudness contours",
-  "topic": "Hearing and psychoacoustics",
-  "level": "core",
-  "summary": "Masking is when one sound makes another harder or impossible to hear, either at the same time or just before or after it. Equal-loudness contours show the sound pressure level needed at each frequency to sound as loud as a 1 kHz reference, and they change shape with level.",
-  "body": "The ear analyses sound in overlapping frequency bands called critical bands. A loud sound raises the threshold of hearing for quieter sounds near its frequency; that is simultaneous masking. Masking spreads further upward in frequency than downward, especially at high levels. One common measure of auditory filter width is the equivalent rectangular bandwidth (ERB), which Glasberg and Moore estimate as 24.7·(4.37·f/1000 + 1) Hz, about 130 Hz at 1 kHz. Two sounds inside the same band compete hard; sounds further apart in frequency compete much less.\n\nMasking also works in time. A loud sound hides quieter sounds that follow it for a while; this forward masking can last around 100 to 200 ms. Backward masking, where a later loud sound hides an earlier quiet one, is much shorter, typically a few milliseconds up to roughly 20 ms. Perceptual codecs such as MP3 and AAC rely on both kinds of masking to decide which parts of a signal can be coded with less precision.\n\nEqual-loudness contours, first measured by Fletcher and Munson and now standardised in ISO 226, plot the SPL needed at each frequency for a pure tone to sound as loud as a 1 kHz tone. The unit of loudness level is the phon: a sound at N phon is as loud as a 1 kHz tone at N dB SPL. The ear is most sensitive around 2 to 5 kHz and much less sensitive in the low bass. At low levels the contours rise steeply at low frequencies, and they bunch closer together there, so bass loudness grows faster than midrange loudness as you turn up. Perceived loudness in sones doubles for about every 10 phon increase above 40 phon, where 40 phon is 1 sone.\n\nIn a mix, masking explains why a bass and kick that both sit around the same low frequencies blur together, and why dialogue gets buried under music or effects sharing its 1 to 4 kHz range. Cutting space in one track often works better than boosting another. Equal-loudness contours explain why mixes balanced quietly sound bass-heavy when played loud, so check at a calibrated reference level, such as the level your delivery standard or room calls for.",
+  "body": "A stem delivery is a promise: DX + MX + FX, all at unity, equals the printmaster. Broadcasters, distributors and dubbing studios rely on that promise to re-cut trailers, replace music and make foreign versions without going back to your session. The promise breaks the moment anything non-linear sits on the master bus. A bus compressor or limiter reacts to the combined signal, so the gain reduction it applies to the full mix is not the sum of what it would apply to each stem alone. The fix is to put such processing on the stem buses before the split, or to print stems through the same processing in a way the spec allows, and then prove the result with a null test.\n\nThe M&E is where most deliveries fail QC. Production dialogue tracks carry far more than words. Footsteps, clothing, prop handling, doors and room tone all come with the boom and lav. When the dialogue stem is removed, those sounds disappear too, leaving holes wherever an actor spoke. A 'fully filled' M&E replaces them with Foley, effects and backgrounds cut to match, so a dubbed version sounds as complete as the original. Non-verbal vocal sounds such as breaths, efforts and laughs are often supplied on a separate optional track, because dubbing actors may or may not re-perform them.\n\nSync and format details matter as much as content. Every stem and the M&E must start at the same timecode and run the same length as the printmaster. A 2-pop, one frame of 1 kHz tone placed exactly two seconds before first frame of action, gives everyone a visible and audible sync check. At 24 fps that frame lasts about 41.7 ms, which is 2,000 samples at 48 kHz. Channel order (for example L, R, C, LFE, Ls, Rs for 5.1 in SMPTE order), bit depth, sample rate and loudness all come from the delivery spec, and specs differ: EBU R128 measures the whole programme at −23 LUFS, while Netflix measures dialogue-gated loudness at −27 LKFS with a 2 LU tolerance.\n\nIn practice, build the stems into your session from day one. Route every track to exactly one stem bus, keep the master bus clean, and mark sounds that live only in production dialogue so Foley can cover them for the M&E. Then a delivery becomes an export, not a rebuild.",
+  "inPractice": "Before delivery, import your stems into a new session at unity, invert the polarity of the printmaster and play everything together. Anything you can still hear is a stem fault, so find it before QC does.",
   "keyPoints": [
-   "Simultaneous masking is strongest within a critical band.",
-   "Masking spreads more upward in frequency than downward.",
-   "Forward masking lasts much longer than backward masking.",
-   "Phon: loudness level equal to the dB SPL of an equally loud 1 kHz tone.",
-   "40 phon = 1 sone; +10 phon roughly doubles loudness.",
-   "Contours bunch at low frequencies, so bass gets louder faster as level rises."
+   "Stems at unity gain must sum to the printmaster.",
+   "Non-linear processing on the master bus breaks the sum: process the stems, not the master.",
+   "M&E = everything except original-language dialogue, with the gaps filled.",
+   "Production dialogue carries Foley and room tone you must replace for the M&E.",
+   "2-pop: one frame of 1 kHz tone, exactly 2 s before first frame of action.",
+   "Loudness targets and channel order come from the specific delivery spec."
   ],
-  "sayIt": "The guitar is hiding the vocal because they live in the same frequency range, so I'm carving a little space rather than just turning the vocal up.",
-  "inPractice": "On your next dialogue mix, solo the music and find where it sits in the 1 to 4 kHz range. Dip it a few dB there only while dialogue plays and compare intelligibility against simply lowering the music.",
-  "mistake": "People often fix a masked sound by boosting it. Reducing the competing sound in the shared band usually restores clarity with less level build-up and less harshness.",
+  "level": "deeper",
+  "mistake": "Many assume muting the dialogue stem gives you an M&E. It doesn't: the footsteps, props and room tone recorded on the production tracks vanish with it, and an unfilled M&E will be rejected.",
+  "sayIt": "Stems are the mix split into dialogue, music and effects that add back up to the exact final mix, and the M&E is the version without the actors' voices so another country can dub it.",
+  "summary": "Stems are the final mix split into separate groups, usually dialogue (DX), music (MX) and effects (FX), so that played together at unity gain they rebuild the printmaster exactly. The M&E (music and effects) is the version with the original-language dialogue removed and every gap it leaves filled, so the film can be dubbed into other languages.",
   "terms": [
    {
-    "term": "Simultaneous masking",
-    "def": "A sound becoming inaudible because another sound near its frequency is present at the same time."
+    "def": "The final approved full mix of a film or programme, from which other versions are made.",
+    "term": "Printmaster"
    },
    {
-    "term": "Forward masking",
-    "def": "A loud sound raising the threshold for quiet sounds that follow it in time."
+    "def": "A sub-mix of one element group (DX, MX, FX) in the final format, designed to sum with the others to the printmaster.",
+    "term": "Stem"
    },
    {
-    "term": "Critical band",
-    "def": "The frequency range over which the ear integrates energy; sounds within it mask each other strongly."
+    "def": "Music and effects track: the mix with original-language dialogue removed, used to make dubbed versions.",
+    "term": "M&E"
    },
    {
-    "term": "Phon",
-    "def": "Unit of loudness level, equal to the SPL of a 1 kHz tone judged equally loud."
+    "def": "An M&E in which sounds lost with the production dialogue have been replaced with Foley, effects and backgrounds.",
+    "term": "Fully filled"
    },
    {
-    "term": "Sone",
-    "def": "Unit of perceived loudness; 1 sone is the loudness of a 40 phon sound."
+    "def": "A one-frame 1 kHz tone placed two seconds before first frame of action, used as a sync reference.",
+    "term": "2-pop"
+   },
+   {
+    "def": "Summing a signal with a polarity-inverted reference so that only the differences remain audible.",
+    "term": "Null test"
    }
-  ]
+  ],
+  "title": "Stems and the M&E: building a delivery that sums and survives",
+  "topic": "Film and post"
  },
  "quiz": {
   "questions": [
    {
-    "level": "advanced",
-    "topic": "Psychoacoustics",
-    "q": "A 100 Hz tone and a 1 kHz tone both measure 60 phon. You raise both by 20 dB SPL. What happens to their loudness levels?",
-    "options": [
-     "The 100 Hz tone gains more than 20 phon; the 1 kHz tone gains 20 phon",
-     "Both gain exactly 20 phon",
-     "The 1 kHz tone gains more than the 100 Hz tone",
-     "The 100 Hz tone gains less than 20 phon"
-    ],
-    "answer": 0,
-    "explain": "At 1 kHz phon equals dB SPL by definition. At low frequencies the equal-loudness contours are closer together, so each dB adds more than one phon."
-   },
-   {
-    "level": "advanced",
-    "topic": "Psychoacoustics",
-    "q": "Using the Glasberg and Moore estimate ERB = 24.7·(4.37·f/1000 + 1) Hz, what is the equivalent rectangular bandwidth of the auditory filter at 1 kHz?",
-    "options": [
-     "About 133 Hz",
-     "About 25 Hz",
-     "About 108 Hz",
-     "About 1,000 Hz"
-    ],
-    "answer": 0,
-    "explain": "24.7 × (4.37 + 1) = 24.7 × 5.37 ≈ 133 Hz. Leaving out the +1 gives about 108 Hz."
-   },
-   {
-    "level": "advanced",
-    "topic": "RF & wireless",
-    "q": "Three transmitters are set to 600.0, 600.5 and 601.0 MHz. Which third-order product lands exactly on one of the carriers?",
-    "options": [
-     "600.0 + 600.5 − 601.0 = 599.5 MHz",
-     "2 × 600.0 − 601.0 = 599.0 MHz",
-     "2 × 600.5 − 600.0 = 601.0 MHz",
-     "2 × 601.0 − 600.0 = 602.0 MHz"
-    ],
-    "answer": 2,
-    "explain": "With equal spacing, 2f2 − f1 = f3, so 601.0 MHz is hit. 599.5 and 602.0 MHz are real products but fall outside the plan; equal spacing is what makes 601.0 MHz clash."
-   },
-   {
-    "level": "intermediate",
-    "topic": "Psychoacoustics",
-    "q": "A loud snare hit can hide a quiet ghost note. Which is true of temporal masking?",
-    "options": [
-     "Backward masking lasts longer than forward masking",
-     "Both last exactly 50 ms",
-     "Temporal masking only happens between sounds of different frequencies",
-     "Forward masking (after the loud sound) lasts much longer than backward masking"
-    ],
-    "answer": 3,
-    "explain": "Forward masking can extend for around 100 to 200 ms, while backward masking is typically a few milliseconds to around 20 ms."
-   },
-   {
-    "level": "intermediate",
-    "topic": "Acoustics",
-    "q": "You sit exactly halfway between the front and back walls. How does the first axial length mode sound at that seat?",
-    "options": [
-     "Weak, because that mode has a pressure null at the room's centre",
-     "Strongest, because the centre is a pressure peak",
-     "Unchanged compared with anywhere else",
-     "Doubled in level by both walls"
-    ],
-    "answer": 0,
-    "explain": "The first axial mode has pressure maxima at both walls and a null midway. Odd-numbered length modes all share that centre null."
-   },
-   {
-    "level": "intermediate",
-    "topic": "Gain staging",
-    "q": "What is 0 dBV expressed in dBu?",
-    "options": [
-     "About −2.2 dBu",
-     "0 dBu",
-     "About +4 dBu",
-     "About +2.2 dBu"
-    ],
-    "answer": 3,
-    "explain": "20·log10(1 / 0.775) ≈ +2.2 dB. 1 V is larger than 0.775 V, so the dBu number is higher."
-   },
-   {
-    "level": "basic",
-    "topic": "Psychoacoustics",
-    "q": "Which international standard defines the current equal-loudness contours?",
-    "options": [
-     "ITU-R BS.1770",
-     "ISO 226",
-     "IEC 61938",
-     "AES17"
-    ],
     "answer": 1,
-    "explain": "ISO 226 replaced earlier Fletcher-Munson and Robinson-Dadson curves. BS.1770 is loudness metering, IEC 61938 covers phantom power and AES17 covers converter measurement."
+    "explain": "Compression is non-linear: the gain reduction on the full mix is driven by all stems together, so each stem processed alone gets different gain. The trap is thinking identical settings mean identical results.",
+    "level": "advanced",
+    "options": [
+     "A perfect null, because the compressor settings are identical for every pass",
+     "A residual, because the compressor's gain reduction depends on the combined signal and differs when each stem passes alone",
+     "A perfect null, as long as the compressor is set to a linear-phase mode",
+     "A residual only in the LFE channel, because compressors ignore low frequencies"
+    ],
+    "q": "You mix with a bus compressor on the master, then print DX, MX and FX stems by soloing each stem bus through that same master compressor. Summed at unity against the printmaster with one polarity inverted, what do you expect?",
+    "topic": "Post workflow"
    },
    {
-    "level": "basic",
-    "topic": "Acoustics",
-    "q": "What does RT60 measure?",
-    "options": [
-     "The time for sound to reach 60 dB SPL",
-     "The level of the reverb 60 ms after the direct sound",
-     "The frequency of the lowest room mode",
-     "The time for sound to decay by 60 dB after the source stops"
-    ],
     "answer": 3,
-    "explain": "RT60 is a decay time defined by a 60 dB drop. It is not a level or a frequency."
+    "explain": "48,000 ÷ 24 = 2,000 samples per frame (about 41.7 ms). 1,920 would be 25 fps at 48 kHz, and 1,600 would be 30 fps.",
+    "level": "advanced",
+    "options": [
+     "1,600 samples",
+     "1,920 samples",
+     "2,400 samples",
+     "2,000 samples"
+    ],
+    "q": "A 2-pop is one frame long. At 24 fps and a 48 kHz sample rate, how many samples long is it?",
+    "topic": "Post workflow"
    },
    {
-    "level": "basic",
-    "topic": "Live sound",
-    "q": "Roughly how far does sound travel in air in 2.9 ms?",
+    "answer": 0,
+    "explain": "0.161 × 200 = 32.2, and 32.2 ÷ 32 ≈ 1.0 s. Forgetting the 0.161 constant gives 6.25, a common slip.",
+    "level": "advanced",
     "options": [
-     "About 0.1 m",
-     "About 2.9 m",
-     "About 10 m",
-     "About 1 m"
+     "About 1.0 s",
+     "About 0.5 s",
+     "About 1.6 s",
+     "About 6.2 s"
     ],
+    "q": "Using Sabine's formula RT60 = 0.161 × V ÷ A, what is the reverberation time of a 200 m³ room with 32 m² sabins of total absorption?",
+    "topic": "Acoustics"
+   },
+   {
+    "answer": 2,
+    "explain": "Production dialogue tracks carry footsteps, clothing, props and room tone. Removing them for dubbing leaves holes that must be filled, even where the domestic mix relied on the production sound.",
+    "level": "intermediate",
+    "options": [
+     "Because dubbing studios require every track to be at least −23 LUFS",
+     "Because music must be replaced with library tracks for foreign territories",
+     "Because sounds recorded on the production dialogue tracks, such as footsteps and props, disappear when the dialogue is removed",
+     "Because the M&E must be delivered in a wider channel format than the domestic mix"
+    ],
+    "q": "Why does a 'fully filled' M&E need Foley and effects that the domestic mix may not use?",
+    "topic": "Post workflow"
+   },
+   {
+    "answer": 0,
+    "explain": "The 2-pop sits exactly two seconds before first frame of action, so at 00:59:58:00. 00:59:59:00 is only one second early.",
+    "level": "intermediate",
+    "options": [
+     "00:59:58:00",
+     "00:59:59:00",
+     "01:00:02:00",
+     "00:59:50:00"
+    ],
+    "q": "A programme's first frame of action is at 01:00:00:00. Where does the head 2-pop go?",
+    "topic": "Post workflow"
+   },
+   {
     "answer": 3,
-    "explain": "At about 343 m/s, sound covers about 0.343 m per millisecond, so 2.9 ms ≈ 1 m."
+    "explain": "The input is 12 dB over the threshold. At 4:1 that becomes 3 dB over, so −20 + 3 = −17 dBFS. −11 dBFS would be subtracting 3 dB from the input instead.",
+    "level": "intermediate",
+    "options": [
+     "−14 dBFS",
+     "−11 dBFS",
+     "−20 dBFS",
+     "−17 dBFS"
+    ],
+    "q": "A compressor has a threshold of −20 dBFS and a 4:1 ratio with a hard knee. A steady signal enters at −8 dBFS. What level comes out, with no make-up gain?",
+    "topic": "Compression"
+   },
+   {
+    "answer": 1,
+    "explain": "Each bit adds about 6 dB, so 16 × 6.02 ≈ 96 dB. 144 dB is the figure for 24-bit.",
+    "level": "basic",
+    "options": [
+     "48 dB",
+     "About 96 dB",
+     "About 144 dB",
+     "120 dB"
+    ],
+    "q": "Roughly what is the theoretical dynamic range of 16-bit linear PCM?",
+    "topic": "Digital audio"
+   },
+   {
+    "answer": 2,
+    "explain": "P48 supplies a nominal 48 V DC through matched resistors on pins 2 and 3 of the XLR. 12 V and 24 V versions exist but are less common.",
+    "level": "basic",
+    "options": [
+     "12 V",
+     "24 V",
+     "48 V",
+     "9 V"
+    ],
+    "q": "What is the nominal voltage of standard P48 phantom power?",
+    "topic": "Connectors"
+   },
+   {
+    "answer": 0,
+    "explain": "Under the inverse square law, doubling distance spreads the energy over four times the area, a 6 dB drop in SPL. 3 dB per doubling applies to an ideal line source.",
+    "level": "basic",
+    "options": [
+     "About 6 dB",
+     "About 3 dB",
+     "About 10 dB",
+     "About 12 dB"
+    ],
+    "q": "In a free field, how much does sound pressure level from a point source drop each time you double the distance?",
+    "topic": "Acoustics"
    }
   ]
  }

@@ -1,166 +1,169 @@
 {
+ "generated": "2026-12-02T07:40:00+01:00",
  "key": "2026-12-02",
  "label": "Wed 2 Dec 2026",
- "generated": "2026-12-02T00:57:07+01:00",
- "auto": true,
  "lesson": {
-  "body": "Wavelength is the speed of sound divided by frequency: λ = c / f, with c about 343 m/s at 20 °C. So 100 Hz has a wavelength of 3.43 m, 1 kHz about 34 cm and 10 kHz about 3.4 cm. When sound meets an object, compare the object to that number. If the object is much smaller than the wavelength, the wave flows round it as if it were not there. If it is much larger, the high frequencies are blocked and a shadow forms behind it, while lower frequencies still bend in at the edges.\n\nThis is why a gobo or acoustic screen works on cymbals but not on kick drum or bass amp. A 1.2 m panel is several wavelengths wide at 2 kHz but only a third of a wavelength at 100 Hz. It is also why you hear the bass of a festival over a hill long after the vocals have gone. Outdoor noise barriers are judged by the extra path length δ that sound must travel over the top. The Fresnel number N = 2δ / λ grows with frequency, and Maekawa's chart (approximated by A ≈ 10·log10(3 + 20N) dB) shows attenuation rising from a few dB at low N to around 20 dB in practice. Low frequencies, with small N, get the least.\n\nThe same idea shapes loudspeakers and microphones. A speaker's front baffle is large compared with high-frequency wavelengths, so it radiates them forwards into half-space, but at low frequencies sound wraps round the cabinet into full space. That baffle step costs up to about 6 dB on axis, with a transition near f ≈ 115 / W, where W is the baffle width in metres. Microphones follow the same rule in reverse: a body or diaphragm comparable to the wavelength shadows sound arriving from the side or rear, so pressure omnis become directional at high frequencies, and large-diaphragm mics more so.\n\nYour own head is a diffracting object about 17–18 cm wide. Below roughly 1.5 kHz sound bends round it and you locate sources mainly by time difference between the ears. Above that, the head shadows the far ear, and level difference takes over. Binaural and HRTF rendering is largely a model of this diffraction.",
-  "inPractice": "Next time you place a gobo, solo the spill mic and sweep a low-pass and high-pass filter: you will hear the screen cutting cymbal spill while kick and bass come through almost unchanged. Use distance, mic pattern and the source's own directivity for low-frequency separation.",
+  "body": "For quantities like voltage and pressure, a level difference in decibels is 20·log10(V1/V2). For power it is 10·log10(P1/P2). That is why doubling a voltage adds about 6.02 dB while doubling power adds about 3.01 dB: power goes with the square of voltage, so both describe the same change in signal. A bare 'dB' is only a ratio, such as a fader move or a gain change. The suffix tells you what the zero point is.\n\n0 dBu is 0.7746 V RMS, the voltage that delivers 1 mW into 600 Ω, inherited from telephone practice. Professional line level is +4 dBu, about 1.228 V. 0 dBV is exactly 1 V RMS, and consumer line level is −10 dBV, about 0.316 V. To convert, dBu = dBV + 2.21. So −10 dBV is about −7.8 dBu, and the gap between pro and consumer nominal levels is about 11.8 dB, not 14 dB as the numbers suggest. Microphone sensitivity is usually given in mV/Pa and often also in dBV: 10 mV/Pa is −40 dBV re 1 Pa.\n\ndBFS has no voltage in it at all. 0 dBFS is the largest digital value, so every real level is negative, and anything that would exceed it is clipped. The link between the analogue and digital worlds is the converter's alignment. EBU R68 sets 0 dBu to −18 dBFS, so full scale is +18 dBu. SMPTE RP155 sets +4 dBu to −20 dBFS, so full scale is +24 dBu. Many pro converters are set for +24 dBu at full scale, while a lot of consumer and prosumer gear clips much lower. Feeding a +18 dBu-aligned input from a +24 dBu-capable console can clip the converter while the desk meters still look safe.\n\ndB SPL is acoustic pressure referred to 20 µPa, roughly the threshold of hearing at 1 kHz. 1 Pa is about 94 dB SPL, which is why microphone sensitivity and calibrators use 94 dB, and 114 dB SPL is 10 Pa. Because the reference is a pressure, the 20·log rule applies: ten times the pressure is +20 dB. Combining these chains lets you predict real levels: a 10 mV/Pa mic at 114 dB SPL gives 100 mV, or −20 dBV, which tells you how much preamp gain you need before you even plug in.",
+  "inPractice": "Find the full-scale level of every converter you use (often +18, +20 or +24 dBu) and write it on the rack. Then send a 1 kHz tone at a known dBu from the console and check where it reads in dBFS on the recorder.",
   "keyPoints": [
-   "λ = c / f: 100 Hz ≈ 3.4 m, 1 kHz ≈ 34 cm, 10 kHz ≈ 3.4 cm.",
-   "Obstacles smaller than the wavelength barely matter; larger ones cast a shadow.",
-   "Screens, gobos and barriers work on highs, hardly on lows.",
-   "Barrier attenuation rises with Fresnel number N = 2δ / λ.",
-   "Baffle step: up to about 6 dB loss below f ≈ 115 / W (W in metres).",
-   "Head shadow makes level differences the main cue above about 1.5 kHz."
+   "dB is a ratio; the suffix names the reference that makes it a level.",
+   "Voltage and pressure: 20·log10. Power: 10·log10.",
+   "0 dBu = 0.775 V, 0 dBV = 1 V, dBu = dBV + 2.21.",
+   "+4 dBu and −10 dBV are about 11.8 dB apart.",
+   "0 dBFS is digital full scale; alignment (EBU R68: −18 dBFS = 0 dBu) links it to volts.",
+   "94 dB SPL = 1 Pa; 20 µPa is 0 dB SPL."
   ],
   "level": "core",
-  "mistake": "A common belief is that a heavier or thicker screen will stop bass spill. Mass helps with transmission through the panel, but sound goes round the edges; at low frequencies the panel is too small compared with the wavelength to cast a shadow.",
-  "sayIt": "Low notes have waves several metres long, so they flow round walls, screens and people, while high notes are short enough to be blocked.",
-  "summary": "Diffraction is the bending and spreading of sound around obstacles and through openings. How much a wave diffracts depends on the size of the object compared with the wavelength: objects much smaller than the wavelength barely affect it, while objects much larger cast a clear acoustic shadow.",
+  "mistake": "Many people think +4 dBu and −10 dBV are 14 dB apart because the numbers differ by 14. They use different references; the real difference is about 11.8 dB.",
+  "sayIt": "A decibel is just a ratio, so a number like −18 only means something once you know what it is measured against: volts, the digital ceiling or air pressure.",
+  "summary": "A decibel is a logarithmic ratio between two quantities, and it only becomes an absolute level when the reference is named. dBu and dBV are voltages referred to 0.775 V and 1 V RMS, dBFS is referred to the largest value a digital system can represent, and dB SPL is sound pressure referred to 20 µPa.",
   "terms": [
    {
-    "def": "Bending and spreading of a wave around obstacles and through openings.",
-    "term": "Diffraction"
+    "def": "Voltage level referred to 0.775 V RMS, with no load impedance implied.",
+    "term": "dBu"
    },
    {
-    "def": "Region behind an object where higher frequencies are reduced because the object is large compared with their wavelength.",
-    "term": "Acoustic shadow"
+    "def": "Voltage level referred to 1 V RMS.",
+    "term": "dBV"
    },
    {
-    "def": "N = 2δ / λ, where δ is the extra path over a barrier; higher N means more attenuation.",
-    "term": "Fresnel number"
+    "def": "Digital level referred to full scale, the largest value the system can represent.",
+    "term": "dBFS"
    },
    {
-    "def": "The rise of up to about 6 dB on axis as a speaker moves from radiating into full space at low frequencies to half-space at high frequencies.",
-    "term": "Baffle step"
+    "def": "Sound pressure level referred to 20 µPa.",
+    "term": "dB SPL"
    },
    {
-    "def": "Level reduction at the far ear caused by the head blocking higher frequencies.",
-    "term": "Head shadow"
+    "def": "The agreed digital level that corresponds to a reference analogue level, such as −18 dBFS = 0 dBu in EBU R68.",
+    "term": "Alignment level"
+   },
+   {
+    "def": "A microphone's output voltage for 1 Pa (94 dB SPL), given in mV/Pa or dBV.",
+    "term": "Sensitivity"
    }
   ],
-  "title": "Diffraction: why bass ignores obstacles",
-  "topic": "Physics of sound"
+  "title": "Decibel references: dBu, dBV, dBFS and dB SPL",
+  "topic": "Electronics and signal flow"
  },
  "quiz": {
   "questions": [
    {
-    "level": "advanced",
-    "topic": "Microphones",
-    "q": "A hypercardioid follows r(θ) = 0.25 + 0.75·cos θ. How far below its on-axis level is sound arriving at exactly 90°?",
-    "options": [
-     "−3 dB",
-     "−6 dB",
-     "−12 dB",
-     "It is a complete null"
-    ],
-    "answer": 2,
-    "explain": "At 90°, cos θ = 0, so r = 0.25. 20·log10(0.25) ≈ −12 dB. The −6 dB figure belongs to the cardioid (0.5 at 90°); the hyper's nulls are near 110°, not 90°."
-   },
-   {
-    "level": "advanced",
-    "topic": "Grounding",
-    "q": "In an unbalanced connection, 20 mA of ground-loop current flows through a cable shield with 0.05 Ω resistance. The signal is at −10 dBV (about 316 mV). Roughly how far below the signal is the resulting hum?",
-    "options": [
-     "About 30 dB",
-     "About 50 dB",
-     "About 70 dB",
-     "About 90 dB"
-    ],
     "answer": 1,
-    "explain": "V = I × R = 0.02 × 0.05 = 1 mV, and 20·log(1/316) ≈ −50 dB. In an unbalanced cable the shield is the signal return, so this voltage drop adds straight to the audio."
-   },
-   {
+    "explain": "−10 dBV is about −7.8 dBu (dBu = dBV + 2.21). With 0 dBu at −18 dBFS, −7.8 dBu reads about −25.8 dBFS. The trap is treating dBV and dBu as the same unit, which gives −28.",
     "level": "advanced",
-    "topic": "Live sound",
-    "q": "A panel goes from 2 to 8 open microphones, all at the same gain. By how much does potential acoustic gain fall?",
     "options": [
-     "12 dB",
-     "9 dB",
+     "−28 dBFS",
+     "−26 dBFS",
+     "−22 dBFS",
+     "−8 dBFS"
+    ],
+    "q": "A converter input is aligned to EBU R68 (0 dBu = −18 dBFS). A consumer player at its −10 dBV nominal output is connected with no extra gain. Roughly where does that nominal level read on the meter?",
+    "topic": "Gain staging"
+   },
+   {
+    "answer": 2,
+    "explain": "114 dB SPL is 20 dB above 94 dB SPL (1 Pa), so the pressure is 10 Pa. 10 mV/Pa × 10 Pa = 100 mV, which is 20·log10(0.1) = −20 dBV. −40 dBV is the output at 94 dB SPL.",
+    "level": "advanced",
+    "options": [
+     "−40 dBV",
+     "−14 dBV",
+     "−20 dBV",
+     "0 dBV"
+    ],
+    "q": "A microphone has a sensitivity of 10 mV/Pa. A source produces 114 dB SPL at the capsule. What is the microphone's output level?",
+    "topic": "Microphone technique"
+   },
+   {
+    "answer": 3,
+    "explain": "6.02 × 16 + 1.76 = 98.1 dB. The common '96 dB' figure is just 6.02 × 16 and leaves out the 1.76 dB term for a sine. 144.5 dB is the 24-bit figure.",
+    "level": "advanced",
+    "options": [
+     "90.3 dB",
+     "96.3 dB",
+     "144.5 dB",
+     "98.1 dB"
+    ],
+    "q": "Using the ideal quantisation formula SNR ≈ 6.02·N + 1.76 dB for a full-scale sine, what is the theoretical signal-to-noise ratio of 16-bit audio?",
+    "topic": "Digital audio"
+   },
+   {
+    "answer": 2,
+    "explain": "Convert to one unit: −10 dBV ≈ −7.8 dBu, and +4 − (−7.8) ≈ 11.8 dB. Subtracting the raw numbers (14 dB) ignores that the references differ by 2.21 dB.",
+    "level": "intermediate",
+    "options": [
+     "14 dB",
      "6 dB",
-     "3 dB"
+     "11.8 dB",
+     "2.2 dB"
     ],
-    "answer": 2,
-    "explain": "The NOM penalty is 10·log(NOM), so the change is 10·log(8/2) = 10·log(4) ≈ 6 dB. Two doublings at 3 dB each: an automixer that keeps only the active mics open wins this back."
+    "q": "Roughly how far apart are professional (+4 dBu) and consumer (−10 dBV) nominal line levels?",
+    "topic": "Gain staging"
    },
    {
+    "answer": 1,
+    "explain": "Coherent signals add in voltage: twice the voltage is 20·log10(2) ≈ +6 dB. Uncorrelated signals such as two noise sources add in power, giving about +3 dB.",
     "level": "intermediate",
-    "topic": "Grounding",
-    "q": "A laptop feeding a mixer through an unbalanced cable causes a loud buzz. What is the safe fix?",
     "options": [
-     "Remove the earth pin from the mixer's mains plug",
-     "Lower the mixer's channel gain and raise the laptop's output",
-     "Use the longest cable available so the loop is spread out",
-     "Insert a DI box with its ground lift engaged, or an isolation transformer"
+     "+3 dB",
+     "+6 dB",
+     "+10 dB",
+     "0 dB"
     ],
-    "answer": 3,
-    "explain": "A DI with ground lift or an isolation transformer breaks the loop in the audio path while the mains earth keeps protecting people. Removing the safety earth is dangerous, and a longer cable makes the loop bigger, not smaller."
+    "q": "Two identical, in-phase signals of equal level are summed. How much higher is the sum than either signal alone?",
+    "topic": "Phase & polarity"
    },
    {
-    "level": "intermediate",
-    "topic": "Loudness",
-    "q": "A master measures −8 LUFS integrated. A streaming service normalises playback to −14 LUFS. What happens on playback?",
-    "options": [
-     "It is turned down by about 6 dB",
-     "It is turned up by about 6 dB",
-     "It is turned down by 14 dB",
-     "Nothing changes"
-    ],
     "answer": 0,
-    "explain": "Normalisation applies a gain offset equal to the difference: −14 − (−8) = −6 dB. The louder master gains no loudness advantage and keeps whatever dynamics it lost to limiting."
-   },
-   {
+    "explain": "In a free field a point source loses about 6 dB per doubling of distance. 1 to 8 m is three doublings, so 100 − 18 = 82 dB SPL. Indoors, reflections will make the far reading higher.",
     "level": "intermediate",
-    "topic": "EQ & filters",
-    "q": "Comparing minimum-phase Butterworth high-pass filters, how much phase shift does each have at its cutoff frequency?",
     "options": [
-     "Both have 0°",
-     "Second order 45°, fourth order 90°",
-     "Second order 90°, fourth order 180°",
-     "Both have 90°"
+     "82 dB SPL",
+     "92 dB SPL",
+     "88 dB SPL",
+     "76 dB SPL"
     ],
-    "answer": 2,
-    "explain": "A Butterworth filter has 45° of phase shift per order at its cutoff, so a second-order Butterworth is at 90° and a fourth-order at 180°. Steeper filters shift phase more, which is why steep high-passes near a fundamental can change the attack."
+    "q": "A point source measures 100 dB SPL at 1 m in a free field. What should it measure at 8 m?",
+    "topic": "Acoustics"
    },
    {
+    "answer": 1,
+    "explain": "dB SPL is referred to 20 micropascals, roughly the quietest 1 kHz sound a young healthy ear can detect. 1 Pa is about 94 dB SPL.",
     "level": "basic",
-    "topic": "Acoustics",
-    "q": "If the frequency of a sound doubles, what happens to its wavelength in the same air?",
     "options": [
-     "It halves",
-     "It doubles",
-     "It stays the same",
-     "It quadruples"
+     "1 Pa",
+     "20 µPa",
+     "0.775 V",
+     "1 mW"
     ],
-    "answer": 0,
-    "explain": "Wavelength = speed of sound ÷ frequency. The speed stays the same in the same air, so doubling the frequency halves the wavelength."
+    "q": "What is the reference pressure for 0 dB SPL?",
+    "topic": "Psychoacoustics"
    },
    {
-    "level": "basic",
-    "topic": "EQ & filters",
-    "q": "What is the slope of a first-order filter?",
-    "options": [
-     "3 dB per octave",
-     "12 dB per octave",
-     "6 dB per octave",
-     "24 dB per octave"
-    ],
-    "answer": 2,
-    "explain": "Each filter order adds 6 dB per octave, so a first-order filter falls at 6 dB per octave (20 dB per decade). 12 and 24 dB per octave are second and fourth order."
-   },
-   {
-    "level": "basic",
-    "topic": "Microphone technique",
-    "q": "Which stereo technique uses two coincident cardioid capsules angled roughly 90° apart with no spacing between them?",
-    "options": [
-     "ORTF",
-     "Spaced AB",
-     "Decca tree",
-     "XY"
-    ],
     "answer": 3,
-    "explain": "XY places the capsules at the same point, so the stereo image comes only from level differences. ORTF spaces cardioids 17 cm apart at 110°, and AB and the Decca tree use spaced omnis."
+    "explain": "0 dBFS is digital full scale, so real signals read below it and anything that would go above it clips. Which analogue voltage it equals depends on the converter's alignment.",
+    "level": "basic",
+    "options": [
+     "The nominal operating level",
+     "The analogue line level of +4 dBu",
+     "The noise floor of the converter",
+     "The highest level the digital system can represent"
+    ],
+    "q": "What does 0 dBFS mean on a digital meter?",
+    "topic": "Digital audio"
+   },
+   {
+    "answer": 0,
+    "explain": "At 4:1, every 4 dB of input above threshold produces 1 dB more output. Attack sets the speed, threshold sets where it starts, and make-up gain is a separate control.",
+    "level": "basic",
+    "options": [
+     "How much the output rises for each dB the input rises above the threshold",
+     "How quickly gain reduction starts",
+     "The level at which compression begins",
+     "How much make-up gain is added"
+    ],
+    "q": "On a compressor, what does the ratio control set?",
+    "topic": "Compression"
    }
   ]
  }

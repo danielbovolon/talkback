@@ -1,0 +1,170 @@
+{
+ "key": "2026-12-23",
+ "label": "Wed 23 Dec 2026",
+ "generated": "2026-12-23T07:02:34+01:00",
+ "lesson": {
+  "title": "Ambisonics: record the whole sphere, choose the mic later",
+  "topic": "Microphones",
+  "level": "deeper",
+  "summary": "Ambisonics describes the sound arriving at one point from every direction, instead of describing what each loudspeaker should play. First-order Ambisonics does this with four signals: one omnidirectional pressure signal and three figure-of-eight signals along the front-back, left-right and up-down axes. Because no loudspeaker layout is baked in, the recording can be rotated, aimed or decoded to any format later.",
+  "body": "A first-order Ambisonic mic usually has four cardioid or sub-cardioid capsules on the faces of a tetrahedron. Their raw signals are called A-format. Adding and subtracting them gives B-format: W is the sum of all four, an omni; X is front minus back; Y is left minus right; Z is up minus down. The capsules cannot all sit at exactly the same point, so the maker's converter also applies correction filters. Use the converter meant for that mic. If one capsule gain is wrong, every direction is affected, so the four preamp gains must be linked.\n\nOnce in B-format, you can build a virtual mic pointing anywhere. With the common SN3D scaling, a horizontal virtual cardioid aimed at angle θ is 0.5 × (W + X·cos θ + Y·sin θ). A sound straight on that axis comes out at full level, a sound 90° off at half (-6 dB), and a sound from behind cancels. Rotation is just as simple: turning the scene to the left or right mixes X and Y with sines and cosines and leaves W and Z untouched. That is how head tracking works in VR.\n\nThe price is resolution. First order offers only broad patterns, from omni through cardioid to figure-of-eight, so neighbouring sources overlap. Order N needs (N + 1)² channels: 4 for first order, 9 for second, 16 for third. The area where the sound field is rebuilt accurately has a radius of roughly N·c ÷ (2πf). For first order that is about 9 cm at 600 Hz, the size of a head. Above that, the ear relies on the decoder's tricks and on psychoacoustics.\n\nTwo file conventions cause most of the trouble. The older FuMa format orders the channels W, X, Y, Z, with W 3 dB lower. AmbiX, used by most current tools, orders them W, Y, Z, X with SN3D scaling. A file read with the wrong convention still plays, but the scene is twisted. In practice, Ambisonic mics suit ambiences, VR, game beds and room recordings where the final format is unknown. They are not a replacement for a close or boom mic on dialogue.",
+  "keyPoints": [
+   "A-format is the raw capsules; B-format is W (omni) plus X, Y, Z (figure-of-eights).",
+   "Order N needs (N + 1)² channels: 4, 9, 16 and so on.",
+   "Virtual cardioid (SN3D): 0.5 × (W + X·cos θ + Y·sin θ).",
+   "Rotation left or right changes only X and Y; W and Z stay the same.",
+   "AmbiX is W, Y, Z, X with SN3D; FuMa is W, X, Y, Z with W 3 dB lower.",
+   "First order is accurate over a head-sized area only up to about 600 Hz."
+  ],
+  "sayIt": "Instead of deciding in the field where to point the microphone, I record sound from every direction at one spot and choose the angle, or the speaker layout, afterwards.",
+  "inPractice": "Record someone walking a full circle around an Ambisonic mic, calling out front, left, back and right. Decode it to stereo or binaural in your DAW and check that each call comes from the correct side; if front lands on the left, your channel order is wrong.",
+  "mistake": "Many people think a first-order Ambisonic mic can isolate a source as a shotgun does, because it can be aimed later. It can only form first-order patterns such as cardioid or hypercardioid, so distance and room sound still decide how clean the source is.",
+  "terms": [
+   {
+    "term": "A-format",
+    "def": "The raw signals of the capsules in an Ambisonic microphone, before conversion."
+   },
+   {
+    "term": "B-format",
+    "def": "The converted signals: W for pressure and X, Y, Z for the three axes."
+   },
+   {
+    "term": "Order",
+    "def": "How finely the sphere is described; higher orders are sharper and need more channels."
+   },
+   {
+    "term": "AmbiX",
+    "def": "The current common convention: ACN channel order (W, Y, Z, X) with SN3D scaling."
+   },
+   {
+    "term": "FuMa",
+    "def": "The older Furse-Malham convention: W, X, Y, Z order with W reduced by 3 dB."
+   },
+   {
+    "term": "Decoder",
+    "def": "The processor that turns B-format into signals for a given loudspeaker layout or for headphones."
+   }
+  ]
+ },
+ "quiz": {
+  "questions": [
+   {
+    "level": "advanced",
+    "topic": "Microphone technique",
+    "q": "A sound arrives from straight ahead (0°) at an amplitude of 1.0 in a first-order SN3D recording. You derive a virtual cardioid aimed 60° to the left. At what level does the sound come out?",
+    "options": [
+     "About -6 dB",
+     "About -2.5 dB",
+     "About -1.2 dB",
+     "It is fully cancelled"
+    ],
+    "answer": 1,
+    "explain": "A cardioid gives 0.5 × (1 + cos 60°) = 0.5 × 1.5 = 0.75, and 20·log10(0.75) ≈ -2.5 dB. The -6 dB answer belongs to a source 90° off axis, and only a source at 180° cancels."
+   },
+   {
+    "level": "advanced",
+    "topic": "Latency",
+    "q": "A DAW feeds a synced effect a song position that is wrong by 2,048 samples at 48 kHz. At 120 BPM, how large is that error compared with one sixteenth note?",
+    "options": [
+     "About a third of a sixteenth note",
+     "About a tenth of a sixteenth note",
+     "About two thirds of a sixteenth note",
+     "More than a full sixteenth note"
+    ],
+    "answer": 0,
+    "explain": "2,048 ÷ 48,000 ≈ 42.7 ms. At 120 BPM a beat is 500 ms, so a sixteenth note is 125 ms, and 42.7 ÷ 125 ≈ 0.34. The usual trap is using the length of the beat instead of the sixteenth."
+   },
+   {
+    "level": "advanced",
+    "topic": "Compression",
+    "q": "Two hard-knee compressors run in series, both with a threshold of -20 dBFS and no make-up gain. The first is set to 2:1, the second to 3:1. A steady signal enters at -8 dBFS. What is the final level?",
+    "options": [
+     "-14 dBFS",
+     "-16 dBFS",
+     "-18 dBFS",
+     "-17.6 dBFS"
+    ],
+    "answer": 2,
+    "explain": "The first turns 12 dB over the threshold into 6 dB, giving -14 dBFS. The second turns those 6 dB into 2 dB, giving -18 dBFS. With equal thresholds the ratios multiply (6:1); adding them to get 5:1 gives the wrong -17.6."
+   },
+   {
+    "level": "intermediate",
+    "topic": "Microphone technique",
+    "q": "A first-order FuMa file (W, X, Y, Z) is played through an AmbiX decoder that expects W, Y, Z, X, with no conversion. Where does a sound recorded straight in front mainly appear?",
+    "options": [
+     "In front, only quieter",
+     "Above the listener",
+     "Behind the listener",
+     "To the left"
+    ],
+    "answer": 3,
+    "explain": "A frontal sound sits in W and X. The FuMa X is in channel 2, which AmbiX reads as Y, the left-right axis with left positive, so the front swings to the left. The file plays without any error message, which is why a walk-around test helps."
+   },
+   {
+    "level": "intermediate",
+    "topic": "Live sound",
+    "q": "In a Dante system running in redundant mode, what does the secondary network do during normal operation?",
+    "options": [
+     "It stays silent until the primary fails, then the devices reconnect",
+     "It carries a duplicate of the audio streams all the time",
+     "It carries only control and clock data, never audio",
+     "It carries half the channels to share the load"
+    ],
+    "answer": 1,
+    "explain": "Redundant devices send the same audio on both networks at once, so if one fails the receiver already has the data and the audio continues. It is not a standby link and it does not add channels."
+   },
+   {
+    "level": "intermediate",
+    "topic": "Decibels",
+    "q": "In a noisy engine room, speech sits 9 dB below the noise. Roughly how much more acoustic power does the noise have than the speech?",
+    "options": [
+     "About 2.8 times",
+     "About 9 times",
+     "About 8 times",
+     "About 4 times"
+    ],
+    "answer": 2,
+    "explain": "Power ratio is 10^(9/10) ≈ 7.9, so about 8 times. The 2.8 figure is the pressure ratio, 10^(9/20). Neither figure says how much louder it sounds: 10 dB is roughly a doubling of loudness."
+   },
+   {
+    "level": "basic",
+    "topic": "Microphone technique",
+    "q": "In first-order B-format, what does the W channel contain?",
+    "options": [
+     "The sound pressure picked up equally from all directions",
+     "The front-minus-back signal",
+     "The left-minus-right signal",
+     "The low-frequency effects channel"
+    ],
+    "answer": 0,
+    "explain": "W is the omnidirectional component. X, Y and Z are the figure-of-eight signals that add direction."
+   },
+   {
+    "level": "basic",
+    "topic": "Microphone technique",
+    "q": "How many channels does a full-sphere first-order B-format recording have?",
+    "options": [
+     "Two",
+     "Three",
+     "Six",
+     "Four"
+    ],
+    "answer": 3,
+    "explain": "The rule is (N + 1)², so first order gives (1 + 1)² = 4: W, X, Y and Z. Three would leave out the omni, and six is the channel count of 5.1."
+   },
+   {
+    "level": "basic",
+    "topic": "Compression",
+    "q": "In a mix, what does ducking mean?",
+    "options": [
+     "Cutting the low frequencies of a sound to clear space",
+     "Lowering one sound automatically while another is present",
+     "Delaying one sound so another arrives first",
+     "Panning two sounds apart so they do not clash"
+    ],
+    "answer": 1,
+    "explain": "Ducking uses the level of one signal, such as a voice, to turn down another, such as music. EQ, delay and panning can also separate sounds, but they do not depend on another signal's level."
+   }
+  ]
+ }
+}

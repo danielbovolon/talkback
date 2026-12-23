@@ -1,317 +1,268 @@
 {
- "period": "day",
- "key": "2026-12-08",
- "label": "Tue 8 Dec 2026",
- "range": "6 Dec – 8 Dec 2026",
- "generated": "2026-12-08T17:48:25+01:00",
- "auto": true,
- "headline": "Today's sound headlines",
- "lead": "30 new stories from 18 sound and audio news sources over the last 48 hours, including Sound On Sound, Production Expert, ProSoundWeb, FOH, TV Technology and 13 more. This edition is assembled automatically from the outlets' own feeds: titles and summaries are theirs, sorted into sections. Open a story for the full article.",
+ "craft": {
+  "body": "Hearing damage follows the energy you take in over the whole day, not the loudest moment. With a 3 dB exchange rate, a room calibrated 3 dB hotter halves your safe hours, and the commute home on headphones counts too.\n\nSet your reference level for the room you are in, not the dub stage you learned on. Below about 79 dB SPL is a sensible start for a small room. Take your loud checks in short blocks, and give your ears quiet time between sessions. Get an extended-frequency hearing test once a year, because early damage often shows above 8 kHz, where a standard test stops.",
+  "title": "Budget your dose, not your peaks"
+ },
+ "generated": "2026-12-08T07:01:30+01:00",
+ "headline": "Prove the human in the mix",
  "items": [
   {
-   "cat": "live",
-   "signal": 2,
-   "auto": true,
-   "date": "2026-12-08",
-   "title": "RØDE Introduces New NTH-50 Wireless On-Ear Headphones",
-   "take": "Builds on the acoustic design of the original NTH-50 and adds integrated microphones, voice processing and customizable EQ.",
-   "source": "ProSoundWeb",
-   "url": "https://www.prosoundweb.com/rode-introduces-new-nth-50-wireless-on-ear-headphones/"
-  },
-  {
-   "cat": "gear",
-   "signal": 2,
-   "auto": true,
-   "date": "2026-12-08",
-   "title": "Korg announce the SQ-1 MkII",
-   "take": "The latest version of Korg's SQ-1 boasts expanded MIDI connectivity, new Transpose and Custom Scale functions, and USB-C connectivity.",
-   "source": "Sound On Sound",
-   "url": "https://www.soundonsound.com/news/korg-announce-sq-1-mkii"
+   "breakthrough": true,
+   "cat": "hearing",
+   "date": "2026-12-07",
+   "deep": "The new part is the dose. The vector is aimed at inner hair cells, so a much smaller volume still worked: about 40–50 dB of threshold recovery from 10 µL. That matters because smaller doses usually mean less inflammation and lower cost. The trial logged 49 adverse events, all mild or moderate, and no dose-limiting toxicity.\n\nThe limits are real. There were eight patients and no control group. Results varied a lot: of two brothers, the younger reached about 25 dB nHL while the older reached 75 dB nHL with little pure-tone gain. Auditory nerve responses appeared in three of four patients tested but stayed far below normal. Age at treatment probably matters, as in earlier trials.\n\nFor engineers this does not treat noise-induced loss, which damages outer hair cells and synapses, not the OTOF gene. It does show inner-ear gene delivery becoming routine and cheaper. That is the route any future treatment for acquired loss would take, so protecting your hearing now is still the only plan.",
+   "signal": 3,
+   "source": "Hearing Health & Technology Matters",
+   "take": "A Chinese single-arm trial in Nature Medicine treated eight people aged 1 to 28, born deaf from OTOF mutations, with 10 µL of the AAV therapy WM04-hOTOF in one ear. Earlier OTOF trials used 30–240 µL. Average click-ABR thresholds fell from 94.4 to 41.3 dB nHL at 26 weeks, and pure-tone averages from 91.9 to 58.4 dB HL at six months.",
+   "title": "OTOF gene therapy restores hearing at a fraction of the usual dose",
+   "todo": "Nothing to change today. If you follow hearing research, watch for OTOF results in older patients, which show how much the brain can still learn after years of silence.",
+   "url": "https://hearinghealthmatters.org/hearing-news-watch/2026/hearing-loss-gene-therapy-low-dose-otof"
   },
   {
    "cat": "ai",
-   "signal": 2,
-   "auto": true,
-   "date": "2026-12-08",
-   "title": "AI reveals a hidden weakness in the deadliest form of brain cancer",
-   "take": "Scientists have cracked some of the hidden rules that allow glioblastoma cells to change their identities and evade treatment.",
-   "source": "ScienceDaily (hearing)",
-   "url": "https://www.sciencedaily.com/releases/2026/12/261202080923.htm"
-  },
-  {
-   "cat": "post",
-   "signal": 2,
-   "auto": true,
-   "date": "2026-12-08",
-   "title": "Kraxton Labs Session Architect Organises Music Multitracks And Post AAFs Into Mix-Ready Sessions",
-   "take": "Kraxton Labs has announced Session Architect, a macOS and Windows application that prepares sessions for mixing in both music and post-production. For music, it turns a folder of multitracks, stems, and MIDI into a sorted, named, and coloured session with the tempo map, meter, and key detected.",
-   "source": "Production Expert",
-   "url": "https://www.production-expert.com/production-expert-1/kraxton-labs-session-architect-organises-music-multitracks-and-post-aafs-into-mix-ready-sessions-1"
-  },
-  {
-   "cat": "science",
-   "signal": 2,
-   "auto": true,
-   "date": "2026-12-08",
-   "title": "MIT physicists push a surprisingly large object to the brink of the quantum world",
-   "take": "MIT physicists have brought a surprisingly large object to the brink of the quantum world simply by measuring its movements.",
-   "source": "ScienceDaily (acoustics)",
-   "url": "https://www.sciencedaily.com/releases/2026/12/261207182454.htm"
+   "date": "2026-12-07",
+   "deep": "The largest AI music generator is now arguing for the line the platforms are drawing, not against it. The logic is commercial. If 'fully AI' earns nothing, Suno needs its users' tracks to count as human-assisted. Suno says over 80% of songs on its platform are made in Custom Mode, which involves more user input.\n\nWhat is missing is any test. The post does not say how human input will be verified, and neither YouTube nor Tidal has published a threshold for 'fully' AI-generated. That leaves hybrid records in a grey zone: a human vocal over AI stems, an AI guide vocal replaced later, or AI separation used in a remix.\n\nFor engineers the practical consequence is documentation. If payouts depend on proving human work, session files, take logs, stem histories and credits become evidence. Expect labels and distributors to start asking for them.",
+   "signal": 3,
+   "source": "Music Business Worldwide",
+   "take": "Suno's CEO Mikey Shulman wrote that the company agrees with YouTube's decision to stop paying on fully AI-generated music. Suno now says disclosure should be mandatory for songs made with very little human input. In the coming weeks it plans 'Liner Notes', private links that show the human work behind a track, and an optional human-authored badge. Tidal starts removing fully AI tracks on 9 December.",
+   "title": "Suno backs YouTube's AI demonetisation and plans a 'human-authored' badge",
+   "todo": "On any release that touched an AI tool, keep the session, the raw takes and a short note of who did what. You may be asked to prove human authorship.",
+   "url": "https://www.musicbusinessworldwide.com/plot-twist-suno-backs-youtube-move-to-demonetize-100-ai-music/"
   },
   {
    "cat": "live",
-   "signal": 2,
-   "auto": true,
-   "date": "2026-12-08",
-   "title": "In Memoriam: Jules Belkin, 95",
-   "take": "CLEVELAND – Jules Belkin, the longtime concert promoter who co-founded Belkin Productions and helped establish Cleveland as a major rock and roll hub, died on Dec. 7, 2026, at age 95.",
-   "source": "FOH",
-   "url": "https://fohonline.com/newsroom/news/in-memoriam-jules-belkin-95/"
-  },
-  {
-   "cat": "plugins",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-12-08",
-   "title": "BEAT Advent Calendar 2026 offers over €7,000 in music gear prizes",
-   "take": "Our friends at Beat magazine are back with the BEAT Advent Calendar 2026, offering over €7,000 in music gear prizes alongside free sound packs and discounts. All 24 doors are already open, so you can browse everything now.",
-   "source": "Bedroom Producers Blog",
-   "url": "https://bedroomproducersblog.com/2026/12/08/beat-advent-calendar-2026/"
-  },
-  {
-   "cat": "live",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-12-08",
-   "title": "LABF Names 2027 Officers, Elects Two New Board Members",
-   "take": "ABC News Radio’s Steven Portnoy and Xperi’s Juan Galdamez join the foundation’s board of directors.",
-   "source": "TV Technology",
-   "url": "https://www.tvtechnology.com/business/people/labf-names-2027-officers-elects-two-new-board-members"
-  },
-  {
-   "cat": "software",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-12-08",
-   "title": "Bitwig Studio 6.2 Enters Public Beta!",
-   "take": "Now in public beta, Bitwig Studio 6.2 adds some powerful new features like Event Modulators, Stem Separation, ARA 2 support, and workflow improvements.",
-   "source": "Gearnews",
-   "url": "https://www.gearnews.com/bitwig-studio-6-studio/"
+   "date": "2026-12-07",
+   "deep": "The interesting choice is that left and right sources alternate across every hang and fill, front-fills included. Most arena and stadium systems give up stereo outside a central zone, because seats near one side hear mostly that side. Here system engineer Brian Sankus and FOH engineer Bryan Worthen built the design so the side and rear zones and the front-fills each carry both channels.\n\nThe subs use the same idea as a cardioid cluster on a smaller scale. Three-box end-stacks along the stage face cancel energy behind them, and the band reports almost no low-frequency spill on stage. That keeps the mix clean for the players and the monitor engineer.\n\nThe network is Milan-AVB end to end, which shows how normal it has become for large rigs. The article does not name the consoles. The lesson for smaller shows is that a stereo image across the whole audience costs boxes and amp channels, and you should decide early if the music needs it.",
+   "signal": 3,
+   "source": "Mix",
+   "take": "Clair Global's rig for Rush's 'Fifty Something' tour hangs 14 K1 over four K2 per side for the mains, and 12 K1 over four K2 per side for each of the side and rear hangs. Two delay hangs carry eight K2 each. Eighteen KS28 are end-stacked as six cardioid clusters of three. Sixty-nine LA12X controllers run over Milan-AVB.",
+   "title": "Rush tour: an L-Acoustics K system with stereo in every seat",
+   "todo": "On your next stereo system, walk to the outer seats during sound check and check whether the stereo image survives there.",
+   "url": "https://www.mixonline.com/the-wire/l-acoustics-k-series-puts-rush-back-on-the-road-with-a-true-stereo-image-in-every-seat"
   },
   {
    "cat": "hearing",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-12-08",
-   "title": "Amplifon Earns “A–” Score in CDP Climate Change Ranking",
-   "take": "Amplifon has earned an \"A–\" Leadership level score in the CDP Climate Change ranking, highlighting the global hearing care group's ongoing environmental transparency and science-based emission reduction targets.",
-   "source": "Hearing Review",
-   "url": "https://hearingreview.com/inside-hearing/industry-news/amplifon-earns-a-score-in-cdp-climate-change-ranking"
+   "date": "2026-12-07",
+   "deep": "The useful point is that dose is an average of energy over time, so a long, moderately loud day can do more damage than a few loud peaks. A 3 dB exchange rate means 83 dB is safe for 4 hours and 86 dB for 2. Listening on a noisy train at around 100 dB uses up the day's allowance in about 8 minutes.\n\nHe also notes that standard hearing tests stop at 8 kHz. Early noise damage often shows above that, so an extended test up to 20 kHz gives an engineer earlier warning.",
+   "signal": 2,
+   "source": "Production Expert",
+   "take": "Mike Thornton sets out the dose arithmetic for mix rooms. The WHO-linked allowance is an 80 dB average over 8 hours, and every 3 dB more halves the safe time. NIOSH's limit is 85 dBA for 8 hours. He suggests rooms smaller than a film theatre should be calibrated below 79 dB SPL. His example day reaches a 213% dose unmanaged and 81% managed.",
+   "title": "Your daily dose matters more than your loudest moment",
+   "todo": "Log one typical work day, including the commute and headphone time, and add up the dose. Then book an extended-frequency hearing test.",
+   "url": "https://www.production-expert.com/production-expert-1/looking-after-your-hearing-why-your-daily-exposure-matters-more-than-peak-volume"
   },
   {
-   "cat": "software",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-12-08",
-   "title": "Bitwig Studio 6.2 Event Modulators, Stem Separation, ARA 2 : Public Beta + Melodyne Essential",
-   "take": "Bitwig has opened the public beta for Studio 6.2 , taking their modulation-first workflow down to the in...",
-   "source": "Sonicstate",
-   "url": "https://sonicstate.com/news/2026/12/08/bitwig-studio-6-2-event-modulators-stem-separation-ara-2/"
-  },
-  {
-   "cat": "post",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-12-08",
-   "title": "24 great new sound effects libraries: Combat cloth, thriller sounds, rally cars, glittering chimes & more",
-   "take": "Explore 24 new sound effects libraries, including combat cloth foley, thriller sounds, rally cars in an Australian forest, a stereo plugin, and more",
-   "source": "A Sound Effect",
-   "url": "https://www.asoundeffect.com/24-new-sound-effects-libraries-combat-cloth-rally-cars/"
-  },
-  {
-   "cat": "industry",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-12-08",
-   "title": "Ashley Winton promoted to EVP, Global Creative Services & Catalog Development at Warner Chappell Music",
-   "take": "The move brings the publisher's Creative Services and Global Catalog teams together in a single division. Source",
+   "cat": "ai",
+   "date": "2026-12-07",
+   "deep": "This is the first case brought by one independent artist on the strength of repeatable prompt tests, not a label's catalogue. The claim also says Udio got YouTube audio by stream ripping, which goes to how the training data was obtained.\n\nIf it survives a motion to dismiss, the method is easy to copy: name the artist in a prompt, record the output, compare. Producers and engineers who own masters could use the same approach.",
+   "signal": 2,
    "source": "Music Business Worldwide",
-   "url": "https://www.musicbusinessworldwide.com/ashley-winton-promoted-to-evp-global-creative-services-catalog-development-at-warner-chappell-music/"
-  },
-  {
-   "cat": "industry",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-12-08",
-   "title": "Colombian Lawmakers Weigh 19% VAT for Concert Tickets — Live Nation/Ticketmaster Says the Measure ‘Puts the Viability of Events in the Country At Risk’",
-   "take": "Much to the dismay of Live Nation and Ticketmaster, Colombian lawmakers could soon impose a 19% value-added tax (VAT) impacting all crowd-based entertainment tickets priced at $60 and up.",
-   "source": "Digital Music News",
-   "url": "https://www.digitalmusicnews.com/2026/12/08/colombia-vat-event-tickets/"
-  },
-  {
-   "cat": "gear",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-12-08",
-   "title": "“The daddy of us all”: La Monte Young, giant of leftfield music has died, aged 91",
-   "take": "Composer and artist tutored John Cale and inspired Eno and countless others",
-   "source": "MusicRadar",
-   "url": "https://www.musicradar.com/artists/the-daddy-of-us-all-la-monte-young-ambient-and-leftfield-giant-has-died-aged-91"
+   "take": "Zachary T. Bishop, who records as Zanther, sued Udio's operator Uncharted Labs on 4 December in the Southern District of Iowa. He says the prompt 'Song in the style of Zanther' produced a chorus matching his 2024 song 'Tidal Wave', and later tests reproduced synth lines from two more songs. He seeks up to $150,000 per song and destruction of model weights built from his work.",
+   "title": "Indie artist sues Udio over a prompt that named only him",
+   "url": "https://www.musicbusinessworldwide.com/indie-artist-zanther-sues-udio-alleging-ai-generator-recreated-his-songs-chorus-from-a-prompt-naming-only-him/"
   },
   {
    "cat": "post",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-12-08",
-   "title": "OWC ThunderBay Dual Introduced – Two-Bay Thunderbolt 5 RAID with HDMI 2.1, 2.5GbE and a Built-In Dock",
-   "take": "OWC has just introduced the ThunderBay Dual, a two-bay Thunderbolt 5 RAID enclosure that also works as a desktop dock. One Thunderbolt 5 cable to your computer gives you up to 64TB of hardware RAID storage, plus 2.5GbE, an HDMI 2.1 output for up to 8K60, two 10Gb/s USB-A ports and a downstream…",
-   "source": "CineD",
-   "url": "https://www.cined.com/owc-thunderbay-dual-introduced-two-bay-thunderbolt-5-raid-hdmi-2-1-2-5gbe-built-in-dock/"
+   "date": "2026-12-07",
+   "deep": "IAMF (Eclipsa) is the open immersive format YouTube supports. A 3.1.2 export gives a lighter immersive layout for platforms and devices that will not carry 7.1.4. The 4K visualizer matters for client review, since an Atmos MP4 with a readable object display helps non-engineers follow what moves where.",
+   "signal": 2,
+   "source": "Production Expert",
+   "take": "Immersive Machines' Mac app batch-processes Dolby Atmos (ADM and MP4) and Eclipsa Audio files. Version 1.5.1 adds 3.1.2 to IAMF export, alongside stereo, 5.1 and 7.1.4, and its visualizer now renders review MP4s at 3840×2160. It is $599 perpetual; existing users update free.",
+   "title": "Immersive Master Pro 1.5.1 adds 3.1.2 IAMF export and 4K review video",
+   "todo": "If you deliver immersive to YouTube, try the 30-day trial on a past Atmos master and compare the 3.1.2 and 7.1.4 renders.",
+   "url": "https://www.production-expert.com/production-expert-1/immersive-master-pro-1510-adds-4k-visualizer-export-and-fixes-312-iamf-export"
   },
   {
-   "cat": "software",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-12-08",
-   "title": "Drumboy Pro Firmware 1.10 Adds 10 Synth Engines & Expanded Routing",
-   "take": "Randomwaves Drumboy Pro firmware 1.10 adds ten sample-or-synth layers, five drum and five melodic engines, expanded routing, new effects and deeper sequencing to the open-source DIY drum machine.… Read More Drumboy Pro Firmware 1.10 Adds 10 Synth Engines & Expanded Routing",
-   "source": "Synthtopia",
-   "url": "https://www.synthtopia.com/content/2026/12/08/drumboy-pro-firmware-1-10-adds-10-synth-engines-expanded-routing/"
-  },
-  {
-   "cat": "plugins",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-12-08",
-   "title": "Warsaw Wave Revolt: a Synthesizer plugin that is fast, easy, and flexible to patch",
-   "take": "Warsaw Wave Revolt is a new patchable Synthesizer plugin for macOS, Linux, and Windows with a focus on ease of use, speed, and flexibility I’ve lost count of how many new modular-style synthesizer plugins have [...]",
-   "source": "Synth Anatomy",
-   "url": "https://synthanatomy.com/2026/12/warsaw-wave-revolt-a-synthesizer-plugin-that-is-quick-easy-and-flexible-to-patch.html"
+   "cat": "post",
+   "date": "2026-12-07",
+   "deep": "All three panels include the production sound mixer. That follows the Critics Choice shortlist and is a small sign that awards campaigns now credit location sound, not only post. These are campaign pieces, so expect craft stories rather than gear lists.",
+   "signal": 2,
+   "source": "Mix",
+   "take": "Mix posted three video panels. The Odyssey features Craig Henighan, Gary A. Rizzo and production mixer Willie Burton. Dune: Part Three brings back Richard King, Ron Bartlett and Doug Hemphill with production mixer Gareth John. Disclosure Day has Gary Rydstrom, Brian Chumney and production mixer Drew Kunin.",
+   "title": "Awards season: Mix talks to the sound teams of The Odyssey, Dune: Part Three and Disclosure Day",
+   "url": "https://www.mixonline.com/news/video-the-sound-of-the-odyssey-mix-sound-for-film-awards-season-2026"
   },
   {
    "cat": "live",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-12-08",
-   "title": "OWC Introduces New USB4 Portable Dock Offering Expanded Laptop & Tablet Connectivity",
-   "take": "Compact unit connects through an integrated USB4 cable and supports dual displays, data transfers, wired networking and pass-through charging.",
-   "source": "ProSoundWeb",
-   "url": "https://www.prosoundweb.com/owc-introduces-new-usb4-portable-dock-offering-expanded-laptop-tablet-connectivity/"
-  },
-  {
-   "cat": "software",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-12-08",
-   "title": "Sound Devices 8-Series v12 Firmware Records Fader And Pan Moves So Production Mixes Can Be Revised",
-   "take": "Sound Devices has released 8-Series v12.00, a major firmware update for its 833, 888 and Scorpio mixer-recorders, headlined by Mix Automation. With it enabled, every fader movement and pan adjustment made during a take is stored as automation data in the recorded WAV file.",
-   "source": "Production Expert",
-   "url": "https://www.production-expert.com/production-expert-1/sound-devices-8-series-v12-firmware-records-fader-and-pan-moves-so-production-mixes-can-be-revised"
-  },
-  {
-   "cat": "software",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-12-08",
-   "title": "Sound Devices 8-Series v12 Firmware",
-   "take": "Sound Devices have just released a major firmware update that brings a powerful new Mix Automation feature to their 833, 888, and Scorpio mixer-recorders.",
-   "source": "Sound On Sound",
-   "url": "https://www.soundonsound.com/news/sound-devices-8-series-v12-firmware"
-  },
-  {
-   "cat": "software",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-12-08",
-   "title": "MPC 3 Beats upgrades Akai’s FREE beat-making DAW to 16 tracks",
-   "take": "I like MPC 3 Beats as a free beat-making DAW, and it’s cool that Akai upgraded the free version to support more tracks. You can now use up to 16 tracks, combining audio and MIDI. The original MPC Beats allowed eight MIDI tracks and two stereo audio tracks.",
-   "source": "Bedroom Producers Blog",
-   "url": "https://bedroomproducersblog.com/2026/12/08/mpc-3-beats/",
-   "free": true
+   "date": "2026-12-07",
+   "deep": "The story is size. A desk that fits in airline luggage lets a mid-size act carry its own show file and surface on fly dates, instead of adapting to whatever the festival supplies. For freelancers, the Q112 is becoming a desk to know well.",
+   "signal": 2,
+   "source": "LSi Online",
+   "take": "Welsh hire company Benchmark Live bought an unstated number of DiGiCo Q112s through Core Pro Audio, alongside the Q326 Pulse it already owns. One went out on a dry hire two days after delivery. Others flew around South America as luggage in Peli cases for Marina's Lollapalooza dates.",
+   "title": "Benchmark Live moves its console fleet to DiGiCo Quantum 112",
+   "url": "https://www.lsionline.com/news/benchmark-live-makes-the-shift-to-digico-with-quantum/"
   },
   {
    "cat": "instruments",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-12-08",
-   "title": "Roland n/vision: New Momo Müller Software Editor for the Wavetable Synth",
-   "take": "Momo Müller has released one of his popular software editors for the Roland n/vision. Control the wavetable synth from the comfort of your DAW!",
-   "source": "Gearnews",
-   "url": "https://www.gearnews.com/roland-n-vision-review-synth/"
-  },
-  {
-   "cat": "live",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-12-08",
-   "title": "Digital Alert Systems Adds Wayne Childs in Business Development Post",
-   "take": "Focus to include expansion into new markets such as education, data centers, manufacturing and streaming",
-   "source": "TV Technology",
-   "url": "https://www.tvtechnology.com/business/people/digital-alert-systems-adds-wayne-childs-in-business-development-post"
+   "date": "2026-12-07",
+   "deep": "Hardware samplers usually freeze at whatever effects ship with them. An open SDK turns them into platforms, like a plugin host without a computer, which can extend their working life. Being beta firmware, it is not for a live show yet.",
+   "signal": 2,
+   "source": "Sonic State",
+   "take": "1010music released a plugin SDK in beta. Version 1 supports track effects and XY performance effects, with CPU measurement tools and protections meant to stop a plugin from crashing the unit. MIDI effects and sound generators are planned. The SDK and matching firmware are on the company's Discord. Media Overkill plans to start with small free effects.",
+   "title": "1010music opens bento and blackbox 2 to third-party effects",
+   "url": "https://sonicstate.com/news/2026/12/07/1010music-announces-new-plugin-sdk/"
   },
   {
    "cat": "software",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-12-08",
-   "title": "Torso Electronics S4 Hardware Update : 14 GB of storage & redesigned controls",
-   "take": "torso electronics have announced an update to their S4 sculpting sampler, adding 14 GB of Storage and redesigned rota...",
-   "source": "Sonicstate",
-   "url": "https://sonicstate.com/news/2026/12/08/torso-electronics-s4-hardware-update/"
+   "date": "2026-12-07",
+   "deep": "Dual-mono stems are common in received sessions. They double disk use and hide the fact that a source is mono, which matters when you pan or widen it. Check the pan-law setting before batch converting, or levels will shift by 3 dB or more against the original.",
+   "signal": 2,
+   "source": "Production Expert",
+   "take": "Soundizers' standalone Mac and Windows app scans folders of stems, bounces or library sounds and finds mono audio stored as stereo files. It converts them to true mono, with optional normalisation, and exports 24-bit WAV. Nothing changes until you press Process, and pan law and detection thresholds are user-set. It costs $49.",
+   "title": "StereoMonoizer finds fake-stereo files and converts them to mono",
+   "url": "https://www.production-expert.com/production-expert-1/is-stereomonoizer-the-best-automatic-mix-prep-youve-never-tried"
   },
   {
-   "cat": "live",
-   "signal": 1,
-   "auto": true,
+   "cat": "ai",
    "date": "2026-12-07",
-   "title": "Meyer Sound Opens Facility for China Market in Shanghai",
-   "take": "In a new video, Meyer Sound’s co-founders, John and Helen Meyer, along with members of the company’s leadership team including COO John McMahon (pictured here) discuss last month’s opening of the company’s new manufacturing facility in Shanghai, China.",
-   "source": "FOH",
-   "url": "https://fohonline.com/fohtv/meyer-sound-opens-facility-for-china-market-in-shanghai/"
+   "signal": 1,
+   "source": "SVG Europe",
+   "take": "The European Handball Federation is using Camb.ai to dub English commentary on Women's EHF EURO 2026 highlights into other languages, keeping the commentator's voice. AI checks run first, then humans check pronunciation, player names and handball terms. The tournament runs 3–20 December.",
+   "title": "EHF dubs handball commentary into other languages with AI",
+   "url": "https://www.svgeurope.org/blog/headlines/ehf-uses-ai-to-generate-multilingual-commentary-for-womens-ehf-euro-2026-highlights/"
+  },
+  {
+   "cat": "ai",
+   "date": "2026-12-07",
+   "signal": 1,
+   "source": "Digital Music News",
+   "take": "MGC Music offers AI mastering, voice cloning, audio-to-MIDI and generation of instrumentals, vocals and lyrics, with watermark-free downloads. Plans cost CNY 10 a month for 20 tracks or CNY 20 for 45. Users must confirm they own the rights to anything they upload.",
+   "title": "China Mobile's Migu launches an AI music app with mastering and voice cloning",
+   "url": "https://www.digitalmusicnews.com/2026/12/07/migu-music-mgc-music-launch/"
   },
   {
    "cat": "hearing",
-   "signal": 1,
-   "auto": true,
    "date": "2026-12-07",
-   "title": "Interacoustics Releases VisualEyes 3.3 With Expanded Vestibular Testing Capabilities",
-   "take": "Interacoustics has released VisualEyes 3.3, featuring new fvHIT capabilities, expanded rotational chair analysis, and torsion testing designed to streamline balance diagnostics.",
-   "source": "Hearing Review",
-   "url": "https://hearingreview.com/hearing-loss/vestibular-care/vestibular-testing/interacoustics-releases-visualeyes-3-3-with-expanded-vestibular-testing-capabilities"
+   "signal": 1,
+   "source": "The Hearing Review",
+   "take": "Brisbane's Audeara will deliver SoundVida's NeuroMonics sound-therapy protocol through its own earbuds and firmware, starting in Australia and later in the US. NeuroMonics has close to 20 years of published research. This is a commercial partnership, not a new study.",
+   "title": "Audeara brings the NeuroMonics tinnitus protocol to earbuds",
+   "url": "https://hearingreview.com/hearing-loss/tinnitus/audeara-partners-with-soundvida-to-bring-neuromonics-tinnitus-protocol-to-earbud-platform"
   },
   {
    "cat": "industry",
+   "date": "2026-12-07",
    "signal": 1,
-   "auto": true,
-   "date": "2026-12-08",
-   "title": "‘Music streaming fraud is a serious problem in the industry with serious consequences.’",
-   "take": "The following MBW op/ed comes from Stephen White, Chair of the Music Fights Fraud Alliance (MFFA) and Chief Product Officer at EMPIRE Source",
-   "source": "Music Business Worldwide",
-   "url": "https://www.musicbusinessworldwide.com/music-streaming-fraud-is-a-serious-problem-in-the-industry-with-serious-consequences/"
-  },
-  {
-   "cat": "industry",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-12-08",
-   "title": "Twitch Unveils 2026 Recap, Now Offers Paid Sponsorships for DJs",
-   "take": "Twitch unveils its annual Recap with some exciting trends for musicians in 2026, alongside paid sponsorships for monetized DJs in Twitch’s DJ Program.",
    "source": "Digital Music News",
-   "url": "https://www.digitalmusicnews.com/2026/12/08/twitch-2026-recap-dj-sponsorships/"
+   "take": "A federal judge ordered Andy Stone and Troy Powers to pay $596,226.05 of the $938,890.40 Carey asked for. Their claim that 'All I Want for Christmas Is You' copied their 1989 song was dismissed in March 2025 because substantial similarity was not shown. Weak similarity suits can now cost the plaintiff the defence's fees.",
+   "title": "Mariah Carey wins $596,226 in fees from the songwriters who sued her",
+   "url": "https://www.digitalmusicnews.com/2026/12/07/mariah-carey-legal-fees-reimbursed/"
+  },
+  {
+   "cat": "live",
+   "date": "2026-12-07",
+   "signal": 1,
+   "source": "SVG",
+   "take": "The US integrator's rack-mounted flypack now routes ST 2110, NDI, Dante and baseband together, with a Panasonic KAIROS switcher, Matrox ST 2110 gateways and EVS Cerebrum control. A Sony ST 2110 camera with Nevion transport is planned. Hybrid plants like this are where audio and video networks now meet.",
+   "title": "KMH Integration's test lab mixes ST 2110, Dante, NDI and SDI",
+   "url": "https://www.sportsvideo.org/2026/12/07/kmh-integration-expands-streaming-lab-for-st-2110-ndi-and-sdi-workflows/"
+  },
+  {
+   "cat": "live",
+   "date": "2026-12-07",
+   "signal": 1,
+   "source": "TV Technology",
+   "take": "Room templates for council chambers, courtrooms, lecture halls and churches use one mic per seat and AI speaker detection, so a cough or a door does not grab the camera. Modes run from manual to automatic with operator override. A privacy button mutes room sound on all outputs while recording continues. Latency and price are not stated.",
+   "title": "QuickLink StudioPro Rooms uses AI to pick the active mic in meeting rooms",
+   "url": "https://www.tvtechnology.com/production/remote-production/quicklink-introduces-studiopro-rooms"
+  },
+  {
+   "cat": "games",
+   "date": "2026-12-07",
+   "signal": 1,
+   "source": "Mix",
+   "take": "In a DPA press release, composer Adam Lastiwka says a flood forced him into a 12×15 ft room. He close-miked instruments with several DPA 4099s each, near the bridge and on the string, and blended them to build ensemble size. He wrote over 25 hours of music in nearly four years. Read it as vendor PR, but the multi-point close-miking method is worth trying.",
+   "title": "Gears of War: E-Day score recorded with clip mics in a flooded-out small room",
+   "url": "https://www.mixonline.com/the-wire/the-sound-of-survival-in-gears-of-war-e-day-starts-with-capturing-the-smallest-details"
+  },
+  {
+   "cat": "post",
+   "date": "2026-12-07",
+   "signal": 1,
+   "source": "CineD",
+   "take": "EOS R6 Mark III and R6 V get firmware 1.1.2 and the EOS R50 V gets 1.2.1, all improving compatibility with the DM-E10D supercardioid, which sends digital audio through the hot shoe with no cable or battery. The R6 updates also fix a card-recording problem. CineD says to check with Canon if you installed 1.1.2 in October, as the notice was revised on 1 December.",
+   "title": "Canon firmware improves DM-E10D shoe-mic support on three cameras",
+   "url": "https://www.cined.com/canon-eos-r6-mark-iii-r6-v-r50-v-firmware-update-card-recording-fix-dm-e10d-microphone/"
+  },
+  {
+   "cat": "plugins",
+   "date": "2026-12-07",
+   "free": true,
+   "signal": 1,
+   "source": "KVR Audio",
+   "take": "A free stereo dual filter based on measurements of the filters in Yamaha's 1977 CS-60. Fisound says it is not a recreation of the synth. It comes in AU, VST3, CLAP and AAX for macOS, Windows and Linux, so it also works in Pro Tools.",
+   "title": "Free: Fisound Charm, a dual filter built from CS-60 measurements",
+   "url": "https://www.kvraudio.com/news/fisound-releases-charm---free-dual-filter-plugin-70409"
+  },
+  {
+   "cat": "plugins",
+   "date": "2026-12-08",
+   "free": true,
+   "signal": 1,
+   "source": "Gearnews",
+   "take": "The Usual Suspects' Jade emulates the JD-990's hardware and runs its original firmware, along with four Roland and BOSS effects units. It supports SR-JV80 expansion boards. You must supply the ROMs yourself, and Gearnews calls their legal status a grey area.",
+   "title": "Free: Jade runs the real Roland JD-990 firmware in a plugin",
+   "url": "https://www.gearnews.com/the-usual-suspects-jade-synth/"
+  },
+  {
+   "cat": "plugins",
+   "date": "2026-12-07",
+   "signal": 1,
+   "source": "KVR Audio",
+   "take": "OB-Xd 4.3 adds SSI2144, MS20 and Wasp filter models and uses about 40% less CPU in Circuit Filter Mode on Apple Silicon. 4x oversampling is now in the free version too. Retromulator 2.5 adds Freeze to render a rack, and TED-8 1.6 fixes clicks in a modulated reverb tail.",
+   "title": "discoDSP OB-Xd 4.3 adds three measured filters and cuts CPU on Apple Silicon",
+   "url": "https://www.kvraudio.com/news/discodsp-updates-ob-xd-to-4-3-retromulator-to-2-5-ted-8-to-1-6-and-more-70401"
   },
   {
    "cat": "software",
+   "date": "2026-12-07",
    "signal": 1,
-   "auto": true,
+   "source": "KVR Audio",
+   "take": "MatthewAzega's app indexes projects from Pro Tools, Logic, REAPER, Ableton, FL and others. It has a player with LUFS and true-peak metering and incremental backup to up to five destinations, including NAS and SFTP. It runs on Windows, macOS and Linux and costs $20 until 31 December, then $39.",
+   "title": "DAWVault catalogues and backs up sessions from 11 DAWs",
+   "url": "https://www.kvraudio.com/news/matthewazega-releases-dawvault-70384"
+  },
+  {
+   "cat": "instruments",
    "date": "2026-12-08",
-   "title": "FM-1 Multiverse 1.0 Brings 12 New Audiovisual Instruments To M-VAVE FM-1",
-   "take": "Matias Gay’s free FM-1 Multiverse 1.0 combines 12 audiovisual instruments into two selectable firmware packages for the M-VAVE FM-1, with individual sounds, visuals, controls and GPL-licensed source code.… Read More FM-1 Multiverse 1.0 Brings 12 New Audiovisual Instruments To M-VAVE FM-1",
+   "signal": 1,
+   "source": "Synth Anatomy",
+   "take": "An analog copy of Korg's Mini Pops 7 with all 13 original voices, a 16-step sequencer and a distortion stage. It has nine individual voice outputs on mini-jacks plus a mix out, MIDI and USB-C. Prices are $229 at Sweetwater and €198 at Thomann.",
+   "title": "Behringer's Mini Pops 7 clone opens for pre-order with nine separate outs",
+   "url": "https://synthanatomy.com/2026/12/is-behringer-working-on-an-oxygene-korg-mini-pops-7-clone.html"
+  },
+  {
+   "cat": "instruments",
+   "date": "2026-12-07",
+   "signal": 1,
    "source": "Synthtopia",
-   "url": "https://www.synthtopia.com/content/2026/12/08/fm-1-multiverse-1-0-brings-12-new-audiovisual-instruments-to-m-vave-fm-1/"
+   "take": "A free web tool loads community firmware modules onto Octatrack, Digitakt, Digitakt II, Digitone, Analog Rytm, Analog Four and Model:Cycles. Examples include USB audio and granular on the Octatrack. It is unofficial, so treat it as a risk to warranty and stability on gear you rely on.",
+   "title": "Modwerk brings unofficial firmware mods to seven Elektron boxes",
+   "url": "https://www.synthtopia.com/content/2026/12/07/modwerk-brings-community-firmware-mods-to-seven-elektron-instruments-zoom-ms70-cdr/"
   }
  ],
- "craft": {
-  "body": "Today's APU update changes how LRA is calculated, and that is normal: meters get revised, and two compliant meters can disagree by a few tenths. When a broadcaster queries a delivery months later, the first question is what you measured with.\n\nPut the meter name, version, standard (R128, A/85, platform spec) and the exact file name in every QC note, and measure the bounced file, not the live bus. Keep the report with the session archive. It takes a minute, and it turns an argument about numbers into a quick check.",
-  "title": "Write the meter version on every QC report"
- }
+ "key": "2026-12-08",
+ "label": "Tue 8 Dec 2026",
+ "lead": "Suno now backs YouTube's refusal to pay on fully AI music and plans a 'human-authored' badge, and Tidal starts removing fully AI tracks tomorrow. So records of who did what in a session are starting to decide who gets paid. In hearing research, a Chinese trial restored about 40–50 dB of hearing in OTOF deafness using a fraction of the usual gene-therapy dose. Live engineers get a detailed look at Rush's stadium rig, which keeps a true stereo image in every seat.",
+ "period": "day",
+ "radar": [
+  {
+   "date": "2026-12-09",
+   "note": "Law 214/2026 reorganises income support between engagements for entertainment workers, including stage technicians. Amounts and eligibility depend on decrees still to come.",
+   "title": "Italy's entertainment-worker support law takes effect",
+   "url": "https://www.diritto-lavoro.com/2026/11/25/ammortizzatori-sociali-spettacolo-legge-2026/"
+  },
+  {
+   "date": "2026-12-09",
+   "note": "The first big streaming removal under the new rules, with no published threshold for 'fully' AI.",
+   "title": "Tidal starts removing fully AI-generated tracks",
+   "url": "https://www.musicbusinessworldwide.com/plot-twist-suno-backs-youtube-move-to-demonetize-100-ai-music/"
+  },
+  {
+   "date": "2026-12-18",
+   "note": "A deadline in the label litigation that could show how prompts naming artists are handled.",
+   "title": "Udio must hand Sony a sample of prompt and output logs"
+  }
+ ],
+ "range": "6–8 Dec 2026"
 }

@@ -1,323 +1,281 @@
 {
- "period": "day",
- "key": "2026-12-21",
- "label": "Mon 21 Dec 2026",
- "range": "18 Dec – 21 Dec 2026",
- "generated": "2026-12-21T14:05:55+01:00",
- "auto": true,
- "headline": "Today's sound headlines",
- "lead": "30 new stories from 13 sound and audio news sources over the last 72 hours, including Sound On Sound, Production Expert, ProSoundWeb, FOH, CineD and 8 more. This edition is assembled automatically from the outlets' own feeds: titles and summaries are theirs, sorted into sections. Open a story for the full article.",
+ "craft": {
+  "body": "Most of us have walked off a loud gig with ringing ears that cleared by morning, so it is tempting to wait when one ear suddenly sounds muffled. Sudden sensorineural loss is different: it often comes without noise exposure, sometimes overnight, and the study in today's brief found that waiting more than a week cut the odds of recovery to about a third.\n\nKnow the signs: one ear dull or blocked, a new tinnitus on that side, sometimes dizziness, with no wax or cold to explain it. Check yourself by humming; if the sound moves to the bad ear it may be a blockage, if it moves to the good ear it may be the inner ear. Either way, see an ENT or emergency department within a day or two, and keep a simple baseline audiogram on file so a doctor can compare.",
+  "title": "Treat a sudden dull ear as an emergency"
+ },
+ "generated": "2026-12-21T07:30:00+01:00",
+ "headline": "Rotary sound without the motor",
  "items": [
   {
+   "breakthrough": true,
+   "cat": "science",
+   "date": "2026-12-18",
+   "deep": "A Leslie gets its sound from a physically rotating horn and drum: Doppler pitch shift, amplitude modulation and a moving pattern of room reflections all happen in the air. Plugin emulations recreate that inside the signal, with modulated delays and filters, before it reaches one or two fixed speakers. The Nottingham approach moves the source itself around a ring of drivers, so the changing directivity and reflections happen in the room again, which the authors say gives more depth.\n\nThe work began as a master's project and is clearly a first prototype. The release names no number of drivers, no array diameter, no rotation-speed range and no measured or blind-test comparison with a real Leslie or a good plugin. Those are the numbers to wait for.\n\nFor sound design and live electroacoustic work, the idea matters beyond organs: any ring of speakers can become a moving source with no motor noise, maintenance or speed limits. It is the same family as ambisonic and wave-field panning, applied to a compact object.",
+   "signal": 3,
+   "source": "ScienceDaily (University of Nottingham)",
+   "take": "University of Nottingham researchers built a 'solid-state rotary speaker': several drivers in a ring, with the signal moved electronically around them to mimic a Leslie's spinning horn. The paper is in the Journal of the Audio Engineering Society (vol. 74, no. 9). The release gives no driver count, frequency range or listening-test data.",
+   "title": "A rotary speaker with no moving parts, published in JAES",
+   "todo": "If you run a speaker ring or multichannel installation, try a simple rotating pan with level and short-delay modulation per speaker and compare it with your rotary plugin in the room.",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261217005658.htm"
+  },
+  {
+   "breakthrough": true,
+   "cat": "ai",
+   "date": "2026-12-18",
+   "deep": "Most separators in pro tools still work on four to six stems (vocals, drums, bass, other, sometimes piano and guitar). DeFormer targets twelve at once and, by the authors' own numbers, beats BS-RoFormer, the current reference architecture, while using about half the parameters. In a blind listening test with 80 music professionals it scored 4.10 against 3.57 for quality and 4.08 against 3.64 for bleed. On MoisesDB, a set it never trained on, it also led.\n\nThe limits are real. All results come from the authors, with no independent test yet. Training used an unreleased internal set of about 15,000 multitrack songs whose source is not stated. And the non-commercial licence means you cannot legally use it on a client job, even if you download the weights.\n\nFor post and music work, the likely effect is indirect: expect commercial separators in RX-style tools and DAWs to chase twelve-stem results within a year. More stems means better access to sound effects inside music and to single instruments in archival mixes.",
+   "signal": 3,
+   "source": "The Music Tech",
+   "take": "Meta FAIR and the Hebrew University released DeFormer, a 156M-parameter model that separates a stereo mix into 12 stems in one pass, including piano, acoustic and electric guitar, strings, wind and sound effects. The authors report a mean cSDR of 6.59 dB against 5.53 dB for a retrained BS-RoFormer. Code and weights are CC BY-NC 4.0, so commercial use is not allowed.",
+   "title": "Meta's DeFormer splits a mix into 12 stems, but not for paid work",
+   "todo": "Don't put DeFormer output in paid deliverables; if you test it, keep it to personal research and note the CC BY-NC licence.",
+   "url": "https://themusic.tech/news/meta-deformer-12-stem-music-source-separation-model"
+  },
+  {
    "cat": "industry",
-   "signal": 2,
-   "auto": true,
-   "date": "2026-12-21",
-   "title": "Solid State Logic To Showcase Latest Developments At ISE 2027",
-   "take": "Will present its live sound, broadcast and music production platforms. including developments across SSL Live, System T and the new Odyssey Future Analogue console.",
-   "source": "ProSoundWeb",
-   "url": "https://www.prosoundweb.com/solid-state-logic-previews-audio-platforms-at-ise-2027/"
+   "date": "2026-12-18",
+   "deep": "This is the first clear case of a public event in the German-speaking market replacing paid performers with generated music on cost grounds alone. The figures come from the organiser's own estimate, as reported by Bonedo and WDR: about €15,000 saved on live music, plus the fee difference. A survey of 177 cities and organisations found 72.2% had already cut music programmes because of fees.\n\nGEMA's position is narrower than 'AI equals free'. If generated music contains protected works or human creative input, it can still need a licence, and anyone claiming 'GEMA-free' music has to document it. Expect audits.\n\nFor freelance live and event engineers, fewer live days means fewer stage, PA and backline bookings at exactly the small seasonal events that fill winter calendars. The same fee logic applies to SIAE-licensed markets and events in Italy, so it is worth watching whether Italian organisers follow.",
+   "signal": 3,
+   "source": "Bonedo",
+   "take": "The Christkindchenmarkt in Leverkusen-Wiesdorf is playing AI-generated Christmas music for the first time. The organiser estimates about €8,000 in GEMA fees for familiar Christmas songs against about €300 for an AI music licence, and live music was cut from 10 to 3 of the 41 days. GEMA says AI music is not automatically licence-free and must still be reported.",
+   "title": "A German Christmas market swaps live bands for AI music to cut GEMA fees",
+   "todo": "When quoting for small municipal events this season, ask early whether live music is planned, so a switch to playback doesn't cancel your booking late.",
+   "url": "https://www.bonedo.de/artikel/ki-statt-live-musik-der-weihnachtsmarkt-spart-sich-die-musiker-weg/"
   },
   {
-   "cat": "post",
+   "cat": "ai",
+   "date": "2026-12-20",
+   "deep": "The study used 19 takes by 12 acts at eight San Francisco venues, labelled by ten experts. Gemini 4 Argon was best at naming instruments (80.4) but worst at tempo (12.5% correct). A fixed-answer baseline scored 59 on instruments, about the same as two of the models.\n\nThe silence test is the important part: two models invented instruments almost every time they were given nothing. That is the same failure you get when an assistant confidently tags a file, writes metadata or 'hears' a problem that isn't there.\n\nFor anyone tempted to let an AI assistant log takes, tag libraries or describe mixes, the lesson is to check the output against the audio, and to prefer plain DSP (onset and tempo detection) where it already exists.",
    "signal": 2,
-   "auto": true,
-   "date": "2026-12-21",
-   "title": "An Audio Mixer For Final Cut Pro, And It's Free",
-   "take": "FCP Mixer Pro puts faders, VCAs, automation and sidechain ducking inside Final Cut Pro, free. See how the ducking works and what Mac you need to run it.",
-   "source": "Production Expert",
-   "url": "https://www.production-expert.com/production-expert-1/i-built-a-mixer-for-final-cut-pro-and-its-free",
-   "free": true
+   "source": "The Music Tech",
+   "take": "micro1's SoundCheck study gave four audio models live-band clips recorded on two time-aligned booms. Only Qwen 3.8 Omni Flash got tempo right more often than micro1's non-AI tempo algorithm (63.8% against 62.5%); the others managed 12.5–18.8%, worse than always guessing 129 BPM. When the audio was replaced by silence, GPT Audio still named an instrument on every clip.",
+   "title": "Test: AI audio models hear instruments in silence and miss tempo",
+   "url": "https://themusic.tech/news/micro1-soundcheck-ai-models-live-music-instruments-tempo-test"
   },
   {
-   "cat": "instruments",
+   "cat": "industry",
+   "date": "2026-12-18",
+   "deep": "The case (1:26-cv-04760, filed June 2026) is about what a recorded performance is worth once it becomes training or remix material. The AFM's new filing argues that AI outputs count as a 're-use' under Article 20 of the SRLA, which would trigger payments to the players on the original sessions. It also adds video-game 'new use' claims.\n\nUMG says the union is trying to avoid rulings on two fully briefed motions to dismiss, and WMG says the new facts concern only UMG. A new SRLA is under negotiation, with AI reportedly central.\n\nFor engineers and producers, the question is the same one: whether contracts treat AI training and remixing as a new use that needs consent and payment. The outcome will shape standard session paperwork.",
    "signal": 2,
-   "auto": true,
-   "date": "2026-12-21",
-   "title": "GS Music announce the Bree6 Four Octave Edition",
-   "take": "GS Music have just introduced a new version of their six-voice polysynth that comes equipped with a four-octave keyboard.",
-   "source": "Sound On Sound",
-   "url": "https://www.soundonsound.com/news/gs-music-announce-bree6-four-octave-edition"
+   "source": "Digital Music News",
+   "take": "The American Federation of Musicians wants to file a second amended complaint in its suit against UMG and WMG, which claims the labels licensed recordings to AI firms without paying session players under the Sound Recording Labor Agreement. New claims include an undisclosed Spotify–UMG AI remix deal and a theory that AI outputs are a 're-use' under the agreement. The judge has not ruled.",
+   "title": "Musicians' union widens its AI suit against Universal and Warner",
+   "todo": "Add a line to your session and mix agreements saying the work may not be used for AI training or AI remixing without separate written consent and payment.",
+   "url": "https://www.digitalmusicnews.com/2026/12/18/afm-warner-music-lawsuit-leave-to-amend/"
   },
   {
-   "cat": "instruments",
+   "cat": "hearing",
+   "date": "2026-12-19",
+   "deep": "Sudden sensorineural hearing loss is a drop of hearing in one ear over hours or days, often noticed on waking or as a blocked ear that doesn't clear. The study, in Biology of Sex Differences, covers patients treated between 2011 and 2023. Female sex was linked to better recovery after adjustment (odds ratio 1.65), and the difference was largest in the over-65s and in the low frequencies.\n\nThe finding most useful to anyone who works with their ears is about time. Delay beyond seven days lowered the odds of recovery overall, and most strongly in men. Only about a third of patients had improved after one week, so recovery is slow even when treatment starts early.\n\nThe study is retrospective, from a single centre, with non-randomised treatment, so it cannot say which treatment works best.",
    "signal": 2,
-   "auto": true,
-   "date": "2026-12-21",
-   "title": "Best Eurorack Synth Modules of 2026 : Most popular vids, best sellers & community favourites",
-   "take": "DivKid is here to run down the best eurorack sy...",
-   "source": "Sonicstate",
-   "url": "https://sonicstate.com/news/2026/12/21/best-eurorack-synthesiser-modules-of-2026/"
-  },
-  {
-   "cat": "gear",
-   "signal": 2,
-   "auto": true,
-   "date": "2026-12-21",
-   "title": "Templo Devices 4 Track: The Portastudio Reborn?",
-   "take": "The Templo Devices 4 Track is a portable multitrack recorder and looper inspired by the home recording revolution of the late 1970s and early 1980s.",
-   "source": "Gearnews",
-   "url": "https://www.gearnews.com/templo-devices-4-track-studio/"
-  },
-  {
-   "cat": "software",
-   "signal": 2,
-   "auto": true,
-   "date": "2026-12-21",
-   "title": "Watch an exploration of Push 3’s hidden sensing — and tech overwhelm",
-   "take": "What do investigations of the Push 3's sensors, reflections on nourishing creativity versus the latest tech, and The X-Files have in common? Watch this video essay to find out.",
-   "source": "CDM",
-   "url": "https://cdm.link/push-3-the-truth-is-out-there/"
+   "source": "Bioengineer.org (Biology of Sex Differences)",
+   "take": "A retrospective study of 498 adults with sudden sensorineural hearing loss found 57.6% improved overall, 61.6% of women and 53.6% of men. Starting treatment more than seven days after onset cut the odds of improvement to about a third (odds ratio 0.37). The study comes from one hospital in Taiwan and shows associations, not causes.",
+   "title": "Sudden hearing loss: waiting more than a week cuts the odds of recovery",
+   "todo": "If one ear suddenly goes dull or blocked without an obvious cause, see an ENT or emergency service within a day or two rather than waiting for it to clear.",
+   "url": "https://bioengineer.org/women-show-higher-hearing-recovery-in-retrospective-study-of-sudden-hearing-loss"
   },
   {
    "cat": "plugins",
-   "signal": 1,
-   "auto": true,
    "date": "2026-12-20",
-   "title": "Another chance to get Mastering The Mix’s £59 BASSROOM EQ for FREE",
-   "take": "Mastering The Mix’s £59 low-end EQ plugin, BASSROOM, is free again. To claim the plugin during the October giveaway, you had to trigger a pop-up on the REFERENCE product page. This time around, there’s a signup form right on the SEIDS giveaway page linked below.",
+   "deep": "The freeze is in the Apple hosts, not in A.O.M.'s code, so other developers with nested menus may be affected until Apple fixes it. A.O.M. has added a workaround in its own plugins.\n\nThe limiter bug is more serious for finished work. Invisible Limiter G2 is often used on masters with very fast attack times. If a project saved with an attack between 10 and 100 microseconds reopens with an attack of seconds, the limiter barely catches peaks and the print will be louder and peakier than approved. The bug arrived with 1.18.0.\n\nThe update also improves CLAP validation and lowers CPU use when undo history is recorded.",
+   "signal": 2,
+   "source": "KVR Audio",
+   "take": "A.O.M. updated its plugins to 1.18.11. It works around a bug in Logic Pro, GarageBand and Final Cut Pro that froze plugins after a second-level pop-up menu was opened, and it fixes an Invisible Limiter G2 bug where a 10–100 µs attack could reload as 1–10 s. Formats are VST2, VST3, AU, AAX and CLAP.",
+   "title": "A.O.M. 1.18.11 works around a Logic and Final Cut freeze",
+   "todo": "Open any project mastered with Invisible Limiter G2 since v1.18.0 and check the attack value before re-printing.",
+   "url": "https://www.kvraudio.com/news/a-o-m-updates-its-plug-ins-to-v1-18-11-70712"
+  },
+  {
+   "cat": "post",
+   "date": "2026-12-18",
+   "free": true,
+   "signal": 2,
    "source": "Bedroom Producers Blog",
-   "url": "https://bedroomproducersblog.com/2026/12/20/mastering-the-mix-bassroom-free-2/",
-   "free": true
+   "take": "A Sound Effect is giving its Dromos Starter Pack, normally $10, to newsletter subscribers until Saturday 26 December. It holds 22 location ambiences in 5.0 surround, about 96 minutes and 6.8 GB of 24-bit/96 kHz WAV with metadata, from Rome plazas to a ski gondola. The licence is royalty-free for music and video but bars redistribution as sound effects.",
+   "title": "Free until 26 Dec: 22 surround ambiences at 96 kHz",
+   "url": "https://bedroomproducersblog.com/2026/12/18/dromos-starter-pack/"
+  },
+  {
+   "cat": "plugins",
+   "date": "2026-12-18",
+   "free": true,
+   "signal": 2,
+   "source": "Bedroom Producers Blog",
+   "take": "UA's native real-time pitch corrector, normally $99, is free until 31 December and needs no UA hardware. It has Expressive, Elastic, Speed and Sustain controls, formant-independent pitch shifting, key and scale settings and MIDI control of the target melody. It runs as VST3, AAX and AU, installs through UA Connect and needs a free iLok account.",
+   "title": "Universal Audio's Topline Vocal Tune is free until 31 December",
+   "todo": "If it doesn't show after install, look under 'Not installed' in UA Connect.",
+   "url": "https://bedroomproducersblog.com/2026/12/18/universal-audio-topline-vocal-tune/"
   },
   {
    "cat": "live",
-   "signal": 1,
-   "auto": true,
    "date": "2026-12-18",
-   "title": "Theatr Clwyd Upgrades with EM Acoustics",
-   "take": "MOLD, Flintshire, North East Wales – After a £50 million refurbishment and years of renting P.A. systems, Theatr Clwyd has chosen an EM Acoustics Reference Series system to futureproof its Moondance main house, delivering clarity, consistency and confidence for every production.",
-   "source": "FOH",
+   "deep": "The room has a single curved rake and curved ceiling 'clouds' that act as reflectors, which is why the design leans on a low centre cluster for speech and on delays and front fills rather than more level from the mains. The final system copies a demo rig loaned during the 2025 pantomime, apart from larger subs.\n\nThe useful point for touring and freelance engineers is the buying logic: when a house owns the system that visiting designers already know, presets and show files transfer with less re-tuning, and hire bills stop. Sound designers on the Association of Sound Designers forum pushed the choice.",
+   "signal": 2,
+   "source": "FOH Online",
+   "take": "The 550-seat main house at Theatr Clwyd in Wales, reopened after a £50m refurbishment, bought an EM Acoustics Reference Series system outright: a low centre cluster of two R10s for dialogue, two R12s per side, S-215 subs, R6 delays and side fills, six R5 front fills and five DQ20 amps. The venue had been spending heavily on hire, and incoming tours increasingly brought EM rigs.",
+   "title": "Theatr Clwyd buys the EM Acoustics rig that tours already carry",
    "url": "https://fohonline.com/featured/theatr-clwyd-upgrades-with-em-acoustics/"
   },
   {
-   "cat": "gear",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-12-21",
-   "title": "Templo Devices' 4 Track is a vintage-inspired multitrack recorder with Portastudio vibes",
-   "take": "A portable digital recorder with analogue preamps and tape-style effects, 4 Track also doubles as a looper and audio interface",
-   "source": "MusicRadar",
-   "url": "https://www.musicradar.com/music-tech/templo-devices-4-track-is-a-vintage-inspired-multitrack-recorder-with-portastudio-vibes"
+   "cat": "instruments",
+   "date": "2026-12-19",
+   "deep": "The original Daisy Seed became the default brain for small-run pedals and Eurorack modules because it is cheap, fast and programmable in C++, Max gen~ or Pure Data. Seed3 keeps the same idea but adds far more memory and a better converter, which matters for samplers, long delays and granular buffers.\n\nThe kits come without enclosures, so they suit prototypes, installation boxes and one-off tools rather than road gear. The article does not name the open-source licence, and Bell's status is unclear.\n\nFor anyone building their own filter or synth ideas in Max, gen~ code exported to Daisy is a known route from patch to standalone hardware.",
+   "signal": 2,
+   "source": "Synth Anatomy",
+   "take": "Daisy Audio, formerly Electrosmith, now ships three bare-PCB Seed3 development kits from the Netherlands: Desktop (€400.14), Eurorack 28HP (€342.81) and Pedal (€228.16), prices including VAT. All use a 480 MHz Cortex-M7, a new 32-bit/192 kHz codec, 65 MB of RAM (about ten minutes of audio buffer) and USB-C. Bell, a browser-based patching tool that exports to the kits, is in beta.",
+   "title": "Daisy Seed3 kits: open DSP hardware with 65 MB of RAM",
+   "url": "https://synthanatomy.com/2026/12/daisy-audio-seed3-dev-kits-three-open-hardware-platforms-for-your-custom-synths-modules-and-pedals.html"
   },
   {
    "cat": "industry",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-12-21",
-   "title": "Make That Two New Social Media Copyright Suits: Universal Music Sues Dressmaker Jovani Fashion for ‘Unabashedly Infringing’ Its Rights",
-   "take": "Make that two new social media copyright lawsuits: In addition to suing mushroom coffee company Ryze, Universal Music is also litigating against dressmaker Jovani Fashion over the allegedly unauthorized use of music in TikTok and Instagram promo videos.",
-   "source": "Digital Music News",
-   "url": "https://www.digitalmusicnews.com/2026/12/21/universal-music-jovani-lawsuit/"
-  },
-  {
-   "cat": "post",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-12-21",
-   "title": "NANLITE mr-1 Introduced – Rear-Camera Selfie Light With Wide-Angle Mirror",
-   "take": "NANLITE has just introduced the mr-1, a tiny magnetic LED light for smartphones with a clever twist: a built-in wide-angle mirror that lets you frame yourself while shooting with the phone’s rear camera.",
-   "source": "CineD",
-   "url": "https://www.cined.com/nanlite-mr-1-introduced-rear-camera-selfie-light-with-wide-angle-mirror/"
+   "date": "2026-12-18",
+   "deep": "The second claim is the one to note. Lifting a voice from promotional or broadcast audio is being treated not only as a copyright issue but as misuse of a person's identity, under federal false-endorsement law and a state voice-and-likeness statute. Those claims don't depend on who owns the recording.\n\nThe complaint says Lizzo apologised privately and her label offered to settle, but proposals went unanswered. There was no public response as of 18 December.\n\nAnyone who pulls found audio, such as TV clips, interviews or social media voices, into music, trailers or sound design should clear the voice as well as the recording.",
+   "signal": 2,
+   "source": "The Music Tech",
+   "take": "Big Freedia filed suit on 15 December in the Eastern District of Louisiana. One claim says the hook of 'New Mistakes' copies a 2003 song; the other says 'Droppin On It' used Freedia's voice taken from a Fuse TV trailer without permission, pleaded as false endorsement and under Louisiana's Allen Toussaint Legacy Act. No total damages figure is given.",
+   "title": "Big Freedia sues Lizzo over a hook and a lifted voice clip",
+   "url": "https://themusic.tech/news/big-freedia-sues-lizzo-ricky-reed-new-mistakes-gin-in-my-system"
   },
   {
    "cat": "instruments",
+   "date": "2026-12-20",
+   "free": true,
    "signal": 1,
-   "auto": true,
-   "date": "2026-12-21",
-   "title": "Portable Synth Turns Android Phones Into A Four-Engine Pocket Studio",
-   "take": "Unfire Audio’s Portable Synth combines Analog, FM, Glass and Sample sound engines with a step sequencer and six-track recorder in an Android music-making app that works offline and exports WAV files.… Read More Portable Synth Turns Android Phones Into A Four-Engine Pocket Studio",
    "source": "Synthtopia",
-   "url": "https://www.synthtopia.com/content/2026/12/20/portable-synth-turns-android-phones-into-a-four-engine-pocket-studio/"
+   "take": "FM-AI is community firmware by DanZai for the M-VAVE FM-1. A small recurrent network, trained on 6,000 songs, runs on the device and generates drums, bass, chords and melodies that vary what you play, with MIDI out and stem export. The developer also publishes the weights, engine, training code and data; all claims are his.",
+   "title": "Free firmware puts a trained neural network inside a $50 FM synth",
+   "url": "https://www.synthtopia.com/content/2026/12/20/fm-ai-trained-neural-network-m-vave-fm-1/"
+  },
+  {
+   "cat": "ai",
+   "date": "2026-12-19",
+   "signal": 1,
+   "source": "Radio World",
+   "take": "Suno says it will badge songs with a 'minimum verifiable amount of human creativity' and offer private 'Liner Notes' links that show how much human work went into a track. It has not defined the threshold. The move came days after YouTube stopped paying subscription royalties on fully AI-generated tracks.",
+   "title": "Suno plans 'human-authored' badges without saying where the line is",
+   "url": "https://radioworld.com/columns-and-views/guest-commentaries/iheart-promised-guaranteed-human-suno-is-about-to-test-what-that-means"
+  },
+  {
+   "cat": "plugins",
+   "date": "2026-12-19",
+   "signal": 1,
+   "source": "KVR Audio",
+   "take": "NovoNotes' SnapClip clipper now has Gain Link, which moves output gain opposite to input gain so you can change how hard it clips at roughly the same level. It also runs at 64-bit float when the host does and has a new interface. KVR lists SnapClip at $19 and SnapClip Pro at $38.",
+   "title": "SnapClip adds gain-linked clipping and 64-bit processing",
+   "url": "https://www.kvraudio.com/news/novonotes-updates-snapclip-with-gain-link-64-bit-processing-and-a-redesigned-gui-70705"
   },
   {
    "cat": "software",
+   "date": "2026-12-19",
+   "free": true,
    "signal": 1,
-   "auto": true,
-   "date": "2026-12-21",
-   "title": "Audiothingies MicroMonsta 2 digital synth: firmware 3.1 brings more wavetables, two delays and more",
-   "take": "Audiothingies MicroMonsta 2: the popular French bi-timbral digital 3-oscillator Synthesizer just got another update: firmware 3.1 adds more + custom wavetables, two delays, and more. In early November, Audiothingies released firmware 3.0 for the MicroMonsta [...]",
-   "source": "Synth Anatomy",
-   "url": "https://synthanatomy.com/2026/12/audiothingies-micromonsta-2-desktop-dual-poly-digital-synthesizer.html"
-  },
-  {
-   "cat": "live",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-12-21",
-   "title": "Shure Deployed In Support Of CMA Awards Performances",
-   "take": "Audio team deployed a mix of AD2 and ADX2 transmitters, along with four host microphones fitted with KSM11 capsules as well as PSM 1000 IEM systems.",
-   "source": "ProSoundWeb",
-   "url": "https://www.prosoundweb.com/shure-deployed-in-support-of-cma-awards-performances/"
+   "source": "KVR Audio",
+   "take": "The open-source Linux DAW Qtractor reached 1.7.1, with better multi-bus support for VST3 and CLAP, a fix for a VST3 memory bug, fixes for session-reload errors and CLAP 1.2.11. The Vee One synth suite went to 1.5.3. Both are GPL-licensed.",
+   "title": "Free: Qtractor 1.7.1 fixes VST3 and CLAP hosting on Linux",
+   "url": "https://www.kvraudio.com/news/rncbc-org-updates-qtractor-to-v1-7-1-and-vee-one-suite-to-v1-5-3-for-linux-70700"
   },
   {
    "cat": "plugins",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-12-21",
-   "title": "Free UA Vocal Pitch Correction Plug-In : Universal Audio gives away Topline Vocal Tune for the holidays",
-   "take": "Universal Audio Inc. (UA) is offering music makers a holiday gift: both Native and versions of its U...",
-   "source": "Sonicstate",
-   "url": "https://sonicstate.com/news/2026/12/21/free-ua-vocal-pitch-correction-plug-in/",
-   "free": true
-  },
-  {
-   "cat": "plugins",
-   "signal": 1,
-   "auto": true,
    "date": "2026-12-20",
-   "title": "The Black Hole Sun Guitar Tone: How to Sound like Chris Cornell",
-   "take": "The Black Hole Sun guitar tone can be achieved with plugins, on a budget with gear, and by going all in. We'll show you how!",
-   "source": "Gearnews",
-   "url": "https://www.gearnews.com/the-black-hole-sun-guitar-tone-1/"
-  },
-  {
-   "cat": "live",
+   "free": true,
    "signal": 1,
-   "auto": true,
-   "date": "2026-12-18",
-   "title": "Solotech and L-Acoustics Support a Premier League First",
-   "take": "BIRMINGHAM, UK – Aston Villa’s new Sports Illustrated Warehouse is a 3,500-capacity entertainment venue adjacent to the soccer team’s Villa Park stadium home.",
-   "source": "FOH",
-   "url": "https://fohonline.com/featured/solotech-and-l-acoustics-support-a-premier-league-first/"
-  },
-  {
-   "cat": "plugins",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-12-18",
-   "title": "Noiz Audio’s FREE Micrograph plugin stretches audio up to 32x in real time",
-   "take": "I use time stretching a lot for sound design. I tried Noiz Audio’s new free plugin, Micrograph, and it’s very handy for getting time-stretching effects instantly in your DAW. Unfortunately, it’s currently Windows-only.",
    "source": "Bedroom Producers Blog",
-   "url": "https://bedroomproducersblog.com/2026/12/18/noiz-audio-micrograph/",
-   "free": true
-  },
-  {
-   "cat": "live",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-12-21",
-   "title": "\"Isn’t the point just to move people?”: Olivia Rodrigo’s bandmates on her tour guitar solo",
-   "take": "“To me, it kind of redefines the meaning of a guitar solo,” says Arianna Powell",
-   "source": "MusicRadar",
-   "url": "https://www.musicradar.com/artists/the-world-of-lead-guitar-traditionally-has-been-very-gatekept-by-men-isnt-the-point-just-to-move-people-olivia-rodrigos-guitar-solo-on-her-unraveled-tour-could-leave-a-lasting-impression-say-her-bandmates"
+   "take": "BASSROOM, normally £59, is free through an email sign-up while a giveaway runs; no end date is given. It splits the low end into five bands up to 320 Hz and suggests cuts or boosts from genre presets or a reference track. Formats are VST3 and AAX, plus AU on Mac.",
+   "title": "Free again: Mastering The Mix BASSROOM",
+   "url": "https://bedroomproducersblog.com/2026/12/20/mastering-the-mix-bassroom-free-2/"
   },
   {
    "cat": "post",
+   "date": "2026-12-18",
    "signal": 1,
-   "auto": true,
-   "date": "2026-12-21",
-   "title": "Lomography Joseph Petzval 35 T/1.7 Cine Lens Announced – PL Mount, Seven Swirl Levels, Focus-Coupled Bokeh Control",
-   "take": "Lomography has just taken its Petzval look to the professional set. The Lomography Petzval cine lens, officially the Joseph Petzval 35 T/1.7 Bokeh Control Cine Lens, is a PL-mount prime with a dedicated ring that dials the famous swirl through seven levels without shifting focus, even in the middle…",
-   "source": "CineD",
-   "url": "https://www.cined.com/lomography-joseph-petzval-35-t-1-7-cine-lens-announced-pl-mount-seven-swirl-levels-focus-coupled-bokeh-control/"
-  },
-  {
-   "cat": "industry",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-12-21",
-   "title": "Frankie Valli, ‘Otherworldly’ Voice of the Four Seasons, Dead at 92",
-   "take": "Frankie Valli, the legendary singer with an impressive four-octave vocal range, has died at the age of 92. New Jersey native Frankie Valli, whose “otherworldly” vocal range led the Four Seasons to the top of the charts in the 1960s, has passed away after a brief hospitalization in Los Angeles.",
-   "source": "Digital Music News",
-   "url": "https://www.digitalmusicnews.com/2026/12/20/frankie-valli-obituary/"
+   "source": "Krotos",
+   "take": "Krotos Studio, a performable sound-design tool built around a four-corner XY pad, now lets you replace one corner's layer without rebuilding the preset, with mute, solo, level and a meter per corner. A take editor keeps your last four takes for trimming, and the standalone app can send a take straight to Pro Tools. Layer swapping needs a Pro or Max plan.",
+   "title": "Krotos Studio 3.2.3 lets you swap one layer of a Foley preset",
+   "url": "https://krotos.studio/blog/krotos-studio-3-2-3-news"
   },
   {
    "cat": "plugins",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-12-21",
-   "title": "KeySolutions Sounds Adds MPE To Traveler Synth And Releases Free KeyView Metering Plug-In",
-   "take": "KeySolutions Sounds Traveler 1.3 adds per-note MPE control, new presets and effects, while KeyView brings oscilloscope, loudness, stereo and VU metering tools to the company’s customers.… Read More KeySolutions Sounds Adds MPE To Traveler Synth And Releases Free KeyView Metering Plug-In",
-   "source": "Synthtopia",
-   "url": "https://www.synthtopia.com/content/2026/12/20/keysolutions-sounds-adds-mpe-to-traveler-synth-and-releases-free-keyview-metering-plug-in/",
-   "free": true
-  },
-  {
-   "cat": "gear",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-12-20",
-   "title": "Templo Devices 4 Track: a modern take on the vintage Portastudio multitrack recorders",
-   "take": "Templo Devices 4 Track is a new battery-powered multitrack recorder and looper inspired by the legendary vintage Portastudio devices. Even though we have all sorts of modern, high-resolution recording options available today, vintage recording equipment [...]",
-   "source": "Synth Anatomy",
-   "url": "https://synthanatomy.com/2026/12/templo-devices-4-track-a-modern-take-on-the-vintage-portastudio-multitrack-recorders.html"
-  },
-  {
-   "cat": "post",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-12-21",
-   "title": "AtlasIED Helps Restore Clarity At Historic St. Mary Catholic Church In Oklahoma",
-   "take": "Audio upgrade at the 104-year-old church in Guthrie utilizes Aimline ALX-D digitally steerable column arrays and an Atmosphere AZMP8-D providing audio processing, amplification, and network connectivity",
-   "source": "ProSoundWeb",
-   "url": "https://www.prosoundweb.com/atlasied-aimline-atmosphere-restore-clarity-at-historic-st-mary-catholic-church-in-oklahoma/"
-  },
-  {
-   "cat": "instruments",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-12-21",
-   "title": "Sample-Based Choir Sings Your Lyrics : Vienna Symphonic Library releases Vienna Lyrics Choir – Tenors",
-   "take": "The Vienna Symphonic Library has announced the release of Vienna Lyrics Choir – Tenors</stro...",
-   "source": "Sonicstate",
-   "url": "https://sonicstate.com/news/2026/12/21/sample-based-choir-sings-your-lyrics/"
-  },
-  {
-   "cat": "live",
-   "signal": 1,
-   "auto": true,
    "date": "2026-12-18",
-   "title": "DirectOut PRODIGY.MP Anchors Drive Rack for Rick Astley’s Swinging Christmas at Royal Albert Hall",
-   "take": "DirectOut PRODIGY.MP Anchors Drive Rack for Rick Astley’s Swinging Christmas at the Royal Albert Hall",
-   "source": "FOH",
-   "url": "https://fohonline.com/newsroom/international-news/directout-prodigy-mp-anchors-drive-rack-for-rick-astleys-swinging-christmas-at-royal-albert-hall/"
+   "signal": 1,
+   "source": "Rekkerd.org",
+   "take": "DyVision Works rebuilt its VHS audio plugin as 64-bit VST3 for Windows. It models tape drive and saturation, wow and flutter, misaligned heads and the VCR's automatic level control, plus a bank of hiss, hum and buzz noises. It costs $29 with no online activation; there is no Mac version.",
+   "title": "Video Tape Emulator 2 models VHS level pumping",
+   "url": "https://rekkerd.org/dyvision-works-releases-video-tape-emulator-2-vhs-audio-plugin-for-windows/"
   },
   {
    "cat": "software",
+   "date": "2026-12-19",
    "signal": 1,
-   "auto": true,
-   "date": "2026-12-18",
-   "title": "Digital Digger is a FREE sampling app that splits songs into six stems",
-   "take": "With Digital Digger, you can isolate the vocals or an instrument in a song (whether it’s an audio file or a YouTube link), loop the section you want to sample, and save just that bit to your sample library. It’s a new free standalone sampling app for macOS and Windows that honestly blew me away.",
-   "source": "Bedroom Producers Blog",
-   "url": "https://bedroomproducersblog.com/2026/12/18/digital-digger-free/",
-   "free": true
+   "source": "Sound On Sound",
+   "take": "Studiomood's $15.99 menu-bar app makes the Mac's volume keys work on interfaces and displays that macOS normally greys out, with per-output trim and balance, a mono check and bass-check modes. New devices start at 10% volume, and if an interface disconnects, playback falls back to the Mac speakers at a low level. It needs macOS 14.2 or later.",
+   "title": "VolumeKeys gives the Mac volume keys control of interfaces",
+   "url": "https://www.soundonsound.com/news/studiomood-introduce-volumekeys"
   },
   {
    "cat": "gear",
+   "date": "2026-12-18",
    "signal": 1,
-   "auto": true,
-   "date": "2026-12-21",
-   "title": "\"It’s not free. Grow a brain”: Vinnie Vincent lashes out at fans querying an album of demos for $250",
-   "take": "It's the ex-Kiss man's latest unusual album release strategy...",
-   "source": "MusicRadar",
-   "url": "https://www.musicradar.com/artists/guitarists/if-you-want-my-music-its-gonna-cost-you-period-its-not-free-grow-a-brain-vinnie-vincent-lashes-out-at-fans-querying-an-album-of-demos-for-usd250",
-   "free": true
+   "source": "AMAZONA.de",
+   "take": "AMAZONA tested the Modular Audio Tools MAT 16x8, a €479 bus-powered USB interface 12 mm thick, with 3.5 mm line I/O, DC-coupled outputs that can send CV, and MIDI. There are no mic preamps or phantom power. The reviewer measured about 3.5 ms each way at 96 kHz with a 32-sample buffer and scored it 3.2/5.",
+   "title": "Review: MAT 16x8 is a 12 mm-thin line and CV interface",
+   "url": "https://www.amazona.de/test-modular-audio-tools-mat-16x8-mobiles-audio-und-midi-interface/"
   },
   {
-   "cat": "post",
+   "cat": "science",
+   "date": "2026-12-18",
    "signal": 1,
-   "auto": true,
-   "date": "2026-12-21",
-   "title": "Frame.io Upload Links Introduced – Freelancers and Clients Send Files Without an Account",
-   "take": "Frame.io has just added Upload Links, a way to collect footage, audio and documents from people who are not on your account. You create a link from a folder, send it out, and whatever the other side uploads lands right in that folder, with the folder structure intact.",
-   "source": "CineD",
-   "url": "https://www.cined.com/frame-io-upload-links-introduced-freelancers-and-clients-send-files-without-an-account/"
+   "source": "audioXpress",
+   "take": "Acoustic simulation firm Treble is working with chipmaker NXP on voice pickup for robots. Treble's physics-based models generate synthetic training data across rooms, device shapes and microphone layouts, which feeds NXP's beamforming, noise reduction and echo cancellation. No performance figures were given; a demo is planned for CES 2027.",
+   "title": "Treble's room simulation will train NXP's robot hearing",
+   "url": "https://audioxpress.com/news/treble-and-nxp-collaborate-to-give-robots-a-sense-of-hearing"
   },
   {
    "cat": "industry",
+   "date": "2026-12-18",
    "signal": 1,
-   "auto": true,
-   "date": "2026-12-21",
-   "title": "Taylor Swift Vanity Fair Writer Reveals She Fled Home Amid ‘Nightmare’ Harassment",
-   "take": "Enraged Taylor Swift fans have harassed Vanity Fair writer May Jeong to the point that she was forced to flee her home in the middle of the night, while a private security guard was hired for her protection.",
+   "source": "Music Business Worldwide",
+   "take": "EMPIRE sued Create Music Group in California, saying it distributed four early Lucki releases and claimed them through content-ID systems despite EMPIRE's exclusive licence. Create rejects the claims and says its rights go back to 2017. No damages figure was given.",
+   "title": "EMPIRE sues Create Music over claimed Lucki recordings",
+   "url": "https://www.musicbusinessworldwide.com/empire-sues-create-music-group-over-lucki-recordings-alleging-willful-copyright-infringement/"
+  },
+  {
+   "cat": "industry",
+   "date": "2026-12-18",
+   "signal": 1,
    "source": "Digital Music News",
-   "url": "https://www.digitalmusicnews.com/2026/12/20/taylor-swift-vanity-fair-writer-fled-home/"
+   "take": "French music publishers took €610m in 2025, up 2%, according to the CSDEM report. Public performance rose 9% to €229m, with TV up 14%, while synchronisation fell 8% to €97m, the first annual drop since the series began. Production music grew 2% to €48.7m.",
+   "title": "French sync income falls for the first time on record",
+   "url": "https://www.digitalmusicnews.com/2026/12/18/french-music-publishing-report-2025/"
   }
  ],
- "craft": {
-  "body": "This week a court protected a performer's voice, and a commercial model learned to clone one from ten seconds of audio. Dialogue stems, ADR sessions and VO takes on your drives are now raw material for cloning.\n\nKeep voice recordings in folders shared only with the people who need them, remove public links when a job ends, and write into your contracts that the material may not be used to train or clone a voice without the performer's written consent. It costs nothing, and it is the kind of care actors and clients remember.",
-  "title": "Treat every voice you record as someone's identity"
- }
+ "key": "2026-12-21",
+ "label": "Mon 21 Dec 2026",
+ "lead": "A Nottingham team published a rotary speaker that moves sound around a ring of drivers instead of spinning a horn, a new take on a classic effect. Meta released a 12-stem separator that beats the current reference in the authors' own tests, but its licence keeps it out of paid work. In Germany, a Christmas market replaced most live music with AI tracks to save on GEMA fees, a sign of what small event work may face. Also: an A.O.M. limiter bug that can change masters on reload, and a reminder that sudden hearing loss needs treatment within days.",
+ "period": "day",
+ "radar": [
+  {
+   "date": "2026-12-26",
+   "note": "The 22-file 5.0 ambience pack is free to A Sound Effect newsletter subscribers until this date.",
+   "title": "Free Dromos surround ambiences end",
+   "url": "https://bedroomproducersblog.com/2026/12/18/dromos-starter-pack/"
+  },
+  {
+   "date": "2026-12-31",
+   "note": "The $99 real-time pitch corrector is free until the end of the year.",
+   "title": "UA Topline Vocal Tune free offer ends",
+   "url": "https://bedroomproducersblog.com/2026/12/18/universal-audio-topline-vocal-tune/"
+  },
+  {
+   "date": "2027-01-04",
+   "note": "30% off Mix & Mastering Suite 2 and Equalize 3, and 25% off Acoustica 8.1.",
+   "title": "Acon Digital launch discounts end",
+   "url": "https://www.soundonsound.com/news/acon-digital-release-mix-mastering-suite-2"
+  },
+  {
+   "date": "2027-01-06",
+   "note": "Runs 6–9 January; xMEMS, Cirrus Logic, Treble and NXP all plan audio demos.",
+   "title": "CES 2027 opens in Las Vegas",
+   "url": "https://audioxpress.com/news/treble-and-nxp-collaborate-to-give-robots-a-sense-of-hearing"
+  }
+ ],
+ "range": "18–21 Dec 2026"
 }

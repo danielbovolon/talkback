@@ -1,166 +1,165 @@
 {
+ "generated": "2026-12-20T07:00:02+01:00",
  "key": "2026-12-20",
  "label": "Sun 20 Dec 2026",
- "generated": "2026-12-20T11:53:26+01:00",
- "auto": true,
  "lesson": {
-  "title": "Dolby Atmos: beds, objects and re-renders",
-  "topic": "Film and post",
-  "level": "deeper",
-  "summary": "Dolby Atmos mixes combine beds, which are channel-based stems tied to fixed speaker positions, with objects, which are audio plus position metadata. A renderer turns both into speaker feeds or a binaural headphone signal at playback, so one master can play on many speaker layouts.",
-  "body": "A bed is a channel-based stem, up to 7.1.2: L, R, C, LFE, two side surrounds, two rear surrounds and two top surrounds. Each bed channel goes to a fixed place. Beds suit ambiences, music stems and anything you would mix in channels anyway. The LFE channel exists only in a bed. An object is a mono signal with metadata, mainly X, Y and Z position and size. It has no fixed speaker. The renderer works out which speakers play it, based on the layout in the room.\n\nThe Dolby Atmos Renderer accepts 128 inputs. A typical session uses one 7.1.2 bed (10 channels), which leaves 118 objects. Every extra bed costs inputs: two 7.1.2 beds leave 108. Dialogue is often kept as objects or in the bed centre, depending on the facility and the deliverable. Because the speaker feeds are computed at playback, the same master plays on 7.1.4, 9.1.6 or a soundbar. The master is delivered as an ADM BWF file or a Dolby Atmos master file set. Consumer codecs such as Dolby Digital Plus with Joint Object Coding use spatial coding, which groups objects into a smaller number of elements.\n\nHeadphones get a binaural render. Each object has a binaural render mode: Off, Near, Mid or Far. This setting only changes the headphone render. It does nothing to speaker playback. Near keeps a sound close to the head; Far adds more distance and room. Check the binaural render on real headphones, because many listeners will hear the mix that way.\n\nThe renderer can also make channel-based re-renders, such as 7.1, 5.1 and 2.0. Trim and downmix controls set how heights and surrounds fold into smaller layouts. A standard Lo/Ro stereo downmix (ITU-R BS.775) adds the centre and surrounds to left and right at −3 dB. Lt/Rt instead matrix-encodes surround information for a decoder. Re-renders are where problems appear: dialogue masked by folded-down effects, phasey height content, or a loudness change. Listen to every re-render you deliver and measure its loudness separately.",
+  "body": "A perfectly linear device only changes level and phase. Feed it one sine wave and you get one sine wave back. A saturator has a curved relationship between input and output, so it changes the shape of the wave, and a changed shape means new frequencies. With a steady sine going in, they land at whole-number multiples of the input: the harmonics.\n\nThe symmetry of the curve decides which ones. If positive and negative halves are treated alike, as in symmetrical clipping or well-biased tape, only odd harmonics appear: 3rd, 5th, 7th. If the halves differ, as in a single-ended triode stage, even harmonics join in, along with a small DC offset that has to be filtered out. Level matters too. For a mild cubic curve, the 3rd harmonic rises 3 dB for every 1 dB of input, so it gains 2 dB on the fundamental. That is why drive controls feel sudden. Total harmonic distortion is the ratio of harmonics to fundamental: 1% is −40 dB, 0.1% is −60 dB. Analogue tape's maximum output level is traditionally quoted at 3%, about −30 dB.\n\nMusic is not one sine, so intermodulation arrives as well. Two tones f1 and f2 in a symmetrical curve create 2f1 − f2 and 2f2 − f1, which sit close to the originals and are usually not musically related. This is why a saturator flatters a bass or a solo voice but turns a dense mix to grit, and why splitting bands or saturating single tracks sounds cleaner than driving the whole bus.\n\nIn a computer there is one more problem. Harmonics above half the sample rate cannot exist, so they fold back down as aliases. At 48 kHz, a 9 kHz tone has a 3rd harmonic at 27 kHz, which lands at 21 kHz, and a 5th at 45 kHz, which lands at 3 kHz, in the middle of the speech range. Oversampling runs the curve at a higher rate, filters off what is too high, then returns to the session rate. It costs CPU, and its filters can add latency. It matters most for bright sources and hard curves, and hardly at all for gentle warmth on a bass.",
+  "inPractice": "Put a saturator on a sine generator at 9 kHz in a 48 kHz session and watch an analyser as you add drive. Any line below 9 kHz is an alias. Switch oversampling on and see how far those lines drop, then check the plugin's reported latency.",
   "keyPoints": [
-   "Bed = channels at fixed positions, up to 7.1.2; object = mono audio + position metadata.",
-   "Renderer: 128 inputs. One 7.1.2 bed (10 ch) leaves 118 objects.",
-   "LFE exists only in a bed; objects have no LFE send.",
-   "Binaural render mode (Off/Near/Mid/Far) affects headphones only.",
-   "Re-renders (5.1, 2.0) depend on trim and downmix settings: always listen to them.",
-   "Lo/Ro stereo adds centre and surrounds at −3 dB."
+   "Symmetrical curves add odd harmonics only; asymmetry adds even harmonics and DC.",
+   "In a mild cubic curve the 3rd harmonic rises 3 dB per 1 dB of input.",
+   "1% THD is −40 dB; 0.1% is −60 dB.",
+   "More than one note in means intermodulation products as well as harmonics.",
+   "Products above half the sample rate fold back as aliases.",
+   "Oversampling reduces aliasing; it does not remove harmonics or intermodulation."
   ],
-  "sayIt": "In Atmos, some sounds are locked to channels and others carry their own position, so the same mix adapts to cinemas, living rooms and headphones.",
-  "inPractice": "On your next Atmos mix, solo the 2.0 re-render for a dialogue-heavy scene and compare it with the 7.1.4 playback. Note where effects mask speech and adjust the trims or the object balance, then re-measure loudness on each deliverable.",
-  "mistake": "Assuming the binaural setting also changes the speaker mix. It only changes the headphone render, so judge Near/Mid/Far on headphones, not on the room speakers.",
+  "level": "advanced",
+  "mistake": "People often say even harmonics are 'tube' and odd are 'transistor'. Symmetry decides it, not the component: a push-pull valve stage largely cancels even harmonics, and an asymmetrical transistor stage produces them.",
+  "sayIt": "Saturation bends the wave a little, which adds overtones that make a sound seem denser, but push it too hard and those extras turn to grit.",
+  "summary": "Saturation is gentle, level-dependent distortion: a curved transfer function that adds frequencies that were not in the input. The shape of the curve decides which harmonics appear, and in digital systems anything generated above half the sample rate folds back as aliasing.",
   "terms": [
    {
-    "term": "Bed",
-    "def": "Channel-based stem (up to 7.1.2) with each channel tied to a fixed speaker position."
+    "def": "The curve that shows output level for each input level; a straight line is linear.",
+    "term": "Transfer function"
    },
    {
-    "term": "Object",
-    "def": "Mono audio plus metadata (position, size) that the renderer places at playback."
+    "def": "Total harmonic distortion: the combined level of the added harmonics relative to the fundamental.",
+    "term": "THD"
    },
    {
-    "term": "Renderer",
-    "def": "Software or hardware that turns beds and object metadata into speaker or headphone feeds."
+    "def": "Sum and difference products created when two or more frequencies share a nonlinear stage.",
+    "term": "Intermodulation"
    },
    {
-    "term": "Re-render",
-    "def": "A channel-based version (e.g. 5.1, 2.0) generated from the Atmos mix."
+    "def": "Frequencies above half the sample rate reappearing at wrong, lower frequencies.",
+    "term": "Aliasing"
    },
    {
-    "term": "ADM BWF",
-    "def": "Broadcast WAV file carrying audio plus Audio Definition Model metadata; a common Atmos master format."
+    "def": "Processing at a multiple of the session rate so that unwanted products can be filtered off before returning.",
+    "term": "Oversampling"
    }
-  ]
+  ],
+  "title": "Saturation: where harmonics come from, and where aliases go",
+  "topic": "Processing"
  },
  "quiz": {
   "questions": [
    {
-    "level": "advanced",
-    "topic": "Immersive",
-    "q": "A Dolby Atmos Renderer session has 128 inputs. You create two 7.1.2 beds, one for music and one for effects. How many objects are left?",
-    "options": [
-     "118",
-     "108",
-     "112",
-     "126"
-    ],
-    "answer": 1,
-    "explain": "Each 7.1.2 bed uses 10 inputs, so 128 − 20 = 108. The trap is remembering '118 objects' as a fixed number; it is only true with a single 7.1.2 bed."
-   },
-   {
-    "level": "advanced",
-    "topic": "Immersive",
-    "q": "In a 5.1 re-render, a dialogue line sits only in the centre channel and peaks at −10 dBFS. With a standard Lo/Ro downmix that adds the centre at −3 dB, what is its peak in the left output?",
-    "options": [
-     "−10 dBFS",
-     "−16 dBFS",
-     "−7 dBFS",
-     "−13 dBFS"
-    ],
-    "answer": 3,
-    "explain": "The centre feeds each side at −3 dB, so −10 − 3 = −13 dBFS. On stereo speakers the two equal feeds rebuild a phantom centre."
-   },
-   {
-    "level": "advanced",
-    "topic": "Live sound",
-    "q": "A two-sub end-fire pair is spaced 1.0 m and delayed correctly for the front (c = 343 m/s). Near which frequency is rear cancellation deepest?",
-    "options": [
-     "About 43 Hz",
-     "About 86 Hz",
-     "About 172 Hz",
-     "About 343 Hz"
-    ],
-    "answer": 1,
-    "explain": "Behind, the arrivals differ by 2d = 2 m. That is half a wavelength when λ = 4 m, so f = 343 / 4 ≈ 86 Hz."
-   },
-   {
-    "level": "intermediate",
-    "topic": "Immersive",
-    "q": "A sound designer wants a sub-heavy explosion to feed the LFE channel in an Atmos mix. Where must that LFE content go?",
-    "options": [
-     "Into an object with its size set to maximum",
-     "Into an object placed at floor height",
-     "Into the LFE channel of a bed",
-     "Into the binaural render with mode set to Far"
-    ],
     "answer": 2,
-    "explain": "Only beds have an LFE channel. Objects have no LFE send, though bass management may still route their low end to subwoofers in playback."
+    "explain": "The 5th harmonic is 50 kHz, above the 22.05 kHz limit, so it folds to 50 − 44.1 = 5.9 kHz. The trap is 14.1 kHz, which is where the 3rd harmonic (30 kHz) lands.",
+    "level": "advanced",
+    "options": [
+     "14.1 kHz",
+     "22.05 kHz",
+     "5.9 kHz",
+     "50 kHz"
+    ],
+    "q": "A clipper with no oversampling runs in a 44.1 kHz session and is fed a 10 kHz sine. Where does the 5th harmonic end up?",
+    "topic": "Saturation"
    },
    {
-    "level": "intermediate",
-    "topic": "Acoustics",
-    "q": "What is the main difference between a diffuser and an absorber?",
-    "options": [
-     "A diffuser removes energy; an absorber spreads it",
-     "A diffuser scatters reflections in many directions; an absorber turns energy into heat",
-     "Diffusers only work below 100 Hz",
-     "They are the same thing with different names"
-    ],
     "answer": 1,
-    "explain": "Diffusers keep the energy in the room but break up strong reflections. Absorbers reduce the reflected energy."
+    "explain": "The cubic term falls 3 dB for each 1 dB of input, so the 3rd harmonic drops 30 dB in absolute level. The fundamental drops 10 dB, which leaves a relative fall of about 20 dB.",
+    "level": "advanced",
+    "options": [
+     "It stays the same",
+     "It drops by about 20 dB",
+     "It drops by about 10 dB",
+     "It drops by about 30 dB"
+    ],
+    "q": "A saturator behaves as a mild cubic curve. You lower its input by 10 dB. Roughly what happens to the 3rd harmonic relative to the fundamental?",
+    "topic": "Saturation"
    },
    {
-    "level": "intermediate",
-    "topic": "Balanced lines",
-    "q": "An output drives signal on pin 2 only. Pin 3 carries no signal but connects to ground through a resistor equal to pin 2's output impedance. Feeding a balanced input, what do you have?",
+    "answer": 3,
+    "explain": "An all-pass has flat magnitude at all frequencies. A first-order section reaches 90° at its centre frequency and a second-order section reaches 180°. Unlike a delay, it changes phase mainly around that frequency.",
+    "level": "advanced",
     "options": [
-     "A balanced connection that rejects common-mode noise",
-     "An unbalanced connection with no noise rejection",
-     "A connection that will lose 6 dB and reject nothing",
-     "A short circuit on pin 3"
+     "Cuts the level by 3 dB and shifts phase by 90°",
+     "Cuts the level by 6 dB and leaves phase alone",
+     "Delays every frequency by 10 ms",
+     "Leaves the level alone and shifts phase by 180°"
     ],
+    "q": "A system engineer puts a second-order all-pass filter centred on 100 Hz on the subwoofer feed. What does it do at exactly 100 Hz?",
+    "topic": "Phase & polarity"
+   },
+   {
     "answer": 0,
-    "explain": "Noise rejection depends on equal impedances to ground, not on signal symmetry. This impedance-balanced design is common and works well."
+    "explain": "A symmetrical curve makes only odd-order products, such as 2 × 1,000 − 1,200 = 800 Hz. The simple difference (200 Hz) and sum (2,200 Hz) are second-order products and need an asymmetrical curve.",
+    "level": "intermediate",
+    "options": [
+     "800 Hz",
+     "200 Hz",
+     "2,200 Hz",
+     "1,100 Hz"
+    ],
+    "q": "Tones at 1,000 Hz and 1,200 Hz go through a perfectly symmetrical saturator. Which of these new frequencies appears?",
+    "topic": "Saturation"
    },
    {
-    "level": "basic",
-    "topic": "Immersive",
-    "q": "What is a Dolby Atmos object?",
+    "answer": 2,
+    "explain": "20 × log10(0.01) = −40 dB. Each factor of ten in percentage is 20 dB, so 0.1% is −60 dB.",
+    "level": "intermediate",
     "options": [
-     "A fixed channel in the bed",
-     "A reverb return used for height",
-     "A stereo stem printed for delivery",
-     "Audio plus metadata, such as position and size, that the renderer places at playback"
+     "20 dB",
+     "30 dB",
+     "40 dB",
+     "60 dB"
     ],
-    "answer": 3,
-    "explain": "An object is not tied to a speaker. Its metadata tells the renderer where to place it in whatever layout is used."
+    "q": "A preamp is specified at 1% THD. How far below the fundamental do the harmonics sit in total?",
+    "topic": "Distortion"
    },
    {
-    "level": "basic",
-    "topic": "Connectors",
-    "q": "On a balanced XLR connection wired to the common AES/IEC standard, what does pin 2 carry?",
-    "options": [
-     "Shield or ground",
-     "The hot (+) signal",
-     "The cold (−) signal",
-     "Phantom power only"
-    ],
     "answer": 1,
-    "explain": "Pin 1 is shield, pin 2 hot and pin 3 cold. Phantom power is carried equally on pins 2 and 3 relative to pin 1, not on a separate pin."
+    "explain": "Eight messages at four per frame span two frames, and a 25 fps frame lasts 40 ms, so 80 ms. A chasing player therefore has to count between complete addresses and needs a moment to lock.",
+    "level": "intermediate",
+    "options": [
+     "40 ms",
+     "80 ms",
+     "160 ms",
+     "10 ms"
+    ],
+    "q": "MIDI Time Code sends four quarter-frame messages per frame, and eight are needed to spell out one complete time address. At 25 fps, how long does one complete address take to send?",
+    "topic": "Post workflow"
    },
    {
-    "level": "basic",
-    "topic": "Acoustics",
-    "q": "What does an absorption coefficient of 1.0 mean at a given frequency?",
-    "options": [
-     "All the sound energy hitting the surface is reflected",
-     "Half the sound energy is absorbed",
-     "The surface diffuses all the sound",
-     "All the sound energy hitting the surface is absorbed"
-    ],
     "answer": 3,
-    "explain": "α ranges from 0 (all reflected) to 1 (all absorbed) and changes with frequency."
+    "explain": "Equal treatment of both halves keeps the wave symmetrical, and a symmetrical wave of this kind contains only odd harmonics. Uneven clipping brings in the even ones.",
+    "level": "basic",
+    "options": [
+     "Only even harmonics",
+     "All harmonics, at equal level",
+     "None, it only gets louder",
+     "Only odd harmonics"
+    ],
+    "q": "A sine wave is clipped equally at the top and the bottom. Which harmonics are added?",
+    "topic": "Saturation"
+   },
+   {
+    "answer": 0,
+    "explain": "It plots hearing thresholds, usually from 250 Hz to 8 kHz. It does not test speech in noise, so a normal result does not rule out difficulty in loud places.",
+    "level": "basic",
+    "options": [
+     "The quietest tones you can hear at a set of test frequencies",
+     "How well you follow speech in a noisy room",
+     "The loudest level your ears can safely tolerate",
+     "How accurately you can locate sounds"
+    ],
+    "q": "What does a standard pure-tone audiogram show?",
+    "topic": "Hearing protection"
+   },
+   {
+    "answer": 2,
+    "explain": "A dynamic band raises or lowers its gain as the signal in that range, or a sidechain, crosses a threshold. A normal band applies the same gain all the time.",
+    "level": "basic",
+    "options": [
+     "It always uses linear-phase filters",
+     "It only works on the side signal",
+     "Its gain changes with the level of the signal",
+     "It adds harmonics to the boosted range"
+    ],
+    "q": "What makes a dynamic EQ band different from a normal EQ band?",
+    "topic": "EQ"
    }
   ]
  }

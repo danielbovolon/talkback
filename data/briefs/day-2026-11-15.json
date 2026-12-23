@@ -1,318 +1,265 @@
 {
- "period": "day",
- "key": "2026-11-15",
- "label": "Sun 15 Nov 2026",
- "range": "13 Nov – 15 Nov 2026",
- "generated": "2026-11-15T13:48:13+01:00",
- "auto": true,
- "headline": "Today's sound headlines",
- "lead": "30 new stories from 13 sound and audio news sources over the last 48 hours, including Sound On Sound, Production Expert, ProSoundWeb, FOH, TV Technology and 8 more. This edition is assembled automatically from the outlets' own feeds: titles and summaries are theirs, sorted into sections. Open a story for the full article.",
+ "craft": {
+  "body": "Distributor dashboards keep adding placement programmes: games, short-video libraries, fitness apps, AI partners. Each one is a licence of the master, and the Roblox correction this week shows how easily people assume that 'placement' means 'paid'. Before you or a client opts in, find three answers in writing: who grants the licence, what the platform pays and to whom, and whether you can opt out later and remove existing uses.\n\nIf you hold a producer point or part of a master, put a clause in your agreements that free-use licences need your approval. It's a short sentence that saves an awkward argument when your mix turns up in someone's game.",
+  "title": "Read the opt-in before you tick it"
+ },
+ "generated": "2026-11-15T07:05:00+01:00",
+ "headline": "A pocket recorder learns multitrack",
  "items": [
   {
-   "cat": "software",
-   "signal": 2,
-   "auto": true,
-   "date": "2026-11-15",
-   "title": "Yamaha launch MGX, URX & CC1 updates",
-   "take": "Yamaha have just launched a trio of firmware updates that bring some powerful new functionality to their MGX mixers, URX audio interfaces and their CC1 DAW controller.",
-   "source": "Sound On Sound",
-   "url": "https://www.soundonsound.com/news/yamaha-launch-mgx-urx-cc1-updates"
+   "cat": "post",
+   "date": "2026-11-13",
+   "deep": "Until now the H6essential was a field recorder: you armed inputs, recorded and dumped the files. Version 4.0 turns it into a small multitrack. It has a project structure, overdubs and punch-ins, and it can do a stereo mixdown on the device. The 32-bit float capture stays the same, so the overdubs keep the same headroom as the original pass.\n\nOn location this helps with wild lines, room tone passes and quick replacement takes. You can drop a fixed line onto its own track in place and bounce a reference mix for the director without opening a laptop. For sound design trips it means layering several takes of a prop in the field to check how they sit together.\n\nZoom's note doesn't mention timecode, so nothing here changes how the unit syncs to picture. The mixdown is a convenience, not a deliverable. Keep the original poly or mono files for the edit, and treat the device mix as a reference.",
+   "free": true,
+   "signal": 3,
+   "source": "Zoom",
+   "take": "A free update gives the H6essential a Multi-Track Recording mode. It records up to five tracks at once (the XY capsule plus inputs 1–4) as 32-bit float WAV, and stores up to 999 projects. You can overdub, punch in and out, load WAVs from the recorder or a DAW onto tracks, and mix down to 16-bit, 24-bit or 32-bit float WAV, or to MP3 at 128, 256 or 320 kbps.",
+   "title": "Zoom H6essential firmware 4.0 adds five-track overdubbing in 32-bit float",
+   "todo": "If you own one, update a spare unit first and check that existing file naming and folder structure still match what your editor's import template expects.",
+   "url": "https://zoomcorp.com/en/jp/news/h6essential_v40/"
   },
   {
-   "cat": "science",
-   "signal": 2,
-   "auto": true,
+   "cat": "industry",
    "date": "2026-11-14",
-   "title": "Stanford scientists discover hidden brain signals that predict Alzheimer’s years before symptoms",
-   "take": "Stanford researchers have discovered that hidden patterns of brain activity can predict Alzheimer’s risk years before memory problems appear, potentially offering an earlier warning than traditional biomarkers.",
-   "source": "ScienceDaily (hearing)",
-   "url": "https://www.sciencedaily.com/releases/2026/11/261112230444.htm"
-  },
-  {
-   "cat": "speakers",
-   "signal": 2,
-   "auto": true,
-   "date": "2026-11-13",
-   "title": "L-Acoustics Heads Sonic Upgrade At St. Ann Catholic Parish In Texas",
-   "take": "New system to support contemporary worship and concerts at the church's Transcend sanctuary Syva columns at the main altar, each paired with a Syva Low subwoofer.",
-   "source": "ProSoundWeb",
-   "url": "https://www.prosoundweb.com/l-acoustics-heads-sonic-upgrade-at-st-ann-catholic-parish-in-texas/"
-  },
-  {
-   "cat": "plugins",
-   "signal": 2,
-   "auto": true,
-   "date": "2026-11-13",
-   "title": "Quiet Art WaveRider v5 Adds Dialog Mode And VST/AU Support",
-   "take": "Quiet Art has today announced WaveRider v5, a full overhaul of its long-running dialogue levelling plugin, alongside Dialog Mode, a neural speech detection feature that also comes to WaveRider TG v2 and LoudnessGracious v1.1.",
-   "source": "Production Expert",
-   "url": "https://www.production-expert.com/production-expert-1/quiet-art-waverider-v5-adds-dialog-mode-and-vst/au-support"
-  },
-  {
-   "cat": "plugins",
-   "signal": 2,
-   "auto": true,
-   "date": "2026-11-15",
-   "title": "Ready2Mix Studio Reverb Free IR Plugin By Yoad Nevo : VST3/AU/AAX On Mac And Windows",
-   "take": "London UK based producer, mixer and plugin developer Yoad Nevo - a long-time SonicTALK guest - has released <b...",
-   "source": "Sonicstate",
-   "url": "https://sonicstate.com/news/2026/11/15/ready2mix-studio-reverb-free-ir-plugin-by-yoad-nevo/",
-   "free": true
-  },
-  {
-   "cat": "plugins",
-   "signal": 2,
-   "auto": true,
-   "date": "2026-11-15",
-   "title": "Purpl, Plenitude, Sublime: Free Plugins of the Week",
-   "take": "This week’s roundup of the best free plugins brings you two free synths and a strong contender for best reverb of the year: Purpl, Plenitude, Sublime.",
-   "source": "Gearnews",
-   "url": "https://www.gearnews.com/purpl-plenitude-sublime-free-plugins/",
-   "free": true
-  },
-  {
-   "cat": "live",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-11-13",
-   "title": "Texas Church Upgrades with L-Acoustics for Concerts in Cathedral-Style Sanctuary",
-   "take": "COPPELL, TX – With an average weekly attendance of 10,000 people, St. Ann Catholic Parish is one of the largest Catholic churches in the Dallas-Fort Worth area.",
-   "source": "FOH",
-   "url": "https://fohonline.com/featured/texas-church-upgrades-with-l-acoustics-for-concerts-in-cathedral-style-sanctuary/"
-  },
-  {
-   "cat": "live",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-11-13",
-   "title": "MyStation App Emulates ‘TV Network’ Marketplace",
-   "take": "New offering allows creators to create and operate their own TV or audio networks",
-   "source": "TV Technology",
-   "url": "https://www.tvtechnology.com/business/mystation-app-emulates-tv-network-marketplace"
-  },
-  {
-   "cat": "gear",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-11-15",
-   "title": "How Pete Townshend’s attempt to transform “a person into music” spawned The Who’s biggest song",
-   "take": "We investigate how an Indian guru, a minimalist master and an Irish violinist were merged in one of the '70s' most legendary tracks…",
-   "source": "MusicRadar",
-   "url": "https://www.musicradar.com/artists/how-pete-townshends-attempt-to-transform-a-person-into-music-spawned-the-whos-biggest-song"
-  },
-  {
-   "cat": "instruments",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-11-15",
-   "title": "Imaginando Colapso: an additive Synthesizer straight out of an atomic lab – now for iPadOS",
-   "take": "Imaginando Colapso is an atomic additive Synthesizer plugin for macOS and Windows that turns the light of chemical elements into evolving sounds. Update: now also for iPadOS at an introductory price of $ 19.99. DRC, [...]",
-   "source": "Synth Anatomy",
-   "url": "https://synthanatomy.com/2026/11/imaginando-colapso-an-additive-synthesizer-straight-out-of-an-atomic-lab.html"
+   "deep": "Game platforms keep signing music catalogues through distributors. Too Lost made a Roblox deal in July, and DistroKid ran a beta in 2024 where artists granted use for free. The selling point is exposure: a track can end up in thousands of user-made games and clips.\n\nThe correction is the useful part. The first report assumed plays would pay, and they don't. For anyone who records, produces or co-writes, a distributor opt-in like this can place your work in a sync-like use with no sync fee and no per-play royalty. If you hold a share of a master or a producer point, you may never be asked.\n\nNothing here is unusual or hidden, but it is easy to tick a box in a distributor dashboard without reading what the platform pays. The same question applies to every new 'placement' programme: who licenses it, on what terms, and what money, if any, flows back.",
+   "signal": 3,
+   "source": "Music Business Worldwide",
+   "take": "Distributor Symphonic is putting hundreds of thousands of curated songs into the Roblox Creator Store. Developers hear a 15-second preview before adding a track, and the deal also covers 'Moments' clips of up to 30 seconds. MBW first reported that artists would earn royalties on plays, then corrected this: Symphonic artists will not receive royalties from Roblox through the partnership.",
+   "title": "Symphonic's Roblox deal: songs go into games, but artists get no royalties from it",
+   "todo": "In your producer and session agreements, add a line that platform opt-ins granting free use of the master need your written approval if you hold any share.",
+   "url": "https://www.musicbusinessworldwide.com/symphonic-inks-deal-to-bring-hundreds-of-thousands-of-songs-to-roblox/"
   },
   {
    "cat": "ai",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-11-14",
-   "title": "Yamaha Updates VOCALOID With More Expressive AI Singing, Five New Voicebanks",
-   "take": "Yamaha has released VOCALOID7, the latest version of its singing voice synthesis software, featuring a second-generation AI engine, new vocal expression controls, improved Cubase integration and five new voicebanks.… Read More Yamaha Updates VOCALOID With More Expressive AI Singing, Five New…",
-   "source": "Synthtopia",
-   "url": "https://www.synthtopia.com/content/2026/11/14/yamaha-updates-vocaloid-with-more-expressive-ai-singing-five-new-voicebanks/"
-  },
-  {
-   "cat": "industry",
-   "signal": 1,
-   "auto": true,
    "date": "2026-11-13",
-   "title": "Kanye West Settles Ugly Legal Battle Involving Singer-Songwriter Alice Merton, a Descendant of Holocaust Survivors",
-   "take": "The contentious copyright infringement lawsuit filed against the artist formerly known as Kanye West by musician Alice Merton has now been settled, with the terms publicly undisclosed.",
-   "source": "Digital Music News",
-   "url": "https://www.digitalmusicnews.com/2026/11/13/kanye-west-infringement-antisemitism-lawsuit-settled/"
-  },
-  {
-   "cat": "industry",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-11-13",
-   "title": "THE•TEAM forms 11-member board after Providence completes buyout of founder Casey Wasserman",
-   "take": "Seven of the board's members come from THE•TEAM's leadership group, including CEO Michael Watts and Chief Financial Officer Elena Rochelli. Source",
-   "source": "Music Business Worldwide",
-   "url": "https://www.musicbusinessworldwide.com/theteam-forms-11-member-board-after-providence-completes-buyout-of-founder-casey-wasserman/"
-  },
-  {
-   "cat": "live",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-11-13",
-   "title": "Old-School Approach: In Conversation With Pete Orwin, FOH Engineer For Gillian Welch & David Rawlings",
-   "take": "Audio veteran of 20-plus years on his career path, specific aspects of his approach to live audio, the longevity of his work with the Grammy-winning artists, and more.",
-   "source": "ProSoundWeb",
-   "url": "https://www.prosoundweb.com/old-school-approach-in-conversation-with-pete-orwin-foh-engineer-for-gillian-welch-david-rawlings/"
-  },
-  {
-   "cat": "gear",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-11-14",
-   "title": "maggots for brains: Why do I Actually Like this 2026 Song?",
-   "take": "maggots for brains is one of Olivia Rodrigo's latest hits. Usually, I'd hate this kind of music. But as a guitarist, there's actually a lot to like.",
-   "source": "Gearnews",
-   "url": "https://www.gearnews.com/maggots-for-brains-why-do-i-like-this-song/"
-  },
-  {
-   "cat": "industry",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-11-13",
-   "title": "Yamaha Acquires Virtual Production Specialist Disguise",
-   "take": "The Disguise brand, identity and relationships with customers and partners will be preserved, its new owners said",
-   "source": "TV Technology",
-   "url": "https://www.tvtechnology.com/business/yamaha-acquires-virtual-production-specialist-disguise"
-  },
-  {
-   "cat": "instruments",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-11-15",
-   "title": "KOMA Elektronik Haloplane: an electromagnetic micro-loop sampler and synth: ready to pre-order",
-   "take": "KOMA Elektronik Haloplane is a new electromagnetic micro-loop sampler and wavetable synth made with Passpartout Duo. Available for pre-order! Superbooth 2026 saw the unveiling of a great deal of new gear. Tucked away in the [...]",
-   "source": "Synth Anatomy",
-   "url": "https://synthanatomy.com/2026/11/koma-elektronik-haloplane-an-electromagnetic-micro-loop-sampler-with-passpartout-duo.html"
-  },
-  {
-   "cat": "ai",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-11-14",
-   "title": "Cinescapes Pro Turns iPhone and iPad Into Cinematic Ambient Instruments",
-   "take": "Cinescapes Pro is a generative instrument for ambient music, sound design and film scoring. Its iOS release adapts the desktop instrument for mobile use, with a free three-scene version and optional full unlock.… Read More Cinescapes Pro Turns iPhone and iPad Into Cinematic Ambient Instruments",
-   "source": "Synthtopia",
-   "url": "https://www.synthtopia.com/content/2026/11/14/cinescapes-pro-turns-iphone-and-ipad-into-cinematic-ambient-instruments/"
-  },
-  {
-   "cat": "industry",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-11-13",
-   "title": "Lil Durk Remains In Custody Following Murder-for-Hire Acquittal as Judge Asks: ‘Would He Flee?’",
-   "take": "A federal judge has declined Lil Durk’s request for release from custody despite his recent acquittal of a murder-for-hire plot.",
-   "source": "Digital Music News",
-   "url": "https://www.digitalmusicnews.com/2026/11/13/lil-durk-situation-after-acquittal/"
-  },
-  {
-   "cat": "gear",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-11-13",
-   "title": "When Kirk Hammett paid a nerve-wracking visit to his blues hero Peter Green",
-   "take": "The Metallica guitarist was all nerves when he went to see the Fleetwood Mac icon, but he had the perfect icebreaker, and a very special guitar with him",
-   "source": "MusicRadar",
-   "url": "https://www.musicradar.com/artists/when-kirk-hammett-met-his-blues-hero-peter-green"
-  },
-  {
-   "cat": "industry",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-11-13",
-   "title": "Live Nation-operated Cleveland amphitheater breaks ground, ahead of 2028 opening",
-   "take": "The amphitheater is being developed by real estate firm Bedrock and Rock Entertainment Group, which oversees the Cleveland Cavaliers. Source",
-   "source": "Music Business Worldwide",
-   "url": "https://www.musicbusinessworldwide.com/live-nation-operated-cleveland-amphitheater-breaks-ground-ahead-of-2028-opening/"
-  },
-  {
-   "cat": "live",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-11-13",
-   "title": "Media Professional Sue Mudge Joins EM Acoustics As Communications Manager",
-   "take": "Brings nearly three decades of experience in professional audio and AV publishing to the new role, including 21 years in a senior sales role.",
-   "source": "ProSoundWeb",
-   "url": "https://www.prosoundweb.com/media-professional-sue-mudge-joins-em-acoustics-as-communications-manager/"
-  },
-  {
-   "cat": "gear",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-11-13",
-   "title": "Helpful Guitar Gear: 5 Accessories I Couldn’t Live Without",
-   "take": "Helpful guitar gear can be the make-or-break of any guitarist's setup. From capos to cloths, here's what I'd recommend to every player.",
-   "source": "Gearnews",
-   "url": "https://www.gearnews.com/helpful-guitar-gear-5-accessories/"
-  },
-  {
-   "cat": "hearing",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-11-13",
-   "title": "Cruz Schedules Confirmation Vote for FCC Nominee Thumann-Severs",
-   "take": "Republican testified in a hearing in front of the Senate Commerce Committee on Tuesday",
-   "source": "TV Technology",
-   "url": "https://www.tvtechnology.com/regulatory-legal/fcc/cruz-schedules-confirmation-vote-for-fcc-commissioner-nominee-thumann-severs"
-  },
-  {
-   "cat": "instruments",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-11-15",
-   "title": "Bastl Instruments 1999: the Neo Trinity mod hub gets an expansion to the MIDI world",
-   "take": "Bastl Instruments 1999 is a new expander for the Neo Trinity, integrating the flexible 6-channel modulation hub into your MIDI setup. In early 2024, Bastl Instruments released the Neo Trinity module, a versatile modulation hub [...]",
-   "source": "Synth Anatomy",
-   "url": "https://synthanatomy.com/2026/11/bastl-instruments-1999-the-neo-trinity-mod-hub-gets-an-expansion-to-the-midi-world.html"
+   "deep": "We covered the appeal itself yesterday. What's new is that the music industry has formally joined it. At first instance, the High Court held that a trained model is not an 'infringing copy' because it doesn't store the works. That left UK rights holders with little to argue against a model trained in a country with looser rules.\n\nThe BPI's case leans on Germany, where the Munich court accepted that models can memorise songs and reproduce them, and so contain copies. If the Court of Appeal agrees that a model can be an infringing article, importing and selling one in the UK could infringe even when the training happened elsewhere. Stability's answer is that extending liability is a job for Parliament.\n\nFor engineers and producers in Europe, this case and the GEMA cases together are setting the practical limits on whether your recordings can be used for training without a licence. Neither outcome is settled yet.",
+   "signal": 3,
+   "source": "CMU",
+   "take": "The BPI has intervened in the Court of Appeal on Getty's side. It argues that the High Court's narrow reading of secondary infringement would let AI firms train models outside the UK and then sell them in the UK freely. It points to the GEMA rulings in Munich, which found that models can hold copies of works they have memorised. A ruling is expected around the end of 2026 or early 2027.",
+   "title": "UK record labels join Getty v Stability appeal over models trained abroad",
+   "url": "https://completemusicupdate.com/getty-v-stability-ruling-could-allow-ai-companies-to-offshore-training-to-circumvent-uk-copyright-law-says-bpi/"
   },
   {
    "cat": "post",
-   "signal": 1,
-   "auto": true,
+   "date": "2026-11-13",
+   "deep": "Remote review tools have streamed stereo well for years. Surround clients without a proper room have had to make do with a stereo bounce or an Atmos binaural render made offline. Here the fold-down happens in real time in the session, so the client hears the mix move while you work, and you can A/B it against your monitors.\n\nThe limits matter. It is channel-based, so an Atmos mix reaches it as a bed with the objects already rendered, not as the Dolby binaural render a streamer will check. It doesn't replace headphone QC of an Atmos deliverable. The pan-law setting changes how centre-heavy dialogue sits in the fold-down, so set it to match the spec you deliver to.\n\nFor TV and documentary notes sessions, where the client mostly checks dialogue and balance, it closes a real gap.",
+   "signal": 2,
+   "source": "Production Expert",
+   "take": "Source Elements' Source-Nexus Suite 1.6 adds a real-time downmixer for remote review sessions. It takes 5.1, 7.1, 7.1.2 or 9.1.6 and outputs a plain stereo fold-down, binaural via the open-source Spatial Audio Framework, or Apple Spatial (macOS only). Pan law is adjustable from 0 to 6 dB. It's a plugin only and works on channels, not objects. The update is free to subscribers; plans are $11.95 a month or $132 a year.",
+   "title": "Source-Nexus 1.6 folds surround to stereo, binaural or Apple Spatial for remote clients",
+   "todo": "Before a session, match the pan law to the stereo downmix coefficients in your delivery spec so the client isn't judging a different centre level.",
+   "url": "https://www.production-expert.com/production-expert-1/remote-surround-review-source-nexus-downmix-session"
+  },
+  {
+   "cat": "hearing",
+   "date": "2026-11-13",
+   "deep": "The study is about patients, but the mechanism concerns anyone whose skull picks up vibration. Bone-conducted sound reaches the cochlea through the skull and skips the ear canal. An earplug can't touch it. That's why hearing protection has a ceiling: even a perfect seal can't give much more than about 40–50 dB of attenuation, because the bone path takes over.\n\nThe 140 dB(C) peak figure is the same value the EU uses as the peak exposure limit for workers. With seven cases it's a pilot, and it says nothing about hearing outcomes. What it does show is that vibration-heavy work can deliver a large dose that an earplug reading won't show.\n\nFor engineers this connects to drummers on loud kits, bone-conduction monitoring and close work near high-SPL sources. Plugs and muffs together help, but they don't add up the way their ratings suggest. Today's lesson covers why.",
+   "signal": 2,
+   "source": "Bioengineer.org / BioMedical Engineering OnLine",
+   "take": "German researchers measured bone-conducted sound during seven ear operations. In three of the seven patients it went over the recommended daily exposure threshold. Maximum levels reached 111–126 dB(A), expressed as equivalent SPL, and C-weighted peaks reached 140 dB(C) during drilling. The paper is in BioMedical Engineering OnLine; the summary doesn't say which exposure limit was used.",
+   "title": "Pilot study: drilling during ear surgery sent bone-conducted noise past daily limits",
+   "url": "https://bioengineer.org/surgical-ear-drilling-exceeded-daily-noise-exposure-limits-in-pilot-study/"
+  },
+  {
+   "breakthrough": true,
+   "cat": "hearing",
+   "date": "2026-11-12",
+   "deep": "OTOF deafness is caused by a faulty otoferlin protein at the synapse between inner hair cells and the auditory nerve. The hair cells themselves can survive. Gene therapy works by restoring otoferlin, so it needs those cells still working. The FDA approved the first OTOF gene therapy in April 2026, and families have faced a hard choice: implant now for language development, or wait in case the implant ends gene therapy as an option.\n\nThis study suggests the choice may be less strict. Implanting early and then testing within a few years left most ears with measurable outer hair cell function. The sample is small, no clear age cut-off emerged, and nobody has yet shown gene therapy working in an already-implanted ear.\n\nFor the audio world it's a sign that implants and biological treatments are starting to be planned together, which will change how cochlear implant users hear and what they ask of mixes and venue systems.",
+   "signal": 2,
+   "source": "Korea Biomedical Review",
+   "take": "A Korean study followed 11 children with OTOF-related deafness for 2–11 years after implantation and tested outer hair cell function with DPOAEs. Five children were implanted before 12 months and tested less than six years later; 7 of their 10 ears kept outer hair cell function. In the six children who didn't meet both criteria, none of the 12 ears did.",
+   "title": "Early cochlear implants may leave OTOF children eligible for later gene therapy",
+   "url": "https://koreabiomed.com/news/articleView.html?idxno=33836"
+  },
+  {
+   "cat": "plugins",
    "date": "2026-11-14",
-   "title": "Living Sky Combines Convolution Reverb, 3D Positioning & Modulation For Immersive Audio",
-   "take": "MNTRA's Living Sky combines GPU-powered convolution processing, 3D sound positioning and recordings of real acoustic spaces in a spatial mixing and reverb environment supporting stereo, binaural, surround and Ambisonics formats.… Read More Living Sky Combines Convolution Reverb, 3D Positioning &…",
-   "source": "Synthtopia",
-   "url": "https://www.synthtopia.com/content/2026/11/14/living-sky-combines-convolution-reverb-3d-positioning-modulation-for-immersive-audio/"
+   "free": true,
+   "signal": 2,
+   "source": "Production Expert",
+   "take": "Production Expert looks at Protility, a free utility plugin from Process.Audio. It combines gain and trim, a high-pass filter, a stereo sample delay, width, polarity, phase and time tools, mid/side encode and decode, and a correlation meter. It needs a free account. The article doesn't list formats or OS support.",
+   "title": "Process.Audio Protility: a free all-in-one utility with correlation metering",
+   "todo": "Try it as the first insert in your dialogue and music templates in place of two or three stock utilities, and check that sample delay is reported correctly for your DAW's delay compensation.",
+   "url": "https://www.production-expert.com/production-expert-1/is-protility-the-best-free-utility-plugin-in-2026"
   },
   {
-   "cat": "industry",
-   "signal": 1,
-   "auto": true,
+   "cat": "plugins",
    "date": "2026-11-13",
-   "title": "Universal Music and Warner Chappell Settle L.Mont’s ‘Bubblegum’ Copyright Infringement Lawsuit",
-   "take": "26 months after filing his “Bubblegum” copyright infringement lawsuit, Louisiana-based artist L.Mont (real name Lamount London) has reached a settlement in principle with Universal Music and Warner Chappell. Technically, the straightforward legal battle was on hold for much of that stretch.",
-   "source": "Digital Music News",
-   "url": "https://www.digitalmusicnews.com/2026/11/13/quavo-bubblegum-lawsuit-settlement/"
-  },
-  {
-   "cat": "industry",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-11-13",
-   "title": "UMG and Warner Chappell agree to settle lawsuit alleging Quavo’s 2018 track ‘Bubble Gum’ copied a demo handed to him at a Migos after-party",
-   "take": "Lawyers for L.Mont and the companies said they \"have reached a settlement in principle in this matter,\" meaning they have yet to finalize the deal. Source",
-   "source": "Music Business Worldwide",
-   "url": "https://www.musicbusinessworldwide.com/umg-and-warner-chappell-agree-to-settle-lawsuit-alleging-quavos-2018-track-bubble-gum-copied-a-demo-handed-to-him-at-a-migos-after-party/"
-  },
-  {
-   "cat": "gear",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-11-13",
-   "title": "“I learned not to use a producer again”: Tony Iommi on what he took from working with Rick Rubin",
-   "take": "Rubin proved a difficult fit with the band",
-   "source": "MusicRadar",
-   "url": "https://www.musicradar.com/artists/guitarists/i-learned-not-to-use-a-producer-again-tony-iommi-on-what-he-took-from-working-with-rick-rubin-on-black-sabbaths-final-album"
+   "deep": "Kick and bass phase is usually fixed once: flip polarity, nudge the bass by a few milliseconds, or use a static alignment tool. That works if both parts repeat exactly. Live-played bass and changing kick samples shift the relationship from hit to hit, so a single correction can be right on one beat and wrong on the next.\n\nPhaseKicker reacts to each hit. The cost is a large look-ahead latency, which is fine in a mix with delay compensation. The developer hasn't published how much the phase-shifting changes the bass's transient or tone, so A/B it with level matched and listen for smearing.\n\nIt's a narrow tool, but low-end clarity on small speakers often comes down to exactly this.",
+   "signal": 2,
+   "source": "Bedroom Producers Blog",
+   "take": "A new Swiss developer's first plugin sits on the bass, takes the kick on its sidechain, and adjusts the phase relationship on each kick hit, not with one fixed delay. Its latency is significant and compensated by the DAW, so it's for mixing, not tracking or live work. It comes in VST3, AU and AAX on Windows and macOS, plus VST3 on Linux. Intro price is $35 / €39 until 30 November, then $44 / €49, with a 14-day trial. BPB marked the piece as sponsored.",
+   "title": "StereoGhost PhaseKicker realigns bass phase to the kick on every hit",
+   "url": "https://bedroomproducersblog.com/2026/11/13/stereoghost-releases-phasekicker-an-automatic-kick-bass-phase-alignment-plugin/"
   },
   {
    "cat": "live",
-   "signal": 1,
-   "auto": true,
+   "date": "2026-11-12",
+   "signal": 2,
+   "source": "TV Technology",
+   "take": "Riedel and The Studio B&H are equipping the SMPTE Media Technology Summit in Pasadena (16–19 November). The setup bridges SDI and ST 2110 with four MediorNet MicroN units, a MicroN UHD multiviewer and a HorizoN. Audio enters 2110-30 through one StageLink Network Stream Adaptor, and intercom runs on Bolero wireless.",
+   "title": "Riedel's kit for the SMPTE summit: a small working map of SDI-to-2110 audio and comms",
+   "todo": "If you're asked to deliver audio onto a 2110 network, ask which device is the PTP grandmaster and whether your stream adaptor needs a specific 2110-30 packet time before you arrive.",
+   "url": "https://www.tvtechnology.com/events/the-studio-b-and-h-riedel-to-equip-smpte-media-tech-summit"
+  },
+  {
+   "cat": "live",
    "date": "2026-11-13",
-   "title": "AVIXA Announces 2027 Board Of Directors & Leadership Search Committee",
-   "take": "The association has announced its elected officers, new directors and committee appointments for the coming year.",
+   "deep": "Most outdoor events point a left-right system out over the crowd and into everything behind it. Pointing many sources inward from the perimeter shortens the throw to each listener. Each box can run quieter for the same level at the centre, and the energy that escapes leaves from the back of the boxes, where directivity works in your favour.\n\nThe trade-offs are well known: more cabling and boxes, time alignment that only works properly near the middle, and image problems at the edges, which is why an upmixer feeds each tower its own signal. The article gives no offsite measurements, so the noise benefit is the vendor's claim, not data.\n\nFor urban festivals and courtyard events with strict limits, a surround or perimeter layout is worth modelling against a conventional front system.",
+   "signal": 2,
    "source": "ProSoundWeb",
-   "url": "https://www.prosoundweb.com/avixa-announces-2027-board-of-directors-leadership-search-committee/"
+   "take": "For the SIDEPIECE block party on Vine Street in October, Void Acoustics and Royal Sound & Lighting ringed the audience with eight inward-facing towers fed by the Areal Upmix Engine across eight channels. The article credits the boxes' off-axis rejection with limiting spill into the neighbourhood. Void also installed a permanent five-way custom system at Avalon Hollywood.",
+   "title": "Void uses inward-facing towers to keep a street party loud inside and quieter outside",
+   "url": "https://www.prosoundweb.com/void-acoustics-installs-systems-at-avalon-hollywood-sidepiece-block-party/"
+  },
+  {
+   "cat": "live",
+   "date": "2026-11-12",
+   "signal": 1,
+   "source": "ProSoundWeb",
+   "take": "ATK supplied audio for the 27 September show at the Peacock Theater in Los Angeles. Wireless was Axient Digital, with ADX2 handhelds on SM58, KSM9 and KSM11 capsules, an ADX1 bodypack with a BETA 54 headset, PSM 1000 in-ears, and ShowLink remote control of transmitters. Soundtronics Wireless coordinated RF. The article gives no channel count.",
+   "title": "Shure's RF setup for the 2026 MTV VMAs",
+   "url": "https://www.prosoundweb.com/shure-wireless-deployed-for-2026-mtv-video-music-awards-in-los-angeles/"
+  },
+  {
+   "cat": "live",
+   "date": "2026-11-12",
+   "signal": 1,
+   "source": "ProSoundWeb",
+   "take": "The Greater Bay Area Sports and Cultural Center Stadium uses weatherised Electro-Voice X1i line arrays for three tiers, MTS point sources for the field, and EVH, ZX5 and ZX1 fills and delays, modelled in PREVIEW. Dynacord IPX amps and MXE5 matrix engines run on a redundant Dante network with standby switching plus backup digital and analog paths. Box counts weren't given.",
+   "title": "60,000-seat Guangzhou stadium built with redundant Dante paths from day one",
+   "url": "https://www.prosoundweb.com/new-system-at-cultural-center-stadium-in-china-headed-by-electro-voice-dynacord/"
+  },
+  {
+   "cat": "industry",
+   "date": "2026-11-13",
+   "signal": 1,
+   "source": "TV Technology",
+   "take": "The FCC's Auction 115 covers 160 MHz at 3.98–4.14 GHz, with a 20 MHz guard band and satellite repacked into 4.16–4.2 GHz. Applications run 6–20 January and bidding starts 27 April. NAB and broadcasters say the reimbursement cost catalogue is incomplete and uses outdated 2020 prices.",
+   "title": "FCC sets the US upper C-band auction, moving satellite receive again",
+   "url": "https://www.tvtechnology.com/regulatory-legal/fcc/fcc-sends-2027-upper-c-band-auction-plan-into-motion"
+  },
+  {
+   "cat": "speakers",
+   "date": "2026-11-13",
+   "signal": 1,
+   "source": "ProSoundWeb",
+   "take": "JH Audio's Universal Plus programme offers custom artwork, shell and faceplate colours, and cable colour and length on universal-fit models, with case engraving on some. The acoustics are the same as the standard universals. Models include the JH5, JH7, JH11, JH13V2, JH16V2, Layla, Sheena, Roxanne and Sharona. Price wasn't stated.",
+   "title": "JH Audio lets tours personalise universal-fit IEMs without ear impressions",
+   "url": "https://www.prosoundweb.com/jh-audio-introduces-new-universal-plus-iem-customization-program/"
+  },
+  {
+   "cat": "ai",
+   "date": "2026-11-13",
+   "signal": 1,
+   "source": "TechCrunch",
+   "take": "ElevenAI is an early-access app for meeting notes and dictation in more than 90 languages. It follows the previous week's Scribe v3 speech-to-text model, which adds live transcription and fine-tuning on a company's own data. No new music or dubbing models were announced.",
+   "title": "ElevenLabs tests a meeting-notes and dictation app after launching Scribe v3",
+   "url": "https://techcrunch.com/2026/11/13/elevenlabs-new-app-combines-meeting-note-taking-and-dictation-for-teams/"
+  },
+  {
+   "cat": "software",
+   "date": "2026-11-14",
+   "free": true,
+   "signal": 1,
+   "source": "KVR Audio",
+   "take": "The open-source Qtractor adds a clip editor with gain, panning, normalise, time-stretch, pitch-shift and reverse, plus a clip properties dialog, clip unlink and fade handles that stay put when you resize a clip. It also fixes VST3 parameter normalisation. The Vee One suite moves to 1.5.2 with a crash fix. GPL, Linux only.",
+   "title": "Qtractor 1.7.0 gives the Linux DAW a basic audio clip editor",
+   "url": "https://www.kvraudio.com/news/rncbc-org-updates-qtractor-to-v1-7-0-and-vee-one-suite-to-v1-5-2-for-linux-69826"
+  },
+  {
+   "cat": "plugins",
+   "date": "2026-11-12",
+   "signal": 1,
+   "source": "KVR Audio",
+   "take": "Herman uses an original 'iterative' design related to Lese's Recurse looper. It has a dozen-plus contour processors in each feedback line, internal gain limiting, four 'Illusion' models that react to input level, and a MIDI-playable Bloom. AAX, AU and VST3 on macOS and Windows, $55.",
+   "title": "Lese Herman: a reverb whose tail is shaped inside the feedback loop",
+   "url": "https://www.kvraudio.com/news/lese-releases-herman-iterative-reverb-plugin-vst3-au-and-aax-69782"
+  },
+  {
+   "cat": "plugins",
+   "date": "2026-11-13",
+   "free": true,
+   "signal": 1,
+   "source": "Bedroom Producers Blog",
+   "take": "The Juno-60 chorus emulation, normally £19.95, is free with a code you get by signing up for the newsletter. It comes in VST3 and AAX on macOS and Windows, plus AU on macOS. No end date was given.",
+   "title": "Sonic Academy's JU-60 chorus is free again",
+   "url": "https://bedroomproducersblog.com/2026/11/13/sonic-academy-ju-60-free-2026/"
+  },
+  {
+   "cat": "plugins",
+   "date": "2026-11-13",
+   "signal": 1,
+   "source": "KVR Audio",
+   "take": "Modulo is a step-sequenced multi-effect with 10 lanes of up to 16 steps: gate, filter, phaser, repeater, autopan, spatial, comb, wavefolder, pitch shifter and time bender. Order can be changed while it runs, and up to eight chains can stack. VST3, AU and AAX; $12 intro until 3 December, then $39.90.",
+   "title": "W. A. Production Modulo sequences ten effects in up to 16 steps",
+   "url": "https://www.kvraudio.com/news/w-a-production-releases-modulo-multi-fx-plugin-vst3-au-and-aax-69809"
+  },
+  {
+   "cat": "post",
+   "date": "2026-11-12",
+   "signal": 1,
+   "source": "CineD",
+   "take": "Strada's Vision Pro app streams Apple Immersive Video from a remote Mac with no cloud step, takes time-stamped comments without removing the headset, and turns Blackmagic RAW into immersive dailies. The coverage didn't say how it handles spatial audio, so check before using it for sound review.",
+   "title": "Strada streams Apple Immersive Video from a Mac to Vision Pro for review",
+   "url": "https://www.cined.com/strada-for-apple-vision-pro-released-stream-apple-immersive-video-from-any-mac-immersive-dailies-from-braw/"
+  },
+  {
+   "cat": "instruments",
+   "date": "2026-11-13",
+   "signal": 1,
+   "source": "Synthtopia",
+   "take": "This Berlin-made desktop unit gives each channel up to 40 dB of voltage-controlled gain, a PT2399 delay and a resonant low-pass/high-pass filter. Channels run in series or parallel. Four feedback paths let it self-oscillate with no input, and it has four CV outs and CV inputs. Two 6.35 mm ins and outs, €420 excluding VAT.",
+   "title": "Body Synths Laboratory: a two-channel analog drive, delay and filter box that self-oscillates",
+   "url": "https://www.synthtopia.com/content/2026/11/13/body-synths-laboratory-combines-dual-channel-effects-with-analog-feedback-synthesis/"
+  },
+  {
+   "cat": "instruments",
+   "date": "2026-11-14",
+   "signal": 1,
+   "source": "MatrixSynth",
+   "take": "On Kickstarter, ADEPT has 12 tracks, each read by three independent playheads, and 11 sequencer types. Its MIDI router can filter, split, merge and re-route per step. I/O is 3 DIN in and 3 out, 3 USB MIDI ports, 2 CV and 2 gate outs, and DIN sync. $350, early bird $325; no ship date given.",
+   "title": "AARM ADEPT: a 12-track MIDI/CV sequencer with three DIN outs and per-step routing",
+   "url": "https://www.matrixsynth.com/2026/11/adept-multi-playhead-midicv-ecosystem.html"
+  },
+  {
+   "cat": "instruments",
+   "date": "2026-11-13",
+   "signal": 1,
+   "source": "MatrixSynth",
+   "take": "This 6HP Eurorack module records 16 seconds of CV at 1 kHz over ±10 V and plays back 11 synced copies, each shifted in phase and time. A joystick sets the spread, playback runs from 24× faster to 48× slower, and Freeze turns it into 11 fixed voltages. Listed as out now; no price given.",
+   "title": "Manifold Cloud Chamber records a CV gesture and fans it out to 11 related outputs",
+   "url": "https://www.matrixsynth.com/2026/11/manifold-research-centre-cloud-chamber.html"
   }
  ],
- "craft": {
-  "body": "Today's APU update changes how LRA is calculated, and that is normal: meters get revised, and two compliant meters can disagree by a few tenths. When a broadcaster queries a delivery months later, the first question is what you measured with.\n\nPut the meter name, version, standard (R128, A/85, platform spec) and the exact file name in every QC note, and measure the bounced file, not the live bus. Keep the report with the session archive. It takes a minute, and it turns an argument about numbers into a quick check.",
-  "title": "Write the meter version on every QC report"
- }
+ "key": "2026-11-15",
+ "label": "Sun 15 Nov 2026",
+ "lead": "It was a quiet weekend. The most useful news is a free Zoom H6essential update that turns the recorder into a five-track 32-bit float multitrack with punch-ins and mixdown. Two rights stories matter more than they look. Symphonic's Roblox deal puts songs into games with no royalties to artists, and the UK record labels have joined the appeal on AI models trained abroad. On the hearing side, a study shows bone-conducted drilling noise passing daily limits, which is a reminder of where earplugs stop working. Today's lesson picks that up.",
+ "period": "day",
+ "radar": [
+  {
+   "date": "2026-11-16",
+   "note": "Runs 16–19 November, with a working SDI/ST 2110 audio and intercom setup on the floor.",
+   "title": "SMPTE Media Technology Summit, Pasadena",
+   "url": "https://www.tvtechnology.com/events/the-studio-b-and-h-riedel-to-equip-smpte-media-tech-summit"
+  },
+  {
+   "date": "2026-11-18",
+   "note": "18–20 November; expect Japanese debuts of wireless systems such as Audio-Technica's D50 and Yamaha's DM5 mixers.",
+   "title": "Inter BEE 2026, Makuhari Messe"
+  },
+  {
+   "date": "2026-11-27",
+   "note": "A limited number of free licences go live 27 November through a Waves account; the offer ends 30 November.",
+   "title": "Waves Black Friday free plugin",
+   "url": "https://www.production-expert.com/production-expert-1/waves-black-friday-free-plugin-2026-signup-now-open"
+  },
+  {
+   "date": "2026-11-30",
+   "note": "StereoGhost's kick/bass phase plugin goes from $35 to $44 after 30 November.",
+   "title": "PhaseKicker intro price ends",
+   "url": "https://bedroomproducersblog.com/2026/11/13/stereoghost-releases-phasekicker-an-automatic-kick-bass-phase-alignment-plugin/"
+  }
+ ],
+ "range": "12–15 Nov 2026"
 }

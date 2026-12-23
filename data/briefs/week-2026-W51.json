@@ -1,0 +1,326 @@
+{
+ "craft": {
+  "body": "This week showed again that a routine macOS point update can break a core DAW function overnight. In the last weeks before a deadline or a holiday break, the safest system is the one that worked yesterday.\n\nTurn off automatic OS updates on your main machine, and note the exact OS, DAW and plugin versions that your current projects were built on. Before any update, make a full bootable or Time Machine backup and save a copy of your DAW preferences, so you can roll back in an hour rather than a day. Test updates on a second machine or a spare partition first, and read the developers' compatibility pages, not just Apple's release notes.",
+  "title": "Freeze your OS before the holiday deliveries"
+ },
+ "generated": "2026-12-21T07:30:00+01:00",
+ "headline": "Separation goes live, macOS breaks imports",
+ "items": [
+  {
+   "cat": "software",
+   "date": "2026-12-18",
+   "deep": "The failure arrives with new macOS updates, and it hits three generations of the system at once. Avid has not explained the cause. That matters because the usual advice, staying one major version behind, does not protect you here: the point updates for the older systems are affected too. The failure is also quiet. The dialog closes as if the import had worked, so an assistant loading a delivery in a hurry could miss it.\n\nAvid's knowledge base lists the bug as PT-363476. The coverage names no specific Pro Tools versions, so assume yours is affected until you have tested it. Avid repeats its usual advice: run only supported macOS versions and check the compatibility chart before updating. Our check is based on pages stored on 19 December, so look for a newer notice before you act.\n\nDrag and drop gets the audio in, but it is a different route from the dialog. If your workflow relies on the dialog's options for copying, converting or choosing a destination, check sample rate, file location and clip names after the drag. In a film conform or a festival multitrack handover, a linked file left on a client's drive is the expensive mistake.",
+   "signal": 3,
+   "source": "Production Expert",
+   "take": "Avid has confirmed that Import Audio does nothing on macOS Sequoia 15.8.4, Tahoe 26.7.4 and Golden Gate 27.3. You pick files, click Open, the dialog closes and no audio arrives. Dragging the same files into the Edit window or Clip List still works. No fix or date has been announced in the reports we read.",
+   "title": "Pro Tools' Import Audio command fails on the latest macOS updates",
+   "todo": "Turn off automatic macOS updates on every Pro Tools machine today; if one has already updated, import by drag and drop and check that the files were copied into the session's Audio Files folder.",
+   "url": "https://www.production-expert.com/production-expert-1/avid-pro-tools-import-audio-issue-with-latest-macos-updates"
+  },
+  {
+   "cat": "live",
+   "date": "2026-12-14",
+   "deep": "Source Intelligence runs on the L-ISA Processor II Core. A machine-learning model picks the voice out of the mic signal and removes the rest in real time. That is a different job from a gate or an expander, which can only turn the whole channel down between phrases. Brener says the biggest gain was in the effects: reverbs and delays sounded cleaner because crowd and PA spill no longer fed them.\n\nThe cost is time. The tour report gives no latency, but L-Acoustics' own product page states under 8.5 ms end to end over MADI. The company says the figure stays the same when the processing is bypassed, so snapshot changes don't shift timing. That is workable for a PA, but it is a lot to add to a singer's in-ear feed, where direct and delayed sound mix in the head.\n\nBoth the tour story and the latency figure come from the maker's side, and nobody has published independent tests of artefacts. The 103 dB figure also comes without weighting, averaging time or measuring position, so don't compare it with your own limits.",
+   "signal": 3,
+   "source": "FRONT of HOUSE",
+   "take": "FOH engineer Derek Brener used L-Acoustics Source Intelligence on the vocal for the European leg of the After Hours til Dawn tour, with the artist often singing on a runway in front of the PA at about 103 dB. He set its single 0–100% slider to 80% and left it there. The same leg toured a pilot L1/CS1 system from Britannia Row. L1, L1D and CS1 reach qualified partners in January 2027.",
+   "title": "The Weeknd's stadium tour ran AI voice separation on the lead vocal",
+   "todo": "If you try live voice separation, feed it to the PA and effects sends only, keep the singer's in-ears on the direct path, and measure the delay between the two.",
+   "url": "https://fohonline.com/featured/the-weeknds-world-tour-included-l-acoustics-l1-and-source-intelligence/"
+  },
+  {
+   "breakthrough": true,
+   "cat": "science",
+   "date": "2026-12-14",
+   "deep": "Laser microphones normally read one spot, and what they hear is coloured by that spot. A solid object resonates strongly at a few of its own modes and damps everything else. Adding more points doesn't fix this by itself. The team found that averaging 100 points sounded worse than using one, because different parts of a surface move in opposite directions at the same frequency and cancel.\n\nTheir answer is to estimate the object's vibration modes first, work out how each audio frequency drives them, and then reverse the process. The project page shows a drum, a picture frame, a partly covered guitar and a bin, and it claims better results than single-point capture, averaging or delay-and-sum.\n\nThe limits are clear. Rigid objects work better than soft ones, and wrongly estimated modes create obvious artefacts. The material we read gives no audio bandwidth or noise figures, so this is not a recording tool yet. For sound designers the idea is familiar from contact mics and worldizing: an object is a filter, and here someone has measured the filter well enough to undo it.",
+   "signal": 3,
+   "source": "EurekAlert / Weizmann Institute",
+   "take": "Weizmann Institute researchers recover audio by filming laser dots on an ordinary object that vibrates in a sound field. Their system tracks a grid of points instead of one and reads only the lit pixels, which gives tens of thousands of frames per second from hardware built for about 2,000. Test clips were music played quietly from 1.5 m away. The work was presented at CVPR 2026.",
+   "title": "A laser camera rebuilds sound from 100 vibrating points on an object",
+   "todo": "Put a contact mic on three places on one resonant object, play the same clip into it, and compare: you will hear the mode pattern this method has to solve.",
+   "url": "https://www.eurekalert.org/news-releases/1155959"
+  },
+  {
+   "breakthrough": true,
+   "cat": "ai",
+   "date": "2026-12-18",
+   "deep": "Most separators in pro tools still work on four to six stems (vocals, drums, bass, other, sometimes piano and guitar). DeFormer targets twelve at once and, by the authors' own numbers, beats BS-RoFormer, the current reference architecture, while using about half the parameters. In a blind listening test with 80 music professionals it scored 4.10 against 3.57 for quality and 4.08 against 3.64 for bleed. On MoisesDB, a set it never trained on, it also led.\n\nThe limits are real. All results come from the authors, with no independent test yet. Training used an unreleased internal set of about 15,000 multitrack songs whose source is not stated. And the non-commercial licence means you cannot legally use it on a client job, even if you download the weights.\n\nFor post and music work, the likely effect is indirect: expect commercial separators in RX-style tools and DAWs to chase twelve-stem results within a year. More stems means better access to sound effects inside music and to single instruments in archival mixes.",
+   "signal": 3,
+   "source": "The Music Tech",
+   "take": "Meta FAIR and the Hebrew University released DeFormer, a 156M-parameter model that separates a stereo mix into 12 stems in one pass, including piano, acoustic and electric guitar, strings, wind and sound effects. The authors report a mean cSDR of 6.59 dB against 5.53 dB for a retrained BS-RoFormer. Code and weights are CC BY-NC 4.0, so commercial use is not allowed.",
+   "title": "Meta's DeFormer splits a mix into 12 stems, but not for paid work",
+   "todo": "Don't put DeFormer output in paid deliverables; if you test it, keep it to personal research and note the CC BY-NC licence.",
+   "url": "https://themusic.tech/news/meta-deformer-12-stem-music-source-separation-model"
+  },
+  {
+   "breakthrough": true,
+   "cat": "science",
+   "date": "2026-12-18",
+   "deep": "A Leslie gets its sound from a physically rotating horn and drum: Doppler pitch shift, amplitude modulation and a moving pattern of room reflections all happen in the air. Plugin emulations recreate that inside the signal, with modulated delays and filters, before it reaches one or two fixed speakers. The Nottingham approach moves the source itself around a ring of drivers, so the changing directivity and reflections happen in the room again, which the authors say gives more depth.\n\nThe work began as a master's project and is clearly a first prototype. The release names no number of drivers, no array diameter, no rotation-speed range and no measured or blind-test comparison with a real Leslie or a good plugin. Those are the numbers to wait for.\n\nFor sound design and live electroacoustic work, the idea matters beyond organs: any ring of speakers can become a moving source with no motor noise, maintenance or speed limits. It is the same family as ambisonic and wave-field panning, applied to a compact object.",
+   "signal": 2,
+   "source": "ScienceDaily (University of Nottingham)",
+   "take": "University of Nottingham researchers built a 'solid-state rotary speaker': several drivers in a ring, with the signal moved electronically around them to mimic a Leslie's spinning horn. The paper is in the Journal of the Audio Engineering Society (vol. 74, no. 9). The release gives no driver count, frequency range or listening-test data.",
+   "title": "A rotary speaker with no moving parts, published in JAES",
+   "todo": "If you run a speaker ring or multichannel installation, try a simple rotating pan with level and short-delay modulation per speaker and compare it with your rotary plugin in the room.",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261217005658.htm"
+  },
+  {
+   "breakthrough": true,
+   "cat": "speakers",
+   "date": "2026-12-16",
+   "deep": "PulseAir does not move a cone. Thin-film piezo actuators switch at ultrasonic rates and valves shape the resulting air pulses into audible sound. The obstacle to real products has been driving it: the load is capacitive and needs high voltage, which is hard to supply efficiently from a small battery. A purpose-built chip with resonant charge recovery is the step that turns a lab demo into something a headphone or glasses maker can design in.\n\nxMEMS claims a first-order bass roll-off (−20 dB from 2 kHz to 20 Hz) against second-order for dynamic drivers, and no phase delay. No SPL, distortion or frequency-response figures were published, so treat the bass claim as unverified.\n\nFor monitoring, the interest is future in-ear and open-ear devices with solid-state drivers that survive 10,000 g shocks and reflow soldering, and the same week Otowahr announced planar-magnetic MEMS drivers for hearing aids. Solid-state transducers are moving from samples to supply chains.",
+   "signal": 2,
+   "source": "audioXpress",
+   "take": "Cirrus Logic's new IVM6320 drive IC, 2.85 × 2.85 mm, powers xMEMS PulseAir silicon speakers straight from a single Li-ion cell and recycles energy from their capacitive load. The speakers are the 9.00 × 8.41 × 1.50 mm XMA-9320 for open-ear use and the larger high-SPL XMA-9321 for eyewear. The platform is due in early 2027.",
+   "title": "xMEMS solid-state speakers get a dedicated driver chip",
+   "url": "https://audioxpress.com/news/xmems-and-cirrus-logic-pair-pulseair-mems-speakers-with-inventvm-drive-ic-for-ai-glasses"
+  },
+  {
+   "cat": "industry",
+   "date": "2026-12-18",
+   "deep": "This is the first clear case of a public event in the German-speaking market replacing paid performers with generated music on cost grounds alone. The figures come from the organiser's own estimate, as reported by Bonedo and WDR: about €15,000 saved on live music, plus the fee difference. A survey of 177 cities and organisations found 72.2% had already cut music programmes because of fees.\n\nGEMA's position is narrower than 'AI equals free'. If generated music contains protected works or human creative input, it can still need a licence, and anyone claiming 'GEMA-free' music has to document it. Expect audits.\n\nFor freelance live and event engineers, fewer live days means fewer stage, PA and backline bookings at exactly the small seasonal events that fill winter calendars. The same fee logic applies to SIAE-licensed markets and events in Italy, so it is worth watching whether Italian organisers follow.",
+   "signal": 2,
+   "source": "Bonedo",
+   "take": "The Christkindchenmarkt in Leverkusen-Wiesdorf is playing AI-generated Christmas music for the first time. The organiser estimates about €8,000 in GEMA fees for familiar Christmas songs against about €300 for an AI music licence, and live music was cut from 10 to 3 of the 41 days. GEMA says AI music is not automatically licence-free and must still be reported.",
+   "title": "A German Christmas market swaps live bands for AI music to cut GEMA fees",
+   "todo": "When quoting for small municipal events this season, ask early whether live music is planned, so a switch to playback doesn't cancel your booking late.",
+   "url": "https://www.bonedo.de/artikel/ki-statt-live-musik-der-weihnachtsmarkt-spart-sich-die-musiker-weg/"
+  },
+  {
+   "cat": "live",
+   "date": "2026-12-18",
+   "deep": "DAD's interfaces are found mostly in music, post and Atmos rooms, while Milan lives mainly in touring and installed PA. Milan is a tighter profile of the AVB standards, with defined stream formats and clocking so that devices from different makers connect predictably. Putting it directly in a studio interface removes an external bridge when one facility does both jobs, such as a theatre with a recording room or a live-to-immersive capture.\n\nThe sample-rate converters are the practical part. A network port normally forces everyone onto one clock. With conversion at the card, a 96 kHz PA network can feed a 48 kHz film session without either side giving up its master. The trade-off is a little extra delay, and the announcement gives no figure for it.\n\nPlenty is missing: card price, supported rates, shipping date and Milan certification status. AVB also needs switches that support it, unlike Dante, which runs on most managed gigabit hardware. \"Zero-latency\" for DADlink is the maker's phrase, so treat it as very low rather than nil.",
+   "signal": 2,
+   "source": "ProSoundWeb",
+   "take": "Digital Audio Denmark has a new 64-channel AVB Milan card for the Thunder | Core, Penta and AX32. It converts sample rate between the network and the unit's own clock. New firmware with DADman 5.8.3 also lets existing CARD-2MADI and CARD-2MADI-SO cards run DADlink, the company's own transport between its units. Software and firmware are free; no card price is given.",
+   "title": "DAD adds a 64-channel Milan card to its studio interfaces",
+   "todo": "If you own a DAD unit with a MADI card, read the DADman 5.8.3 notes before updating, and ask your dealer for the Milan card's price, sample rates and conversion latency.",
+   "url": "https://www.prosoundweb.com/digital-audio-denmark-adds-avb-milan-extended-dadlink-functionality-to-three-product-series/"
+  },
+  {
+   "cat": "plugins",
+   "date": "2026-12-14",
+   "deep": "Louder almost always sounds better at first, so an A/B with a level difference mostly tells you which version is louder. Some plugins have auto gain, but it only covers that plugin and its accuracy varies. Level Mirror does the job for a whole chain of any maker's plugins, and it lets you hear the untouched signal in time with the processed one.\n\nTwo details matter in use. First, the match is taken from the last three seconds you played and is not tracked continuously. A verse match will be wrong in the chorus, and a dialogue match will be wrong in the next scene. Second, the matching gain is saved with the session and printed in bounces until you clear it. Forget that and your stem leaves at the wrong level.\n\nThe article says it was tested in Pro Tools, Logic Pro and Ableton Live, and it mentions no Windows version. Licence keys obtained in the free period keep working afterwards.",
+   "free": true,
+   "signal": 2,
+   "source": "Production Expert",
+   "take": "Tokyomeltdown's Level Mirror uses two instances, one before and one after a plugin or chain. They find each other on the track, align in time and match loudness, with no sidechain routing and no added latency. It runs as AU, VST3 and AAX on macOS 12 or later. It is free until 10 January 2027, then $13 once for up to five Macs.",
+   "title": "Level Mirror matches loudness before and after any plugin chain",
+   "todo": "Get the free key before 10 January, and add 'clear Level Mirror match' to your bounce checklist.",
+   "url": "https://www.production-expert.com/production-expert-1/level-mirror-level-matches-before-and-after-any-plugin-chain-free-until-10-january"
+  },
+  {
+   "cat": "ai",
+   "date": "2026-12-15",
+   "deep": "Dubbing songs has always meant new singers, new sessions and a remix, or leaving music in the original language. A model that keeps rhythm and pitch and swaps only the vocal performance moves straight into territory that belonged to dubbing studios, ADR stages and music supervisors.\n\nAll improvement figures are internal. Nothing independent has tested how the singing holds up on dense mixes, how artefacts sound on a cinema system, or whether it handles lip sync for on-screen singing. Enterprise customers get transcript editing and control over how strongly the voice is cloned.\n\nThe silence on consent matters for anyone doing localisation work: in Italy, voice actors' groups and union contracts are already pressing for explicit consent and payment for voice cloning. Expect clients to ask whether a song or scene can be 'just dubbed with AI'.",
+   "signal": 2,
+   "source": "ElevenLabs",
+   "take": "ElevenLabs' new dubbing model covers 90+ languages and, for the first time, sung vocals: you give it a full mix and it returns the mix with localised vocals, leaving the instruments unchanged and without separate stem separation. ElevenLabs reports 60% lower word error rate and 96% less duplicated voiceover than v2, from its own tests. The page says nothing about how voice consent is handled.",
+   "title": "ElevenLabs Dubbing v2.5 translates sung vocals inside a full mix",
+   "todo": "When quoting localisation or ADR, state in writing that cloning any performer's voice needs their written consent and a separate fee.",
+   "url": "https://elevenlabs.io/blog/eleven-dubbing-v2-5"
+  },
+  {
+   "cat": "live",
+   "date": "2026-12-17",
+   "deep": "AES67 and ST 2110-30 audio streams are normally multicast, and most carrier and venue networks either block multicast or handle it badly. That is a common reason AoIP works in the truck but not between sites. Here the network side built a tunnel that made the WAN look like one transparent link, so the streams crossed it unchanged.\n\nThe timing choice is also unusual. Instead of a GPS-locked grandmaster at each site, Riedel's system ran syntonised PTPv2, keeping frequency matched across panels. That reduces hardware, but it relies on the network carrying PTP well.\n\nThe event ran more than 40 days with no reported failures. For broadcast and OB engineers, the takeaway is to ask the network provider early whether multicast and PTP will pass end to end, and to plan a tunnel if not.",
+   "signal": 2,
+   "source": "The Broadcast Bridge",
+   "take": "Riedel's intercom and commentary system for the Asian Games in Aichi-Nagoya linked 36 venues and the broadcast centre with nearly 500 commentary channels, under 3 ms latency locally and under 10 ms on links from Tokyo and Osaka. The carrier's WAN passed only unicast, so a transparent tunnel carried ST 2110-30 multicast audio across it. Remote panels were timed by PTPv2 without GPS or an external grandmaster.",
+   "title": "Asian Games ran AES67 commentary over a WAN that blocked multicast",
+   "url": "https://www.thebroadcastbridge.com/content/entry/22406/riedel-powers-all-ip-intercom-and-commentary-backbone-for-20th-asian-games?cat_id=132"
+  },
+  {
+   "cat": "hearing",
+   "date": "2026-12-14",
+   "deep": "Read the number carefully. This is a total burden, probably counted in disability-adjusted life years, and the summary doesn't say whether it is corrected for population growth and ageing. A doubling of the total is therefore not proof that an individual worker's risk has doubled.\n\nIt does show that the problem isn't fading, even though the main fix, limiting dose, has been known for decades. Under EU rules, 85 dBA averaged over eight hours is the level at which hearing protection becomes mandatory, and employers must offer it from 80 dBA.\n\nFreelancers often fall outside the employer's monitoring. If you mix loud shows, load in next to a running PA and then work on headphones, nobody else is adding up your day.",
+   "signal": 2,
+   "source": "HearingTracker",
+   "take": "A global study reported by HearingTracker links occupational noise at or above 85 dBA to a disability burden from hearing loss that nearly doubled between 1990 and 2021. It doesn't change the existing 85 dBA reference. The summary names no journal or sample size.",
+   "title": "Study: burden of hearing loss from work noise nearly doubled since 1990",
+   "todo": "Wear a dosimeter or run a calibrated SPL app for one full working day this week, including load-in and travel, and write down the total.",
+   "url": "https://news.hearingtracker.com/news/f36202f5-06ef-47fb-a3e6-0f7b87759d86"
+  },
+  {
+   "cat": "tech",
+   "date": "2026-12-18",
+   "deep": "AAC is in nearly every phone, TV and streaming box. If a maker already pays for it, adding MPEG-H playback no longer brings a separate patent negotiation. That removes one obstacle to wider support for MPEG-H, the object-based format behind Sony's 360 Reality Audio and some broadcast systems.\n\nA licence is not a player, though. Decoding still needs software, testing and a reason to ship it, and Dolby Atmos has a large head start in content. The claimed 97% patent coverage is the pool's own figure. Nothing in the report suggests any new fee for people who mix or encode.",
+   "signal": 2,
+   "source": "audioXpress",
+   "take": "Via Licensing Alliance has combined the essential patents for both codecs in one pool, with 14 founding licensors including Dolby, Fraunhofer IIS, Sony and Philips. It says the bundle costs essentially the same as the AAC licence alone. No rates are given. The separate programmes remain for now.",
+   "title": "One patent licence now covers AAC and MPEG-H 3D Audio",
+   "url": "https://audioxpress.com/news/via-licensing-alliance-launches-mpeg-audio-patent-pool-combining-aac-and-mpeg-h-3d-audio"
+  },
+  {
+   "cat": "industry",
+   "date": "2026-12-18",
+   "deep": "The case (1:26-cv-04760, filed June 2026) is about what a recorded performance is worth once it becomes training or remix material. The AFM's new filing argues that AI outputs count as a 're-use' under Article 20 of the SRLA, which would trigger payments to the players on the original sessions. It also adds video-game 'new use' claims.\n\nUMG says the union is trying to avoid rulings on two fully briefed motions to dismiss, and WMG says the new facts concern only UMG. A new SRLA is under negotiation, with AI reportedly central.\n\nFor engineers and producers, the question is the same one: whether contracts treat AI training and remixing as a new use that needs consent and payment. The outcome will shape standard session paperwork.",
+   "signal": 1,
+   "source": "Digital Music News",
+   "take": "The American Federation of Musicians wants to file a second amended complaint in its suit against UMG and WMG, which claims the labels licensed recordings to AI firms without paying session players under the Sound Recording Labor Agreement. New claims include an undisclosed Spotify–UMG AI remix deal and a theory that AI outputs are a 're-use' under the agreement. The judge has not ruled.",
+   "title": "Musicians' union widens its AI suit against Universal and Warner",
+   "todo": "Add a line to your session and mix agreements saying the work may not be used for AI training or AI remixing without separate written consent and payment.",
+   "url": "https://www.digitalmusicnews.com/2026/12/18/afm-warner-music-lawsuit-leave-to-amend/"
+  },
+  {
+   "cat": "ai",
+   "date": "2026-12-15",
+   "signal": 1,
+   "source": "Music Business Worldwide",
+   "take": "Lyria 4 writes a timestamped plan of sections, tempo, instruments and lyrics before making audio, so single sections or instruments can be edited without regenerating the whole track. It outputs 45 s to 5 min at 48 kHz, accepts uploaded stems and humming, and watermarks everything with SynthID. Google says it trained only on material it has the right to use; a class action over Lyria 3 training is pending.",
+   "title": "Google's Lyria 4 plans a song before generating it",
+   "url": "https://musicbusinessworldwide.com/google-launches-lyria-4-an-ai-music-model-built-to-work-like-a-collaborator-in-the-studio"
+  },
+  {
+   "cat": "plugins",
+   "date": "2026-12-17",
+   "free": true,
+   "signal": 1,
+   "source": "KVR Audio",
+   "take": "Rue Blose's ducking plugin cuts a track only where a trigger's spectrum overlaps it, using 32 bands or a 256-point FFT, and can also limit the cut to where the two overlap in the stereo field. Instances link without sidechain buses, up to four sources each. It costs $49, but the developer emails a free full licence on request; formats are VST3, CLAP, AU and standalone, with no AAX.",
+   "title": "Oppressor 2 ducks only the frequencies the trigger plays",
+   "url": "https://www.kvraudio.com/news/rue-blose-releases-oppressor-2-a-free-ducking-plugin-that-cuts-only-the-frequencies-the-trigger-plays-70666"
+  },
+  {
+   "cat": "software",
+   "date": "2026-12-16",
+   "free": true,
+   "signal": 1,
+   "source": "Production Expert",
+   "take": "Pete Gates' free Mac utility now saves named preference sets by category, so you can restore shortcuts without touching a room's Playback Engine. It also compares session settings between PTX files, lists every installed plugin and keeps dated backups. A $35 Pro version adds AAX enable/disable, file integrity checks and loudness measurement.",
+   "title": "PT Prefs 4: free Pro Tools preference sets and session comparison",
+   "url": "https://www.production-expert.com/production-expert-1/pt-prefs-4-adds-free-named-preference-sets-and-ptx-settings-comparison-for-pro-tools"
+  },
+  {
+   "cat": "science",
+   "date": "2026-12-16",
+   "signal": 1,
+   "source": "audioXpress",
+   "take": "Microflown's Near-Field Material Tester uses a pressure-velocity probe to measure absorption, reflection and surface impedance on materials already fitted in a room, from 100 Hz to 10 kHz, with no cut samples or reverberation chamber. It can map absorption across a surface. No price or accuracy figures were published.",
+   "title": "Microflown measures absorption on installed panels, down to 100 Hz",
+   "url": "https://audioxpress.com/news/near-field-material-tester-brings-in-situ-absorption-measurements-to-microflown-s-lineup"
+  },
+  {
+   "cat": "science",
+   "date": "2026-12-16",
+   "signal": 1,
+   "source": "Newswise (ASA 191st meeting)",
+   "take": "Braxton Boren analysed audio from 23 US data centres near homes and found clear tones at 20 of them, most dominated by low frequencies. A-weighting can understate that hum by roughly 10–40 dB depending on frequency, so he recommends measuring dBA and dBC together and adding a tonal penalty. The audio came from uncalibrated public videos.",
+   "title": "Data-centre hum: dBA can understate it by 10–40 dB",
+   "url": "https://www.newswise.com/articles/finding-answers-through-the-noise-analyzing-the-hum-of-data-centers-asa191"
+  },
+  {
+   "cat": "plugins",
+   "date": "2026-12-17",
+   "deep": "The useful piece for post is the clone stamp. Spectral repair tools usually guess what should fill a gap from what surrounds it. A clone stamp lets you choose the source yourself, as in a photo editor, so you can cover a chair creak with a clean patch of the same room tone. The announcement gives no detail on how it blends edges or handles phase, so try it on exposed dialogue first.\n\nPer-clip gain, document relinking and DDP export show where the program is heading: an editor for people who deliver finished files. The page does not list plugin formats, so check for AAX before you buy for Pro Tools.",
+   "signal": 1,
+   "source": "Sound On Sound",
+   "take": "Mix & Mastering Suite 2 has seven plugins, including a new Saturate, and one all-in-one processor. Equalize 3 gains dynamic EQ and a sidechain input on every band. Acoustica 8.1 is free for version 8 owners and adds a Spectral Clone Stamp, per-clip gain and, in Ultimate, 64-channel support. The suite costs $149, or $75 as an upgrade.",
+   "title": "Acon Digital rebuilds its mastering suite and adds spectral cloning to Acoustica",
+   "todo": "Acoustica 8 owners: update, then compare the clone stamp with your usual repair tool on one real dialogue noise. The launch discount ends on 4 January.",
+   "url": "https://www.soundonsound.com/news/acon-digital-release-mix-mastering-suite-2"
+  },
+  {
+   "cat": "gear",
+   "date": "2026-12-17",
+   "deep": "The change removes a real annoyance. Until now, deep control in some DAWs meant loading an SSL plugin across the session just so the hardware could see the tracks. Logic now gets fader, pan, mute, solo and colour over OSC, and the footswitch inputs can handle talkback or transport.\n\nOne trap: the software mixer can take over control-room level, which disables the knob on the interface itself. If the computer hangs, you want to know which control still works. The report centres on the SSL 12 and 18, so check support for other models.",
+   "signal": 1,
+   "source": "Gearnews",
+   "take": "Version 2.2.12 lets a UF8 or UF1 run the monitor section of SSL interfaces: control-room level, speaker switching, dim, mono, cut and polarity. In Logic and Pro Tools, the controllers no longer need an SSL plugin on every track for basic mixing. On the SSL 18, the Windows driver supports monitoring up to 7.1.2.",
+   "title": "SSL 360° 2.2 turns the UF8 and UF1 into a monitor controller",
+   "todo": "After updating, find out which physical knob or button still mutes your monitors when the SSL software is not running.",
+   "url": "https://www.gearnews.com/ssl-360-studio/"
+  },
+  {
+   "cat": "post",
+   "date": "2026-12-17",
+   "deep": "Order sets how finely an ambisonic recording can separate directions. First order uses four channels; a full-sphere seventh-order recording uses 64, from (7 + 1)². More order means sharper images and a larger listening area, but also far more data and a decoder that can handle it. A phone's few built-in mics cannot match that, so treat the two modes as different sources that share an app.\n\nFor post, the likely effect is more phone footage arriving with a spatial track attached. Find out before the shoot what is inside the file, because a folded-down or wrongly ordered spatial track can sound hollow in stereo without any obvious error.",
+   "free": true,
+   "signal": 1,
+   "source": "ProVideo Coalition",
+   "take": "The free iOS app can now record spatial audio from the phone's own mics. It also supports Blackmagic's Ambisonic Microphone, a seventh-order array with 108 digital MEMS capsules. The update adds direct streaming to Instagram and Facebook and metadata for Cinematic clips. The report does not name the audio file format or the mic's price.",
+   "title": "Blackmagic Camera 3.6 records spatial audio on iPhone",
+   "todo": "Ask for a ten-second test clip with a person walking around the camera while counting, and check format, channel order and stereo fold-down before the job starts.",
+   "url": "https://provideocoalition.com/blackmagic-camera-3-6-ios-update"
+  },
+  {
+   "cat": "instruments",
+   "date": "2026-12-18",
+   "deep": "Standalone instruments tend to die with their maker's interest. Giving users root access and an SDK is the opposite bet: the box becomes a small Linux audio computer with good pads, and others can keep it useful. Only Linux builds will load, so your existing Mac or Windows plugins won't simply move across.\n\nThe report mentions no support policy for modified units. SSH is off by default, and a factory reset turns it off again. Any plugin you add shares the same modest processor as the sampler, so test a full set at show buffer sizes before trusting it on stage.",
+   "free": true,
+   "signal": 1,
+   "source": "Sonicstate",
+   "take": "Native Instruments' free OS 2.4 lets the standalone Maschine+ load Linux x86-64 VST3 and VST2 plugins from its SD card. Owners can also edit scripts and skins and log in over SSH. An official MCP server lets an AI agent create clips, load instruments and work the mixer. All of this sits behind a one-time opt-in.",
+   "title": "Maschine+ opens up: Linux plugins, root access and AI agents",
+   "todo": "If you play live with one, leave the unlock alone until after your next show, then test on a backed-up SD card.",
+   "url": "https://sonicstate.com/news/2026/12/18/native-instruments-opens-maschine-to-ai-agents/"
+  },
+  {
+   "cat": "software",
+   "date": "2026-12-14",
+   "signal": 1,
+   "source": "Sound On Sound",
+   "take": "Eclectic is a new DAW for film and media composers, in public beta and free until the end of March 2027, then €499 early-adopter or €899 regular. It is built for templates with thousands of tracks, with adaptive loading and a freeze that renders as you write. The supported operating systems weren't stated.",
+   "title": "Orchestral Tools announces Eclectic, a DAW for scoring",
+   "url": "https://www.soundonsound.com/news/orchestral-tools-announce-eclectic-daw-berlin-contextual-orchestra"
+  },
+  {
+   "cat": "ai",
+   "date": "2026-12-17",
+   "signal": 1,
+   "source": "RouteNote",
+   "take": "Kobalt emails reported by Billboard describe three payment streams for Spotify's AI remix feature: training, use of a song as a remix reference, and streams of the remixes. No rates were disclosed. Kobalt and Peermusic reportedly use opt-out, so writers are in unless they ask to leave.",
+   "title": "Spotify's AI remix tool will pay songwriters three ways, some by opt-out",
+   "url": "https://routenote.com/radar/spotifys-ai-remix-tool-will-pay-artists-royalties-in-three-ways/"
+  },
+  {
+   "cat": "industry",
+   "date": "2026-12-16",
+   "signal": 1,
+   "source": "Music Business Worldwide",
+   "take": "Existing shareholders Wesbild and Richmond Hill will take the Nasdaq-listed catalogue owner private at $11.75 a share, an enterprise value of $1.2bn. Closing is expected in the first half of 2027.",
+   "title": "Reservoir Media goes private in a $1.2bn deal",
+   "url": "https://www.musicbusinessworldwide.com/reservoir-to-be-taken-private-by-wesbild-and-richmond-hill-in-1-2b-deal/"
+  },
+  {
+   "cat": "industry",
+   "date": "2026-12-17",
+   "signal": 1,
+   "source": "Digital Music News",
+   "take": "The UK collecting society's 2026 distributions rose 7% to £294.9m. Public performance income rose 15% to £54m, including £18.6m from concerts, and UK video-on-demand brought £18.1m. It is a useful benchmark for what SIAE and GEMA members might expect.",
+   "title": "PRS pays out a record £294.9m for 2026",
+   "url": "https://www.digitalmusicnews.com/2026/12/17/prs-for-music-year-end-distribution-2026/"
+  }
+ ],
+ "key": "2026-W51",
+ "label": "Week 51 · 2026",
+ "lead": "The week's most urgent news was practical: the latest macOS updates broke Pro Tools' Import Audio command, and Avid has no fix yet. AI separation kept moving from the lab to the job, from a stadium tour isolating its lead vocal live to Meta's 12-stem DeFormer, while ElevenLabs started dubbing sung vocals inside finished mixes. On the research side, a laser camera rebuilt sound from vibrating objects, Nottingham published a motorless rotary speaker, and solid-state MEMS speakers got a production driver chip. Rights stayed tense, from a German Christmas market dropping live bands for AI music to the musicians' union widening its AI suit.",
+ "period": "week",
+ "radar": [
+  {
+   "date": "2026-12-31",
+   "note": "The $99 real-time pitch corrector is free until the end of the year.",
+   "title": "UA Topline Vocal Tune free offer ends",
+   "url": "https://bedroomproducersblog.com/2026/12/18/universal-audio-topline-vocal-tune/"
+  },
+  {
+   "date": "2027-01-06",
+   "note": "Runs 6–9 January; xMEMS and Cirrus Logic will demo PulseAir with the new driver chip.",
+   "title": "CES 2027 opens in Las Vegas",
+   "url": "https://audioxpress.com/news/xmems-and-cirrus-logic-pair-pulseair-mems-speakers-with-inventvm-drive-ic-for-ai-glasses"
+  },
+  {
+   "note": "Until a fix ships, import by dragging files into the Edit window or Clip List, or hold off on the latest macOS updates.",
+   "title": "Avid fix for Import Audio on new macOS",
+   "url": "https://www.production-expert.com/production-expert-1/avid-pro-tools-import-audio-issue-with-latest-macos-updates",
+   "when": "Pending"
+  },
+  {
+   "date": "2027-03-31",
+   "note": "Orchestral Tools' scoring DAW is free to use until the end of March 2027.",
+   "title": "Eclectic DAW free beta ends",
+   "url": "https://www.soundonsound.com/news/orchestral-tools-announce-eclectic-daw-berlin-contextual-orchestra"
+  }
+ ],
+ "range": "14–20 Dec 2026"
+}

@@ -1,170 +1,169 @@
 {
+ "generated": "2026-12-11T07:50:00+01:00",
  "key": "2026-12-11",
  "label": "Fri 11 Dec 2026",
- "generated": "2026-12-11T23:02:01+01:00",
- "auto": true,
  "lesson": {
-  "title": "Balanced and unbalanced lines, and DI boxes",
-  "topic": "Electronics and signal flow",
-  "level": "core",
-  "summary": "A balanced line carries signal on two conductors with equal impedances to ground, plus a separate shield, so interference that hits both conductors equally is rejected at a differential input. An unbalanced line uses one conductor and the shield as the return. A DI box converts a high-impedance unbalanced source into a low-impedance balanced signal for a mic input.",
-  "body": "In an unbalanced connection the shield carries both the signal return and any interference or ground current. Any voltage dropped along the shield adds directly to the signal. That is why unbalanced lines are kept short and are prone to hum. A balanced connection has two signal conductors, hot (pin 2) and cold (pin 3), plus a shield (pin 1). The receiving input amplifies only the difference between hot and cold. Noise picked up equally on both conductors, called common-mode noise, cancels. How well it cancels is the common-mode rejection ratio (CMRR), quoted in dB.\n\nWhat makes a line balanced is equal impedance from each conductor to ground, not equal and opposite signals. An impedance-balanced output drives signal on pin 2 only and ties pin 3 to ground through a resistor matching pin 2's output impedance. It still rejects interference perfectly well. Symmetrical signals simply add headroom. Transformer-balanced inputs and outputs give galvanic isolation as well, which can break ground loops.\n\nA DI (direct injection) box solves a different problem. Guitars, basses and many keyboards have high source impedances and unbalanced outputs. Long cables add capacitance that, with a high source impedance, forms a low-pass filter: 20 kΩ driving 1.5 nF of cable gives a corner around 5 kHz. A DI presents a high input impedance to the instrument and delivers a low-impedance balanced signal at roughly mic level. A passive DI uses a step-down transformer: a 12:1 turns ratio drops voltage by about 21.6 dB and reflects the load impedance up by 144 times. An active DI uses an amplifier, usually powered by phantom power or a battery, and typically offers an input impedance around 1 MΩ.\n\nOn stage, a DI lets you run a bass or keyboard down a long multicore with mic channels. In the studio it gives a clean DI track alongside the amp mic for reamping. Most DIs also have a ground-lift switch and a thru jack to feed the amp. In post and field work, DIs and line-to-mic transformers isolate a client's laptop or a venue feed from your recorder and cut hum.",
+  "body": "In an analogue or MADI rig, the cable itself sets the timing. On a network, packets wait in switch queues for different amounts of time, so timing must be carried separately. PTP elects one device as the leader (grandmaster) using the Best Master Clock Algorithm, and every other device adjusts its own clock to match, compensating for the measured path delay. Dante uses PTP version 1 by default; AES67 and SMPTE ST 2110 use PTP version 2 (IEEE 1588-2008); Milan uses gPTP (IEEE 802.1AS) on AVB switches. A device in AES67 mode must run PTPv2, which is why Dante devices switch clock protocol when you enable it.\n\nEach packet carries a timestamp. The receiver holds it in a buffer and plays it out exactly when the network clock reaches that time plus the latency setting. Dante offers settings such as 0.25, 0.5, 1, 2 and 5 ms, with 1 ms as the usual default. The setting must be longer than the worst-case delay through the network; if a packet arrives late, it is dropped and you hear a click. Because playout is tied to the clock, two receivers with the same latency setting stay sample-aligned however many switches lie between them. AES67 requires support for a 1 ms packet time: at 48 kHz that is 48 samples per channel in each packet.\n\nBandwidth is easy to estimate. One channel at 48 kHz and 24 bits is 48,000 × 24 = 1.152 Mb/s of payload, before packet headers. Sixty-four channels need about 74 Mb/s of payload, comfortable on Gigabit Ethernet but too much for a 100 Mb/s link once headers are added. Dante sends unicast flows by default, one stream per receiver. AES67 and ST 2110 usually use multicast, one stream that the network copies to every subscriber. Multicast floods every port unless switches run IGMP snooping with a querier.\n\nOn real jobs, most failures are switch settings. Turn off Energy Efficient Ethernet, which puts ports to sleep and disturbs clock timing. Set QoS so PTP and audio are prioritised; Audinate recommends DSCP 56 (CS7) for clock and 46 (EF) for audio. Use a dedicated VLAN or physical network, and keep primary and secondary Dante networks on fully separate switches.",
+  "inPractice": "On your next Dante job, open Dante Controller's clock status and latency views before sound check: confirm one leader, no devices showing clock errors, and receivers with latency headroom. Ask the venue's IT team whether their switches have Energy Efficient Ethernet and IGMP snooping configured.",
   "keyPoints": [
-   "Balanced = equal impedances to ground on hot and cold.",
-   "The differential input rejects common-mode noise; CMRR measures how well.",
-   "Impedance-balanced outputs are still balanced connections.",
-   "Unbalanced lines carry signal return on the shield, so they pick up hum.",
-   "Passive DI: step-down transformer; active DI: powered, high input impedance.",
-   "A transformer's impedance ratio is the square of its turns ratio."
+   "PTP gives every device the same clock; one leader is elected automatically.",
+   "Dante uses PTPv1 by default; AES67 and ST 2110 use PTPv2; Milan uses gPTP on AVB switches.",
+   "Receivers play packets out at timestamp plus a fixed latency, so outputs stay sample-aligned.",
+   "Latency setting must exceed the worst-case network delay, or packets drop and click.",
+   "One 48 kHz, 24-bit channel is 1.152 Mb/s of payload; 64 channels is about 74 Mb/s.",
+   "Disable Energy Efficient Ethernet; use QoS (DSCP 56 for clock, 46 for audio) and IGMP snooping for multicast."
   ],
-  "sayIt": "I'm running your keyboard through a DI so it can travel the length of the stage without picking up hum or losing top end.",
-  "inPractice": "Plug a passive bass into a line input through 10 m of instrument cable, then through a DI at the bass with a long mic cable to the desk. Compare top end and hum; then try the DI's ground lift if there is any buzz.",
-  "mistake": "Many believe balanced means two opposite-polarity copies of the signal. Rejection depends on matched impedances to ground; a line with signal on only one leg can still be fully balanced.",
+  "level": "deeper",
+  "mistake": "Many people raise the latency setting to cure clicks without checking the clock. If the clock is unstable, perhaps because of Energy Efficient Ethernet or a switch without QoS, more buffer only hides the problem until load rises; fix the clock and the switch first.",
+  "sayIt": "Every box on the audio network listens to the same clock, and each one waits a fixed moment before playing, so the sound comes out in step everywhere even though the packets take different routes.",
+  "summary": "Audio-over-IP systems send uncompressed audio as packets over Ethernet, with every device locked to one shared network clock using the Precision Time Protocol (PTP). Each receiver holds packets in a fixed latency buffer and plays them out at the time stamped in them, so all outputs stay sample-aligned. Dante, AES67, ST 2110-30 and Milan differ mainly in which clock protocol, packet format and discovery they use.",
   "terms": [
    {
-    "term": "Balanced line",
-    "def": "Two signal conductors with equal impedances to ground, received by a differential input."
+    "def": "Precision Time Protocol (IEEE 1588): synchronises device clocks over a network by exchanging timestamped messages and measuring path delay.",
+    "term": "PTP"
    },
    {
-    "term": "Common-mode noise",
-    "def": "Interference that appears equally on both conductors of a balanced line."
+    "def": "The device elected (or set as preferred) to provide the reference time that all other PTP devices follow; also called grandmaster.",
+    "term": "Leader clock"
    },
    {
-    "term": "CMRR",
-    "def": "Common-mode rejection ratio: how strongly an input rejects common-mode signals, in dB."
+    "def": "The duration of audio carried in one packet; 1 ms at 48 kHz is 48 samples per channel.",
+    "term": "Packet time"
    },
    {
-    "term": "Impedance-balanced output",
-    "def": "An output driving one leg while the other has matching impedance to ground but no signal."
+    "def": "A switch feature that sends multicast streams only to ports that have asked for them, instead of flooding every port.",
+    "term": "IGMP snooping"
    },
    {
-    "term": "DI box",
-    "def": "A device converting a high-impedance unbalanced source to a low-impedance balanced output."
+    "def": "An AES interoperability standard (2013) for audio over IP using RTP over UDP and PTPv2, which lets different vendors' systems exchange streams.",
+    "term": "AES67"
    },
    {
-    "term": "Ground lift",
-    "def": "A switch that breaks the shield connection between input and output grounds to stop ground-loop hum."
+    "def": "IEEE 802.3az power saving that idles links between packets; it can disturb PTP timing and should be turned off on audio networks.",
+    "term": "Energy Efficient Ethernet"
    }
-  ]
+  ],
+  "title": "Audio over IP: clocks, latency and multicast in Dante and AES67",
+  "topic": "Live sound"
  },
  "quiz": {
   "questions": [
    {
-    "level": "advanced",
-    "topic": "Impedance",
-    "q": "A passive DI has a 12:1 step-down transformer. By roughly how much does it reduce the signal voltage?",
-    "options": [
-     "About 10.8 dB",
-     "About 12 dB",
-     "About 43.2 dB",
-     "About 21.6 dB"
-    ],
-    "answer": 3,
-    "explain": "Voltage ratio is 12, and 20·log10(12) ≈ 21.6 dB. Using 10·log gives 10.8 dB, and confusing the turns ratio with the impedance ratio gives 43.2 dB."
-   },
-   {
-    "level": "advanced",
-    "topic": "Impedance",
-    "q": "An instrument with a 20 kΩ source impedance drives 10 m of cable with 150 pF per metre. Treating it as a simple RC low-pass, roughly where is the −3 dB point?",
-    "options": [
-     "About 53 kHz",
-     "About 5.3 kHz",
-     "About 530 Hz",
-     "About 16 kHz"
-    ],
     "answer": 1,
-    "explain": "C = 10 × 150 pF = 1.5 nF, and f = 1/(2π × 20,000 × 1.5×10⁻⁹) ≈ 5.3 kHz. That audible roll-off is why long unbalanced instrument cables sound dull."
-   },
-   {
+    "explain": "One channel is 48,000 × 24 = 1.152 Mb/s, so 64 channels is about 73.7 Mb/s. Headers add more, which is why 64 channels does not fit comfortably on a 100 Mb/s link.",
     "level": "advanced",
-    "topic": "Gain staging",
-    "q": "How many dB higher is professional line level (+4 dBu) than consumer line level (−10 dBV)?",
     "options": [
-     "About 2.2 dB",
-     "About 11.8 dB",
-     "About 14 dB",
-     "About 16.2 dB"
+     "About 3.1 Mb/s",
+     "About 74 Mb/s",
+     "About 590 Mb/s",
+     "About 37 Mb/s"
     ],
-    "answer": 1,
-    "explain": "−10 dBV = −10 + 2.2 = −7.8 dBu, so the gap is 4 − (−7.8) ≈ 11.8 dB. Subtracting the numbers directly gives 14 dB and ignores the different references."
+    "q": "Ignoring packet headers, roughly how much payload bandwidth do 64 channels of 48 kHz, 24-bit audio need?",
+    "topic": "Audio networking"
    },
    {
-    "level": "intermediate",
-    "topic": "Balanced lines",
-    "q": "How is an active DI box usually powered?",
-    "options": [
-     "By phantom power from the mic preamp or by an internal battery",
-     "By the instrument's pickup signal",
-     "By the speaker output of the amp",
-     "It needs no power at all"
-    ],
-    "answer": 0,
-    "explain": "An active DI contains an amplifier and needs power, normally phantom or a battery. A passive DI uses only a transformer."
-   },
-   {
-    "level": "intermediate",
-    "topic": "Synthesis",
-    "q": "Which carrier-to-modulator ratio gives an inharmonic, bell-like FM spectrum?",
-    "options": [
-     "1:1.414",
-     "1:1",
-     "1:2",
-     "2:1"
-    ],
-    "answer": 0,
-    "explain": "Non-integer ratios put sidebands at frequencies that are not multiples of a common fundamental. Integer ratios give harmonic spectra."
-   },
-   {
-    "level": "intermediate",
-    "topic": "Gain staging",
-    "q": "Which quantities use 20·log10 rather than 10·log10 when expressed in decibels?",
-    "options": [
-     "Power and intensity",
-     "Power and voltage",
-     "Voltage and sound pressure",
-     "Intensity and sound pressure"
-    ],
-    "answer": 2,
-    "explain": "Power and intensity are proportional to the square of voltage or pressure, so 20·log for field quantities gives the same dB change as 10·log for power."
-   },
-   {
-    "level": "basic",
-    "topic": "Balanced lines",
-    "q": "How many signal conductors does a balanced audio line use, not counting the shield?",
-    "options": [
-     "One",
-     "Three",
-     "Two",
-     "Four"
-    ],
-    "answer": 2,
-    "explain": "A balanced line has hot and cold conductors plus a shield. Star-quad cable uses four wires, but they are paired into two conductors."
-   },
-   {
-    "level": "basic",
-    "topic": "EQ & filters",
-    "q": "Why does a linear-phase EQ add latency?",
-    "options": [
-     "Its symmetric impulse response needs samples from before and after each point, so the output must be delayed",
-     "It runs at a higher sample rate internally",
-     "It uses analogue modelling, which is slow to compute",
-     "It waits for the next audio buffer to check for clipping"
-    ],
-    "answer": 0,
-    "explain": "A linear-phase filter's impulse response extends equally before and after its centre. To produce the 'before' part, the plugin has to hold the signal back by half the filter length."
-   },
-   {
-    "level": "basic",
-    "topic": "Psychoacoustics",
-    "q": "What is it called when a loud sound makes a quieter sound at a nearby frequency inaudible?",
-    "options": [
-     "Phase cancellation",
-     "The precedence effect",
-     "The proximity effect",
-     "Masking"
-    ],
     "answer": 3,
-    "explain": "Masking is a hearing effect: the quieter sound is still in the signal, but the ear cannot detect it. Phase cancellation, by contrast, physically removes energy from the signal."
+    "explain": "64 ÷ 48,000 = 1.33 ms. The first notch is where the delay is half a period: f = 1 ÷ (2 × 0.00133) ≈ 375 Hz. 750 Hz is where the delay equals a full period and the signals add.",
+    "level": "advanced",
+    "options": [
+     "750 Hz",
+     "48 Hz",
+     "187.5 Hz",
+     "375 Hz"
+    ],
+    "q": "A parallel plugin path adds 64 samples of uncompensated latency at 48 kHz and is summed with the dry signal at equal level. Where is the first comb-filter notch?",
+    "topic": "Phase & polarity"
+   },
+   {
+    "answer": 0,
+    "explain": "The tone sits 18 − 4 = 14 dB below the clipping point, so it reads −14 dBFS. −18 dBFS would be 0 dBu on this calibration.",
+    "level": "advanced",
+    "options": [
+     "−14 dBFS",
+     "−18 dBFS",
+     "−22 dBFS",
+     "+14 dBFS"
+    ],
+    "q": "A converter is calibrated so that 0 dBFS equals +18 dBu. What does a +4 dBu line-up tone read on its meter?",
+    "topic": "Gain staging"
+   },
+   {
+    "answer": 2,
+    "explain": "EEE idles the link between packets to save power. The wake-up delay varies, which upsets PTP's delay measurements and can make audio packets arrive late.",
+    "level": "intermediate",
+    "options": [
+     "It limits links to 100 Mb/s",
+     "It blocks multicast traffic",
+     "Its port sleep and wake cycles delay packets and disturb PTP clock timing, which can cause dropouts",
+     "It encrypts packets, so audio devices cannot read them"
+    ],
+    "q": "Why is Energy Efficient Ethernet usually turned off on switches carrying Dante or AES67?",
+    "topic": "Audio networking"
+   },
+   {
+    "answer": 1,
+    "explain": "1 ms at 48,000 samples per second is 48 samples. At 96 kHz the same packet time would carry 96 samples.",
+    "level": "intermediate",
+    "options": [
+     "1",
+     "48",
+     "96",
+     "1,024"
+    ],
+    "q": "AES67 requires support for a 1 ms packet time. At 48 kHz, how many samples per channel does each packet carry?",
+    "topic": "Audio networking"
+   },
+   {
+    "answer": 3,
+    "explain": "The signal is 12 dB over threshold; at 4:1 only 3 dB of that remains, so the output is −20 + 3 = −17 dBFS, which is 9 dB of gain reduction.",
+    "level": "intermediate",
+    "options": [
+     "−14 dBFS",
+     "−20 dBFS",
+     "−2 dBFS",
+     "−17 dBFS"
+    ],
+    "q": "A hard-knee compressor has a threshold of −20 dBFS and a 4:1 ratio. A steady signal enters at −8 dBFS. What is the output level, with no makeup gain?",
+    "topic": "Compression"
+   },
+   {
+    "answer": 0,
+    "explain": "PTP (Precision Time Protocol) synchronises clocks over the network. Addressing is done by DHCP or link-local addressing, and the audio itself is sent uncompressed.",
+    "level": "basic",
+    "options": [
+     "Gives every device the same clock, so they sample and play out in sync",
+     "Compresses the audio to save bandwidth",
+     "Assigns IP addresses to devices",
+     "Encrypts the audio streams"
+    ],
+    "q": "What does PTP do on an audio network?",
+    "topic": "Audio networking"
+   },
+   {
+    "answer": 2,
+    "explain": "Proximity effect comes from pressure-gradient operation, and a figure-8 is a pure pressure-gradient design. A pressure (omni) capsule shows essentially none.",
+    "level": "basic",
+    "options": [
+     "Omnidirectional",
+     "Wide cardioid",
+     "Figure-8",
+     "Boundary (PZM)"
+    ],
+    "q": "Which polar pattern shows the strongest proximity effect?",
+    "topic": "Microphones"
+   },
+   {
+    "answer": 1,
+    "explain": "EBU R128 sets −23 LUFS integrated with a maximum true peak of −1 dBTP. Some broadcasters and streaming services ask for −2 dBTP or lower, so always check the spec.",
+    "level": "basic",
+    "options": [
+     "0 dBTP",
+     "−1 dBTP",
+     "−3 dBTP",
+     "−6 dBTP"
+    ],
+    "q": "What maximum true-peak level does EBU R128 set for programme delivery?",
+    "topic": "Loudness"
    }
   ]
  }

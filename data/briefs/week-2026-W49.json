@@ -1,0 +1,342 @@
+{
+ "craft": {
+  "body": "This week's biggest location-sound news was about data, not audio: mix automation stored in the WAV, cloud dailies straight from the cart, and collecting societies fining promoters for missing paperwork. The file you hand over is now judged on what it carries as much as how it sounds.\n\nFill in scene, take, track names and notes on the recorder, not afterwards. Keep cue sheets and setlists filed with the session. Editors, post houses and rights bodies all work from that information, and the engineer whose files arrive complete is the one they call again.",
+  "title": "Treat metadata as part of the recording"
+ },
+ "generated": "2026-12-07T07:20:00+01:00",
+ "headline": "Mix moves ride inside the file",
+ "items": [
+  {
+   "cat": "post",
+   "date": "2026-12-02",
+   "deep": "Until now, a production mix track was final the moment it was printed. If you rode a boom late or forgot to unmute a lav, the only fix was for the dialogue editor to rebuild that moment from the isos. With v12 the recorder keeps a record of your moves alongside the audio, so you can fix one bad move after wrap and send post a corrected mix without touching the isos.\n\nThis is not a full DAW-style automation system. The edit happens in Wave Agent X, not on the recorder, and the reports so far don't say how the data is stored in the WAV or whether other tools can read it. Treat it as a Sound Devices workflow until other software supports it.\n\nThe smaller items help too. Named Dante and USB outputs reduce patching mistakes when an 888 feeds a camera or a DAW. The fix for the 'Problem with SD1/SD2 during record' warning matters on long days with many multi-file takes.",
+   "free": true,
+   "signal": 3,
+   "source": "Newsshooter",
+   "take": "Firmware v12.00 for the 833, 888 and Scorpio adds Mix Automation: with it switched on in the Rec/Play menu, every fader and pan move is stored in the recorded file. Wave Agent X v1.01 can play the moves back, edit single moves and export a revised production mix. The update also adds cloud upload through Viviana Cloud VC2, background copy to a USB stick, custom Dante and USB output names, and USB timecode jam to an Astral Mini Plus. The firmware and Wave Agent X are free.",
+   "title": "Sound Devices 8-Series v12 records mix automation inside the WAV",
+   "todo": "Before a shoot, test v12 on a spare card: record a take with a few moves, edit one in Wave Agent X and check the exported mix lines up with the isos in your editor.",
+   "url": "https://www.newsshooter.com/2026/12/02/sound-devices-8-series-v12-00-firmware-update/"
+  },
+  {
+   "cat": "live",
+   "date": "2026-12-04",
+   "deep": "Spectera already carries many mic and IEM channels in one wideband carrier with bidirectional control. Until now, getting that audio into a broadcast IP plant usually meant going through Dante or another conversion box first. A base station that talks ST 2110 and AES67 directly means the wireless can sit on the same network as the cameras and console, with a shared clock and fewer boxes in the signal chain.\n\nThe report names the product but gives no specs, price or delivery date. ST 2110 brings its own demands: PTP timing, network switches set up for multicast, and SDP files for each stream. It is not plug and play, and it does not fix RF coordination.\n\nFor OB and studio broadcast work this is the direction to plan for. The same stand also shows SoundBase's Harmony beta, which puts stage plots, I/O lists and live RF and level data in one app.",
+   "signal": 3,
+   "source": "StageReport",
+   "take": "Sennheiser will show a new Spectera Base Station ZMAN at Hamburg Open on 20–21 January 2027 (Hall B6, stand B6.213). It connects the Spectera digital wideband wireless system to SMPTE ST 2110 production setups, with Ravenna and AES67 for audio over IP. Price and ship date were not given.",
+   "title": "Sennheiser's Spectera gets a base station for ST 2110 plants",
+   "todo": "If you do broadcast or OB work with Spectera, ask your rental house or Sennheiser contact when the ZMAN ships and whether it needs a firmware update on existing base stations.",
+   "url": "https://www.stagereport.de/business/58370-sennheiser-zeigt-spectera-auf-der-hamburg-open-2027/"
+  },
+  {
+   "cat": "ai",
+   "date": "2026-12-04",
+   "deep": "Until now the large platforms have mostly labelled AI music or limited how it is recommended. This is the first time one of the biggest payers has split the money: human-made work shares the subscription pool, and fully synthetic tracks do not. It follows Tidal's move to remove fully AI-generated tracks from 9 December.\n\nThe open question is how YouTube will decide what counts as fully AI. Most commercial records now involve some AI tool somewhere (stem separation, pitch correction, mastering assistants), so the line will be drawn by policy and by detection systems, not by engineers.\n\nFor anyone who records, mixes or produces for clients, proof of human work starts to carry a cash value. Session files, stems, track sheets and credits are the evidence a label or distributor will ask for if a release is flagged. The voice-detection part also matters for session singers and voice artists whose sound is easy to clone.",
+   "signal": 3,
+   "source": "The Outpost (reporting Axios and The Hollywood Reporter)",
+   "take": "YouTube will leave fully AI-generated tracks out of the royalty pool funded by Premium and YouTube Music subscriptions, according to reports of an Axios story. Such tracks can still earn from ads. YouTube is also adding singing voice to its likeness-detection tool, so artists who opt in can flag AI imitations and ask for removal. No start date or definition of 'fully AI-generated' has been published.",
+   "title": "YouTube stops paying subscription royalties on fully AI-generated music",
+   "todo": "Keep session files, raw takes and dated credits for every release you work on; they are your evidence if a track is challenged as AI.",
+   "url": "https://theoutpost.ai/news-story/youtube-cuts-ai-music-out-of-royalties-but-stops-short-of-a-ban-34638/"
+  },
+  {
+   "cat": "industry",
+   "date": "2026-12-02",
+   "deep": "Under article 23 of Legislative Decree 35/2017, organisers must report the works performed to every collecting body that represents rights in them, not only SIAE, and do it within 90 days of the event. Since the market opened, Soundreef (and its LEA management body) represents a slice of the Italian repertoire, so a SIAE-only routine no longer meets the rule.\n\nThis is the first time we have seen AGCOM put a real number on that obligation. It is the organiser who is fined, not the engineer, but setlists usually come from the band, the stage manager or the FOH desk, and small promoters often lean on the technical crew to fill in the paperwork.\n\nIf you run festivals, corporate events or club nights in Alto Adige where you also handle production paperwork, make sure the organiser knows which societies the artists belong to and keep a dated setlist from the show. That record protects everyone if a report is later questioned.",
+   "signal": 3,
+   "source": "All Music Italia",
+   "take": "Italy's communications regulator fined an event organiser €60,000 (delibera 245/26/CONS of 21 October) for not sending borderò to Soundreef for events between August 2024 and August 2025. The fine is three times the legal minimum, and the company also received a formal warning. Dealing only with SIAE was treated as an aggravating factor.",
+   "title": "AGCOM fines an Italian promoter €60,000 for skipping Soundreef setlist reports",
+   "todo": "For any event where you hand over setlists, ask the organiser in writing who is filing borderò with SIAE and Soundreef, and keep a dated copy of the setlist.",
+   "url": "https://www.allmusicitalia.it/discografia/agcom-soundreef-sanzione-bordero.html"
+  },
+  {
+   "breakthrough": true,
+   "cat": "hearing",
+   "date": "2026-12-01",
+   "deep": "The standard model, from von Békésy's Nobel-winning work, is a place code: each frequency peaks at its own spot along the basilar membrane, high at the base and low at the apex. This study suggests that at the low-frequency apex the picture is different, with broad, near-simultaneous motion across distant regions. The improved denoising is what made those tiny apical movements measurable.\n\nThe limits matter. These are guinea pigs, not humans, and the write-ups don't give sample size, the frequencies tested or the vibration amplitudes. It doesn't overturn place coding at mid and high frequencies.\n\nFor engineers, the relevance is indirect but real. Our ideas about low-frequency masking, pitch in the bass and why low mids smear together come from the place model. Cochlear-implant processing also assigns low frequencies to apical electrodes on that basis. If the apex filters differently, future masking models and implant coding strategies may change, and so could advice on mixing for listeners with implants.",
+   "signal": 2,
+   "source": "Hearing Review",
+   "take": "An OHSU-led team with Linköping, Michigan and the University of Washington measured vibration at the apex of guinea-pig cochleae using optical coherence tomography with new denoising. Low-frequency sound moved several widely separated sites almost at once, often in sync, instead of peaking at one place. The paper is in Science Advances and extends the group's 2022 work.",
+   "title": "The cochlea's low end may not use a simple place map",
+   "url": "https://hearingreview.com/inside-hearing/research/study-challenges-long-standing-model-of-how-the-inner-ear-processes-low-frequency-sound"
+  },
+  {
+   "breakthrough": true,
+   "cat": "science",
+   "date": "2026-11-30",
+   "deep": "Earlier work showed people can hear material and size in a sound. What is new here is evidence that the brain uses learned knowledge of how real objects ring to separate several physical causes at once: the weight of what fell and the thing it hit, or whether an object is damped by a hand. The large impulse-response set lets the team control exactly which statistics a sound follows. No participant numbers or accuracy figures are given in MIT's summary.\n\nFor Foley and sound design the message is concrete. An impact sells weight and contact only if its resonances and decay sit inside the range of real objects. Heavy pitch shifting, mismatched layers or synthetic tails that no physical object could produce can make a hit read as 'wrong' even when it is loud and punchy.\n\nThe method is also a recipe: driving objects with a contact transducer and recording their impulse responses is a practical way to build your own impact and resonance library.",
+   "signal": 2,
+   "source": "MIT News",
+   "take": "Josh McDermott's lab at MIT measured the impulse responses of more than 400 everyday objects, exciting each one with a contact speaker and recording the result, then synthesised impact sounds from that data. Listeners could usually tell which of two dropped balls was heavier, even when they landed on different surfaces, and whether a struck object was resting on a table or held in someone's hands. When the synthetic sounds were drawn from statistics unlike the real world, performance on both tasks dropped sharply. The paper is in PNAS; MIT's summary came out on 30 November.",
+   "title": "MIT: listeners read weight from impact sounds, but only if the physics is right",
+   "todo": "Before signing off a designed impact, A/B it against a plain recording of a similar object on a similar surface and check that weight and contact still read.",
+   "url": "https://news.mit.edu/2026/sound-intuition-how-we-infer-objects-create-sounds-1130"
+  },
+  {
+   "cat": "post",
+   "date": "2026-12-02",
+   "deep": "Professional lavs have used electret capsules for decades. A MEMS capsule is a silicon diaphragm made with semiconductor processes, which is why a maker can promise half-a-decibel matching from one unit to the next. With electrets, matching two lavs for a two-hander or a double usually means sorting by ear or paying for selected pairs.\n\nThe L1 was shown at NAB in April; this is the shipping announcement. For now it only fits the DSSM. TA5 high- and low-sensitivity versions, and versions for other brands' transmitters including TA4, are promised for early 2027. The noise and SPL figures are the maker's; how the capsule sounds under clothing, and how it handles rustle, will only be clear once mixers have used it on real shows.\n\nThe interest for production sound is practical: lavs that match across a cast, survive rain and water scenes, and take a scream without clipping the capsule.",
+   "signal": 2,
+   "source": "Lectrosonics release via Clubalicious",
+   "take": "Lectrosonics' sub-miniature lav, built around Infineon's Sonaura MEMS capsule, is shipping in two versions wired for the DSSM transmitter: mic only (L1-BK-LMO-DS-N) or with an accessory kit (-K). The company says units are matched within 0.5 dB in sensitivity and response, and quotes 83 dB SNR, 11 dBA self-noise and up to 135 dBA SPL in the DSSM's dual-sensitivity mode. The mic keeps working when submerged, and with the IP57 DSSM the whole rig is watertight. No price was given.",
+   "title": "Lectrosonics L1 MEMS lavalier is now shipping",
+   "todo": "Before planning the L1 for loud or wet scenes, ask your dealer for the price and confirm that the 135 dBA figure needs the DSSM's dual-sensitivity mode.",
+   "url": "https://clubalicious.com/lectrosonics-launches-l1-sub-miniature-lavalier"
+  },
+  {
+   "cat": "ai",
+   "date": "2026-12-03",
+   "deep": "Koda first sued Suno in Copenhagen in November 2025. What is new is cross-border cooperation: a UK collecting society is putting its repertoire into a Danish case, not starting its own. The case rests on outputs that are close to well-known songs, as well as on what went into the training data. Similar output can be shown to a judge; training data is harder to prove.\n\nThere is no ruling, and the article does not say what damages or orders are sought. Even so, European societies are steadily building case law through the courts. That will decide whether AI music firms have to license through collecting societies such as SIAE, and so whether any money flows back to composers and producers.\n\nFor engineers who write or produce, this sits next to the Udio and Suno cases in the US. The European route is moving through society-led suits rather than label deals.",
+   "signal": 2,
+   "source": "Music Business Worldwide",
+   "take": "PRS for Music is adding works by its members to the evidence in Danish society Koda's copyright case against Suno, now before Denmark's Eastern High Court. The works cited include 'Take On Me', 'Fix You', 'Wonderwall' and 'Last Christmas'. A musicological report in the case says one Suno output is clearly a reproduction of 'Take On Me'. MBW's headline says PRS joins the suit; the body describes it as adding evidence.",
+   "title": "PRS adds UK songs to Koda's case against Suno in Denmark",
+   "todo": "If you write or produce for clients, keep dated session files and stems; they are your proof of human authorship if a dispute ever turns on it.",
+   "url": "https://www.musicbusinessworldwide.com/prs-joins-kodas-copyright-lawsuit-against-suno-in-denmark-citing-music-by-a-ha-coldplay-oasis-and-wham/"
+  },
+  {
+   "cat": "ai",
+   "date": "2026-12-01",
+   "deep": "Today the EU framework mostly deals with the input side: text-and-data-mining exceptions with an opt-out, and transparency duties under the AI Act. A right attached to output would be a different model, closer to a private-copying levy than to a licence for training. It would also require companies offering models in the EU to show compliance with EU copyright law wherever the model was trained, and Germany wants opt-outs that are easier to make and to check.\n\nThe background is GEMA's win against Suno at the Munich Regional Court in July; MBW notes damages are not yet set and Suno is weighing an appeal. The dpa report itself names no company.\n\nThis is a proposal, not law. If something like it is adopted, SIAE and other societies would become the channel for AI income, and the choices you make now about training opt-outs in library, publishing and session contracts could decide whether you are paid.",
+   "signal": 2,
+   "source": "Music Business Worldwide",
+   "take": "According to a dpa report relayed by Music Business Worldwide, Germany's submission to the European Commission's copyright consultation proposes a new EU-wide remuneration right. AI providers would pay at the point where content that competes with human work is generated, and the money would flow through collecting societies. Only rightsholders who let their works be used for training free of charge would be paid. Germany and 13 other member states asked the Commission on 20 November for copyright rules for the AI era; a copyright package is expected in the second quarter of 2027.",
+   "title": "Germany asks the EU for a payment right on AI-generated output",
+   "todo": "Check your library, publishing and session contracts for any clause on AI training or opt-outs, and keep a record of what you agreed.",
+   "url": "https://www.musicbusinessworldwide.com/germany-calls-on-eu-to-make-ai-companies-like-suno-pay-rightsholders-for-ai-generated-music-report/"
+  },
+  {
+   "cat": "live",
+   "date": "2026-12-04",
+   "deep": "The AR2412 and AR84 have been standard stage boxes on SQ, Qu and older A&H systems for more than a decade, and they run at 48 kHz. The GX2412 connects to the mixer on one cable and has two DX ports, so you can hang up to four more expanders off it. Those ports can also feed the ME personal monitor system from Avantis, SQ and Qu.\n\nFor rental companies this means a fleet decision. Existing AR stock still works, but a 96 kHz system needs 96 kHz I/O throughout. Expect AR boxes to drop in second-hand value as the new range ships.\n\nFor freelance FOH work, check rider compatibility. A venue or hire company quoting an SQ or Avantis with 'stage box' may now send either generation, and mixing AR and GX/DX units depends on the console's sample rate and port types.",
+   "signal": 2,
+   "source": "ProSoundWeb",
+   "take": "Allen & Heath announced the GX2412 (3U, 24 mic preamps and 12 line outputs), the DX168-R (2U, 16 in and 8 out, with redundant and cascade links) and the DX84 (1U, 8 XLR in and 4 out). All run at 96 kHz and work with dLive, Avantis, SQ, Qu and AHM processors. The company calls them the 96 kHz replacement for the long-running AR2412 and AR84 boxes. No prices or ship dates were given.",
+   "title": "Allen & Heath adds three 96 kHz expanders to replace the AR2412 and AR84",
+   "todo": "If you advance shows on A&H desks, ask the hire company which expander generation and sample rate they are supplying before you build the show file.",
+   "url": "https://www.prosoundweb.com/allen-heath-adds-three-expanders-to-everything-i-o-ecosystem/"
+  },
+  {
+   "cat": "industry",
+   "date": "2026-11-30",
+   "deep": "The report says Willich staff had been setting up a works council, and that Behringer had earlier threatened to close the branch over it. MusicRadar places the move alongside earlier Music Tribe closures, including TC Electronic and TC Helicon in Aarhus and Lab.gruppen's Swedish factory, and quotes Uli Behringer writing on LinkedIn that the company of the future may have no employees.\n\nNothing is confirmed about what happens to X32 and Wing development, firmware or support. These desks sit in a huge share of clubs, theatres, churches, rental stock and small broadcast rooms, so the question is practical, not gossip.\n\nIf you run or spec Wing or X32 systems, the useful response is boring: archive current firmware, editors and show files, note which version each desk runs, and keep an eye on official release notes over the next months rather than forum rumours.",
+   "signal": 2,
+   "source": "MusicRadar",
+   "take": "German site Amazona reports that Behringer has closed its Willich development office, open for 37 years, and laid off most of the staff there. The team worked on mixing consoles including the X32 and Wing, personal monitoring and digital stageboxes. MusicRadar, which relayed the report, says it has asked Behringer for comment; no reply is reported.",
+   "title": "Behringer reportedly shuts its German development centre in Willich",
+   "todo": "Archive the current X32/Wing firmware, editor software and your show files somewhere you control, with version numbers noted.",
+   "url": "https://www.musicradar.com/music-tech/behringer-reportedly-shuts-down-its-german-development-centre-lays-off-employees"
+  },
+  {
+   "cat": "post",
+   "date": "2026-12-02",
+   "deep": "Most post tools stop at 3rd-order ambisonics (16 channels). Native 6th and 7th order in a mainstream editor means very high-order recordings can be edited and rendered without a specialist tool, though few delivery formats use orders that high.\n\nThe point release also fixes everyday issues: iPhone spatial audio importing as four mono tracks, Auto Sync Audio with paired mono L/R files, clip EQ conflicts, ripple-delete of silence when transitions overlap, ASIO problems on Windows, and a hang when trimming clips that use Voice Isolation.",
+   "signal": 2,
+   "source": "CineD",
+   "take": "Resolve Studio now supports the Blackmagic Ambisonic Microphone, which uses 108 MEMS capsules, encodes 7th-order ambisonics internally and sends 64 channels over one USB-C cable. Studio adds 6th-order (49 channels) and 7th-order (64 channels) ambisonics and reads higher-order files in CAF. Both free and Studio versions now handle up to 2,048 audio bus channels.",
+   "title": "Resolve 21.2.1 adds 7th-order ambisonics and 2,048 audio buses",
+   "url": "https://www.cined.com/davinci-resolve-21-2-1-released-ambisonic-microphone-support-2048-audio-buses-panasonic-v-log-rw2/"
+  },
+  {
+   "cat": "industry",
+   "date": "2026-12-02",
+   "deep": "Earlier this autumn we covered the ballot. The result makes these terms binding for UK film and TV made under Pact agreements from 2027. The deal also limits selling performers' data for AI training, cuts the use period from 15 to 10 years, and raises streaming use fees by 3 percentage points.\n\nOne open question matters for sound: Voice Over Herald reports that Equity has not confirmed whether the replica clauses cover a performer's voice on its own. Voice artists under these agreements could vote, but the exact scope for voice-only cloning is still unclear.\n\nFor post sound the practical effect is on ADR, loop group and dialogue repair. If you use an AI voice tool to fix or extend a line from a performer on a Pact production, the production will need that performer's consent for this production, and the use will be paid. Dialogue editors should not assume a general release in the actor's contract covers it.",
+   "signal": 2,
+   "source": "Voice Over Herald",
+   "take": "Equity's featured artists voted 98% in favour on a 66% turnout, and stunt performers 88% on 70%. The agreement covers productions budgeted from 1 January 2027 for three years. Digital replicas need consent for each production, blanket consent is not allowed, performers are paid both for making and for using a replica, and they get 48 hours' notice before a scan.",
+   "title": "UK performers ratify the Equity–Pact deal with AI replica consent",
+   "todo": "On UK jobs from 2027, ask production in writing whether AI voice consent exists for each cast member before using any voice-cloning or regeneration tool on dialogue.",
+   "url": "https://www.voiceoverherald.com/equity-pact-deal-accepted-98-percent-ai-protections-voiceover/"
+  },
+  {
+   "cat": "post",
+   "date": "2026-12-04",
+   "deep": "Its main point is that a zero-lag correlation meter tells you little about how wide a mix sounds. What you perceive depends on the similarity at the two ears, within an interaural lag window of about a millisecond. Each method fails differently. Haas offsets pull the image sideways on headphones and comb-filter when summed to mono. All-pass networks keep the magnitude response flat but can smear transients. Modulation suits pads but blurs attacks.\n\nThe piece also names tools: the Penteo Pro+ v8 upmixer, Eventide Immersive Micro-Pitch, and Blackmagic's 108-capsule, seventh-order ambisonic mic used as a physical decorrelator. Its low-end advice is to keep the sub anchored at the front and high-pass ambience returns.\n\nFor film and music Atmos deliveries this is a ready-made QC routine. Dialogue and centre elements stay coherent, wide beds stay decorrelated, and every version (speakers, binaural, stereo downmix, mono) gets checked before delivery.",
+   "signal": 2,
+   "source": "Production Expert",
+   "take": "Production Expert ran a practical guide to decorrelation for Atmos and binaural work. It compares Haas delays of about 5–30 ms, all-pass networks, modulation and complementary filtering, and covers Dolby's Off, Near, Mid and Far binaural render modes. The author's rule is to keep key sources coherent and decorrelate only what surrounds them.",
+   "title": "Decorrelation in immersive mixes: what survives headphones and mono",
+   "todo": "Add a mono and a stereo fold-down check of your wide beds to your Atmos QC list, and listen for comb filtering on anything widened with short delays.",
+   "url": "https://www.production-expert.com/production-expert-1/understanding-practical-decorrelation-workflows-for-the-immersive-mixer"
+  },
+  {
+   "cat": "plugins",
+   "date": "2026-12-01",
+   "deep": "Note-level polyphonic editing has been the territory of Melodyne's paid editions for years. PitchNet offers two render engines: an AI resynthesis engine for larger corrections, running on the Apple Neural Engine or GPU on Mac and on the GPU via DirectML on Windows, and a classic DSP engine that runs on the CPU only. Breaths and consonants keep their original audio, and sibilance can be reduced per note.\n\nThe announcement does not name the open-source licence, and a 1.0 release has not yet been tested on real sessions by many users. Resynthesis can sound different from the source, so judge it on exposed material before trusting it on a lead vocal.\n\nFor dialogue and music editors it is worth a test now: free AAX plus ARA in three major DAWs, and a Linux build, is unusual for a tool in this class.",
+   "free": true,
+   "signal": 1,
+   "source": "KVR Audio",
+   "take": "Session Loops has released PitchNet 1.0, a free and open-source pitch editor for vocals and polyphonic audio. It splits chords, strums and string parts into notes that can be re-pitched, re-timed, re-levelled or muted, with per-note drift, vibrato, formant and level controls, a Chord Track and MIDI in and out. It runs as standalone, VST3 and AAX on Windows; standalone, VST3, AU and AAX on macOS; and standalone and VST3 on Linux, with ARA in Logic Pro, Cubase and Studio One and a capture mode elsewhere.",
+   "title": "PitchNet 1.0: a free, open-source polyphonic pitch editor",
+   "todo": "Run PitchNet and your current tuner on the same exposed vocal and one polyphonic guitar stem, and compare artefacts with both engines.",
+   "url": "https://www.kvraudio.com/news/session-loops-releases-pitchnet-1-0-with-polyphonic-tuning-support-70298"
+  },
+  {
+   "breakthrough": true,
+   "cat": "hearing",
+   "date": "2026-12-05",
+   "deep": "OTOF deafness is unusual: the hair cells are present, but they cannot release the signal to the auditory nerve because the protein otoferlin is missing. Gene therapy delivers a working copy of the gene to the inner hair cells. That is why this form of hereditary deafness was the first target. Earlier trials in China, the UK and the US reported that some children went from no hearing to measurable hearing.\n\nThe programme gives no outcome data and no patient count. This case shows the therapy is reaching children at more trial sites. It does not show how well it works. OTOF mutations cause only a small share of congenital deafness, so this is not a general cure.\n\nNoise-induced hearing loss, the risk for engineers, damages the hair cells themselves. That is a much harder problem, and gene therapy does not offer a route back from it yet.",
+   "signal": 1,
+   "source": "WJCT News 89.9",
+   "take": "A Jacksonville public-radio health programme reports that a 4-year-old treated at Nemours Children's Health is the first child in the US to receive Otarmeni. It is an experimental gene therapy for deafness caused by OTOF mutations, given by infusion into the cochlea. Nemours is one of nine US sites in the CHORD trial.",
+   "title": "First US child receives the OTOF gene therapy Otarmeni",
+   "url": "https://news.wjct.org/show/whats-health-got-to-do-with-it/2026-12-05/experimental-gene-therapy"
+  },
+  {
+   "cat": "live",
+   "date": "2026-11-30",
+   "deep": "The useful number here is the gap: roughly 30 dB between the audience and the nearest homes, planned in prediction software before anything was flown. That is the job on most urban open-air shows now. Coverage and off-site level are two outputs of the same design, and the tools for both are the same: array vertical control, delay towers that let the mains run quieter, and cardioid subs to cut energy behind the stage.\n\nDelay towers at 95 m are a classic trade. They keep the far audience loud without driving the mains harder, which would push more energy into the neighbourhood, but they need correct timing so the image stays on the stage. The article gives sub models (SXH218 and SXC118) but not cardioid layouts for the main field, so treat it as a reference for the approach rather than a copyable rig.\n\nFor anyone pitching festival or civic events, being able to show predicted off-site levels in a planning meeting now wins work.",
+   "signal": 1,
+   "source": "ProSoundWeb",
+   "take": "Rental firm dBS Solutions covered two nights of about 100,000 visitors in a 170 × 240 m site with Martin Audio, designed in DISPLAY 3. Mains were 10 WPL per side with a centre hang, plus two delay towers of WPC at 95 m. The stated targets were the mid-to-upper 90s dBA in the audience and the mid-to-upper 60s dBA at the nearest noise-sensitive homes.",
+   "title": "Battersea Park fireworks: loud in the park, quiet at the neighbours",
+   "todo": "On your next outdoor show, model the nearest sensitive property as a listening plane in your prediction software, not just the audience area.",
+   "url": "https://www.prosoundweb.com/martin-audio-delivers-coverage-at-battersea-park-fireworks-in-london/"
+  },
+  {
+   "cat": "post",
+   "date": "2026-12-03",
+   "deep": "Most mixers still hand off dailies by pulling cards, copying on a laptop and uploading at wrap. Cloud 2 does those steps on the cart as the day goes on, with checksums and format changes built in. Coming the day after Sound Devices put mix automation inside the WAV, it shows how much of the production-to-post pipeline now happens on set.\n\nThe automatic conversions are useful and also a risk. Merging monos to polys, cutting bit depth and making MP3s on set changes what post receives, so it has to match what the assistant editor and dialogue editor expect. Also, the battery is a backup to ride through power cuts, not a way to run all day.\n\nFor a freelance mixer, the real value is a verifiable record: checksummed copies and a report that show what left the cart and when. That protects you if media goes missing later down the chain.",
+   "signal": 1,
+   "source": "Newsshooter",
+   "take": "Viviana Sound Solutions' Cloud 2, engineered by Ambient, records, backs up, converts and uploads sound files from the cart. It does instant upload from Sound Devices 833, 888 and Scorpio, and is said to work with most other recorders. Files go to Dropbox, Google Drive, Frame.io, NAS or SSD. It has built-in ZaxConvert, MD5 checksums, 32-to-24 and 24-to-16-bit conversion, mono-to-poly merging, MP3s with timecode and shareable sound reports. It has Wi-Fi 6, Ethernet and a backup battery rated up to 3 hours. Price: €1,299, or €1,599 with a 256GB SSD.",
+   "title": "Viviana Cloud 2 handles cart-to-cloud dailies without a laptop",
+   "todo": "Before turning on any automatic conversion, agree the delivery format (bit depth, poly or mono, naming) with post in writing, and always keep the untouched originals.",
+   "url": "https://www.newsshooter.com/2026/12/03/viviana-cloud-2-all-in-one-audio-data-management-solution/"
+  },
+  {
+   "cat": "ai",
+   "date": "2026-12-02",
+   "deep": "This is the first time what users typed and what the model produced will be examined as evidence in one of the major-label AI cases. Sony is the last major still suing Udio, after UMG settled in October 2025 and Warner in November 2025.\n\nIf prompts like 'in the style of' a named artist line up with outputs close to protected recordings, it strengthens infringement arguments about outputs, not only about training. For anyone using generative music or sound tools on client work, keep a record of prompts and treat outputs that resemble a known recording as a clearance problem.",
+   "signal": 1,
+   "source": "Music Business Worldwide",
+   "take": "Judge Jeannette A. Vargas in the Southern District of New York ordered Udio to produce a sample of its user prompts and outputs by 18 December, replacing an earlier 20 November deadline. A neutral statistician hired by both sides designs the sample. Sony's suits cover 333 recordings and, in a second case, 30,117; Udio argues training is fair use.",
+   "title": "Udio must give Sony a sample of prompt and output logs by 18 December",
+   "url": "https://musicbusinessworldwide.com/udio-ordered-to-hand-sony-music-a-sample-of-its-prompt-and-output-logs-by-december-18"
+  },
+  {
+   "cat": "post",
+   "date": "2026-11-30",
+   "deep": "Overdub and punch-in are unusual on a handheld field recorder, and combined with 32-bit float they make the H6essential a self-contained kit for wild lines, pickups and simple podcast or documentary sessions where no laptop is available.\n\nCineD reports punch-in works once per pass, so this is not a replacement for a DAW. Treat the mixdown as a reference, and keep the separate track files as the deliverable.",
+   "free": true,
+   "signal": 1,
+   "source": "CineD",
+   "take": "Free firmware 4.0 for the Zoom H6essential adds a multitrack mode with five tracks per project: one stereo track for the capsule and four mono tracks for inputs 1 to 4. Tracks are 32-bit float, and the mode adds overdub, punch-in and punch-out, file import and a stereo mixdown to WAV or MP3. Earlier updates added AI noise reduction, app control and SMPTE timecode through the optional TCA-1 adapter.",
+   "title": "Zoom H6essential firmware 4.0 turns the recorder into a five-track multitrack",
+   "todo": "Update a spare unit first and test punch-in and mixdown on a throwaway project before relying on it on a job.",
+   "url": "https://www.cined.com/zoom-h6essential-firmware-4-0-released-multitrack-mode-with-overdub-punch-in-and-32-bit-float-mixdown/"
+  },
+  {
+   "cat": "plugins",
+   "date": "2026-12-02",
+   "deep": "Plugin analysers usually cost money or need a separate measurement setup. Having aliasing and attack/release plots in a free plugin makes it easy to check whether a 'modelled' compressor or saturator aliases at your session rate, or whether two EQs really match.\n\nMeasurement doesn't replace listening, but it does stop you trusting marketing claims about oversampling or analogue behaviour without evidence.",
+   "free": true,
+   "signal": 1,
+   "source": "Bedroom Producers Blog",
+   "take": "Ohlhorst Digital's OD Examer measures frequency and phase response, harmonic distortion and aliasing, dynamics behaviour including attack and release, and shows a scope and live spectrum. It can overlay two plugins on one graph and measure outboard gear through an interface. It runs as VST2, VST3 and AU on Windows, macOS and Linux; the free licence needs a newsletter signup.",
+   "title": "Free: OD Examer measures plugins and outboard for aliasing and distortion",
+   "todo": "Run your three most-used saturators through OD Examer at 48 kHz with and without oversampling and note which ones fold harmonics back below 20 kHz.",
+   "url": "https://bedroomproducersblog.com/2026/12/02/od-examer/"
+  },
+  {
+   "cat": "plugins",
+   "date": "2026-12-04",
+   "deep": "Until now this kind of bench work meant Plugin Doctor, an audio analyser, or REW and a lot of patience. Earlier this week we covered the free OD Examer; VISTA adds compressor timing and reverb decay to the same idea.\n\nThe practical use is checking claims. You can see whether an emulation actually aliases when driven, whether a 'clean' compressor adds harmonics, or how close a plugin gets to the hardware unit you own.\n\nMeasurements are not taste. A plugin that measures 'wrong' can still be the right choice. But knowing which processors in your chain fold distortion back into the audio band helps when a mix sounds harsh and you cannot say why.",
+   "free": true,
+   "signal": 1,
+   "source": "Bedroom Producers Blog",
+   "take": "Acustica Audio released VISTA, a free standalone app that measures plugins (loaded as VST3) and hardware through your interface. It plots EQ response, harmonics and aliasing, compressor attack and release, and reverb impulse responses with decay plots. Expert mode chains up to six processors in each of two chains and runs automated sweeps. It exports PNG, JSON and CSV, on Windows x64 and Apple Silicon Macs only.",
+   "title": "Free: Acustica VISTA measures plugins and outboard on your own bench",
+   "todo": "Run your three most-used saturation or compressor plugins through an aliasing sweep and note which need oversampling turned on.",
+   "url": "https://bedroomproducersblog.com/2026/12/04/acustica-audio-vista-analyzer/"
+  },
+  {
+   "cat": "tech",
+   "date": "2026-12-02",
+   "signal": 1,
+   "source": "TechCrunch",
+   "take": "A new Android 17 feature, rolling out gradually, broadcasts the phone's microphone or a wired headset mic over Auracast, Bluetooth LE's one-to-many audio. Listeners join by QR code or NFC, and Live Captions and translation work alongside. TechCrunch says hearing aids from Sonova, Demant, GN, WS Audiology and Starkey are compatible, plus some Sony, JBL, Bose, Samsung and Sennheiser products.",
+   "title": "Android 17 can broadcast a phone's mic to hearing aids over Auracast",
+   "todo": "Expect venue and event clients to ask about Auracast assistive listening; find out which of your venues' systems could feed a broadcast.",
+   "url": "https://techcrunch.com/2026/12/02/androids-new-voice-broadcasting-feature-could-make-noisy-places-more-accessible"
+  },
+  {
+   "breakthrough": true,
+   "cat": "hearing",
+   "date": "2026-12-03",
+   "deep": "Most hearing-damage research measures thresholds: how quiet a tone you can still detect. This work looks at something closer to what engineers do all day, which is learning to hear a new difference. Modulation rate is a useful test because it relates to rhythm, roughness and the envelope cues that carry speech.\n\nThe finding that threshold shift did not predict the learning delay supports a growing view that a normal-looking audiogram can hide real damage in how the auditory system processes sound.\n\nLimits: this is an animal study with a very heavy exposure, the sample size is not shown on the early-access page, and the paper may still be edited. It does not tell us what happens at concert or studio levels. Still, it adds to the argument for protecting your ears before the session rather than counting on a clean hearing test afterwards.",
+   "signal": 1,
+   "source": "Scientific Reports",
+   "take": "A Rutgers study in Scientific Reports exposed adult gerbils to 2 hours of 120 dB SPL broadband noise, causing permanent hearing loss. The animals then took about 1.7 times as many sessions and 2.5 times as many trials (group medians) to learn to tell 4 Hz from 12 Hz amplitude-modulated noise. How much their hearing thresholds shifted did not predict how slowly they learned.",
+   "title": "Noise-damaged ears learn new sound distinctions more slowly",
+   "url": "https://www.nature.com/articles/s41598-026-82233-y"
+  },
+  {
+   "cat": "live",
+   "date": "2026-12-03",
+   "deep": "Flypacks and small OB jobs usually need separate boxes for video gateways, audio embedding and MADI. Putting them in one ST 2110 unit with optional DSP cuts weight, rack space and points of failure. The audio side gets the same timing and network as the video.\n\nOn the console, delay in single samples and a built-in RTA are working tools. Lining up a presenter mic with a camera-mounted mic, or a booth with a remote feed, can now be done without an outboard analyser. These are vendor claims from a pre-show preview, and Lawo gave no price or ship date.",
+   "signal": 1,
+   "source": "Sports Video Group",
+   "take": "Lawo will show Edge One at ISE 2027, a combined audio and video stagebox described as native SMPTE ST 2110, with up to 25 Gbps of network capacity. It has bidirectional SDI, HDMI, MADI, USB-C audio, GPIO and sync. The I/O modules are user-swappable, and it can embed, de-embed and shuffle audio on its own. JPEG XS, frame sync, commentary features and mc²-grade DSP are paid options. New mc² console software adds an RTA, delay set in single samples, external preset recall over Ember+, a browser-based GUI and control of third-party input stages. No price.",
+   "title": "Lawo Edge One: one ST 2110 stagebox for audio and video",
+   "url": "https://www.sportsvideo.org/2026/12/03/lawo-to-show-edge-one-home-apps-and-vsm-at-ise-2027/"
+  },
+  {
+   "breakthrough": true,
+   "cat": "science",
+   "date": "2026-12-04",
+   "deep": "Finite-element and boundary-element models are how enclosures, rooms and noise barriers are designed, but each frequency must be solved again, which makes interactive design slow. A network that has learned the physics can return the field for a new frequency almost instantly.\n\nThe 'physics-informed' part matters. Pure data-driven models can produce fields that look plausible but break the wave equation. Penalising those errors during training is what produced the large accuracy gain here.\n\nLimits: only three simple geometries were tested, the speed figures leave out training time, and the paper appeared in Advances in Engineering Software in September; this week's news is the press release. Nothing here is in commercial acoustics software yet. If it gets there, live system design and room modelling could become interactive at low frequencies, where today's ray-based tools are least reliable.",
+   "signal": 1,
+   "source": "PR Newswire (Jeonbuk National University)",
+   "take": "Researchers at Jeonbuk National University built a deep operator network that is checked against the Helmholtz wave equation and the boundary conditions during training. In 2D sound-radiation tests its error was about 91% lower than a purely data-driven model (R² 0.99); in two 3D cases R² was 0.96 and 0.98. Once trained, each frequency query takes about 1 ms, against 1–2 s (2D) and 14 s (3D) for finite-element simulation.",
+   "title": "Physics-informed AI answers acoustic simulations in about a millisecond",
+   "url": "https://www.prnewswire.com/news-releases/jeonbuk-national-university-researchers-develop-physics-informed-ai-for-faster-acoustic-simulations-302957463.html"
+  },
+  {
+   "cat": "speakers",
+   "date": "2026-12-03",
+   "deep": "EQ can lower a room-mode peak but cannot fill a null, because the null is caused by a reflection cancelling the direct sound. Active cancellation tackles the reflection itself by sending an inverted, delayed signal from another speaker. Products such as Dirac ART work on the same principle.\n\nThe claims here come from the developer. Results will depend on speaker placement, the room and how well the measurements are done, and active cancellation usually works best at a single listening position.\n\nFor small Atmos and mix rooms that already have more speakers than a stereo room, it is a cheap experiment. Measure before and after with REW and listen at more than one seat.",
+   "signal": 1,
+   "source": "Rekkerd",
+   "take": "Umami Audio's Perfect Soup is room calibration that drives additional speakers or subs to cancel low-frequency reflections, rather than only applying EQ. Spare monitors or subs can serve as the support speakers, and it works in stereo and immersive rooms. It runs on Windows, macOS and Linux, with a calibration loader plug-in in VST3, AU, AAX, CLAP and LV2. A perpetual licence starts at $59.",
+   "title": "Umami Perfect Soup uses extra speakers to cancel bass reflections",
+   "url": "https://rekkerd.org/umami-audio-perfect-soup-cancels-low-frequency-room-reflections/"
+  },
+  {
+   "cat": "post",
+   "date": "2026-12-04",
+   "signal": 1,
+   "source": "CBR",
+   "take": "The 32nd Critics Choice Awards nominated Behemoth!, Dune: Part Three, Godzilla Minus Zero, The Odyssey, Project Hail Mary and Tuner for Best Sound. Credited names include production mixers Stuart Wilson (Project Hail Mary), Willie Burton (The Odyssey) and Gareth John (Dune: Part Three), and Johnnie Burn alone for Tuner. The ceremony is on 3 January 2027.",
+   "title": "Critics Choice Best Sound shortlist names production mixers alongside post teams",
+   "url": "https://www.cbr.com/the-odyssey-breaks-barbie-critics-choice-awards-record/"
+  }
+ ],
+ "key": "2026-W49",
+ "label": "Week 49 · 2026",
+ "lead": "Production sound got the week's most useful tool: Sound Devices' free v12 firmware records fader and pan moves inside the WAV so a mix can be fixed later without rebuilding it from ISOs, and Lectrosonics started shipping its MEMS-capsule L1 lav. On the rights side, YouTube stopped paying subscription royalties on fully AI-generated music, more collecting societies joined the Suno fight, and Italy's AGCOM fined a promoter for not filing Soundreef setlists. Wireless and broadcast moved further into IP with Sennheiser's Spectera base station for ST 2110 plants, and hearing research questioned the textbook place map of the cochlea's low end.",
+ "period": "week",
+ "radar": [
+  {
+   "date": "2026-12-09",
+   "note": "AI-assisted tracks stay; check client releases are not misflagged.",
+   "title": "Tidal begins removing fully AI-generated tracks",
+   "url": "https://www.production-expert.com/production-expert-1/youtube-latest-to-take-aim-at-ai-generated-music"
+  },
+  {
+   "date": "2026-12-18",
+   "note": "The first look inside an AI music service's usage data in this litigation.",
+   "title": "Udio's deadline to hand Sony a sample of prompt and output logs",
+   "url": "https://musicbusinessworldwide.com/udio-ordered-to-hand-sony-music-a-sample-of-its-prompt-and-output-logs-by-december-18"
+  },
+  {
+   "date": "2027-01-03",
+   "note": "Best Sound nominees include Dune: Part Three, The Odyssey and Project Hail Mary.",
+   "title": "Critics Choice Awards ceremony",
+   "url": "https://www.cbr.com/the-odyssey-breaks-barbie-critics-choice-awards-record/"
+  }
+ ],
+ "range": "30 Nov – 6 Dec 2026"
+}

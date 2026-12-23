@@ -1,165 +1,165 @@
 {
+ "generated": "2026-12-12T07:40:00+01:00",
  "key": "2026-12-12",
  "label": "Sat 12 Dec 2026",
- "generated": "2026-12-12T21:48:57+01:00",
- "auto": true,
  "lesson": {
-  "title": "Linear-phase vs minimum-phase EQ",
-  "topic": "Phase, polarity and time",
-  "level": "deeper",
-  "summary": "A minimum-phase EQ, like any analogue EQ, shifts phase wherever it changes gain, but adds no latency and puts all of its ringing after the input. A linear-phase EQ delays every frequency by the same amount, so it adds no phase distortion, at the cost of latency and ringing that starts before the sound it is filtering (pre-ringing).",
-  "body": "Every analogue EQ and most digital ones are minimum-phase. In a minimum-phase filter, the phase response is fixed by the magnitude response: wherever the gain changes, the phase shifts, and where the response is flat, it does not. Different frequencies come out with slightly different delays. The output never comes before the input, so the only ringing is after the event. The filter adds no latency beyond the system's normal buffer, which is why it is the right choice for tracking, live mixing and monitoring.\n\nA linear-phase EQ is built as a finite impulse response (FIR) filter with a symmetric impulse response. Every frequency is delayed by the same time, so the waveform shape is kept and only the tone changes. A symmetric FIR of N taps delays everything by (N − 1)/2 samples. That delay is the plugin's latency. A filter reporting 3072 samples of latency at 48 kHz is 64 ms late. The DAW's delay compensation hides this on playback, but it makes the plugin useless for live monitoring.\n\nThe symmetric impulse response also means that any ringing appears equally before and after the main peak. This is pre-ringing. It grows with the narrowness, depth and steepness of the EQ move and with lower frequencies, because those filters need longer impulse responses. A steep linear-phase high-pass or a narrow low-frequency cut on a kick or snare can produce an audible swell or 'suck' before each hit. Ears are much less forgiving of energy before a transient than after it, because post-ringing is masked by the transient itself.\n\nChoose by the job. Use linear-phase when you EQ one of several correlated signals and must not change their phase relationship. Examples are a snare top mic against its bottom mic, the mid or side of an M/S signal, a band in a multiband split, or parallel paths that will be summed again. In mastering it is also used for gentle broad moves. Use minimum-phase for steep or narrow corrective moves on transient material, for anything live, and whenever latency matters. On dialogue, a minimum-phase high-pass is usually the cleaner choice, because pre-ringing on plosives and footsteps is easy to hear.",
+  "body": "The maths is simple and lossless. With the half-scaling convention, M = (L+R)/2 and S = (L−R)/2; decoding gives L = M+S and R = M−S. Some tools leave out the 1/2 on encode and halve on decode instead, or use 1/√2 to keep power equal, which is why the same M/S move can show different meter readings in different plugins. A sound panned dead centre has L = R, so it lives entirely in Mid and S = 0. A sound panned hard left (L = x, R = 0) gives M = x/2 and S = x/2: it sits equally in both. A signal with S = 0 is mono and reads +1 on a correlation meter; a signal with M = 0 is L and R in opposite polarity and reads −1.\n\nThe mono sum is L+R = 2M. Side drops out completely, whatever you do to it. That is why widening by raising Side never changes the mono fold-down, and why anything you put only in Side, such as wide reverb or a widened synth, disappears on a mono phone speaker or a mono broadcast feed. Pushing Side also moves sources. Take a hard-left source and give Side +6 dB (×2): L = x/2 + x = 1.5x and R = x/2 − x = −0.5x. An inverted copy 6 dB below the original now appears in the right channel, which pulls the image inward and adds out-of-phase energy.\n\nTypical uses: high-pass the Side channel at roughly 100–150 Hz to keep the low end mono, which matters for vinyl because Side becomes vertical groove motion that can throw the stylus, and for PA systems that sum subs to mono; de-ess or compress only Mid to control a centred vocal without touching wide cymbals; or EQ Side to lift air on ambience. Mid/side is also a microphone technique: a forward-facing cardioid or omni gives Mid, a sideways figure-8 gives Side, and the stereo width can be set in post by changing Side gain.\n\nThe traps are phase and level. A minimum-phase EQ on Side shifts its phase relative to Mid, so on decode some frequencies drift in position; linear-phase EQ avoids that at the cost of latency and pre-ringing. Always check M/S moves in mono and on a correlation meter, and remember that loud Side content in a 5.1 or Atmos downmix can comb-filter where channels fold together.",
+  "inPractice": "On a finished stereo mix, solo Side and listen: you should hear reverb, wide guitars and ambience but no kick, bass or lead vocal. Then high-pass Side at 120 Hz, switch to mono and confirm the low end does not change.",
   "keyPoints": [
-   "Minimum-phase: phase shift only where the gain changes, no latency, ringing only after the event.",
-   "Linear-phase: equal delay at all frequencies, so no phase distortion.",
-   "Symmetric FIR latency = (N − 1)/2 samples; 3072 samples at 48 kHz is 64 ms.",
-   "Pre-ringing grows with steep, narrow and low-frequency moves.",
-   "Use linear-phase on correlated or parallel signals; minimum-phase for live work and transients."
+   "M = (L+R)/2, S = (L−R)/2; L = M+S, R = M−S",
+   "Centre-panned sound is all Mid; hard-panned sound is equal Mid and Side",
+   "Mono sum = 2M: Side vanishes in mono whatever its level",
+   "Boosting Side puts inverted copies of hard-panned sources in the opposite channel",
+   "High-pass Side to keep bass mono for vinyl and PA",
+   "Minimum-phase EQ on Side shifts image; check in mono and on correlation"
   ],
-  "sayIt": "This EQ keeps the timing of every frequency identical, but it needs a little time to work, so we use it in the mix rather than while you are recording.",
-  "inPractice": "Put a steep 80 Hz high-pass on a dry snare, first in minimum-phase mode and then in linear-phase mode, and compare. Zoom in on the waveform and you will see energy appear before each hit in linear-phase mode; listen for the soft swell that comes with it.",
-  "mistake": "Many people assume linear-phase EQ is always higher quality. It only removes phase shift; it adds latency and pre-ringing, and on transient material a minimum-phase EQ often sounds cleaner.",
+  "level": "deeper",
+  "mistake": "Many people think widening a mix with more Side makes it louder or fuller everywhere. In mono it changes nothing, and on stereo it can push hard-panned parts inward with inverted copies, so judge width at matched loudness and in mono.",
+  "sayIt": "Mid is everything the two speakers share and Side is everything that's different between them, so I can treat the centre and the edges of the mix separately and put them back together without losing anything.",
+  "summary": "Mid/side (M/S) rewrites a stereo pair as a sum and a difference: Mid = (L+R)/2 holds what the two channels share, Side = (L−R)/2 holds what differs. Decoding with L = M+S and R = M−S gives the original back exactly, so you can process the centre and the edges separately and return to left/right.",
   "terms": [
    {
-    "term": "Minimum-phase filter",
-    "def": "A filter whose phase shift is fixed by its magnitude response and whose output never comes before its input. All analogue EQs are minimum-phase."
+    "def": "The sum signal (L+R)/2: content common to both channels; the only part that survives a mono fold-down.",
+    "term": "Mid (M)"
    },
    {
-    "term": "Linear-phase filter",
-    "def": "A filter that delays all frequencies by the same time, so the waveform shape is kept. In audio it is built as a symmetric FIR filter."
+    "def": "The difference signal (L−R)/2: content that differs between channels; it cancels in mono.",
+    "term": "Side (S)"
    },
    {
-    "term": "Pre-ringing",
-    "def": "Filter ringing that appears before a transient. It comes from the symmetric impulse response of a linear-phase filter."
+    "def": "Shows the similarity of L and R from +1 (identical, mono) through 0 (unrelated) to −1 (identical but opposite polarity).",
+    "term": "Correlation meter"
    },
    {
-    "term": "Group delay",
-    "def": "The time delay a filter gives to each frequency. It is constant for a linear-phase filter and varies with frequency for a minimum-phase one."
+    "def": "A forward mic (Mid) plus a sideways figure-8 (Side), decoded to L/R as M+S and M−S, with width set by Side gain.",
+    "term": "MS microphone technique"
    },
    {
-    "term": "Delay compensation",
-    "def": "The DAW feature that delays other tracks by a plugin's reported latency so everything stays in time."
+    "def": "A mastering filter that high-passes only the Side signal so low frequencies become mono, originally for vinyl cutting.",
+    "term": "Elliptical EQ"
    }
-  ]
+  ],
+  "title": "Mid/side: encoding, processing and its traps",
+  "topic": "Processing"
  },
  "quiz": {
   "questions": [
    {
+    "answer": 3,
+    "explain": "M = x/2, S becomes x, so R = M − S = x/2 − x = −x/2: half amplitude (−6 dB) and inverted. Boosting Side leaks inverted copies of hard-panned sources into the other channel.",
     "level": "advanced",
-    "topic": "Delay & time",
-    "q": "A symmetric FIR linear-phase filter has 8191 taps and runs at 96 kHz. What latency does it add?",
     "options": [
-     "About 85.3 ms (8191 samples)",
-     "About 42.7 ms (4095 samples)",
-     "About 21.3 ms (2048 samples)",
-     "None, because FIR filters have no feedback"
+     "Nothing; the right channel stays silent",
+     "A copy of the source at −6 dB, same polarity",
+     "A copy of the source at the same level, inverted polarity",
+     "A copy of the source at −6 dB, inverted polarity"
     ],
-    "answer": 1,
-    "explain": "A symmetric FIR delays the signal by (N − 1)/2 samples: (8191 − 1)/2 = 4095 samples, and 4095 / 96 000 ≈ 42.7 ms. The trap is to count the whole filter length as the delay."
+    "q": "A source is panned hard left (L = x, R = 0). In an M/S processor using M = (L+R)/2 and S = (L−R)/2, you raise Side by 6 dB (×2) and decode. What now appears in the right channel?",
+    "topic": "M/S processing"
    },
    {
-    "level": "advanced",
-    "topic": "EQ & filters",
-    "q": "A narrow linear-phase cut at 60 Hz has an impulse response that keeps ringing for about 30 ms after its main peak. When does the ringing start?",
-    "options": [
-     "Exactly at the main peak, as with any filter",
-     "About 15 ms before the main peak",
-     "About 30 ms before the main peak, because the impulse response is symmetric",
-     "About 60 ms before the main peak"
-    ],
     "answer": 2,
-    "explain": "A linear-phase FIR has a symmetric impulse response, so whatever rings after the peak also rings before it, by the same time. That pre-ringing is what you hear as a swell before transients."
-   },
-   {
+    "explain": "Axial modes fall at f = n·c / 2L. With L = 6.86 m, c/2L = 343/13.72 = 25 Hz, so n = 3 gives 75 Hz. The trap is forgetting the factor of 2 in 2L.",
     "level": "advanced",
-    "topic": "Acoustics",
-    "q": "Using the critical-distance estimate dc ≈ 0.057·√(Q·V/RT60), what is dc for an omni source (Q = 1) in a 500 m³ room with an RT60 of 1.0 s?",
     "options": [
-     "About 0.6 m",
-     "About 1.3 m",
-     "About 2.5 m",
-     "About 5.7 m"
+     "25 Hz",
+     "50 Hz",
+     "75 Hz",
+     "150 Hz"
     ],
-    "answer": 1,
-    "explain": "√500 ≈ 22.4, and 0.057 × 22.4 ≈ 1.27 m. A source with Q = 4 would double it to about 2.5 m, since dc scales with √Q."
+    "q": "A room is 6.86 m long. Taking c = 343 m/s, what is the frequency of the third axial mode along that length?",
+    "topic": "Acoustics"
    },
    {
-    "level": "intermediate",
-    "topic": "EQ & filters",
-    "q": "You want to EQ a snare top mic without changing how it sums with the snare bottom mic. Which EQ type keeps the phase relationship between the two unchanged?",
+    "answer": 1,
+    "explain": "48 samples at 48 kHz is 1 ms. The first notch of a comb filter is at 1/(2t) = 500 Hz, with further notches every 1 kHz above it. That is why uncompensated parallel paths sound hollow.",
+    "level": "advanced",
     "options": [
-     "Linear-phase EQ, with delay compensation on",
-     "Minimum-phase EQ with a high Q",
-     "Minimum-phase EQ with a low Q",
-     "Any EQ, as long as you flip the polarity of the bottom mic"
+     "250 Hz",
+     "500 Hz",
+     "1 kHz",
+     "48 Hz"
     ],
+    "q": "A parallel compression bus returns 48 samples late at 48 kHz and is summed at equal level with the dry track. Where is the first cancellation notch?",
+    "topic": "Phase & polarity"
+   },
+   {
     "answer": 0,
-    "explain": "Linear-phase EQ delays all frequencies equally, and delay compensation removes that delay, so only the level changes. Any minimum-phase move changes phase around the band and alters how the two mics sum."
-   },
-   {
+    "explain": "L + R = (M+S) + (M−S) = 2M, so Side cancels completely in mono. Width added in Side is invisible to a mono listener, for better or worse.",
     "level": "intermediate",
-    "topic": "Live sound",
-    "q": "Why do gradient cardioid sub arrays usually need EQ on the front response?",
     "options": [
-     "Because the rear sub adds +6 dB at every frequency",
-     "Because the subs face backwards",
-     "Because the front sum falls away at low frequencies where the spacing is a small fraction of a wavelength",
-     "Because delay creates harmonic distortion"
+     "It does not change",
+     "It gets 3 dB louder",
+     "It gets 3 dB quieter",
+     "It gains comb filtering at high frequencies"
     ],
-    "answer": 2,
-    "explain": "At low frequencies the inverted rear sub arrives almost in time with the front sub, so they partly cancel in front too. The front sum peaks near d = λ/4."
+    "q": "You widen a stereo mix by raising the Side level 3 dB. How does the mono fold-down (L+R) change?",
+    "topic": "M/S processing"
    },
    {
-    "level": "intermediate",
-    "topic": "Digital audio",
-    "q": "A digital mixer receives AES3 from a converter, but the mixer is set to its internal clock and is not locked to the converter. What do you most likely hear?",
-    "options": [
-     "A constant hum at the sample rate",
-     "Periodic clicks or drop-outs as samples slip",
-     "A steady loss of high frequencies",
-     "Nothing, because AES3 carries its own sample rate"
-    ],
-    "answer": 1,
-    "explain": "Two free-running clocks are never exactly equal, so the receiver eventually has to drop or repeat samples, which gives clicks. AES3 carries a clock, but the receiver must be set to follow it."
-   },
-   {
-    "level": "basic",
-    "topic": "EQ & filters",
-    "q": "Which EQ type is the better choice on a live vocal channel, where latency must be as low as possible?",
-    "options": [
-     "Linear-phase EQ",
-     "Long FIR EQ",
-     "Minimum-phase EQ",
-     "Any mastering EQ in high-quality mode"
-    ],
-    "answer": 2,
-    "explain": "Minimum-phase EQ adds no latency beyond the system buffer. Linear-phase EQ adds tens of milliseconds, which a performer hears as a slap in their monitors."
-   },
-   {
-    "level": "basic",
-    "topic": "Microphones",
-    "q": "What is proximity effect?",
-    "options": [
-     "A loss of high frequencies when the mic is far away",
-     "A rise in bass response when a directional mic is close to the source",
-     "Distortion from a source that is too loud",
-     "Feedback when a mic is near a loudspeaker"
-    ],
-    "answer": 1,
-    "explain": "Directional mics respond partly to pressure gradient, and close to a source that gradient carries extra low-frequency energy. The result is more bass at short distances."
-   },
-   {
-    "level": "basic",
-    "topic": "Digital audio",
-    "q": "When converting a 96 kHz file to 48 kHz, what must the sample-rate converter remove first?",
-    "options": [
-     "Content above 24 kHz, the new Nyquist frequency",
-     "Content below 20 Hz",
-     "Content above 48 kHz",
-     "Every second bit of the word length"
-    ],
     "answer": 0,
-    "explain": "Anything above the new Nyquist frequency (half of 48 kHz) would alias back into the audio band. So the converter low-pass filters before it reduces the rate."
+    "explain": "In a 45/45 stereo groove, the sum (Mid) is lateral motion and the difference (Side) is vertical. Large low-frequency Side means big vertical excursions that can lift the stylus, so bass is kept mono.",
+    "level": "intermediate",
+    "options": [
+     "Side content becomes vertical groove motion, and strong low-frequency Side can make the stylus jump",
+     "The RIAA curve boosts low-frequency Side by 20 dB",
+     "Vinyl cannot reproduce frequencies below 150 Hz at all",
+     "It lowers surface noise in the left channel"
+    ],
+    "q": "Why do mastering engineers high-pass the Side signal before cutting vinyl?",
+    "topic": "M/S processing"
+   },
+   {
+    "answer": 1,
+    "explain": "The input is 12 dB over threshold. At 4:1 the output rises 3 dB above threshold, so −20 + 3 = −17 dBFS, which is 9 dB of gain reduction. A common error is dividing the input level itself by four.",
+    "level": "intermediate",
+    "options": [
+     "−11 dBFS",
+     "−17 dBFS",
+     "−20 dBFS",
+     "−14 dBFS"
+    ],
+    "q": "A compressor has a threshold of −20 dBFS and a 4:1 ratio with a hard knee. A steady tone enters at −8 dBFS. Ignoring make-up gain, what level comes out?",
+    "topic": "Compression"
+   },
+   {
+    "answer": 1,
+    "explain": "With L = R, the difference L − R is zero, so Side is empty and the vocal is entirely in Mid. That is why Mid-only processing can target a centred vocal.",
+    "level": "basic",
+    "options": [
+     "Only in Side",
+     "Only in Mid",
+     "Equally in Mid and Side",
+     "Mostly in Side, a little in Mid"
+    ],
+    "q": "A lead vocal is panned dead centre, identical in both channels. Where does it appear after M/S encoding?",
+    "topic": "M/S processing"
+   },
+   {
+    "answer": 0,
+    "explain": "This is the precedence (Haas) effect: within roughly the first few tens of milliseconds, the brain fuses the copies and localises toward the first arrival. Much longer delays start to be heard as echoes.",
+    "level": "basic",
+    "options": [
+     "From the first-arriving speaker",
+     "From the later speaker",
+     "From exactly between them",
+     "As two separate echoes"
+    ],
+    "q": "The same sound reaches you from two speakers, one arriving 10 ms after the other at a similar level. Where do you hear it coming from?",
+    "topic": "Psychoacoustics"
+   },
+   {
+    "answer": 1,
+    "explain": "Delay in seconds is samples divided by sample rate: 480 / 48,000 = 0.01 s, or 10 ms. The same plugin at 96 kHz would report 960 samples for the same 10 ms if its algorithm keeps a fixed time window.",
+    "level": "basic",
+    "options": [
+     "1 ms",
+     "10 ms",
+     "4.8 ms",
+     "48 ms"
+    ],
+    "q": "A plugin reports 480 samples of latency in a 48 kHz session. How much delay is that?",
+    "topic": "Digital audio"
    }
   ]
  }

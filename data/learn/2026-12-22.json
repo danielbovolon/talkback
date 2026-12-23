@@ -1,161 +1,165 @@
 {
+ "generated": "2026-12-22T07:10:00+01:00",
  "key": "2026-12-22",
  "label": "Tue 22 Dec 2026",
- "generated": "2026-12-22T13:46:02+01:00",
- "auto": true,
  "lesson": {
-  "title": "Bass traps, absorbers and diffusers",
-  "topic": "Studio acoustics and monitoring",
-  "level": "core",
-  "summary": "Porous absorbers turn sound into heat as air moves through them, so they work where particle velocity is high. Pressure-based traps work where pressure is high, and diffusers scatter sound instead of absorbing it.",
-  "body": "A porous absorber, such as mineral wool or open-cell foam, works by friction. Air particles move through the fibres and lose energy as heat. At a rigid wall the air cannot move, so particle velocity is zero there and pressure is at its maximum. Velocity reaches its first maximum a quarter wavelength from the wall. This is the quarter-wavelength rule: a porous absorber works well down to roughly the frequency whose quarter wavelength equals its depth from the wall. A 0.20 m depth (material plus air gap) reaches λ/4 at about 429 Hz. For 100 Hz, λ/4 is about 0.86 m. Below that frequency absorption falls off gradually rather than stopping.\n\nThat is why thin foam tiles control the highs but leave the bass untouched. It is also why spacing a panel off the wall helps: an air gap moves the material towards higher velocity and extends useful absorption lower. Thick porous traps across corners give large depth from both walls. Every room mode has a pressure maximum in the corners, which also makes corners the natural place for pressure-based traps.\n\nPressure-based traps include membrane (panel) absorbers and Helmholtz resonators. A membrane trap has a sealed air space behind a limp panel. The panel and air spring resonate and absorb a band around their resonant frequency. These traps work best where pressure is high, at boundaries and in corners. They are tuned, so they target a specific problem, such as a strong mode you have measured.\n\nAbsorption is given by a coefficient α from 0 (all reflected) to 1 (all absorbed), and it varies with frequency. Diffusers do something different. A quadratic residue diffuser (QRD) has wells whose depths follow s = n² mod N for a prime N; for N = 7 the sequence is 0, 1, 4, 2, 2, 4, 1. The wells scatter reflections over many directions, so energy stays in the room but no single strong reflection arrives at the listener. Deeper wells are needed to work at lower frequencies. Measure the room before and after any treatment.",
+  "body": "The standard is IEC 61938. The common version, P48, supplies 48 V (±4 V) through two matched 6.81 kΩ resistors, one to pin 2 and one to pin 3. Current flows down both signal conductors, through the microphone's electronics and back on the shield, pin 1. Seen from the mic, the two resistors are in parallel, so the supply looks like 48 V behind about 3.4 kΩ. The standard allows a P48 mic to draw up to 10 mA. Shorted at the mic end, the supply could deliver about 48 V ÷ 3.4 kΩ ≈ 14 mA.\n\nThat source resistance means the voltage at the mic drops as the mic draws more current. A mic drawing 4 mA loses 4 mA × 3.4 kΩ ≈ 13.6 V across the resistors, so it sees about 34 V. A mic drawing 7 mA sees only about 24 V. This is why some high-current mics, valve-style or with heavy output stages, sound strained or distort early on a weak supply. It also explains why long runs on shared racks, battery-powered recorders and cheap mixers with phantom below spec can cause trouble. Lower-voltage variants exist: P24 uses 1.2 kΩ resistors, and P12 uses 680 Ω.\n\nThe pin 2 and pin 3 voltages are equal, so a properly wired balanced dynamic mic has no DC across its coil, and no current flows through it. Problems start when the wiring is not balanced. In a cable with one signal wire shorted to pin 1, a patchbay that briefly shorts while patching, or an unbalanced adapter, a voltage appears across the element. Older ribbons are the classic casualty. Plugging and unplugging condensers with phantom live also sends a pulse into the preamp input.\n\nIn practice: condenser mics need phantom to polarise the capsule (in a true condenser) and to power the impedance converter. Electret mics need it for the impedance converter. Active DI boxes and some active ribbons also run on it. Turn phantom on after you connect the mic and off before you disconnect it, and mute the channel while doing either. Mic splitters must pass phantom from only one side, usually the main preamp, and block it towards the other outputs with capacitors or a transformer.",
+  "inPractice": "With a multimeter, measure DC between pins 1 and 2 at the end of a cable plugged into a phantom-powered input with nothing connected. You should read about 44–52 V. Repeat on your field recorder and on its battery; a low reading tells you which mics may struggle on it.",
   "keyPoints": [
-   "Porous absorbers need particle velocity: max at λ/4 from a wall.",
-   "Depth of 0.20 m reaches λ/4 at about 429 Hz; 100 Hz needs about 0.86 m.",
-   "Air gaps and thick corner traps extend porous absorption lower.",
-   "Membrane and Helmholtz traps work on pressure, best at walls and corners.",
-   "Diffusers scatter energy; QRD wells follow n² mod N."
+   "P48: 48 V through two 6.81 kΩ resistors on pins 2 and 3; return on pin 1.",
+   "Seen from the mic, the source is about 3.4 kΩ, so voltage at the mic drops with current.",
+   "IEC 61938 allows up to 10 mA per P48 mic; short-circuit current is about 14 mA.",
+   "A balanced dynamic mic sees no DC across its coil, but miswiring or a shorting patchbay can put voltage across it.",
+   "Switch phantom with the channel muted, after connecting and before disconnecting.",
+   "Splitters must pass phantom from one side only."
   ],
-  "sayIt": "Thin panels only tame the treble; to control the bass we need deep traps in the right places, and diffusers to keep the room sounding open.",
-  "inPractice": "Measure a room's low-frequency response at the listening position, then add thick porous traps across the front corners and measure again. Compare the decay of the strongest modes in a waterfall plot, not just the level.",
-  "mistake": "Calling thin foam a 'bass trap'. A 5 cm panel flat on a wall barely affects frequencies below a few hundred hertz; low-frequency control needs depth or a tuned pressure trap.",
+  "level": "core",
+  "mistake": "Many think phantom power will always destroy a ribbon mic. A healthy, correctly wired balanced ribbon sees no voltage across the ribbon; the danger comes from faulty cables, unbalanced adapters, patchbays and hot-plugging, which is why the rule is still to keep phantom off around ribbons.",
+  "sayIt": "Phantom power sends a small DC voltage up the mic cable to run the condenser mic's electronics, and because it sits equally on both signal wires, the audio never hears it.",
+  "summary": "Phantom power is a DC supply for microphones carried on the same two signal wires of a balanced XLR cable. The preamp puts the same positive voltage on pins 2 and 3, and pin 1 carries the return current. Because both signal wires sit at the same DC voltage, the balanced input does not see it as signal.",
   "terms": [
    {
-    "term": "Porous absorber",
-    "def": "Material that absorbs by friction as air moves through it, e.g. mineral wool."
+    "def": "The IEC 61938 phantom supply: 48 V ±4 V through 6.81 kΩ feed resistors, up to 10 mA per mic.",
+    "term": "P48"
    },
    {
-    "term": "Absorption coefficient (α)",
-    "def": "Fraction of incident sound energy absorbed at a given frequency, from 0 to 1."
+    "def": "A resistor that couples the supply onto pin 2 or pin 3; the two must be closely matched to keep the line balanced.",
+    "term": "Feed resistor"
    },
    {
-    "term": "Membrane absorber",
-    "def": "Panel over a sealed air space that resonates and absorbs a low-frequency band."
+    "def": "The small amplifier inside a condenser mic that turns the capsule's very high impedance into a low-impedance output.",
+    "term": "Impedance converter"
    },
    {
-    "term": "Quadratic residue diffuser",
-    "def": "Diffuser with well depths set by n² mod N, scattering reflections over many angles."
+    "def": "A capsule with a permanently charged material that needs no polarising voltage, only power for its converter.",
+    "term": "Electret"
+   },
+   {
+    "def": "An older 12 V system that puts voltage between pins 2 and 3; it can damage mics not designed for it and is not compatible with phantom.",
+    "term": "T-power (A-B)"
    }
-  ]
+  ],
+  "title": "Phantom power: how 48 volts reaches the mic",
+  "topic": "Electronics and signal flow"
  },
  "quiz": {
   "questions": [
    {
+    "answer": 2,
+    "explain": "The two 6.81 kΩ resistors are in parallel from the mic's point of view, about 3.4 kΩ. The drop is 6 mA × 3.4 kΩ ≈ 20.4 V, leaving about 27.6 V. Using one resistor (41 V drop) or forgetting the resistors entirely are the usual traps.",
     "level": "advanced",
-    "topic": "Acoustics",
-    "q": "You place a 5 cm porous panel directly on a rigid wall to tame a 100 Hz mode. Why does it do almost nothing?",
     "options": [
-     "Porous material only absorbs above 10 kHz",
-     "At the wall particle velocity is near zero, and λ/4 at 100 Hz is about 0.86 m away",
-     "The panel reflects 100 Hz back with more energy",
-     "Porous absorbers need to be in the centre of the room to work"
+     "About 44 V",
+     "About 41 V",
+     "About 28 V",
+     "About 7 V"
     ],
-    "answer": 1,
-    "explain": "Porous absorbers need moving air. At 100 Hz the velocity maximum is about 0.86 m from the wall, far beyond a 5 cm panel."
+    "q": "A condenser mic draws 6 mA from a standard P48 supply (48 V through two 6.81 kΩ feed resistors). Ignoring cable resistance, roughly what DC voltage reaches the mic?",
+    "topic": "Phantom power"
    },
    {
+    "answer": 1,
+    "explain": "Free-field level falls by 20·log10(distance ratio): 20·log10(8) ≈ 18 dB, so 94 − 18 ≈ 76 dB SPL. That is 6 dB per doubling of distance (1→2→4→8 m, three doublings). Using 10·log10 gives the 85 dB-ish wrong answer.",
     "level": "advanced",
-    "topic": "Acoustics",
-    "q": "A quadratic residue diffuser uses N = 7. What is its well-depth sequence (s = n² mod 7, n = 0 to 6)?",
     "options": [
-     "0, 1, 4, 2, 2, 4, 1",
-     "0, 1, 4, 9, 16, 25, 36",
-     "0, 1, 2, 3, 4, 5, 6",
-     "1, 4, 2, 2, 4, 1, 0"
+     "About 82 dB SPL",
+     "About 76 dB SPL",
+     "About 70 dB SPL",
+     "About 86 dB SPL"
     ],
+    "q": "A small loudspeaker measures 94 dB SPL at 1 m in a free field. Treating it as a point source, what level do you expect at 8 m?",
+    "topic": "Acoustics"
+   },
+   {
+    "answer": 3,
+    "explain": "Content above Nyquist (24 kHz) folds back: 48 − 30 = 18 kHz. It cannot be stored at 30 kHz, and it does not stop at the Nyquist frequency; it mirrors around it.",
+    "level": "advanced",
+    "options": [
+     "30 kHz",
+     "24 kHz",
+     "6 kHz",
+     "18 kHz"
+    ],
+    "q": "A 30 kHz tone reaches a 48 kHz converter with no anti-aliasing filter. At what frequency does it appear in the recording?",
+    "topic": "Digital audio"
+   },
+   {
     "answer": 0,
-    "explain": "Squares 0, 1, 4, 9, 16, 25, 36 taken mod 7 give 0, 1, 4, 2, 2, 4, 1. The sequence is symmetric, which is a property of quadratic residues."
-   },
-   {
-    "level": "advanced",
-    "topic": "Psychoacoustics",
-    "q": "Two omni mics are spaced 60 cm apart. A source is directly off to one side, on the line through both mics. Taking c = 343 m/s, what is the arrival time difference between them?",
-    "options": [
-     "About 0.35 ms",
-     "About 0.87 ms",
-     "About 3.5 ms",
-     "About 1.75 ms"
-    ],
-    "answer": 3,
-    "explain": "Time difference = 0.6 / 343 ≈ 1.75 ms. This is far larger than the ear's natural ITD of about 0.66 ms, which is one reason spaced pairs can sound very wide."
-   },
-   {
+    "explain": "Phantom puts equal voltage on both signal pins relative to pin 1, so there is no voltage across the coil and no current through it. Preamps do not detect mic types, and phantom is DC.",
     "level": "intermediate",
-    "topic": "Acoustics",
-    "q": "Where does a membrane (pressure-based) bass trap work best?",
     "options": [
-     "In the middle of the room",
-     "Hanging from the ceiling at the listening position",
-     "At boundaries and corners, where pressure is high",
-     "A quarter wavelength from the wall"
+     "Pins 2 and 3 sit at the same DC voltage, so no current flows through the coil",
+     "The dynamic coil's low impedance turns the DC into heat too small to matter",
+     "The preamp switches phantom off when it detects a dynamic mic",
+     "Phantom power is AC, which a moving coil cannot respond to"
     ],
+    "q": "Why is a correctly wired balanced dynamic microphone normally unharmed when phantom power is switched on?",
+    "topic": "Phantom power"
+   },
+   {
     "answer": 2,
-    "explain": "Membrane traps respond to pressure, which is highest at boundaries and especially in corners, where every room mode has a pressure maximum."
-   },
-   {
+    "explain": "The current is limited by the parallel feed resistors: 48 V ÷ about 3.4 kΩ ≈ 14 mA. Using one resistor alone gives 7 mA; this current limit is why phantom is safe to touch but still enough to stress fragile elements.",
     "level": "intermediate",
-    "topic": "Microphone technique",
-    "q": "What is the 3:1 rule in multi-mic recording meant to reduce?",
     "options": [
-     "Proximity effect",
-     "Comb filtering when one source reaches two mics at different times",
-     "Plosives",
-     "Wind noise"
+     "About 3.5 mA",
+     "About 7 mA",
+     "About 14 mA",
+     "About 48 mA"
     ],
-    "answer": 1,
-    "explain": "Keeping the second mic at least three times as far from the source as the first keeps its spill about 9 dB or more lower, so the comb filtering when the two are summed is much milder."
+    "q": "If the mic end of a cable on a P48 input is shorted (pins 2 and 3 to pin 1), roughly what current can the supply deliver?",
+    "topic": "Phantom power"
    },
    {
+    "answer": 0,
+    "explain": "R128's target is −23 LUFS, so the programme is 3 LU too loud and needs 3 dB of attenuation. The tolerance for most live programmes is ±1 LU, not ±3.",
     "level": "intermediate",
-    "topic": "Impedance",
-    "q": "You plug a passive bass guitar straight into a 10 kΩ line input. What do you hear?",
     "options": [
-     "A louder, brighter signal",
-     "A quieter, duller signal, because the input loads the pickup's high, inductive source impedance",
-     "No change, since impedance only matters for speakers",
-     "A hum caused by a ground loop"
+     "−3 dB",
+     "+3 dB",
+     "−6 dB",
+     "No change; R128 allows ±3 LU"
     ],
+    "q": "A broadcast programme measures −20 LUFS integrated. What gain change brings it to the EBU R128 target?",
+    "topic": "Loudness"
+   },
+   {
     "answer": 1,
-    "explain": "Passive pickups need a load of around 1 MΩ. A 10 kΩ input loads them heavily, which loses level and treble. Use a Hi-Z input or a DI box."
+    "explain": "The supply is applied equally to pins 2 and 3 through matched resistors, and current returns on pin 1, the shield. Putting voltage between pins 2 and 3 would be T-power, which is a different system.",
+    "level": "basic",
+    "options": [
+     "Pin 1 carries it; pins 2 and 3 return",
+     "Pins 2 and 3 carry it; pin 1 returns",
+     "Pin 2 carries it; pin 3 returns",
+     "Only pin 3 carries it; the shell returns"
+    ],
+    "q": "On a balanced XLR mic cable, which pins carry phantom power and which carries the return?",
+    "topic": "Connectors"
    },
    {
-    "level": "basic",
-    "topic": "Acoustics",
-    "q": "What does an absorption coefficient of 1.0 mean at a given frequency?",
-    "options": [
-     "All the sound energy hitting the surface is reflected",
-     "Half the sound energy is absorbed",
-     "The surface diffuses all the sound",
-     "All the sound energy hitting the surface is absorbed"
-    ],
-    "answer": 3,
-    "explain": "α ranges from 0 (all reflected) to 1 (all absorbed) and changes with frequency."
-   },
-   {
-    "level": "basic",
-    "topic": "Live sound",
-    "q": "What is the main purpose of a cardioid subwoofer array?",
-    "options": [
-     "To make the subs louder in front by adding more cabinets",
-     "To reduce low-frequency energy behind the array, such as on stage",
-     "To widen the subs' frequency response upward into the mids",
-     "To give the subs a figure-8 pattern for side coverage"
-    ],
-    "answer": 1,
-    "explain": "Rear-facing or delayed elements cancel low frequencies behind the array and add in front. That cleans up the stage and reduces spill into areas you don't want to reach."
-   },
-   {
-    "level": "basic",
-    "topic": "Impedance",
-    "q": "What unit is impedance measured in?",
-    "options": [
-     "Volts",
-     "Farads",
-     "Ohms",
-     "Decibels"
-    ],
     "answer": 2,
-    "explain": "Impedance, resistance and reactance are all measured in ohms (Ω)."
+    "explain": "RT60 is the time for the sound level to fall 60 dB once the source stops. It is often estimated from a shorter decay (T20 or T30) and extrapolated.",
+    "level": "basic",
+    "options": [
+     "The time for the first reflection to arrive",
+     "The level of reverberation 60 ms after the direct sound",
+     "The time for sound to decay by 60 dB after the source stops",
+     "The frequency below which room modes dominate"
+    ],
+    "q": "What does a room's RT60 describe?",
+    "topic": "Acoustics"
+   },
+   {
+    "answer": 3,
+    "explain": "Attack, decay and release set how long each change takes. Sustain sets the level held while the key is down.",
+    "level": "basic",
+    "options": [
+     "Attack",
+     "Decay",
+     "Release",
+     "Sustain"
+    ],
+    "q": "In an ADSR envelope, which stage is a level rather than a time?",
+    "topic": "Synthesis"
    }
   ]
  }

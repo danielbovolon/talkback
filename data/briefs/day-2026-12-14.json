@@ -1,318 +1,210 @@
 {
- "period": "day",
- "key": "2026-12-14",
- "label": "Mon 14 Dec 2026",
- "range": "11 Dec – 14 Dec 2026",
- "generated": "2026-12-14T23:48:43+01:00",
- "auto": true,
- "headline": "Today's sound headlines",
- "lead": "30 new stories from 15 sound and audio news sources over the last 72 hours, including Sound On Sound, Production Expert, ProSoundWeb, FOH, TV Technology and 10 more. This edition is assembled automatically from the outlets' own feeds: titles and summaries are theirs, sorted into sections. Open a story for the full article.",
+ "craft": {
+  "body": "A PA that loses power in front of an audience is a production failure, whatever the cause. Before the show, know where your audio power comes from, which phase each rack sits on, and what else shares those circuits, especially lighting and catering.\n\nPut consoles, processors and network switches on a UPS so a short dip doesn't reboot them, and write down the power-up order: processing and network first, amplifiers last and in stages. When something goes down mid-show, that sheet lets you bring the system back in a minute instead of ten.",
+  "title": "Plan the power before you plan the mix"
+ },
+ "generated": "2026-12-14T07:25:00+01:00",
+ "headline": "Brussels starts asking AI firms questions",
  "items": [
   {
-   "cat": "live",
-   "signal": 2,
-   "auto": true,
-   "date": "2026-12-14",
-   "title": "L-Acoustics Out Front On The Weeknd’s “After Hours til Dawn Tour”",
-   "take": "FOH engineer Derek Brener worked with Source Intelligence voice processing in tandem with a Britannia Row-supplied main system utilizing L Series loudspeakers and more.",
-   "source": "ProSoundWeb",
-   "url": "https://www.prosoundweb.com/l-acoustics-out-front-on-the-weeknds-after-hours-til-dawn-tour/"
-  },
-  {
-   "cat": "software",
-   "signal": 2,
-   "auto": true,
-   "date": "2026-12-14",
-   "title": "Orchestral Tools announce Eclectic DAW & Berlin Contextual Orchestra",
-   "take": "Available now as a public beta, Eclectic comes packed with intelligent assistive tools that aim to make quick work of creating orchestral templates and turning ideas into full arrangements, and features tight integration with Berlin Contextual Orchestra, a new resource-conscious alternative to…",
-   "source": "Sound On Sound",
-   "url": "https://www.soundonsound.com/news/orchestral-tools-announce-eclectic-daw-berlin-contextual-orchestra"
-  },
-  {
-   "cat": "post",
-   "signal": 2,
-   "auto": true,
-   "date": "2026-12-14",
-   "title": "Sound Radix POWAIR 2 Review - Delta Duck, Mastering Grade Limiter, And More",
-   "take": "For those who know, Sound Radix’s dynamics toolkit has become nothing short of indispensable. With a number of new innovations and improvements, the company’s extensive mixing and mastering mecca promises even more to cement its modern classic status. We explore the new features.",
-   "source": "Production Expert",
-   "url": "https://www.production-expert.com/production-expert-1/sound-radix-powair-2-review-delta-duck-mastering-grade-limiter-and-more"
-  },
-  {
-   "cat": "science",
-   "signal": 2,
-   "auto": true,
-   "date": "2026-12-14",
-   "title": "Diamonds aren’t forever at eight times the speed of sound",
-   "take": "Scientists blasted a diamond composite with aluminum projectiles traveling roughly 6,500 miles per hour and discovered an astonishing transformation. Within microseconds, portions of the diamond converted into graphite, which helped absorb and dissipate the energy of the impact.",
-   "source": "ScienceDaily (acoustics)",
-   "url": "https://www.sciencedaily.com/releases/2026/12/261213035434.htm"
-  },
-  {
-   "cat": "software",
-   "signal": 2,
-   "auto": true,
-   "date": "2026-12-14",
-   "title": "Supercritical Redshift 6: 2.0 Firmware Update Brings Delta Wave DCO Engine",
-   "take": "The Supercritical Redshift 6 gets a new update to 2.0, which introduces a new Delta Wave DCO Engine!",
-   "source": "Gearnews",
-   "url": "https://www.gearnews.com/supercritical-redshift-6-from-modular-to-desktop/"
+   "cat": "ai",
+   "date": "2026-12-11",
+   "deep": "Until now, EU copyright and AI has mostly been about rules on paper: a text-and-data-mining exception with an opt-out, and transparency duties under the AI Act. Formal requests for information are the first sign that the Commission is checking whether providers actually respect those opt-outs. The article does not name the companies.\n\nThe ideas on the table go further. A French MP proposed shifting the burden of proof, so AI providers would have to show they did not use protected works, with the EU IP office allowed to inspect training sets. An Italian senator argued training should need the rights holder's consent. Axel Voss's report, adopted in March, asks for fair pay and an EU register where creators can refuse AI use.\n\nFor engineers who own recordings, libraries or stems, the practical point is that an opt-out only protects you if it is recorded somewhere a regulator can check. Nothing has changed in law yet.",
+   "signal": 3,
+   "source": "EU Perspectives",
+   "take": "EU tech chief Henna Virkkunen told MEPs that the Commission has sent requests for information to several AI providers to check whether they follow EU copyright rules, using powers it gained under the AI Act in August. She said the Commission must now judge whether the existing rules are enough. A recent consultation drew about 1,000 responses. No timetable for next steps was given.",
+   "title": "EU Commission sends copyright compliance requests to AI providers",
+   "todo": "If you sell or license recordings, sound libraries or stems, put a machine-readable AI-training reservation on your website and in your licence terms now, and keep a dated copy.",
+   "url": "https://euperspectives.eu/2026/12/eu-ai-copyright-protection-artists-fair-pay/"
   },
   {
    "cat": "live",
-   "signal": 2,
-   "auto": true,
-   "date": "2026-12-14",
-   "title": "Harman Professional Names Manjunath Kambalimath Sales Leader for India and SAARC",
-   "take": "INDIA — Harman Professional Solutions appointed Manjunath Kambalimath Sales Leader for India and SAARC. In this expanded role, Manjunath will lead the Professional Solutions sales organization across India and SAARC, with responsibility for driving business growth, strengthening customer and…",
-   "source": "FOH",
-   "url": "https://fohonline.com/newsroom/on-the-move/harman-professional-names-manjunath-kambalimath-sales-leader-for-india-and-saarc/"
-  },
-  {
-   "cat": "science",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-12-14",
-   "title": "Study Finds Streaming Services Increasingly Compete on Ad-Supported Scale",
-   "take": "Digital i’s “Global Streaming Report Q3 2026” also points to competition for the time of existing viewers",
-   "source": "TV Technology",
-   "url": "https://www.tvtechnology.com/platform/streaming/study-finds-streaming-services-increasingly-compete-on-ad-supported-scale"
-  },
-  {
-   "cat": "software",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-12-14",
-   "title": "Supercritical Redshift 6 V.2 Adds New Engine : Demon Core Delta Engine (video)",
-   "take": "Timo from Supercritical came to visit for a look at Redshift 6 V.20 firmware, which...",
-   "source": "Sonicstate",
-   "url": "https://sonicstate.com/news/2026/12/14/supercritical-redshift-6-v2-adds-new-engine/"
-  },
-  {
-   "cat": "plugins",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-12-14",
-   "title": "Blend two guitar cabinets for FREE with fedDSP’s loadNgo",
-   "take": "loadNgo is fedDSP’s new free cabinet IR processor, with two slots for blending cabinet sounds. We’ve covered the developer’s SHI saturation pedal earlier this year. loadNgo covers more ground, though.",
-   "source": "Bedroom Producers Blog",
-   "url": "https://bedroomproducersblog.com/2026/12/14/feddsp-loadngo/",
-   "free": true
+   "date": "2026-12-11",
+   "deep": "The story is about spectrum, not brands. An analogue IEM band of a few tens of MHz is useless if TV transmitters sit on every channel in it, which is now common in big cities. A transmitter that tunes across a wider range lets the coordinator go wherever the gaps are, and a narrow-band digital mode packs more links into each gap.\n\nThis is the opposite approach to Sennheiser's Spectera, which puts many links in one wideband block. Both answer the same problem: less UHF and more channels needed per show. The article is vendor material and gives no channel counts, dropout data or frequencies, so treat it as one example.\n\nFor Italian work, check what your rental stock tunes across. Older narrowband IEMs bought for one band may not fit the free channels at a given venue, and it is better to find that out in advance than at sound check.",
+   "signal": 3,
+   "source": "LSi Online",
+   "take": "For the 12 November Latin Grammys at the MGM Grand Garden Arena, RF coordinator James Stoffo made Shure's Axient Digital PSM the primary in-ear system, alongside PSM 1000, with Firehouse supplying the main show. He said back-to-back DTV stations covered the whole G10 range of the PSM 1000, so the wider-tuning digital units were needed. The PSMs ran in Narrow Band Digital mode; hosts used ADX2 handhelds with KSM9 capsules. No channel counts were given.",
+   "title": "Latin Grammys ran Axient Digital PSM because DTV filled the PSM 1000's band",
+   "todo": "Before your next multi-IEM job, look up the DTV transmitters near the venue and check which of your packs can tune into the remaining gaps.",
+   "url": "https://www.lsionline.com/news/shure-axient-digital-psm-powers-iem-at-latin-grammy-awards/"
   },
   {
    "cat": "industry",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-12-14",
-   "title": "The Tricks You Need to Know to Get Your Money Out of the Mechanical Licensing Collective (The MLC)",
-   "take": "Your song can be correctly submitted to The MLC and still go unpaid. Here’s how to find the missing mechanical royalties, correct the record, document your claim, and get paid. The following article comes from longtime DMN partner Word Collections.",
-   "source": "Digital Music News",
-   "url": "https://www.digitalmusicnews.com/2026/12/14/tricks-money-mechanical-licensing-collective-the-mlc/"
+   "date": "2026-12-13",
+   "deep": "Most AI licensing news is about deals: majors with Suno and Udio, LANDR's opt-in pool, ElevenLabs with publishers. This is the first hard number on how artists respond when they are actually asked, and the answer is almost nobody.\n\nThat matters because opt-in is the model independents and several EU politicians are pushing for. If most creators decline, AI companies will have to rely on major-label catalogues, public-domain material or the courts, and the value of a licensed opt-in pool stays small.\n\nFor freelancers the question will arrive through distributors, publishers and libraries as a tick box or a contract clause. Read the default carefully: whether you are in unless you opt out, or out unless you opt in, decides more than the headline rate.",
+   "signal": 3,
+   "source": "The Music Tech",
+   "take": "When Secretly Publishing offered its whole roster an ElevenLabs licence on an opt-in basis, three labels and seven artists said yes, out of thousands. A2IM, which represents more than 600 US independent labels, says the demands come down to transparency, opting in and disclosure. IMPALA, with more than 6,000 European independents, held a members' webinar on whether to license at all on 10 December. Merlin licensed Udio for participating members in January.",
+   "title": "Few independent artists opt into AI licensing when asked",
+   "todo": "Check your distributor, publisher and library dashboards for any AI-licensing setting, and confirm it is set the way you want.",
+   "url": "https://themusic.tech/news/indie-labels-ai-licensing-consent-a2im-merlin-secretly"
   },
   {
-   "cat": "instruments",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-12-14",
-   "title": "DWGS-8000 Turns the M-VAVE FM-1 Into A DW-8000-Style Synth",
-   "take": "Conte Audio Lab’s free DWGS-8000 firmware transforms the M-VAVE FM-1 into an eight-voice digital-waveform synth, with 512 programs, an arpeggiator, Euclidean sequencing and a browser-based editor.… Read More DWGS-8000 Turns the M-VAVE FM-1 Into A DW-8000-Style Synth",
-   "source": "Synthtopia",
-   "url": "https://www.synthtopia.com/content/2026/12/14/dwgs-8000-turns-the-m-vave-fm-1-into-a-dw-8000-style-synth/"
-  },
-  {
-   "cat": "speakers",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-12-14",
-   "title": "OSEE Mega 15S4 Now Available – 15.4-Inch Multiview Monitor With Six Inputs and Vertical Mode",
-   "take": "Three months after its first showing at IBC 2026, the OSEE Mega 15S4 is now on sale. The 15.4-inch production monitor takes three HDMI 2.0 and three 3G-SDI feeds, shows up to four of them at once, and can run its multiview layouts in portrait orientation for vertical productions.",
+   "cat": "ai",
+   "date": "2026-12-13",
+   "deep": "Until now, most AI video tools have handled audio by transcribing speech and ignoring everything else. A model that hears tone, sound effects and their timing against picture can, in principle, log rushes by what happens in the sound, find a door slam or a laugh, and flag sync problems.\n\nThe Adobe quote suggests this is heading into editing software, where it will touch dialogue and effects before the sound team sees the cut. None of the coverage we read says anything about editing or generating audio, and there are no accuracy figures for audio tasks.\n\nFor post sound, the near-term effect is on editorial: better automatic tagging and speaker labels in the picture cut, and possibly assistants that search sound by description. Test it on your own material before trusting what it says it heard.",
+   "signal": 2,
    "source": "CineD",
-   "url": "https://www.cined.com/osee-mega-15s4-now-available-15-4-inch-multiview-monitor-six-inputs-vertical-mode/"
+   "take": "OpenAI says its new model processes sound as tokens alongside images and text, so it can notice changes in a speaker's tone and background sounds, and follow how sounds line up with on-screen action. Adobe's Hannah Elsakr is quoted on lip sync and speaker attribution. It is rolling out in ChatGPT and Codex paid tiers and in the API as gpt-6.3-astra, at GPT-6.2 Astra prices.",
+   "title": "OpenAI's GPT-6.3 Astra reads audio directly, not through a transcript",
+   "url": "https://www.cined.com/openai-gpt-6-3-astra-video-audio-understanding-storyboard-editing/"
+  },
+  {
+   "cat": "hearing",
+   "date": "2026-12-13",
+   "deep": "Hearing aids are usually vented to avoid the blocked-ear feeling, and that vent lets outside noise straight in, so cancelling it has not been worth the power. Patents on ANR for open fittings, and on using a vibration sensor as the reference, show makers working around that.\n\nPatents are not products, and nothing here has a date or measured result. But hearing aids, consumer earbuds and IEMs keep borrowing from each other. For engineers who will one day wear hearing aids, or who mix for clients who do, better noise handling in open fits would change what loud rooms sound like through them.",
+   "signal": 2,
+   "source": "Hearing Health & Technology Matters",
+   "take": "A monthly review of ear-device patents highlights three issued in October: Shokz (US 12755727, ANR in an open wearable), Sonova (US 12764481, fitting a hearing device with ANC) and Starkey (US 12756968, ANC using a vibration sensor). The author notes that vents and open fittings have made ANR pointless in hearing aids so far, because noise leaks past the device, but reads these as a sign it is coming. No claim details are given.",
+   "title": "Patents point to active noise cancellation in hearing aids",
+   "url": "https://hearinghealthmatters.org/hearing-economics/2026/hearing-aid-patents-october-2026"
   },
   {
    "cat": "plugins",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-12-14",
-   "title": "AUM 1.5: Kymatica’s brilliant audio mixer app now supports MIDI clock receive",
-   "take": "Kymatica AUM 1.5: the new update of the brilliant audio mixer and plugin hub for iOS now supports MIDI clock receive. For many years, the iPad has been my hub for live performances. The iPad [...]",
-   "source": "Synth Anatomy",
-   "url": "https://synthanatomy.com/2026/12/kymatica-aum-1-5-kymatica-s-brilliant-audio-mixer-now-supports-midi-clock-receive.html"
-  },
-  {
-   "cat": "instruments",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-12-14",
-   "title": "“A small but more-than-capable keyboard controller”: Akai Pro MPK Mini Plus II review",
-   "take": "Akai Pro’s MPK Mini Plus II works with pretty much every DAW, including MPC 3.0 and standalone MPC hardware",
-   "source": "MusicRadar",
-   "url": "https://www.musicradar.com/music-tech/controllers/akai-pro-mpk-mini-plus-ii-review"
-  },
-  {
-   "cat": "software",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-12-14",
-   "title": "Gotye sues Doechii, UMG, and Top Dawg for at least $10 million over ‘Anxiety’ sample, claiming he has ‘not received a single dollar’",
-   "take": "Capitol's clearance agency first contacted Gotye's label two days before \"Anxiety\" was released, according to the complaint, and no license was ever finalized. Source",
-   "source": "Music Business Worldwide",
-   "url": "https://www.musicbusinessworldwide.com/gotye-sues-doechii-umg-and-top-dawg-for-at-least-10-million-over-anxiety-sample-claiming-he-has-not-received-a-single-dollar/"
-  },
-  {
-   "cat": "ai",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-12-14",
-   "title": "QuickLink Introduces StudioPro AiCL Control Framework",
-   "take": "Combines centralized production management, customizable operator interfaces, graphics tools and AI-enabled automation through three modules.",
-   "source": "ProSoundWeb",
-   "url": "https://www.prosoundweb.com/quicklink-introduces-studiopro-aicl-control-framework/"
-  },
-  {
-   "cat": "ai",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-12-14",
-   "title": "Dreamtonics Adds 4 New Solo Strings To Instrument X With Orchestral Strings Collection 2",
-   "take": "Dreamtonics has announced Orchestral Strings Collection 2, a set of four new solo string instruments for its Instrument X neural acoustic modelling platform.",
-   "source": "Production Expert",
-   "url": "https://www.production-expert.com/production-expert-1/dreamtonics-adds-4-new-solo-strings-to-instrument-x-with-orchestral-strings-collection-2"
-  },
-  {
-   "cat": "plugins",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-12-14",
-   "title": "PSPaudioware reintroduce PSP N20",
-   "take": "PSP N20 v1.1 builds on the legacy of PSP Nitro and the original N20 plug-in, combining their sound and character with modern platform compatibility and some additional bells and whistles.",
+   "date": "2026-12-13",
+   "deep": "Break timers are not new, but tying the break to what has actually been playing is a useful nudge on long edit and mix days, when your judgement drifts long before you notice it.\n\nThe score is not a dose meter. It reads the signal inside the DAW, not the SPL at your ears, so it knows nothing about your monitor gain or room. Treat it as a reminder system, not a hearing-safety measurement, and keep a calibrated listening level as the real control.",
+   "signal": 2,
    "source": "Sound On Sound",
-   "url": "https://www.soundonsound.com/news/pspaudioware-reintroduce-psp-n20"
+   "take": "EarPark sits in a session and estimates an Ear Fatigue Score from loudness, dynamics, tonal balance and listening time, shown as Fresh (under 40%), Tired (40–75%) and Critical (75% and above). It has work and break timer presets from 20/5 to 120/30 minutes, recovery sounds, reference playlists and a session time log. VST3, AU and AAX on Windows 10+ and macOS 10.15+, $14 intro, then $19.",
+   "title": "Audified EarPark tracks ear fatigue and times listening breaks",
+   "todo": "If you try it, calibrate your monitors to a known SPL first, so the score and your actual exposure are at least loosely linked.",
+   "url": "https://www.soundonsound.com/news/earpark-audified"
   },
   {
    "cat": "live",
+   "date": "2026-12-11",
+   "deep": "We know nothing about the cause, and it would be wrong to guess. The general lesson still stands: on a stadium show the PA is only as reliable as its power, and a fault in distribution, generators or a phase can take the system down in front of tens of thousands of people.\n\nWhat keeps a show alive is planning: separate, clean feeds for audio, UPS on consoles, processors and network switches so they ride through a dip, and a known order for bringing amps back up without tripping breakers. Engineers who can restart a system quickly and calmly are worth a lot on nights like this.",
+   "signal": 2,
+   "source": "Ultimate Classic Rock",
+   "take": "At the band's 11 December Melbourne show, 'Welcome to the Jungle' was stopped twice because of PA power issues, then played through on the third try, and the rest of the set ran normally. No cause, duration or statement from the band, venue or production was reported.",
+   "title": "Guns N' Roses restarted their Melbourne opener twice after PA power problems",
+   "todo": "Write down the power-up order for your next system and check which devices sit on a UPS and which do not.",
+   "url": "https://ultimateclassicrock.com/guns-n-roses-restart-show-australia/"
+  },
+  {
+   "cat": "plugins",
+   "date": "2026-12-12",
+   "deep": "Bus compressors of this type are everywhere, so the differences are in the details. Here they are the sidechain filters, which stop the kick from pumping a mix bus, mid/side operation, and LV2 support, which is rare for a commercial compressor and matters if you mix on Linux.\n\nVery high oversampling cuts aliasing from the saturation stage, but costs CPU. Use the offline setting for the bounce and a lower one while you work.",
+   "signal": 2,
+   "source": "KVR Audio",
+   "take": "KComp offers ratio from 1:1 to 20:1, attack 0–30 ms, release 0.1–2.4 s plus auto, auto make-up, a CRUSH mode adding 12 dB of FET gain, stereo, dual-mono and mid/side linking, and sidechain high-pass (50–250 Hz) and low-pass (3–20 kHz) filters. Oversampling goes to 64x in real time and 256x offline. VST2, VST3, AAX, AU and LV2 on macOS, Windows and Linux; $49.99 intro, then $79.99, with an unlimited demo.",
+   "title": "Kazrog KComp: a British-style VCA bus compressor that also runs on Linux",
+   "url": "https://www.kvraudio.com/news/kazrog-releases-kcomp---classic-british-vca-bus-compressor-70532"
+  },
+  {
+   "cat": "plugins",
+   "date": "2026-12-12",
+   "signal": 2,
+   "source": "KVR Audio",
+   "take": "The update covers nine APU tools. For Leveler and Dynamics Optimizer under ARA it lowers memory use, speeds analysis and fixes crashes and dropouts, including a Nuendo multichannel crash; detector EQ and sidechain settings are no longer available under ARA. It also fixes a gain jump at playback start and resets the trial for all users. Most tools cost $40; Loudness Meter and Spectrum Analyzer are free.",
+   "title": "APU Loudness Series 6.1.7 fixes ARA crashes, including in Nuendo multichannel",
+   "todo": "If you level dialogue with APU under ARA in Nuendo, update before your next delivery and re-check one finished reel.",
+   "url": "https://www.kvraudio.com/news/apu-software-updates-loudness-series-to-v6-1-7-70519"
+  },
+  {
+   "cat": "live",
+   "date": "2026-12-11",
    "signal": 1,
-   "auto": true,
-   "date": "2026-12-14",
-   "title": "Meyer Sound Promotes Katie Murphy Khulusi to VP of Engineering",
-   "take": "BERKELEY, CA – Meyer Sound has promoted Katie Murphy Khulusi to vice president of engineering, a newly created position leading the company’s global engineering organization.",
    "source": "FOH",
-   "url": "https://fohonline.com/newsroom/on-the-move/meyer-sound-promotes-katie-murphy-khulusi-to-vp-of-engineering/"
+   "take": "Barker Road Methodist Church uses two Spectera wideband channels for 18 SEK bodypacks, mostly IEM receivers with some headset mics, and 10 handhelds, with two antennas in the rear corners of the sanctuary. Its broadcast control room takes more than 200 channels across the venues. No frequencies were given.",
+   "title": "A Singapore church runs mics and IEMs on two Spectera wideband channels",
+   "url": "https://fohonline.com/featured/singapore-church-adopts-sennheiser-spectera/"
   },
   {
-   "cat": "ai",
+   "cat": "live",
+   "date": "2026-12-11",
    "signal": 1,
-   "auto": true,
-   "date": "2026-12-14",
-   "title": "BIA: Local Advertising Will Top $187 Billion in 2027",
-   "take": "Broadcasters face competition from changing viewing habits, AI-driven search",
-   "source": "TV Technology",
-   "url": "https://www.tvtechnology.com/business/bia-local-advertising-will-top-usd187-billion-in-2027"
+   "source": "ETNow",
+   "take": "For the KAMU 2026 youth festival finale at Stadium Indera Mulia in Ipoh, rental firm Areo flew 10 COSMO C10 plus 4 C6 per side, with 4 C6 front fills, 12 C SUB CS 218 in four cardioid clusters of three, L5 side fills and 8 SONAR 115Xi wedges. The console was not reported.",
+   "title": "HK Audio COSMO covers a Malaysian stadium with cardioid sub clusters",
+   "url": "https://www.etnow.com/news/2026/12/hk-audio-cosmo-powers-the-grand-finale-of-peraks-kamu-2026-youth-festival"
   },
   {
-   "cat": "instruments",
+   "cat": "plugins",
+   "date": "2026-12-13",
+   "free": true,
    "signal": 1,
-   "auto": true,
-   "date": "2026-12-14",
-   "title": "Best Samplers, Grooveboxes and Drum Machines of 2026: Our Top 5",
-   "take": "With several fantastic new releases, 2026 was a great year for groove machines! We check out the best samplers, grooveboxes, and drum machines of the year.",
-   "source": "Gearnews",
-   "url": "https://www.gearnews.com/best-samplers-grooveboxes-drum-machines-2026/"
-  },
-  {
-   "cat": "instruments",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-12-14",
-   "title": "VORLAN brings FM, wavetables, and granular sampling together in a FREE synth",
-   "take": "AdHd Audio Tools’ new hybrid synthesizer VORLAN is available as a free download, with optional donations. It combines classic oscillator waveforms with wavetable, granular, and six-operator FM synthesis.",
    "source": "Bedroom Producers Blog",
-   "url": "https://bedroomproducersblog.com/2026/12/14/vorlan-adhd/",
-   "free": true
+   "take": "Relic 0.5.5 brings the free suite to 22 effects, adding the RF-37, modelled on a 1960s valve studio tape machine, and the RF-3A solid-state optical levelling amp. VST3 and CLAP on Windows, macOS and Linux, AAX on Windows and Mac, AU on Mac; enter 0 at checkout.",
+   "title": "Free: RiverFlux Relic adds a valve tape machine and an optical leveller",
+   "url": "https://bedroomproducersblog.com/2026/12/13/relic-tape-machine/"
+  },
+  {
+   "cat": "plugins",
+   "date": "2026-12-13",
+   "free": true,
+   "signal": 1,
+   "source": "Gearnews",
+   "take": "Gearnews' weekly round-up includes DBridge, a free Neve-style diode-bridge compressor with ratios from 1.5 to 6, stepped attack and release with two auto modes, a mix knob and a sidechain high-pass up to 200 Hz. VST3, AU and AAX on Mac and Windows. The article does not give units for the attack steps.",
+   "title": "Free: Analog Obsession DBridge, a diode-bridge compressor",
+   "url": "https://www.gearnews.com/keyspike-free-plugins/"
   },
   {
    "cat": "instruments",
+   "date": "2026-12-13",
    "signal": 1,
-   "auto": true,
-   "date": "2026-12-14",
-   "title": "Zenotron from Matt Johnson & JAM Pedals : Fully analog true stereo effects unit",
-   "take": "What could be a better demo for an effects pedal than having Matt Johnson of Jamiroquai show it off. The reason ...",
-   "source": "Sonicstate",
-   "url": "https://sonicstate.com/news/2026/12/14/zenotron-from-matt-johnson-jam-pedals/"
-  },
-  {
-   "cat": "industry",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-12-14",
-   "title": "Tomorrowland Thailand Clocks an Impressive 150,000 Attendees and Confirms Return in 2027",
-   "take": "Tomorrowland confirms its return to Thailand in 2027 after its inaugural event in the country drew in around 150,000 attendees across three days. Tomorrowland held its inaugural full-scale Asian edition over the weekend at Wisdom Valley near Pattaya, Thailand.",
-   "source": "Digital Music News",
-   "url": "https://www.digitalmusicnews.com/2026/12/14/tomorrowland-thailand-attendees-2026/"
-  },
-  {
-   "cat": "instruments",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-12-14",
-   "title": "eMOTION Recreates The Vintage Movement Systems MCS-II Drum Machine",
-   "take": "eMOTION recreates the vintage Movement Systems MCS-II drum machine as a Windows and Linux application, complete with original firmware, a new sequencer ROM and customizable sample voices.… Read More eMOTION Recreates The Vintage Movement Systems MCS-II Drum Machine",
    "source": "Synthtopia",
-   "url": "https://www.synthtopia.com/content/2026/12/14/emotion-movement-systems-mcs-ii-drum-machine-emulator/"
+   "take": "Norwegian maker Thorwegian's Noaidi runs a 96 kHz FPGA engine with 32 voices, eight detuned oscillators and two state-variable filters per voice, S/PDIF and analogue line outputs, and patches stored as editable text files. Firmware, FPGA code and PCB designs are released under CERN-OHL-S v2. A €20 deposit reserves one at an estimated €80 plus tax and shipping; shipping is planned for 22 February 2027, not to the US.",
+   "title": "Noaidi: an open-hardware 32-voice FPGA synth for about €80",
+   "url": "https://www.synthtopia.com/content/2026/12/13/noaidi-is-an-open-hardware-32-voice-fpga-synthesizer-first-look/"
   },
   {
    "cat": "instruments",
+   "date": "2026-12-11",
    "signal": 1,
-   "auto": true,
-   "date": "2026-12-14",
-   "title": "Roland Jupiter-08 review: Jupiter-8 in mini boutique format, but with drawbacks",
-   "take": "Review: The Roland Jupiter-08 brings the Jupiter-8 to the Boutique format, with more voices and capabilities—but also a fair share of drawbacks. In October 2015, Roland released the first three synthesizers in its Boutique series [...]",
-   "source": "Synth Anatomy",
-   "url": "https://synthanatomy.com/2026/12/roland-jupiter-08-review-jupiter-8-in-mini-boutique-format-but-with-drawbacks.html"
+   "source": "AMAZONA.de",
+   "take": "A three-voice multitimbral synth with 14 engines, three generative sequencers with probability and 17 scales, six motion and touch sensors, CV in and out and USB-C audio and MIDI. SchneidersLaden lists it at €639; AMAZONA notes an earlier pre-order price of €540, and the first batch from Nyström sold out.",
+   "title": "Nyström Hum 2 generative synth is now on sale",
+   "url": "https://www.amazona.de/nystrom-hum-2-synthesizer/"
   },
   {
    "cat": "gear",
+   "date": "2026-12-11",
    "signal": 1,
-   "auto": true,
-   "date": "2026-12-14",
-   "title": "“People were mad”: Bring Me The Horizon’s Oli Sykes on why he made his ‘rock is dead’ comments",
-   "take": "His 2019 experience at All Points East changed his mind",
-   "source": "MusicRadar",
-   "url": "https://www.musicradar.com/artists/bands/people-were-mad-bring-me-the-horizons-oli-sykes-on-why-he-made-his-2019-rock-is-dead-comments"
+   "source": "Gearnews",
+   "take": "Developed with Jamiroquai's Matt Johnson, the Zenotron combines stereo BBD chorus and vibrato, dual BBD delays up to 600 ms per line and a blendable drive, with independent left and right paths. Balanced XLR plus switchable jacks and three level settings let it sit on a mixer insert as well as a pedalboard. €1,199, available now.",
+   "title": "Jam Pedals Zenotron: analogue stereo effects with balanced XLR I/O",
+   "url": "https://www.gearnews.com/jam-pedals-zenotron-synth/"
   },
   {
-   "cat": "plugins",
+   "cat": "instruments",
+   "date": "2026-12-12",
    "signal": 1,
-   "auto": true,
-   "date": "2026-12-14",
-   "title": "OCTOPUS CINEMA Colori Released – Build GPU Video Tools From a Text Prompt, Real-Time in Premiere",
-   "take": "OCTOPUS CINEMA, the small UK company behind the OCTOPUS16 camera prototype and the RAW Studio plugin, has released Colori, an app that turns a text prompt into a GPU-accelerated video tool with its own sliders, color pickers and drop-down menus.",
-   "source": "CineD",
-   "url": "https://www.cined.com/octopus-cinema-colori-released-build-gpu-video-tools-from-a-text-prompt-real-time-in-premiere/"
-  },
-  {
-   "cat": "industry",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-12-14",
-   "title": "Rancho Humilde asks judge to reverse Fuerza Regida’s ‘seven-year rule’ win, or let it appeal immediately",
-   "take": "Rancho also wants a court order stopping the band from taking music it has already recorded to another distributor while the case continues. Source",
-   "source": "Music Business Worldwide",
-   "url": "https://www.musicbusinessworldwide.com/rancho-humilde-asks-judge-to-reverse-fuerza-regidas-seven-year-rule-win-or-let-it-appeal-immediately/"
-  },
-  {
-   "cat": "live",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-12-14",
-   "title": "NSCA Releases 2026 Compensation & Benefits Report",
-   "take": "Survey data from 115 North American integrators provides benchmarks for salaries, employee benefits, staffing and workplace policies across 46 integration industry positions.",
-   "source": "ProSoundWeb",
-   "url": "https://www.prosoundweb.com/nsca-releases-2026-compensation-benefits-report/"
+   "source": "Synthtopia",
+   "take": "Three packs combine the Missing Link Junior desktop unit and the ML:2m Eurorack module, syncing DAWs, MIDI hardware and modular over Wi-Fi with Ableton Link and no clock cables. Prices are $425–442, about 15% under separate purchase. Latency and jitter figures were not given.",
+   "title": "Circuit Happy bundles its Wi-Fi sync boxes into studio packs",
+   "url": "https://www.synthtopia.com/content/2026/12/12/circuit-happy-introduces-missing-link-packs-for-wireless-studio-sync/"
   }
  ],
- "craft": {
-  "body": "New hardware usually forces a new operating system, and audio software is always the last to catch up. Treat your working machine like a show system: no OS updates in the middle of a project, and no new computer for a paid session until you have run a full session on it.\n\nKeep a one-page list of every driver, plugin, licence manager and control-surface app you depend on, and check it against each vendor's compatibility page before any upgrade. Keep the old machine set up until the new one has finished a real job. Clients never see the upgrade, only the session that wouldn't open.",
-  "title": "Freeze your OS during a job"
- }
+ "key": "2026-12-14",
+ "label": "Mon 14 Dec 2026",
+ "lead": "A quiet weekend, so today's brief is short. The European Commission has sent formal information requests to AI providers to check whether they comply with copyright rules, the first enforcement step under its new AI Act powers. At the Latin Grammys, Shure's Axient Digital PSM carried the in-ears through a band full of back-to-back DTV stations, a useful case for anyone fighting for UHF space. Independent labels are finding that almost no artists want to opt into AI licensing, and OpenAI's newest model now reads audio directly rather than through a transcript. Smaller items include a SSL-style bus compressor that runs on Linux, a hearing-fatigue plugin and a free tape and optical-leveller pair with AAX.",
+ "period": "day",
+ "radar": [
+  {
+   "date": "2026-12-14",
+   "note": "Talks on AC-4 for streaming, dialogue intelligibility, live AI separation and automated RF monitoring.",
+   "title": "SVG Summit audio workshop, New York",
+   "url": "https://www.sportsvideo.org/2026/12/11/svg-summit-2026-preview-audio-production-and-distribution-workshop-tackles-ai-next-gen-audio-and-virtualized-workflows/"
+  },
+  {
+   "date": "2026-12-15",
+   "note": "Runs 15–17 December; press releases on noise, hearing and spatial audio expected.",
+   "title": "Acoustical Society of America meeting, Baltimore",
+   "url": "https://acoustics.org/asa-invites-media-to-acoustics-meeting-in-baltimore-dec-15-17/"
+  },
+  {
+   "date": "2026-12-18",
+   "note": "The first look at an AI music service's usage data in the label cases.",
+   "title": "Udio must hand Sony a sample of prompt and output logs",
+   "url": "https://musicbusinessworldwide.com/udio-ordered-to-hand-sony-music-a-sample-of-its-prompt-and-output-logs-by-december-18"
+  },
+  {
+   "date": "2027-02-02",
+   "note": "2–5 February, with 21 PA demo rooms in Hall 8.0.",
+   "title": "ISE 2027, Barcelona",
+   "url": "https://audioxpress.com/news/ise-2027-expands-in-barcelona-as-audio-and-systems-integration-markets-converge"
+  }
+ ],
+ "range": "11–14 Dec 2026"
 }

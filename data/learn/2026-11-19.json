@@ -1,166 +1,164 @@
 {
+ "generated": "2026-11-19T07:30:00+01:00",
  "key": "2026-11-19",
  "label": "Thu 19 Nov 2026",
- "generated": "2026-11-19T15:28:48+01:00",
- "auto": true,
  "lesson": {
-  "title": "FM and granular synthesis",
-  "topic": "Sound design and synthesis",
-  "level": "deeper",
-  "summary": "FM synthesis uses one oscillator to modulate the frequency of another, creating sidebands whose strength depends on the modulation index. Granular synthesis builds sound from many very short, enveloped grains taken from a sample or oscillator.",
-  "body": "In FM, a modulator at fm changes the frequency of a carrier at fc. The result has sidebands at fc ± n·fm. The modulation index I = Δf / fm sets how much energy moves into the sidebands, where Δf is the peak frequency deviation. The amplitude of each sideband follows a Bessel function, Jn(I). As the index rises, energy spreads further out and the sound gets brighter. The carrier itself can disappear: J0 is zero at an index of about 2.405. Carson's rule estimates the bandwidth as 2(Δf + fm). With fm = 200 Hz and Δf = 600 Hz, that is about 1600 Hz.\n\nThe carrier-to-modulator ratio (C:M) sets the type of spectrum. Simple integer ratios such as 1:1 or 1:2 give harmonic spectra. Sidebands below 0 Hz fold back as positive frequencies with inverted phase, which also lands on harmonics with integer ratios. Non-integer ratios, such as 1:1.414, give inharmonic spectra that suit bells, metal and clangs. John Chowning described the technique in 1973. Yamaha's DX7 used six operators arranged in 32 algorithms; in practice its oscillators use phase modulation, which behaves very much like FM. Envelopes on the modulator levels make the brightness change over time, which is the key to expressive FM sounds.\n\nGranular synthesis cuts a source into grains, usually between about 1 and 100 ms long. Each grain gets a smooth window, such as a Gaussian or Hann shape, to avoid clicks. The main controls are grain size, density (grains per second), read position, pitch and random spread (jitter) on these values. Overlap is size times density: 50 ms grains at 40 per second give an average of two grains at once. At low density you hear separate particles; at high density they fuse into a continuous texture.\n\nBecause read position and grain pitch are independent, granular methods can stretch time without changing pitch, or change pitch without changing duration. Freezing the read position turns one moment of a recording into a sustained pad. In sound design this gives ambiences, risers and tonal beds from production sound or effects, while staying connected to the original source.",
+  "body": "Below about 100 Hz the wavelength is over 3.4 m (λ = c/f, with c ≈ 343 m/s), so a sub cabinet is small compared with what it radiates and spreads sound nearly evenly in all directions. That puts as much low end on stage and behind the PA as in the room. You cannot fix this with the box alone; you have to use interference between several sources.\n\nThe gradient (or front-back) arrangement uses two subs one behind the other, spaced by d. The rear sub is polarity-inverted and delayed by d/c. Behind the array, its sound and the front sub's sound arrive together, because the front sub's sound travels the extra distance d and the rear sub waits the same time electronically; with opposite polarity they cancel at all frequencies, in theory. In front, the rear sub's sound arrives 2d/c late and inverted, so the forward sum is 2|sin(2πf·d/c)| times one box: +6 dB at f = c/(4d), but less at lower frequencies, with the slope approaching 6 dB per octave well below that peak. Gradient arrays give wide-band rear rejection but cost forward output in the deep bass, so you need more boxes or amplifier power.\n\nThe end-fire arrangement places subs in a line pointing at the audience, all facing forward and in normal polarity, spaced by d. Each sub nearer the audience is delayed so all arrivals line up in front: full coherent summation, +6 dB per doubling of boxes. Behind, the arrivals are offset by 2d/c per step. Cancellation is deepest where that offset is half a period, f = c/(4d), and its odd multiples; at 2c/(4d) the rear outputs are back in phase. End-fire therefore rejects well around its design frequency and needs depth (often a quarter wavelength per element) on the ground.\n\nIn practice, unequal distances and box directivity mean the rear source rarely matches the front perfectly, so systems adjust level and EQ on the rear element, and manufacturers publish tested presets (for example cardioid modes in d&b, L-Acoustics or Meyer processing). Measure behind the array with an analyser, not only out front.",
+  "inPractice": "On your next sub deployment, measure the transfer function on stage behind the subs with the rear element muted, then unmuted. The difference in the 40–100 Hz range is your real rejection; if it is small, check rear-element polarity and delay first.",
   "keyPoints": [
-   "FM sidebands at fc ± n·fm; strength set by Bessel functions of I.",
-   "Index I = Δf / fm; more index, brighter sound.",
-   "Carson's rule: bandwidth ≈ 2(Δf + fm).",
-   "Integer C:M → harmonic; non-integer → inharmonic (bells).",
-   "Grains about 1–100 ms, windowed; overlap = size × density.",
-   "Granular separates time from pitch."
+   "A lone sub is close to omnidirectional below ~100 Hz.",
+   "Gradient: rear sub inverted and delayed by spacing/c; broad rear cancellation, weaker deep bass forward.",
+   "End-fire: forward-facing line, delays align the front; best rejection near f = c/(4d).",
+   "At twice the design frequency an end-fire array's rear arrivals add again.",
+   "Always verify with a measurement behind the array, not just at FOH."
   ],
-  "sayIt": "FM gets complex tones from just a few oscillators, and granular rebuilds a recording from tiny slices so we can stretch or freeze it without changing its pitch.",
-  "inPractice": "Take a 3-second production effect, load it into a granular instrument and freeze the read position on its most interesting moment. Then raise density until the grains fuse, and add a little position jitter to build a usable ambience bed.",
-  "mistake": "Thinking the modulator frequency alone sets FM brightness. Brightness is mainly set by the index (deviation relative to fm); the ratio sets where the partials fall.",
+  "level": "deeper",
+  "mistake": "Many assume a cardioid sub array rejects equally at all frequencies. Gradient arrays come close in theory, but end-fire rejection is tuned to a band set by spacing, and both depend on matched levels and correct delay.",
+  "sayIt": "We arrange the subs so their sound adds up toward the audience and cancels on stage, which cleans up the monitors and keeps bass off the band.",
+  "summary": "A single subwoofer radiates almost equally in all directions because its wavelengths are far larger than the box. A cardioid sub array uses two or more sources with chosen spacing, delay and polarity so their outputs add toward the audience and cancel behind, turning omnidirectional low end into a directional pattern.",
   "terms": [
    {
-    "term": "Carrier",
-    "def": "The oscillator you hear, whose frequency is being modulated."
+    "def": "Two subs front and back, rear one inverted and delayed by spacing divided by c, to cancel behind.",
+    "term": "Gradient array"
    },
    {
-    "term": "Modulator",
-    "def": "The oscillator that varies the carrier's frequency."
+    "def": "A line of forward-facing subs delayed so they sum in front and partly cancel behind.",
+    "term": "End-fire array"
    },
    {
-    "term": "Modulation index (I)",
-    "def": "Peak frequency deviation divided by the modulator frequency."
+    "def": "For spacing d, the frequency c/(4d) where rear cancellation in end-fire is deepest.",
+    "term": "Design frequency"
    },
    {
-    "term": "Grain",
-    "def": "A very short, windowed slice of sound, usually about 1–100 ms."
+    "def": "Equal in-phase sources add in pressure: two give +6 dB, four give +12 dB.",
+    "term": "Coherent summation"
    },
    {
-    "term": "Density",
-    "def": "Number of grains started per second."
+    "def": "How much lower the level is behind the array than in front, usually measured per frequency band.",
+    "term": "Rear rejection"
    }
-  ]
+  ],
+  "title": "Cardioid subwoofer arrays: gradient and end-fire",
+  "topic": "Live sound"
  },
  "quiz": {
   "questions": [
    {
+    "answer": 1,
+    "explain": "Behind the pair the arrivals differ by 2d/c = 5.0 ms. Cancellation is deepest where that is half a period: f = c/(4d) = 343/3.44 ≈ 100 Hz. At 200 Hz the offset is a full period, so the rear sums instead.",
     "level": "advanced",
-    "topic": "Synthesis",
-    "q": "A granular instrument plays 50 ms grains at a density of 40 grains per second. On average, how many grains overlap at any moment?",
     "options": [
-     "0.5",
-     "4",
-     "1",
-     "2"
+     "50 Hz",
+     "100 Hz",
+     "200 Hz",
+     "400 Hz"
     ],
-    "answer": 3,
-    "explain": "Overlap = size × density = 0.05 s × 40 /s = 2. A new grain starts every 25 ms while each lasts 50 ms."
+    "q": "Two forward-facing subs form an end-fire pair 0.86 m apart, with the front sub delayed so both align in front. Using c = 343 m/s, at about what frequency is rear cancellation deepest?",
+    "topic": "Live sound"
    },
    {
-    "level": "advanced",
-    "topic": "Synthesis",
-    "q": "In simple FM with a sine carrier and sine modulator, the carrier component disappears at a modulation index of about 2.4. Why?",
-    "options": [
-     "The modulator becomes louder than the carrier",
-     "The carrier's amplitude follows the Bessel function J0, which crosses zero near 2.405",
-     "The sidebands fold back and cancel the carrier at any index above 2",
-     "The synth's filter removes the fundamental"
-    ],
-    "answer": 1,
-    "explain": "Each component's amplitude follows a Bessel function of the index. J0 governs the carrier and is zero at about 2.405."
-   },
-   {
-    "level": "advanced",
-    "topic": "Acoustics",
-    "q": "Using fs ≈ 2000·√(RT60/V), roughly what is the Schroeder frequency of an 80 m³ room with an RT60 of 0.3 s?",
-    "options": [
-     "About 60 Hz",
-     "About 120 Hz",
-     "About 245 Hz",
-     "About 490 Hz"
-    ],
-    "answer": 1,
-    "explain": "0.3/80 = 0.00375, √0.00375 ≈ 0.061, and 2000 × 0.061 ≈ 122 Hz. Below this the room's bass behaves as individual modes."
-   },
-   {
-    "level": "intermediate",
-    "topic": "Synthesis",
-    "q": "How does a granular instrument stretch a sound to twice its length without changing pitch?",
-    "options": [
-     "It plays the whole sample at half speed",
-     "It moves the read position through the source at half speed while each grain plays at its original pitch",
-     "It lowers the grain size to 1 ms",
-     "It adds reverb to fill the gaps"
-    ],
-    "answer": 1,
-    "explain": "Read position and grain playback rate are independent, so time and pitch can be controlled separately. Half-speed playback would drop the pitch by an octave."
-   },
-   {
-    "level": "intermediate",
-    "topic": "Impedance",
-    "q": "You plug a passive bass guitar straight into a 10 kΩ line input. What do you hear?",
-    "options": [
-     "A louder, brighter signal",
-     "A quieter, duller signal, because the input loads the pickup's high, inductive source impedance",
-     "No change, since impedance only matters for speakers",
-     "A hum caused by a ground loop"
-    ],
-    "answer": 1,
-    "explain": "Passive pickups need a load of around 1 MΩ. A 10 kΩ input loads them heavily, which loses level and treble. Use a Hi-Z input or a DI box."
-   },
-   {
-    "level": "intermediate",
-    "topic": "Microphone technique",
-    "q": "What is the 3:1 rule in multi-mic recording meant to reduce?",
-    "options": [
-     "Proximity effect",
-     "Comb filtering when one source reaches two mics at different times",
-     "Plosives",
-     "Wind noise"
-    ],
-    "answer": 1,
-    "explain": "Keeping the second mic at least three times as far from the source as the first keeps its spill about 9 dB or more lower, so the comb filtering when the two are summed is much milder."
-   },
-   {
-    "level": "basic",
-    "topic": "Synthesis",
-    "q": "What is a typical grain length in granular synthesis?",
-    "options": [
-     "About 1 to 100 ms",
-     "About 1 to 10 seconds",
-     "About 1 microsecond",
-     "Exactly one cycle of the source"
-    ],
     "answer": 0,
-    "explain": "Grains are short, usually from about 1 to 100 ms, and each is shaped by a smooth window."
+    "explain": "Equal level means 2 sin(x) = 1, so x = π/6 and f = c/(12d) = 343/12 ≈ 28.6 Hz. The maximum (+6 dB) is at c/(4d) ≈ 86 Hz; below 28.6 Hz the pair is quieter forward than one box, which is the gradient array's cost.",
+    "level": "advanced",
+    "options": [
+     "28.6 Hz",
+     "43 Hz",
+     "57 Hz",
+     "86 Hz"
+    ],
+    "q": "A gradient sub pair is spaced 1 m (rear box inverted and delayed by d/c). Forward output is 2|sin(2πf·d/c)| times one box. At about what frequency does the pair give the same forward level as a single box?",
+    "topic": "Live sound"
    },
    {
-    "level": "basic",
-    "topic": "Phase & polarity",
-    "q": "You mix a signal with a polarity-inverted copy of itself at exactly the same level. What do you get?",
-    "options": [
-     "Twice the level",
-     "Silence (total cancellation)",
-     "A 3 dB boost",
-     "A comb filter"
-    ],
-    "answer": 1,
-    "explain": "Every sample of one copy is the negative of the other, so they sum to zero. Partial cancellation of this kind is why a polarity check on multi-mic sources matters."
-   },
-   {
-    "level": "basic",
-    "topic": "Impedance",
-    "q": "What unit is impedance measured in?",
-    "options": [
-     "Volts",
-     "Farads",
-     "Ohms",
-     "Decibels"
-    ],
     "answer": 2,
-    "explain": "Impedance, resistance and reactance are all measured in ohms (Ω)."
+    "explain": "If −18 dBFS = +4 dBu, then 0 dBFS = +22 dBu. The converter reaches full scale 2 dB below the console's +24 dBu limit. The trap is to subtract 18 from 24, or to read +18 as an analogue level.",
+    "level": "advanced",
+    "options": [
+     "The console, 2 dB before the converter",
+     "Both at the same level",
+     "The converter, at +22 dBu, 2 dB before the console",
+     "The converter, at +18 dBu"
+    ],
+    "q": "A console with +24 dBu maximum output feeds a converter calibrated so −18 dBFS = +4 dBu. As the level rises, what clips first?",
+    "topic": "Gain staging"
+   },
+   {
+    "answer": 3,
+    "explain": "The inverted, delayed rear source partly cancels in front at low frequencies, so forward output falls below c/(4d), approaching 6 dB per octave in the deep bass. Rejection behind is broad, but you pay in deep-bass efficiency.",
+    "level": "intermediate",
+    "options": [
+     "It only works above 200 Hz",
+     "It needs a separate amplifier channel per box",
+     "It narrows the horizontal coverage to about 30°",
+     "Less forward output in the deepest bass"
+    ],
+    "q": "What is the main cost of a gradient (front-back, inverted rear) cardioid sub arrangement compared with the same boxes all facing forward and summed?",
+    "topic": "Live sound"
+   },
+   {
+    "answer": 1,
+    "explain": "At the design frequency the rear offset is half a period. At twice that frequency it is a full period, so the arrivals are back in phase and sum. End-fire rejection is band-limited by spacing.",
+    "level": "intermediate",
+    "options": [
+     "Rejection is even deeper",
+     "The rear arrivals line up again and add",
+     "The array becomes omnidirectional only in front",
+     "Nothing changes; end-fire rejection is frequency-independent"
+    ],
+    "q": "An end-fire array is designed for best rear rejection at 60 Hz. What happens behind the array at 120 Hz?",
+    "topic": "Live sound"
+   },
+   {
+    "answer": 0,
+    "explain": "Equal-loudness contours are much steeper at low frequencies: the ear is least sensitive there at low levels. Mixes checked only quietly tend to get too much bass; the ear is most sensitive around 2–5 kHz.",
+    "level": "intermediate",
+    "options": [
+     "The low bass",
+     "The 2–4 kHz presence range",
+     "The 500 Hz–1 kHz midrange",
+     "Every band drops equally"
+    ],
+    "q": "You turn the monitors down from a loud to a quiet listening level without changing the mix. Which part of the spectrum seems to drop most?",
+    "topic": "Psychoacoustics"
+   },
+   {
+    "answer": 2,
+    "explain": "For balanced mono lines, tip carries the hot (+) signal, ring the cold (−) and sleeve the screen/ground. Tip-left, ring-right is the same plug used for stereo headphones, which is a different use.",
+    "level": "basic",
+    "options": [
+     "Tip ground, ring hot, sleeve cold",
+     "Tip left, ring right, sleeve ground",
+     "Tip hot, ring cold, sleeve ground",
+     "Tip hot, ring ground, sleeve cold"
+    ],
+    "q": "On a balanced ¼-inch TRS line connection, how are the conductors normally used?",
+    "topic": "Connectors"
+   },
+   {
+    "answer": 3,
+    "explain": "λ = c/f = 343/100 = 3.43 m. That size is why bass passes around obstacles and why sub cabinets are nearly omnidirectional.",
+    "level": "basic",
+    "options": [
+     "0.34 m",
+     "34.3 m",
+     "1.72 m",
+     "3.43 m"
+    ],
+    "q": "With the speed of sound at 343 m/s, what is the wavelength of a 100 Hz tone?",
+    "topic": "Acoustics"
+   },
+   {
+    "answer": 1,
+    "explain": "An envelope (often ADSR) applied to the amplifier (VCA) sets attack, decay, sustain and release of loudness. The filter shapes tone; the oscillator sets the raw waveform.",
+    "level": "basic",
+    "options": [
+     "The oscillator's waveform",
+     "The amplitude envelope driving the amplifier",
+     "The filter's resonance",
+     "The LFO rate"
+    ],
+    "q": "In a subtractive synthesizer, which part usually controls how a note's loudness changes over time?",
+    "topic": "Synthesis"
    }
   ]
  }

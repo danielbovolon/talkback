@@ -1,166 +1,165 @@
 {
+ "generated": "2026-11-03T07:20:00+01:00",
  "key": "2026-11-03",
  "label": "Tue 3 Nov 2026",
- "generated": "2026-11-03T11:59:03+01:00",
- "auto": true,
  "lesson": {
-  "title": "Inverse square law and critical distance",
-  "topic": "Physics of sound",
-  "level": "core",
-  "summary": "In a free field, sound from a point source spreads over a sphere, so its intensity falls with the square of distance and its level drops by about 6 dB for every doubling of distance. In a real room the reflected, reverberant sound stays roughly constant, and the critical distance is where the direct and reverberant levels are equal.",
-  "body": "A small source radiating into free space spreads its power over a sphere whose area is 4πr². Double the distance and the same power covers four times the area, so intensity falls to a quarter. That is the inverse square law: intensity is proportional to 1/r². In decibels the level change is 20·log10(r2/r1), which gives about 6 dB per doubling of distance and 20 dB per tenfold change. The law only holds in the far field, once you are several times the size of the source away, and in free-field conditions. A long line source, such as a line array heard within its near field, spreads cylindrically instead and loses only about 3 dB per doubling.\n\nIndoors, every surface adds reflections. Close to the source the direct sound dominates and follows the inverse square law. Further away the reverberant field takes over, and its level is roughly the same throughout the room. The critical distance (dc) is the point where the two are equal. A common estimate is dc ≈ 0.057·√(Q·V/RT60), with V the room volume in m³, RT60 in seconds and Q the directivity factor of the source (1 for an omni). Larger, deader rooms and more directional sources push dc further out. Because dc depends on the square root, halving RT60 only increases it by about 1.4 times.\n\nFor recording, the critical distance tells you how much room you will capture. Inside dc the mic hears mostly direct sound; outside it, mostly room. A directional mic raises the effective distance at which it gives the same direct-to-reverberant ratio, which is why a cardioid can sit further back than an omni for a similar sound. On location, keeping the boom well inside dc keeps dialogue clear in a reflective set.\n\nIn live sound and monitoring the same idea applies. Listeners far beyond dc hear mostly the room, so more level does not buy more clarity. A more directional loudspeaker, aimed at the audience and away from walls, extends the distance over which direct sound dominates. In the studio, a listening position well inside dc of the monitors keeps the stereo image stable.",
+  "body": "A compressor reduces level above a threshold by a ratio; a limiter takes that idea to its extreme. With a ratio of 10:1 or more, or effectively infinite in a 'brickwall' design, and attack fast enough to catch transients, the output simply does not exceed the ceiling. Doing that without distortion is the hard part. If gain reduction starts only when the peak arrives, the gain has to drop almost instantly, and a gain change that fast modulates the waveform and adds audible distortion. Lookahead solves this by delaying the audio while the detector sees the signal early, so gain can ramp down smoothly before the peak arrives. The cost is latency equal to the lookahead time: 2 ms at 48 kHz is 96 samples, which matters on live IEM feeds and when tracking through the plugin.\n\nRelease time sets the other trade-off. A short release recovers level quickly and sounds louder, but on low frequencies it can follow individual cycles of the waveform and distort them; a long release is cleaner but can 'pump', holding the level down after a peak. Many limiters use program-dependent release for this reason.\n\nSample peaks are not the whole story. A DAC rebuilds a continuous waveform between samples, and that waveform can rise above every sample value. The textbook case is a sine at a quarter of the sample rate whose samples fall at 45°, 135° and so on: every sample reads −3.01 dBFS, but the reconstructed peak is 0 dBFS. These intersample peaks can clip a converter or a codec even when the meter says the file never reached 0 dBFS. ITU-R BS.1770 defines true peak, in dBTP, measured after oversampling (at least four times at 48 kHz) to estimate the reconstructed waveform. Lossy encoders such as AAC and MP3 also reshape the waveform and can raise peaks further, which is why delivery specs leave true-peak headroom.\n\nIn practice the ceiling depends on the delivery. EBU R128 sets a maximum of −1 dBTP for broadcast, Netflix asks for −2 dBTP, and streaming services generally recommend −1 dBTP, with more margin for loud masters that will be lossy-encoded. On live and in-ear feeds, a limiter is a safety device: its job is to stop a burst reaching someone's ears, so its ceiling should be set from a measured level rather than by ear.",
+  "inPractice": "Generate a sine at a quarter of your session's sample rate with a 45° phase offset, normalise it so its samples peak at −3 dBFS, and compare a sample-peak meter with a true-peak meter. Then put a limiter on a master with the ceiling at −1 dBTP, export an AAC or MP3, and measure the true peak of the encoded file to see how much margin the codec used.",
   "keyPoints": [
-   "Point source in free field: −6 dB per doubling of distance.",
-   "Level change = 20·log10(r2/r1); ×10 distance = −20 dB.",
-   "Line source in its near field: about −3 dB per doubling.",
-   "Critical distance: direct level equals reverberant level.",
-   "dc ≈ 0.057·√(Q·V/RT60); grows with directivity and absorption.",
-   "Beyond dc, moving further away barely changes the total level."
+   "A limiter is a compressor with a very high ratio and fast attack that enforces a ceiling.",
+   "Lookahead lets gain drop before the peak, at the cost of latency equal to the lookahead time.",
+   "Short release sounds louder but distorts low frequencies; long release is cleaner but can pump.",
+   "The reconstructed waveform can exceed the highest sample: up to about 3 dB in simple cases.",
+   "True peak (dBTP) is measured on an oversampled signal, per ITU-R BS.1770.",
+   "Typical ceilings: −1 dBTP for EBU R128 and most streaming, −2 dBTP for Netflix."
   ],
-  "sayIt": "Close to the source you hear the instrument; past a certain point in this room you mostly hear the room, so moving the mic changes the balance a lot.",
-  "inPractice": "Walk a handheld SPL meter away from a speaker playing pink noise in a live room and note where the level stops falling by 6 dB per doubling. That is roughly your critical distance; place your close mics well inside it and your room mics outside it.",
-  "mistake": "Many people expect the inverse square law to hold everywhere indoors. It only describes the direct sound; past the critical distance the reverberant field dominates and the level stays roughly constant.",
+  "level": "deeper",
+  "mistake": "Many engineers think a sample-peak ceiling of −0.1 dBFS guarantees no clipping. It does not: intersample peaks and lossy encoding can push the output above 0 dBFS, so use a true-peak ceiling with at least 1 dB of margin for delivery.",
+  "sayIt": "The limiter is a hard ceiling on the level, and I set it a little below zero because the audio between the digital samples can come out louder than the samples themselves.",
+  "summary": "A limiter is a compressor with a very high ratio and a fast attack that holds the output below a set ceiling. Because the analogue waveform rebuilt from samples can rise above the highest sample, a true-peak limiter measures an oversampled version of the signal so that the ceiling holds after conversion and encoding.",
   "terms": [
    {
-    "term": "Inverse square law",
-    "def": "Intensity from a point source in a free field falls in proportion to 1/r²."
+    "def": "A limiter with effectively infinite ratio and fast attack, so the output never passes the ceiling.",
+    "term": "Brickwall limiter"
    },
    {
-    "term": "Free field",
-    "def": "A space with no reflections, such as an anechoic chamber or open air well away from surfaces."
+    "def": "Delaying the audio relative to the detector so gain reduction can begin before a peak arrives.",
+    "term": "Lookahead"
    },
    {
-    "term": "Critical distance",
-    "def": "The distance from a source at which direct and reverberant sound levels are equal."
+    "def": "A peak in the reconstructed analogue waveform that lies between samples and exceeds every sample value.",
+    "term": "Intersample peak"
    },
    {
-    "term": "Directivity factor (Q)",
-    "def": "The ratio of on-axis intensity of a source to that of an omni source radiating the same total power."
+    "def": "Decibels true peak: level relative to full scale measured on an oversampled signal, as defined in ITU-R BS.1770.",
+    "term": "dBTP"
    },
    {
-    "term": "Reverberant field",
-    "def": "The diffuse sound built up from many reflections, roughly uniform in level through a room."
+    "def": "The maximum output level a limiter allows.",
+    "term": "Ceiling"
    }
-  ]
+  ],
+  "title": "Limiters, lookahead and true peak",
+  "topic": "Processing"
  },
  "quiz": {
   "questions": [
    {
-    "level": "advanced",
-    "topic": "Acoustics",
-    "q": "A speaker gives 94 dB SPL at 1 m in a free field. At roughly what distance has the level fallen to 80 dB SPL?",
-    "options": [
-     "About 5 m",
-     "About 2.5 m",
-     "About 7 m",
-     "About 14 m"
-    ],
-    "answer": 0,
-    "explain": "A 14 dB drop needs a distance ratio of 10^(14/20) ≈ 5. The trap is treating dB as linear with distance, which leads to 14 m."
-   },
-   {
-    "level": "advanced",
-    "topic": "Acoustics",
-    "q": "Using dc ≈ 0.057·√(Q·V/RT60), what is the critical distance for a loudspeaker with Q = 4 in a 250 m³ room with an RT60 of 0.4 s?",
-    "options": [
-     "About 1.4 m",
-     "About 5.7 m",
-     "About 8.1 m",
-     "About 2.9 m"
-    ],
-    "answer": 3,
-    "explain": "Q·V/RT60 = 4 × 250 / 0.4 = 2500, √2500 = 50, and 0.057 × 50 ≈ 2.85 m. Forgetting the square root gives absurdly large answers."
-   },
-   {
-    "level": "advanced",
-    "topic": "Delay & time",
-    "q": "A linear-phase EQ on a kick channel reports 2048 samples of latency in a 48 kHz session, but delay compensation is switched off. The kick is also in the overheads. What happens?",
-    "options": [
-     "The kick channel is about 2 ms late, which causes mild comb filtering in the low mids",
-     "The kick channel is about 4.3 ms late, which only shifts the stereo image",
-     "The kick channel is about 42.7 ms late, which is heard as a flam or slap against the overheads",
-     "Nothing, because linear-phase EQ adds no phase shift"
-    ],
-    "answer": 2,
-    "explain": "2048 / 48 000 = 0.0427 s, about 42.7 ms. That is long enough to hear as a separate hit, not just a tonal comb. 'Linear-phase' means equal delay at all frequencies, not zero delay."
-   },
-   {
-    "level": "intermediate",
-    "topic": "Acoustics",
-    "q": "A long line array is heard from within its near field. Roughly how much does its level fall per doubling of distance?",
-    "options": [
-     "About 1 dB",
-     "About 3 dB",
-     "About 6 dB",
-     "About 12 dB"
-    ],
     "answer": 1,
-    "explain": "A line source spreads cylindrically, so intensity falls as 1/r, which is 3 dB per doubling. The 6 dB figure applies to point sources."
+    "explain": "Each sample lands at sin 45° ≈ 0.707 of the sine's real amplitude, which is −3.01 dB. So the reconstructed sine peaks 3.01 dB above the samples, at 0 dBTP. A sample-peak meter would under-read it by 3 dB.",
+    "level": "advanced",
+    "options": [
+     "−3.01 dBTP",
+     "0 dBTP",
+     "+3.01 dBTP",
+     "−6.02 dBTP"
+    ],
+    "q": "A sine wave at exactly a quarter of the sample rate is sampled at 45°, 135°, 225° and 315° of each cycle, and every sample reads −3.01 dBFS. What is its true peak?",
+    "topic": "Limiting"
    },
    {
-    "level": "intermediate",
-    "topic": "Microphone technique",
-    "q": "Why does a coincident pair fold to mono with less tonal change than a spaced pair?",
-    "options": [
-     "Its capsules are always omnidirectional",
-     "It records the left and right channels at different levels",
-     "Its capsules are always wired in opposite polarity",
-     "Its capsules receive sound at the same time, so summing them causes no comb filtering"
-    ],
-    "answer": 3,
-    "explain": "With no time difference between the capsules, the mono sum is just a change of level at each angle. A spaced pair has time differences, which turn into comb filtering when summed."
-   },
-   {
-    "level": "intermediate",
-    "topic": "Digital audio",
-    "q": "Where does clock jitter actually degrade the audio signal?",
-    "options": [
-     "At the analogue-to-digital and digital-to-analogue conversion points",
-     "During every digital transfer between devices, even when no data errors occur",
-     "Only when files are copied between drives",
-     "Only in the DAW's mix engine"
-    ],
-    "answer": 0,
-    "explain": "Jitter changes when a sample is taken or reproduced, so it affects the analogue signal only at conversion. In a digital transfer, the numbers are the same as long as no errors occur."
-   },
-   {
-    "level": "basic",
-    "topic": "Acoustics",
-    "q": "What is the critical distance in a room?",
-    "options": [
-     "The distance at which direct and reverberant sound levels are equal",
-     "The distance at which the first room mode appears",
-     "The furthest distance at which speech is intelligible",
-     "The distance at which a mic starts to show proximity effect"
-    ],
-    "answer": 0,
-    "explain": "Critical distance is defined by the balance of direct and reverberant energy. It is not a mode, intelligibility limit or proximity-effect boundary."
-   },
-   {
-    "level": "basic",
-    "topic": "Live sound",
-    "q": "In an end-fire sub array, which way do the subwoofers face?",
-    "options": [
-     "Alternately forwards and backwards",
-     "All towards the audience",
-     "All towards the stage",
-     "Sideways, towards the walls"
-    ],
-    "answer": 1,
-    "explain": "All end-fire elements face forward with the same polarity. Only spacing and delay create the directivity."
-   },
-   {
-    "level": "basic",
-    "topic": "Dynamics",
-    "q": "What does a true-peak meter show that a sample-peak meter can miss?",
-    "options": [
-     "The average loudness of the programme",
-     "Peaks below the noise floor",
-     "Peaks in the reconstructed waveform that fall between samples",
-     "The level of the left channel only"
-    ],
     "answer": 2,
-    "explain": "A sample-peak meter reads only the sample values. The waveform rebuilt by a DAC can go higher between them, and true-peak metering oversamples to find those peaks."
+    "explain": "Latency in samples is time × sample rate: 0.002 s × 48,000 = 96 samples. The DAW compensates for it on playback, but it still adds delay when monitoring live input through the plugin.",
+    "level": "advanced",
+    "options": [
+     "192",
+     "24",
+     "96",
+     "48"
+    ],
+    "q": "A limiter uses 2 ms of lookahead in a 48 kHz session. How many samples of latency does the lookahead add?",
+    "topic": "Limiting"
+   },
+   {
+    "answer": 3,
+    "explain": "+4 dBu is 0.775 × 10^(4/20) ≈ 1.228 V. In dBV that is 20·log10(1.228) ≈ +1.78 dBV. The two scales differ by about 2.2 dB because their references are 0.775 V and 1 V.",
+    "level": "advanced",
+    "options": [
+     "−2.21 dBV",
+     "+6.21 dBV",
+     "+4.00 dBV",
+     "+1.78 dBV"
+    ],
+    "q": "Professional line level is +4 dBu (0 dBu = 0.775 V RMS, 0 dBV = 1 V RMS). What is +4 dBu expressed in dBV?",
+    "topic": "Gain staging"
+   },
+   {
+    "answer": 2,
+    "explain": "Netflix specifies a −2 dBTP maximum, alongside its dialogue-gated loudness target of −27 LKFS. EBU R128's −1 dBTP is the common trap.",
+    "level": "intermediate",
+    "options": [
+     "0 dBTP",
+     "−1 dBTP",
+     "−2 dBTP",
+     "−3 dBTP"
+    ],
+    "q": "What maximum true-peak level does Netflix's sound mix specification allow?",
+    "topic": "Loudness"
+   },
+   {
+    "answer": 3,
+    "explain": "AAC, MP3 and similar codecs remove and alter spectral content, and the decoded waveform can peak higher than the original. The margin keeps the decoded file from clipping. Dither adds noise far below this level.",
+    "level": "intermediate",
+    "options": [
+     "Because sample-rate meters drift with temperature",
+     "Because limiters always overshoot by exactly 1 dB",
+     "Because dither adds 1 dB of peak level",
+     "Because lossy encoding reshapes the waveform and can create higher peaks than the source"
+    ],
+    "q": "Why do delivery specs leave true-peak headroom even after a master has been true-peak limited?",
+    "topic": "Limiting"
+   },
+   {
+    "answer": 0,
+    "explain": "ORTF uses two cardioids about 17 cm apart, angled 110°. It combines level differences from the angle with time differences from the spacing. Coincident cardioids at 90° is XY.",
+    "level": "intermediate",
+    "options": [
+     "17 cm apart, angled 110°",
+     "30 cm apart, angled 90°",
+     "Coincident, angled 90°",
+     "17 cm apart, angled 90°"
+    ],
+    "q": "What are the capsule spacing and angle of the standard ORTF stereo pair?",
+    "topic": "Microphone technique"
+   },
+   {
+    "answer": 2,
+    "explain": "The ceiling is the hard maximum output level. The input gain or threshold sets how hard you drive into it, which is a separate control on most limiters.",
+    "level": "basic",
+    "options": [
+     "The level at which the limiter starts to release",
+     "The amount of make-up gain applied before the limiter",
+     "The maximum level the limiter will let the output reach",
+     "The frequency above which limiting is applied"
+    ],
+    "q": "On a limiter, what does the output ceiling control set?",
+    "topic": "Limiting"
+   },
+   {
+    "answer": 1,
+    "explain": "ADR is automated (or additional) dialogue replacement: actors re-record lines in a studio to picture, usually when production sound is unusable or a line changes.",
+    "level": "basic",
+    "options": [
+     "Audio Dynamic Range",
+     "Automated Dialogue Replacement",
+     "Advanced Digital Recording",
+     "Ambient Dialogue Restoration"
+    ],
+    "q": "In film and TV post, what does ADR stand for?",
+    "topic": "Post workflow"
+   },
+   {
+    "answer": 3,
+    "explain": "AES3 normally runs over balanced 110 Ω cable on XLR connectors. A 75 Ω BNC version (AES-3id) exists for long runs, and RCA and optical are used for consumer S/PDIF.",
+    "level": "basic",
+    "options": [
+     "RCA, unbalanced 75 Ω",
+     "TOSLINK optical",
+     "BNC, unbalanced 75 Ω only",
+     "XLR, balanced 110 Ω"
+    ],
+    "q": "Which connector does AES3 professional digital audio normally use in studios and broadcast?",
+    "topic": "Connectors"
    }
   ]
  }

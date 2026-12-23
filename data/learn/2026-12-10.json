@@ -1,166 +1,165 @@
 {
+ "generated": "2026-12-10T07:40:00+01:00",
  "key": "2026-12-10",
  "label": "Thu 10 Dec 2026",
- "generated": "2026-12-10T21:57:46+01:00",
- "auto": true,
  "lesson": {
-  "title": "Localisation: ITD, ILD and HRTF",
-  "topic": "Hearing and psychoacoustics",
-  "level": "deeper",
-  "summary": "We locate sounds mainly through the interaural time difference (ITD) and interaural level difference (ILD) between our two ears, plus the direction-dependent filtering of the head, torso and outer ear described by the head-related transfer function (HRTF). Each cue works best in a different frequency range.",
-  "body": "A sound from one side reaches the near ear first. That interaural time difference is zero straight ahead and reaches roughly 0.6 to 0.7 ms for a source at 90°. Woodworth's model estimates it as ITD = (r/c)·(θ + sin θ), with r the head radius (about 8.75 cm) and θ in radians. At low frequencies, below about 1.5 kHz, the ear compares the phase of the waveform at each ear. Above that, a wavelength is short compared with the head and phase becomes ambiguous, so timing comes mainly from the envelope of the sound.\n\nThe head also blocks sound. At high frequencies the far ear sits in an acoustic shadow, creating an interaural level difference that can exceed 20 dB at some angles and frequencies. Low frequencies diffract around the head, so ILD is small there. This split, timing at low frequencies and level at high frequencies, is Rayleigh's duplex theory.\n\nITD and ILD alone cannot tell front from back or up from down. Every point on a 'cone of confusion' around the axis through the ears gives the same pair of values. The HRTF resolves this. The folds of the pinna, plus reflections from the shoulders and torso, add direction-dependent peaks and notches, mostly above about 5 kHz. The brain learns these patterns for your own ears. Small head movements also help: turning the head changes ITD and ILD in opposite ways for a source in front and one behind.\n\nThese cues explain much of everyday practice. Spaced microphone pairs record time differences; coincident pairs record level differences. Pan pots create level differences between speakers, and the listener's ears turn those into usable cues. Binaural recording with a dummy head captures ITD, ILD and a generic HRTF, which works on headphones but loses its effect on speakers, where each ear hears both channels. Immersive mixing for headphones uses HRTF rendering, and results vary between listeners because their ears differ from the model. On set, a lavalier mic sitting on the chest misses the head and pinna filtering altogether, which is part of why it sounds different from a boom.",
+  "body": "A woofer is small compared with bass wavelengths: 100 Hz is 3.43 m long. So below the speaker's baffle-step region, sound leaves the back and sides of the cabinet almost as strongly as the front. That energy hits the front wall, reflects and arrives at the listener a little after the direct sound. For a speaker d metres from the wall, the reflected path is about 2d longer. When 2d equals half a wavelength, the reflection arrives in opposite phase and cancels: f = c / (4d). With c = 343 m/s, a woofer 1 m from the wall gives a notch near 86 Hz, at 0.5 m near 172 Hz and at 0.3 m near 286 Hz. Further dips follow at odd multiples, but they are shallower because the speaker becomes more directional higher up.\n\nThe notch cannot be fixed with EQ. Boosting it puts more energy into both the direct and the reflected sound, and they still cancel, so you only use up amplifier headroom and woofer excursion. The fixes are physical. Move the speaker so the notch falls where it does less harm. Place it very close to the wall, so the first notch moves well above the woofer's useful range and the wall instead gives a low-frequency lift, which the boundary or 'wall' EQ setting on many monitors is designed to remove. Flush-mounting in a soffit wall is the extreme case: no rear path at all. Or put deep absorption behind the speaker, at least a quarter wavelength thick to work at the notch frequency.\n\nEvery nearby boundary does this: the front wall, the side walls, the floor, the ceiling and the desk. If two of those distances are the same, their dips land on the same frequency and add up. That is why placement guides ask for different distances to the front wall, side wall and floor. Boundaries also add level: a speaker against one large surface radiates into half-space and gains up to 6 dB in the bass compared with free space, against two surfaces up to 12 dB, and in a three-surface corner up to 18 dB.\n\nIn practice, check SBIR with a measurement mic at the listening position. A dip that moves when you move the speaker by 20–30 cm, but not when you move the mic, is boundary interference rather than a room mode. On location, the same physics explains why a portable monitor pushed against a van wall or set mid-room on a stand sounds so different.",
+  "inPractice": "Measure the response at your listening seat with REW, then move one monitor 20 cm toward or away from the front wall and measure again. Compare where the bass dip moves with what c / (4d) predicts, and keep the position where the dip is smallest or below the range you need.",
   "keyPoints": [
-   "ITD: up to about 0.6 to 0.7 ms at 90°; dominant below about 1.5 kHz.",
-   "ILD: from head shadowing; significant at high frequencies.",
-   "Duplex theory: time cues low, level cues high.",
-   "Cone of confusion: ITD and ILD alone cannot separate front, back and elevation.",
-   "HRTF: pinna, head and torso filtering, mostly above about 5 kHz.",
-   "Head movement resolves front/back ambiguity."
+   "First SBIR notch: f = c / (4d), with d the distance from woofer to boundary.",
+   "d = 1 m → about 86 Hz; 0.5 m → about 172 Hz; 0.3 m → about 286 Hz.",
+   "EQ cannot fill the notch: it boosts the reflection too.",
+   "Fixes: move the speaker, place it very close to the wall, flush-mount, or absorb a quarter wavelength deep.",
+   "Use different distances to front wall, side wall and floor so the dips don't stack.",
+   "Boundary gain: up to +6 dB per surface (half, quarter, eighth space), corrected by boundary EQ."
   ],
-  "sayIt": "Your ears place sounds using tiny timing and level differences plus the way your outer ear colours sound, so headphone surround never sounds exactly the same for everyone.",
-  "inPractice": "Record the same source with a spaced omni pair and a coincident XY pair, then listen on speakers and headphones. Note how timing differences give width and spaciousness, while level differences give a sharper, more stable image.",
-  "mistake": "Many assume binaural recordings work equally well on loudspeakers. On speakers each ear hears both channels, which scrambles the interaural cues unless crosstalk cancellation is used.",
+  "level": "deeper",
+  "mistake": "Many people treat a bass dip at the listening position as a tone problem and boost it with EQ or room correction. If it is boundary interference, the boost is cancelled along with the direct sound and only costs headroom; placement or treatment is the fix.",
+  "sayIt": "The wall behind the speakers sends some bass back out of step with the direct sound, so at one frequency they cancel, and the cure is moving the speakers, not turning up the EQ.",
+  "summary": "Below a few hundred hertz a loudspeaker radiates almost equally in all directions, so sound also travels backwards, reflects off the nearest wall and returns to combine with the direct sound. Where the reflected path is half a wavelength longer, the two cancel. This speaker boundary interference response (SBIR) puts a dip in the bass that depends only on the distance to the boundary, and no EQ can fill it.",
   "terms": [
    {
-    "term": "ITD",
-    "def": "Interaural time difference: the difference in arrival time of a sound at the two ears."
+    "def": "Speaker boundary interference response: the comb-like dips caused by a speaker's own reflection from a nearby surface combining with its direct sound.",
+    "term": "SBIR"
    },
    {
-    "term": "ILD",
-    "def": "Interaural level difference: the difference in level at the two ears, caused mainly by head shadowing."
+    "def": "Radiation from a source on or very near a large surface, which concentrates bass energy into a hemisphere and raises level by up to 6 dB.",
+    "term": "Half-space radiation"
    },
    {
-    "term": "HRTF",
-    "def": "Head-related transfer function: the direction-dependent filtering of sound by the head, torso and pinnae."
+    "def": "Building monitors flush into a wall so the front baffle is continuous with the wall and there is no rear reflection path.",
+    "term": "Soffit mounting"
    },
    {
-    "term": "Cone of confusion",
-    "def": "The set of source positions that produce the same ITD and ILD."
+    "def": "A low-frequency cut built into many monitors to remove the bass lift caused by placing them near a wall, desk or corner.",
+    "term": "Boundary EQ"
    },
    {
-    "term": "Duplex theory",
-    "def": "Rayleigh's model that ITD governs low-frequency and ILD high-frequency lateral localisation."
+    "def": "The change from full-space radiation at low frequencies to forward radiation at high frequencies, set by the width of the speaker's front.",
+    "term": "Baffle step"
    }
-  ]
+  ],
+  "title": "Speaker boundary interference: why the wall behind your monitors cuts the bass",
+  "topic": "Studio acoustics and monitoring"
  },
  "quiz": {
   "questions": [
    {
+    "answer": 2,
+    "explain": "The reflected path is about 2 × 0.6 = 1.2 m longer, and cancellation happens when that equals half a wavelength: f = c / (4d) = 343 / 2.4 ≈ 143 Hz. Using c / (2d) gives 286 Hz, which is where the reflection arrives back in phase.",
     "level": "advanced",
-    "topic": "Psychoacoustics",
-    "q": "Using Woodworth's model ITD = (r/c)·(θ + sin θ) with r = 0.0875 m and c = 343 m/s, what is the ITD for a source at 90° (θ = π/2)?",
     "options": [
-     "About 0.66 ms",
-     "About 0.26 ms",
-     "About 1.3 ms",
-     "About 2.6 ms"
+     "About 71 Hz",
+     "About 286 Hz",
+     "About 143 Hz",
+     "About 572 Hz"
     ],
+    "q": "A monitor's woofer sits 0.6 m in front of a rigid wall. Taking c = 343 m/s, roughly where is the first SBIR cancellation from that wall?",
+    "topic": "Acoustics"
+   },
+   {
     "answer": 0,
-    "explain": "r/c ≈ 0.000255 s and π/2 + 1 ≈ 2.571, giving about 0.656 ms. Forgetting the sin θ term gives about 0.4 ms, and using diameter instead of radius doubles the answer."
-   },
-   {
+    "explain": "On the floor alone it already radiates into half-space. In a three-surface corner it radiates into one-eighth space, which is 18 dB above free space, so the move adds about 12 dB. The trap is counting from free space (18 dB) instead of from the floor position.",
     "level": "advanced",
-    "topic": "Psychoacoustics",
-    "q": "A sound is either directly in front of or directly behind a listener. They turn their head 20° to the right, and the sound now reaches the left ear first. Where is the source?",
     "options": [
-     "Behind",
-     "Directly overhead",
-     "In front",
-     "It cannot be determined from head movement"
+     "About +12 dB",
+     "About +6 dB",
+     "About +18 dB",
+     "About +3 dB"
     ],
-    "answer": 2,
-    "explain": "After turning right, a source in front sits to the left of the new facing direction, so the left ear leads. A source behind would sit to the rear right and reach the right ear first."
+    "q": "A subwoofer standing on the floor in the middle of a large room is moved into a corner where the floor meets two walls. In theory, how much does its low-frequency output rise?",
+    "topic": "Acoustics"
    },
    {
+    "answer": 3,
+    "explain": "The two 6.81 kΩ resistors act in parallel, about 3.4 kΩ, so the short-circuit current is 48 V ÷ 3,405 Ω ≈ 14 mA. Real mics draw less, because the voltage at the mic falls as current rises; 7 mA is what one resistor alone would pass.",
     "level": "advanced",
-    "topic": "EQ & filters",
-    "q": "A narrow linear-phase cut at 60 Hz has an impulse response that keeps ringing for about 30 ms after its main peak. When does the ringing start?",
     "options": [
-     "Exactly at the main peak, as with any filter",
-     "About 15 ms before the main peak",
-     "About 30 ms before the main peak, because the impulse response is symmetric",
-     "About 60 ms before the main peak"
+     "About 7 mA",
+     "About 28 mA",
+     "About 48 mA",
+     "About 14 mA"
     ],
-    "answer": 2,
-    "explain": "A linear-phase FIR has a symmetric impulse response, so whatever rings after the peak also rings before it, by the same time. That pre-ringing is what you hear as a swell before transients."
+    "q": "P48 phantom power feeds pins 2 and 3 each through a 6.81 kΩ resistor. What is the most current a microphone can draw, even with pins 2 and 3 shorted to pin 1?",
+    "topic": "Connectors"
    },
    {
-    "level": "intermediate",
-    "topic": "Psychoacoustics",
-    "q": "A source directly in front and one directly behind at the same distance give almost identical ITD and ILD. Without moving the head, what mainly lets a listener tell them apart?",
-    "options": [
-     "A larger ITD for sounds behind",
-     "The precedence effect",
-     "Spectral cues from the pinna, described by the HRTF",
-     "Bone conduction through the skull"
-    ],
-    "answer": 2,
-    "explain": "Front and back lie on the same cone of confusion, so ITD and ILD match. The outer ear filters sound differently by direction, mostly above about 5 kHz."
-   },
-   {
-    "level": "intermediate",
-    "topic": "Acoustics",
-    "q": "In a reverberant hall, you walk from well inside the critical distance of a speaker to far beyond it. How does the total SPL behave?",
-    "options": [
-     "It keeps falling by 6 dB per doubling all the way",
-     "It falls at first, then levels off as the reverberant field dominates",
-     "It rises once you pass the critical distance",
-     "It stays constant everywhere in the room"
-    ],
     "answer": 1,
-    "explain": "Near the source the direct sound follows the inverse square law; far away the roughly uniform reverberant field sets the level. Treating the room as a free field is the common error."
-   },
-   {
+    "explain": "c / (4 × 0.05) ≈ 1.7 kHz, where little energy goes backwards, so the dip is shallow. What remains is a broad low-frequency gain from half-space radiation, which a boundary EQ setting can cut. The wall reflects bass rather than absorbing it.",
     "level": "intermediate",
-    "topic": "EQ & filters",
-    "q": "On a minimum-phase EQ, which frequencies receive phase shift from a single bell boost?",
     "options": [
-     "All frequencies equally, from 20 Hz to 20 kHz",
-     "Mainly those around the band, where the gain is changing",
-     "Only frequencies above the centre frequency",
-     "None, unless the Q is above 10"
+     "The wall absorbs the bass, so there is no reflection",
+     "The first cancellation moves up to over 1 kHz, where the speaker radiates mostly forward, and the bass lift that remains can be corrected with boundary EQ",
+     "It removes all room modes",
+     "It makes the speaker omnidirectional at every frequency"
     ],
-    "answer": 1,
-    "explain": "In a minimum-phase filter the phase shift follows the change in magnitude, so it is concentrated around the band being altered. Where the response is flat, there is no phase shift."
+    "q": "Why does pushing a nearfield monitor almost against the wall (say 5 cm) often reduce SBIR problems?",
+    "topic": "Acoustics"
    },
    {
-    "level": "basic",
-    "topic": "Psychoacoustics",
-    "q": "What does a head-related transfer function (HRTF) describe?",
-    "options": [
-     "The frequency response of a pair of headphones",
-     "The hearing loss of an individual listener",
-     "The delay between two loudspeakers",
-     "How the head, torso and outer ears filter sound arriving from a given direction"
-    ],
-    "answer": 3,
-    "explain": "An HRTF is direction-dependent filtering by the body before sound reaches the eardrum. Headphone response and audiograms are different measurements."
-   },
-   {
-    "level": "basic",
-    "topic": "Microphone technique",
-    "q": "What is a Decca Tree?",
-    "options": [
-     "Two coincident figure-8 mics at 90°",
-     "A mid cardioid and a side figure-8",
-     "Three spaced omnidirectional mics, with the centre mic placed forward of the left and right pair",
-     "Two cardioids 17 cm apart at 110°"
-    ],
     "answer": 2,
-    "explain": "The Decca Tree is a spaced array of three omnis, widely used above and behind the conductor for orchestral and film-score recording."
+    "explain": "Each boundary produces its own notch at c / (4d). If two distances match, both notches land on the same frequency and add up. Spreading them out keeps each dip shallower.",
+    "level": "intermediate",
+    "options": [
+     "So the speaker's tweeter is always at ear height",
+     "To keep the stereo image centred",
+     "So the boundary cancellations fall at different frequencies instead of stacking into one deep dip",
+     "Because equal distances cause flutter echo in the treble"
+    ],
+    "q": "Why do placement guides advise making a monitor's distances to the front wall, side wall and floor different from each other?",
+    "topic": "Acoustics"
    },
    {
-    "level": "basic",
-    "topic": "Connectors",
-    "q": "Which of these cables is unbalanced?",
+    "answer": 0,
+    "explain": "An RMS detector averages the signal's power over a short window, so a brief spike moves it less than it moves a peak detector. That is why RMS settings sound smoother and more level-like, while peak detection is better at catching transients.",
+    "level": "intermediate",
     "options": [
-     "A 3-pin XLR mic cable",
-     "A TRS cable used for a balanced line",
-     "A star-quad mic cable",
-     "A TS (tip-sleeve) instrument cable"
+     "It responds to the average energy of the signal, so short transients pass with less gain reduction and the result follows perceived loudness more closely",
+     "It reacts faster to every transient",
+     "It only compresses the low frequencies",
+     "It adds lookahead so no peak can pass"
     ],
+    "q": "Compared with peak detection, what does RMS detection on a compressor's sidechain do?",
+    "topic": "Compression"
+   },
+   {
+    "answer": 1,
+    "explain": "Speaker boundary interference response is about a speaker and its nearest surfaces. Resonances between opposite walls are room modes, a separate problem that depends on room size, not speaker position.",
+    "level": "basic",
+    "options": [
+     "The resonances between opposite walls of a room",
+     "The bass dips caused when a speaker's sound reflects off a nearby surface and cancels the direct sound",
+     "The loss of treble with distance in air",
+     "The delay between left and right speakers"
+    ],
+    "q": "What does SBIR describe?",
+    "topic": "Acoustics"
+   },
+   {
     "answer": 3,
-    "explain": "A TS cable has one signal conductor and a shield. The others carry two signal conductors plus a shield."
+    "explain": "ATSC A/85 uses −24 LKFS, normally with ±2 dB tolerance. −23 LUFS is the European EBU R128 target, and LKFS and LUFS are the same scale with different names.",
+    "level": "basic",
+    "options": [
+     "−23 LUFS",
+     "−14 LUFS",
+     "−27 LKFS",
+     "−24 LKFS"
+    ],
+    "q": "What integrated loudness target does ATSC A/85 set for US television programmes?",
+    "topic": "Loudness"
+   },
+   {
+    "answer": 0,
+    "explain": "Each sample takes 4 bytes instead of 3, so the file is 4/3 the size, about 33% larger. The extra headroom of float format costs disk space, not quality.",
+    "level": "basic",
+    "options": [
+     "About a third larger",
+     "The same size",
+     "Twice as large",
+     "About a quarter smaller"
+    ],
+    "q": "At the same sample rate and channel count, how does a 32-bit float WAV's size compare with a 24-bit WAV?",
+    "topic": "Digital audio"
    }
   ]
  }

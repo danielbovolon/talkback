@@ -1,0 +1,166 @@
+{
+ "generated": "2026-12-15T07:00:46+01:00",
+ "key": "2026-12-15",
+ "label": "Tue 15 Dec 2026",
+ "lesson": {
+  "body": "Buffer delay is simple arithmetic: time = samples ÷ sample rate. A 128-sample buffer at 48 kHz lasts 2.67 ms, and at 96 kHz it lasts 1.33 ms. Monitoring through a computer normally costs at least one input and one output buffer, plus the converters and any safety buffer in the driver. Processing adds more when it has to see ahead. A lookahead limiter delays the signal by its lookahead time, and a symmetric linear-phase FIR filter delays it by (N − 1) ÷ 2 samples, where N is the number of taps.\n\nInside a DAW, delay compensation hides this. The plugin reports its latency, and the host delays every other path to match the slowest one, so tracks stay aligned at playback. It can't help a live input, because it can only add delay, never take it away. That is why you bypass linear-phase and lookahead plugins on a path someone is monitoring, or use the interface's direct monitoring.\n\nWhat performers tolerate depends on the instrument and the monitor. Sound in air takes about 2.9 ms per metre, so a wedge two metres away already adds nearly 6 ms. In-ears remove that, but a singer also hears their own voice through bone conduction. The two copies combine into a comb filter whose first notch sits at 1 ÷ (2 × delay) when both have the same polarity and similar level: 500 Hz for 1 ms, 100 Hz for 5 ms. A 2007 AES listening study by Lester and Boley found acceptable latency ranged from 42 ms down to possibly less than 1.4 ms, and that wedges allow more than in-ears.\n\nIn live and post work the same sums apply on a larger scale. Digital wireless in, console, inserts, network and digital wireless out must all be added. An insert processor with 8 ms of delay may be fine for the PA and wrong for the singer's ears, so split the path. Against picture, EBU R37 sets an end-to-end window of 40 ms sound early to 60 ms sound late. One frame at 25 fps is 40 ms, so a one-frame slip early already uses the whole margin.",
+  "inPractice": "Patch an interface output to an input, record a click from one track onto another, and measure the offset in samples with delay compensation off, or use your DAW's ping utility. Divide by the sample rate, compare the result with the latency the DAW reports, and repeat at two buffer sizes.",
+  "keyPoints": [
+   "Buffer delay = samples ÷ sample rate; 128 samples at 48 kHz is 2.67 ms",
+   "Linear-phase FIR delay = (N − 1) ÷ 2 samples",
+   "Delay compensation aligns tracks by adding delay; it can't speed up a live input",
+   "Sound in air takes about 2.9 ms per metre",
+   "In-ears are less forgiving than wedges because bone conduction creates a comb filter",
+   "Always add up the whole path, not just the interface"
+  ],
+  "level": "deeper",
+  "mistake": "Many people think delay compensation removes latency. It only delays everything else to match the slowest path, so playback lines up while a performer monitoring through the DAW still hears the full delay.",
+  "sayIt": "Every box in the chain holds the sound for a moment, and those moments add up until the singer hears themselves slightly late.",
+  "summary": "Latency is the time between a sound entering a system and leaving it. Every converter, buffer, filter and wireless link adds some, and the delays add up along the path. A latency budget lists each stage, adds them, and compares the total with what the performer, the mix or the picture can tolerate.",
+  "terms": [
+   {
+    "def": "A block of samples collected before the computer processes them; larger blocks are safer but slower.",
+    "term": "Buffer"
+   },
+   {
+    "def": "Total delay from the analogue input, through the computer, to the analogue output.",
+    "term": "Round-trip latency"
+   },
+   {
+    "def": "A host feature that delays faster paths so all tracks align with the slowest one.",
+    "term": "Delay compensation"
+   },
+   {
+    "def": "Deliberate delay that lets a processor react before a peak arrives.",
+    "term": "Lookahead"
+   },
+   {
+    "def": "Feeding the input to the headphones inside the interface, without passing through the computer.",
+    "term": "Direct monitoring"
+   }
+  ],
+  "title": "Latency budgets: where the milliseconds go",
+  "topic": "Phase, polarity and time"
+ },
+ "quiz": {
+  "questions": [
+   {
+    "answer": 2,
+    "explain": "The first notch is where the delay equals half a cycle: 1 ÷ (2 × 0.0025 s) = 200 Hz. 400 Hz is 1 ÷ delay, which is the first peak above DC, not a notch.",
+    "level": "advanced",
+    "options": [
+     "400 Hz",
+     "100 Hz",
+     "200 Hz",
+     "800 Hz"
+    ],
+    "q": "A singer on in-ears hears their own voice by bone conduction and again through a monitor path with 2.5 ms total latency, at similar level and the same polarity. Where is the first comb-filter notch?",
+    "topic": "Phase & polarity"
+   },
+   {
+    "answer": 0,
+    "explain": "The delay is (4,801 − 1) ÷ 2 = 2,400 samples, and 2,400 ÷ 48,000 = 50 ms. The trap is using the full filter length, which gives 100 ms.",
+    "level": "advanced",
+    "options": [
+     "50 ms",
+     "100 ms",
+     "25 ms",
+     "5 ms"
+    ],
+    "q": "A symmetric linear-phase FIR filter has 4,801 taps and runs at 48 kHz. How much delay does it add?",
+    "topic": "Digital audio"
+   },
+   {
+    "answer": 3,
+    "explain": "A transformer multiplies the load impedance by the square of the turns ratio: 12² × 1.5 kΩ = 216 kΩ. Multiplying by 12 alone gives 18 kΩ, because that is how voltage scales, not impedance.",
+    "level": "advanced",
+    "options": [
+     "18 kΩ",
+     "125 Ω",
+     "1.5 kΩ",
+     "216 kΩ"
+    ],
+    "q": "A passive DI with a 12:1 turns ratio feeds a mic preamp with a 1.5 kΩ input impedance. Ignoring losses, what load does the instrument see?",
+    "topic": "Impedance"
+   },
+   {
+    "answer": 1,
+    "explain": "Each buffer lasts 128 ÷ 48,000 = 2.67 ms, so two buffers plus 1.2 ms is about 6.5 ms. Counting only one buffer gives the wrong 3.9 ms.",
+    "level": "intermediate",
+    "options": [
+     "About 3.9 ms",
+     "About 6.5 ms",
+     "About 2.7 ms",
+     "About 10.7 ms"
+    ],
+    "q": "An interface uses one 128-sample input buffer and one 128-sample output buffer at 48 kHz, and its converters add 1.2 ms in total. What is the round-trip latency?",
+    "topic": "Digital audio"
+   },
+   {
+    "answer": 3,
+    "explain": "The signal is 12 dB over the threshold and 12 ÷ 4 = 3 dB comes out above it, so the reduction is 12 − 3 = 9 dB. The trap is giving the 3 dB that remains instead of the amount removed.",
+    "level": "intermediate",
+    "options": [
+     "3 dB",
+     "12 dB",
+     "4 dB",
+     "9 dB"
+    ],
+    "q": "A hard-knee compressor is set to a −20 dB threshold and a 4:1 ratio. Once it has settled, how much gain reduction does a steady −8 dB signal get?",
+    "topic": "Compression"
+   },
+   {
+    "answer": 0,
+    "explain": "At 25 fps a frame lasts 40 ms, or 48,000 ÷ 25 = 1,920 samples, so three frames are 5,760 samples. 6,000 would be three frames at 24 fps.",
+    "level": "intermediate",
+    "options": [
+     "5,760",
+     "6,000",
+     "1,920",
+     "4,800"
+    ],
+    "q": "Production sound is exactly three frames late in a 25 fps, 48 kHz session. By how many samples must you advance it?",
+    "topic": "Post workflow"
+   },
+   {
+    "answer": 2,
+    "explain": "The host can only add delay, so it holds back the faster paths to match the slowest. That aligns playback but doesn't shorten the delay a performer hears on a live input.",
+    "level": "basic",
+    "options": [
+     "Removes plugin latency from live inputs",
+     "Lowers the interface's buffer size while recording",
+     "Delays faster paths so that all tracks line up with the slowest one",
+     "Flips the polarity of tracks that arrive late"
+    ],
+    "q": "What does a DAW's automatic delay compensation do?",
+    "topic": "Phase & polarity"
+   },
+   {
+    "answer": 0,
+    "explain": "Listeners tend to prefer the louder of two similar sounds, partly because the ear hears relatively more bass and treble as level rises. Matching loudness removes that bias so you judge the processing itself.",
+    "level": "basic",
+    "options": [
+     "Because louder versions tend to be judged better, whatever the processing does",
+     "Because plugins only work correctly at matched levels",
+     "Because it removes phase differences between the two versions",
+     "Because meters can't read two different levels"
+    ],
+    "q": "Why should you match loudness before comparing a track with and without processing?",
+    "topic": "Psychoacoustics"
+   },
+   {
+    "answer": 1,
+    "explain": "Plosives push a burst of air at the capsule, which produces a low-frequency thump. The shield breaks up that airflow; it does nothing useful against room reflections.",
+    "level": "basic",
+    "options": [
+     "Room reflections",
+     "Air blasts from P and B sounds",
+     "Phantom power noise",
+     "Loss of high frequencies off axis"
+    ],
+    "q": "What problem does a pop shield in front of a vocal mic mainly solve?",
+    "topic": "Microphone technique"
+   }
+  ]
+ }
+}

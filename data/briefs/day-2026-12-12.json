@@ -1,320 +1,258 @@
 {
- "period": "day",
- "key": "2026-12-12",
- "label": "Sat 12 Dec 2026",
- "range": "10 Dec – 12 Dec 2026",
- "generated": "2026-12-12T21:48:57+01:00",
- "auto": true,
- "headline": "Today's sound headlines",
- "lead": "30 new stories from 15 sound and audio news sources over the last 48 hours, including Sound On Sound, Production Expert, ProSoundWeb, FOH, TV Technology and 10 more. This edition is assembled automatically from the outlets' own feeds: titles and summaries are theirs, sorted into sections. Open a story for the full article.",
+ "craft": {
+  "body": "TASCAM's adapter lock-out is a reminder that firmware is a system, not a single device. Recorders, lav packs, control apps, adapters and timecode boxes all talk to each other, and one updated unit can stop talking to the rest.\n\nKeep a one-page list of every networked or app-controlled device you own with its firmware version. Update everything at the bench in one sitting, test every link (pairing, remote record, timecode, sync), and only then pack the bag. Never update on set, and keep the previous firmware files so you can roll back if a new version misbehaves.",
+  "title": "Update the whole kit, never one box"
+ },
+ "generated": "2026-12-12T07:40:00+01:00",
+ "headline": "Offshore training wins in London",
  "items": [
   {
-   "cat": "software",
-   "signal": 2,
-   "auto": true,
-   "date": "2026-12-12",
-   "title": "AAFmonger: Free AAF to Pro Tools Conform Tool for 2026",
-   "take": "AAFmonger matches your edit to the original production recordings and builds a Pro Tools session directly from the source audio.",
+   "cat": "ai",
+   "date": "2026-12-10",
+   "deep": "UK copyright has no clear route against a model trained in a country with looser rules. The High Court said so last year, and the Court of Appeal has now gone further by requiring a tangible article, which a downloadable model is not. Getty can try the Supreme Court, and the music industry is expected to lobby for a law that makes any model sold in the UK follow UK rules wherever it was trained.\n\nThe open question is memorisation. The Munich court found that Suno's model had memorised songs, and Arnold said different facts could lead to a different result. A UK music case built on evidence that a model reproduces recordings would test exactly that.\n\nFor engineers in Europe the practical point is that rights in your recordings, stems and sound libraries are enforced country by country. Contract terms on AI training, and opt-outs registered where they count, protect you more than hoping a court will catch a model trained elsewhere.",
+   "signal": 3,
+   "source": "CMU",
+   "take": "The Court of Appeal, in a judgment by Richard Arnold, upheld Stability AI's win against Getty Images. An infringing copy under the UK import and dealing rules must contain a copy of the work, and the court added that it must be a tangible article. Getty had accepted that Stable Diffusion does not contain its images, so whether a model that memorises works would infringe was left open. The BPI had intervened, warning that the ruling lets firms train offshore and sell in the UK.",
+   "title": "UK Court of Appeal: a model trained abroad is not an infringing copy",
+   "todo": "If you license stems, libraries or session audio, add a clause banning AI training wherever it takes place, not just in your own country.",
+   "url": "https://completemusicupdate.com/ai-companies-can-circumvent-uk-copyright-rules-by-offshoring-training-says-court-of-appeal-judgement-in-stability-vs-getty-battle/"
+  },
+  {
+   "cat": "gear",
+   "date": "2026-12-10",
+   "deep": "Phone control of recorders and lav packs has been convenient but open: anyone nearby with the app could in principle pair with an unprotected unit. Encryption and a passcode close that, which matters on public locations, events and shared sets.\n\nThe catch is the adapter lock-out. The AK-BT2 must itself be updated when it goes into an updated FR-AV or MP-800U, and after that it will not talk to older firmware. On a shoot with several DR-10L Pro lavs and shared adapters, updating one unit can leave the others uncontrollable. TASCAM's advice is to update every product and app before sharing adapters, and to delete and redo Bluetooth pairing on both ends if a connection fails.\n\nDo the update at the bench, not on the day. For the MP-800U, connect Bluetooth audio before remote control, or the audio link will not come up.",
+   "signal": 3,
+   "source": "TASCAM",
+   "take": "TASCAM released firmware that encrypts traffic between recorders and their control apps, adds a passcode on first connection and lets you clear pairing data. Versions: Portacapture X6 and X8 v2.10, DR-10L Pro v2.20, FR-AV2 v1.10, FR-AV4 v1.20 and MP-800U v1.20, with Portacapture Control v2.1.0, RECORDER CONNECT v1.4.0 and MEDIA CONTROL CENTER v1.1.0. Once a Bluetooth adapter has been used with an updated unit, it no longer works with units on older firmware.",
+   "title": "TASCAM security firmware for Portacapture, DR-10L Pro and FR-AV recorders",
+   "todo": "Update every TASCAM unit, app and AK-BT adapter in your kit in one session before the next job, then test pairing and remote record on each pack.",
+   "url": "https://tascam.com/us/learn/detail/96524"
+  },
+  {
+   "cat": "post",
+   "date": "2026-12-10",
+   "deep": "Broadcast loudness used to be one number: programme integrated loudness against a target. The newer rules look at dialogue. EBU R128 Supplement 4 adds LDR, the gap between the whole programme and its dialogue, aimed at cinematic content where quiet dialogue and loud action make one integrated figure misleading. ATSC A/85:2026-07 is the first big revision of the US practice since 2013.\n\nMetering stems in one instance means you can see whether dialogue, music and effects stems each sit where the spec wants while the full mix is checked, without stacking meters on every bus. The exported report is what a QC house or broadcaster increasingly asks for with a delivery.\n\nRead what the spec you were given actually requires. Many Italian broadcasters still deliver to plain R128 at −23 LUFS, and LDR is a guideline for dynamic content, not yet a pass/fail figure everywhere.",
+   "signal": 3,
    "source": "Production Expert",
-   "url": "https://www.production-expert.com/production-expert-1/aafmonger-aaf-to-pro-tools-session-free-tool-from-loudness-films",
-   "free": true
+   "take": "VisLM 3 adds a Stems Mode that meters several stems and the full mix in one instance, dialogue loudness readouts (integrated dialogue and dialogue LRA) and the loudness-to-dialogue ratio (LDR). It exports QC reports as PDF or text and loudness history as CSV, and keeps timecoded notes with done tickboxes. Channel support rises from 7.1.4 to 9.1.6, and it adds EBU R128 Supplement 4 and ATSC A/85:2026-07. No price is published; VisLM 2 owners see the upgrade price in their NUGEN account.",
+   "title": "NUGEN VisLM 3 meters stems and dialogue, up to 9.1.6",
+   "todo": "On your next TV or streaming delivery, ask the client whether they check dialogue loudness or LDR, and attach a loudness report to the delivery either way.",
+   "url": "https://www.production-expert.com/production-expert-1/nugen-vislm-3-stems-mode-ldr-and-qc-reports-explained"
+  },
+  {
+   "breakthrough": true,
+   "cat": "hearing",
+   "date": "2026-12-11",
+   "deep": "OTOF deafness leaves the hair cells in place but stops them passing signals to the nerve, because the protein otoferlin is missing. Earlier trials in China, the UK and the US used other vectors. This one uses a new capsid aimed at inner hair cells, so a second independent approach now shows large threshold gains (about 53 dB on ABR, 33 dB on pure-tone average).\n\nThe limits are clear in the paper. Eight patients, no control group and 26 weeks of follow-up. Treated ears end up around moderate-to-severe loss, not normal hearing, and ears with cochlear implants still did better on pure-tone thresholds at 26 weeks. Speech testing was done in only three participants. DFNB9 mainly harms timing in the auditory nerve, so audiograms may not show how well these ears follow speech and music.\n\nFor engineers this does not reach noise damage, which destroys the hair cells themselves. Protection remains the only real treatment for that.",
+   "signal": 2,
+   "source": "The Hearing Review",
+   "take": "A single-arm trial at Shanghai's Ninth People's Hospital, published in Nature Medicine, injected an inner-hair-cell-targeted vector, AAV-WM04-hOTOF, into the cochlea of 8 people aged 1 to 28 with DFNB9 deafness. After 26 weeks, click ABR thresholds improved from 94.4 to 41.3 dB nHL and pure-tone average from 91.9 to 58.4 dB HL. All 49 adverse events were grade I–II and resolved. The sponsor, Shanghai EmayGene, helped design the study.",
+   "title": "Second OTOF gene therapy lowers thresholds by 33–53 dB in eight patients",
+   "url": "https://hearingreview.com/inside-hearing/research/next-generation-aav-vector-delivers-hearing-gains-in-dfnb9-gene-therapy-trial"
   },
   {
    "cat": "software",
+   "date": "2026-12-09",
+   "deep": "Bitwig was one of the last major DAWs without ARA, so Melodyne-style clip editing meant leaving the program. Running ARA plugins in Bitwig's sandbox should also stop a crashing editor from taking the whole session down.\n\nStem separation is now built into Pro Tools, Logic, Studio One, FL Studio and Bitwig. Separation quality between them is close; Production Expert's recent comparison found no clear winner and watery bass from all of them. The real gain is privacy and cost: local processing means client audio never leaves the machine.\n\nIt is a beta, so keep paid sessions on 6.1 until the release.",
    "signal": 2,
-   "auto": true,
-   "date": "2026-12-12",
-   "title": "Universal Audio reveal UA Universe beta",
-   "take": "Now available as a public beta, UA Universe is a new platform that allows users to build, share and discover custom tools for the company’s free DAW software.",
    "source": "Sound On Sound",
-   "url": "https://www.soundonsound.com/news/universal-audio-reveal-ua-universe-beta"
+   "take": "The 6.2 public beta, open to users with an active Upgrade Plan, applies ARA 2 plugins as a clip type in the Arranger, so edits move with the clip, and sandboxes them. A built-in separator based on zplane technology splits audio into six stems locally and offline, with no credits or subscription, and can extract only chosen stems plus a submix of the rest. It also adds rekordbox import with stems, BPM and cues. Full release is planned for early 2027.",
+   "title": "Bitwig Studio 6.2 beta adds ARA 2 and offline six-stem separation",
+   "url": "https://www.soundonsound.com/news/bitwig-studio-62-beta-arrives"
+  },
+  {
+   "cat": "speakers",
+   "date": "2026-12-10",
+   "deep": "Electrostatic drivers move a very light film between charged plates, so they have low moving mass and no magnet. They have lived in headphones and high-end hi-fi, usually as large, delicate panels. Putting dozens of small, rugged panels into a car seat is the first high-volume use we have seen.\n\nThe interest for pro audio is the same pressure behind iron-nitride magnets: lighter transducers without rare earths. The limits are also familiar. Electrostatics need high bias voltage and struggle with low frequencies, which is why conventional woofers still carry the bass here, and the efficiency claims compare transducers, not systems.\n\nUntil independent measurements appear, treat it as a sign of where small-format transducers are heading, not as a monitor technology.",
+   "signal": 2,
+   "source": "ecoustics",
+   "take": "Warwick Acoustics' SV Electrostatic Sound uses 21 thin-film electrostatic panels with 55 radiators in the headliner, seatbacks and headrests, plus five conventional bass drivers. It is on sale in the US, UK, Europe and China. Warwick claims its transducers are up to 90% lighter and use up to 90% less energy than conventional speakers and need no rare-earth magnets; frequency response, power and independent energy figures are not published.",
+   "title": "Electrostatic panels go into series production in the Range Rover SV",
+   "url": "https://ecoustics.com/news/warwick-acoustics-range-rover-electrostatic-audio"
   },
   {
    "cat": "live",
-   "signal": 2,
-   "auto": true,
    "date": "2026-12-11",
-   "title": "Sugar Group Opens New Genelec-Equipped Galleria Studios In Milan",
-   "take": "Dolby Atmos room has a 7.1.4 system comprising three 8380A coaxial main monitors for left, center and right, eight 8340A monitors for surround and overhead, and a 7382A subwoofer.",
+   "deep": "Most IEM and IFB receivers cover one band of a few tens of MHz, so a rental house needs several variants for different countries and spectrum plans. A receiver that tunes from UHF up to 1.26 GHz can follow the spectrum as UHF shrinks and the 1.2–1.4 GHz ranges open up for PMSE.\n\nNarrow 400 kHz spacing and three IFB feeds in one carrier both pack more links into less spectrum, which matters on Italian sets and OB jobs where a few clean UHF channels have to serve talent, director and crew.\n\nWisycom is an Italian maker now inside Audiotonix. Check which bands are licensed for IFB use in Italy before relying on the upper range.",
+   "signal": 2,
    "source": "ProSoundWeb",
+   "take": "The MPR60 tunes from 470 to 1,260 MHz with channel spacing down to 400 kHz. It works as an IFB bodypack with a narrowband RF mode, and another mode carries three IFB channels in one RF carrier. Wisycom says it holds quality into very-low-impedance in-ear monitors, without giving a figure. It is a finalist in the Wireless Technology category; the ceremony is on 28 January at NAMM. Price not reported.",
+   "title": "Wisycom MPR60 wideband IEM/IFB receiver is a TEC Award finalist",
+   "url": "https://www.prosoundweb.com/wisycom-mpr60-named-2027-namm-tec-award-finalist/"
+  },
+  {
+   "cat": "speakers",
+   "date": "2026-12-11",
+   "deep": "Labels in Italy have mostly sent Atmos music mixes out to a handful of rooms. An in-house room at a major independent shows Atmos becoming routine for Italian releases, which means more catalogue and new-release Atmos work and more stereo mixes delivered with an Atmos version attached.\n\nThe layout is a useful reference: large coaxial mains for the front three, smaller matching coaxials everywhere else and one sub, all set by GLM. Matched coaxials keep the timbre the same as a sound moves around the room.",
+   "signal": 2,
+   "source": "ProSoundWeb",
+   "take": "Galleria Studios, the Italian label and publisher's new facility, has a 7.1.4 Dolby Atmos control room with three Genelec 8380A coaxial mains for L/C/R, eight 8340A for surrounds and heights and a 7382A sub, calibrated with GLM, plus two stereo co-writing rooms with 8341A and 7370A. Acoustic design is by Studio Sound Service of Florence; Donato Masci says these are the first 8380As installed in Italy. Console and DAW were not named.",
+   "title": "Sugar Group opens a Genelec 7.1.4 Atmos room in Milan",
    "url": "https://www.prosoundweb.com/sugar-group-opens-new-genelec-equipped-galleria-studios-in-milan/"
   },
   {
-   "cat": "gear",
-   "signal": 2,
-   "auto": true,
-   "date": "2026-12-12",
-   "title": "Christmas Guitar Gear Wishlist: 5 Dream Products I’d Love to Own",
-   "take": "This is my Christmas guitar gear wishlist. If money were no object, all of these products would be coming down my chimney on Christmas morning.",
-   "source": "Gearnews",
-   "url": "https://www.gearnews.com/christmas-guitar-gear-5-dream-products-id-love/"
-  },
-  {
-   "cat": "software",
-   "signal": 2,
-   "auto": true,
-   "date": "2026-12-12",
-   "title": "Markus Guentner on memory, Moll Reworks, and slow computers",
-   "take": "“I never tried to make anyone feel melancholic, joyful or anything else. Everyone connects their own story to the music” – in two sentences, Markus Guentner suggests the source of both the popularity and mystery behind his music.",
-   "source": "CDM",
-   "url": "https://cdm.link/markus-guentner-on-memory-moll-reworks-and-slow-computers/"
-  },
-  {
    "cat": "live",
+   "date": "2026-12-10",
+   "deep": "Stadium house systems used to be built for speech and announcements, and touring acts flew their own PA. A permanent K2 rig of this size in an enclosed bowl means some tours will play into, or alongside, a house system of the same family they carry.\n\nFor visiting engineers that raises the usual questions: who owns tuning, how the house delays and fills are timed to a touring main hang, and whether the roof and enclosed shape change low-frequency decay compared with an open stadium.",
    "signal": 2,
-   "auto": true,
-   "date": "2026-12-11",
-   "title": "Playout, FAST and Cloud Workflows: Where International Buyers Really Are in Their Decisions",
-   "take": "Cloud playout and FAST aren't difficult to sell overseas; they're difficult to sell overseas the way they're sold in the U.S.",
-   "source": "TV Technology",
-   "url": "https://www.tvtechnology.com/insights/opinion/playout-fast-and-cloud-workflows-where-international-buyers-really-are-in-their-decisions"
-  },
-  {
-   "cat": "plugins",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-12-11",
-   "title": "The Crow Hill Company releases Bell Drifts, a FREE Christmas-inspired addition to Vaults",
-   "take": "The Crow Hill Company has released Bell Drifts, a free Christmas-inspired addition to Vaults. The Vaults series has been around for a while now, and we have a fairly good idea of what to expect from any new release.",
-   "source": "Bedroom Producers Blog",
-   "url": "https://bedroomproducersblog.com/2026/12/11/crow-hill-bell-drifts/",
-   "free": true
-  },
-  {
-   "cat": "live",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-12-11",
-   "title": "Regietek Deploys Coda Audio System for Stage at Festival of Humanity",
-   "take": "PARIS – For the Festival of Humanity (Fête de l’Humanité) that ran from Sept. 11-13, 2026 near Paris, RegieTek supplied a Coda Audio ViFORCE system for the Josephine Baker Stage, where Kerry James, Trinix, and Superbus, among others, performed.",
    "source": "FOH",
-   "url": "https://fohonline.com/featured/regietek-deploys-coda-audio-system-for-stage-at-festival-of-humanity/"
-  },
-  {
-   "cat": "instruments",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-12-11",
-   "title": "Infinite Sustain Cinematic Piano : Sampleson releases Stretchable, a 45,340-mile-long grand piano",
-   "take": "Sampleson has announced the release of Stretchable , which they describe as a modele...",
-   "source": "Sonicstate",
-   "url": "https://sonicstate.com/news/2026/12/11/infinite-sustain-cinematic-piano-/"
-  },
-  {
-   "cat": "plugins",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-12-12",
-   "title": "StudioPort lets you run VST3 and AU plugins on iOS",
-   "take": "StudioPort is a new app that lets you run desktop VST3 and AU plugins on iOS (iPhone/iPad) through code emulation. One of the primary advantages of using iOS over Android for mobile music production is [...]",
-   "source": "Synth Anatomy",
-   "url": "https://synthanatomy.com/2026/12/studioport-lets-you-run-vst3-and-au-plugins-on-ios.html"
-  },
-  {
-   "cat": "plugins",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-12-12",
-   "title": "D’Orchestra Is A Free Crumar Performer String Machine Plugin",
-   "take": "Fangtooth Instruments’ free D’Orchestra recreates a vintage Crumar Performer string machine with 49 sampled keys, three blendable channels, extensive modulation and a built-in effects rack.… Read More D’Orchestra Is A Free Crumar Performer String Machine Plugin",
-   "source": "Synthtopia",
-   "url": "https://www.synthtopia.com/content/2026/12/12/dorchestra-is-a-free-crumar-performer-string-machine-plugin/",
-   "free": true
-  },
-  {
-   "cat": "gear",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-12-12",
-   "title": "A Man Called Adam reflect on spawning Balearic house with their 1991 club classic",
-   "take": "A Man Called Adam tell us how they formed, how their approach to music-making has evolved and how the landscape of Teesside continues to inspire them",
-   "source": "MusicRadar",
-   "url": "https://www.musicradar.com/artists/theres-a-sort-of-mad-ambition-to-that-record-we-were-like-vampires-working-through-the-night-a-man-called-adam-reflect-on-spawning-balearic-house-with-their-1990-club-classic"
-  },
-  {
-   "cat": "software",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-12-12",
-   "title": "Gotye Sues Doechii, Universal Music, and Top Dawg Over Unauthorized ‘Anxiety’ Sample: ‘As Straight-Forward a Case of Copyright Infringement as They Come’",
-   "take": "Sample first, license later? Gotye is suing Universal Music, Top Dawg, and Doechii for allegedly sampling “Somebody That I Used to Know” in “Anxiety” without authorization.",
-   "source": "Digital Music News",
-   "url": "https://www.digitalmusicnews.com/2026/12/11/gotye-doechii-anxiety-lawsuit/"
-  },
-  {
-   "cat": "post",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-12-11",
-   "title": "Free High-Speed Filmmaking Course on MZed – Lesson 1: Same-Day Super Slow Motion at 670 fps",
-   "take": "Our free MZed course High-Speed Filmmaking is online, and Lesson 1 is ready to watch. In about 27 minutes, I take you through a real shoot at a tennis club in Vienna, where a Pixboom Spark on a motion control robot filmed club players in super slow motion, and every player got a clip of their own…",
-   "source": "CineD",
-   "url": "https://www.cined.com/free-high-speed-filmmaking-course-mzed-lesson-1-same-day-super-slow-motion-670-fps/",
-   "free": true
-  },
-  {
-   "cat": "industry",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-12-11",
-   "title": "Coachella owner AEG explores IPO at potential $20 billion valuation (report)",
-   "take": "Some of those people said AEG could seek a valuation of around $20 billion, according to the report. Source",
-   "source": "Music Business Worldwide",
-   "url": "https://www.musicbusinessworldwide.com/coachella-owner-aeg-explores-ipo-at-potential-20-billion-valuation-report/"
-  },
-  {
-   "cat": "gear",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-12-11",
-   "title": "Grammy-Nominated Engineer Giovanni “Blu” Rottier Streamlines Studio With Focusrite",
-   "take": "ISA C8X audio interface is now the centerpiece of his personal studio, replacing several pieces of outboard equipment with a single interface.",
-   "source": "ProSoundWeb",
-   "url": "https://www.prosoundweb.com/grammy-nominated-engineer-giovanni-blu-rottier-streamlines-studio-with-focusrite/"
-  },
-  {
-   "cat": "live",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-12-11",
-   "title": "mediaSaaS Debuts Enterprise Edit to Enhance Broadcast Production Workflows",
-   "take": "Launching with Grass Valley Framelight X integration, the solution supports Adobe Premiere and DaVinci Resolve, allowing editors to interact with production workflows",
-   "source": "TV Technology",
-   "url": "https://www.tvtechnology.com/infrastructure/cloud/mediasaas-debuts-enterprise-edit-to-enhance-broadcast-production-workflows"
-  },
-  {
-   "cat": "live",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-12-11",
-   "title": "L-Acoustics Named Official Sound Partner of New Nissan Stadium",
-   "take": "NASHVILLE – The Tennessee Titans named L-Acoustics the official professional audio partner of Nissan Stadium and the Tennessee Titans. An L-Acoustics K2 system, installed by the Nashville office of Clair Global will cover the entire seating bowl when the enclosed venue opens in spring 2027.",
-   "source": "FOH",
+   "take": "L-Acoustics is official sound partner of the enclosed stadium opening in spring 2027 for the Tennessee Titans, Tennessee State University, concerts and festivals. Clair Global's Nashville office installed 260 K2 for the bowl, 96 KS28, 8 KS21i, 206 X12 and 48 X8, driven by 58 LA12X, 66 LA7.16i and 6 LA4X amplified controllers.",
+   "title": "New Nissan Stadium in Nashville gets 260 L-Acoustics K2",
    "url": "https://fohonline.com/featured/l-acoustics-named-official-sound-partner-of-new-nissan-stadium/"
   },
   {
-   "cat": "post",
-   "signal": 1,
-   "auto": true,
+   "cat": "plugins",
    "date": "2026-12-11",
-   "title": "Creating Drones: Atmospheric Sound Design",
-   "take": "We discuss creating drones and explore some interesting and exciting tools specifically designed for a more immersive approach to sound creation.",
-   "source": "Gearnews",
-   "url": "https://www.gearnews.com/creating-drones-synth/"
-  },
-  {
-   "cat": "post",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-12-11",
-   "title": "NoiseWorks Audio Announces VoiceAssist 2.0 : Update for the vocal and dialogue editing plugin delivers an improved design and more",
-   "take": "NoiseWorks Audio has announced the release of VoiceAssist 2.0 , the second major ver...",
-   "source": "Sonicstate",
-   "url": "https://sonicstate.com/news/2026/12/11/-noiseworks-audio-announces-voiceassist-20/"
-  },
-  {
-   "cat": "instruments",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-12-12",
-   "title": "Carousel Is A Six-Voice Round-Robin Synthesizer Built Around Daisy Seed",
-   "take": "Laboratory 0 is developing Carousel, a six-voice round-robin hardware synthesizer built around Electrosmith Daisy Seed, with multitimbral MIDI, per-voice editing and one-button patch generation.… Read More Carousel Is A Six-Voice Round-Robin Synthesizer Built Around Daisy Seed",
-   "source": "Synthtopia",
-   "url": "https://www.synthtopia.com/content/2026/12/12/carousel-is-a-six-voice-round-robin-synthesizer-built-around-daisy-seed/"
-  },
-  {
-   "cat": "industry",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-12-12",
-   "title": "MPA Honors Michael Eavis, Alexi Cory-Smith, Victor Finn, and Peter Knight Jr.",
-   "take": "The Music Publishers Association honors Sir Michael Eavis, Alexi Cory-Smith, Victor Finn, and Peter Knight Jr. at its annual Christmas Lunch on Thursday, December 10.",
-   "source": "Digital Music News",
-   "url": "https://www.digitalmusicnews.com/2026/12/11/mpa-honors-2026/"
-  },
-  {
-   "cat": "gear",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-12-11",
-   "title": "“I like to work in my house”: Richie Sambora extols the virtues of recording an album in his kitchen",
-   "take": "He’s cut one there with Bob Rock and Robbie Krieger",
-   "source": "MusicRadar",
-   "url": "https://www.musicradar.com/artists/guitarists/when-we-would-work-at-capitol-records-i-would-put-a-shirt-and-tie-on-every-day-now-i-like-to-work-in-my-house-richie-sambora-extols-the-virtues-of-recording-an-album-in-his-kitchen"
+   "deep": "M/S processing and transient shaping are usually separate tools. Combining them per band lets you, for example, compress only the sustain of the side channel in the low mids, or saturate the transients in the centre of the top end, without stacking several plugins.\n\nThat precision is also the risk: changes to the side signal move the stereo image and can shift sources sideways, as today's lesson explains. Check every move in mono and with the correlation meter.",
+   "signal": 2,
+   "source": "Rekkerd",
+   "take": "Panorama Audio Labs' Panomatrix has up to five bands. Each band has a matrix that shifts its compression, expansion and saturation continuously between mid and side, and between transient and sustain, alone or combined. Saturation can be odd, even or both, and each band has ±12 dB output. Max mode oversamples up to 4x at 44.1/48 kHz. VST3, AU and AAX on Windows and macOS; $79 until 10 January 2027, then $119.",
+   "title": "Panomatrix aims multiband dynamics at mid/side and transient/sustain",
+   "url": "https://www.rekkerd.org/panorama-audio-labs-releases-panomatrix-multiband-matrix-processor/"
   },
   {
    "cat": "ai",
-   "signal": 1,
-   "auto": true,
    "date": "2026-12-11",
-   "title": "YouTube Takes a Stand Against AI-Generated Music – No Subscription Payouts, Singing Voice Detection and AI Labels",
-   "take": "YouTube has become the latest platform to take a stand against AI-generated music. Fully AI-generated tracks no longer earn money from music subscriptions on YouTube, a new tool scans the platform for AI clones of participating artists’ singing voices, and recommendations now favor music made by…",
-   "source": "CineD",
-   "url": "https://www.cined.com/youtube-takes-a-stand-against-ai-generated-music-no-subscription-payouts-singing-voice-detection-and-ai-labels/"
-  },
-  {
-   "cat": "software",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-12-11",
-   "title": "CRUX: a flagship multi-engine Synthesizer for iOS and macOS",
-   "take": "CRUX by Marek Dendes is a new flagship multi-engine synthesizer for iOS and macOS, with multiple synthesis engines, multi-samples, and more. Currently, the App Store review process feels like a lottery: an app can take [...]",
-   "source": "Synth Anatomy",
-   "url": "https://synthanatomy.com/2026/12/crux-a-flagship-multi-engine-synthesizer-for-ios-and-macos.html"
-  },
-  {
-   "cat": "live",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-12-11",
-   "title": "dBTechnologies Opens New Demo Room In Orlando",
-   "take": "Facility designed to provide integrators, dealers, and end users with a year-round opportunity to evaluate loudspeaker systems for live production and installed sound applications.",
-   "source": "ProSoundWeb",
-   "url": "https://www.prosoundweb.com/dbtechnologies-opens-new-demo-room-in-orlando/"
-  },
-  {
-   "cat": "live",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-12-11",
-   "title": "Inside MrBeast's Control Room: How The Real-Life Hunger Games Was Filmed",
-   "take": "32 backpacks captured the action of MrBeast’s Hunger Games in Real Life",
-   "source": "TV Technology",
-   "url": "https://www.tvtechnology.com/insights/case-studies/inside-mrbeasts-control-room-how-the-real-life-hunger-games-was-filmed"
-  },
-  {
-   "cat": "live",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-12-11",
-   "title": "Scilla Opens in Dallas with a 1 Sound Loudspeaker System",
-   "take": "DALLAS – At Scilla, a restaurant that Duro Hospitality opened last summer, sound is an integral part of the guest experience and the overall design of the space. NX A/V installed a new 1 Sound system that includes Cannon C4, Cannon C8, Level L35, WSUB45, SUB28 and SUB12 enclosures.",
-   "source": "FOH",
-   "url": "https://fohonline.com/newsroom/news/scilla-opens-in-dallas-with-a-1-sound-loudspeaker-system/"
-  },
-  {
-   "cat": "plugins",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-12-11",
-   "title": "Modbap Launches Tape Theory Tape Emulation : Single knob plug-in offers the changing condition of a tape machine",
-   "take": "Modbap , an independent developer of Eurorack modules and audio plug-ins, has announced ...",
-   "source": "Sonicstate",
-   "url": "https://sonicstate.com/news/2026/12/11/modbap-launches-tape-theory-tape-emulation-plug-in/"
+   "deep": "It is a weak, self-filed case, but it is the first court challenge to a streaming service's AI removals. The claims are about competition and fraud, not copyright.\n\nThe practical point for engineers is the line Tidal draws: wholly AI tracks go, AI-assisted ones stay. Every legal and commercial fight now turns on proving which side of that line a release falls, so records of how a track was made matter.",
+   "signal": 2,
+   "source": "Muzer",
+   "take": "Alabama songwriter Mark Grissom, representing himself, sued the RIAA, Suno, Apple, YouTube, Block and others in the Northern District of Alabama over Tidal's removal of fully AI-generated tracks, claiming $60 million trebled to $180 million under antitrust and other counts. On 9 December Judge Edmund LaCour struck the complaint as unclear and ordered an amended one by 30 December; nothing was decided on the merits.",
+   "title": "Songwriter sues to stop Tidal deleting his 400 Suno-made songs",
+   "url": "https://muzer.ai/news/songwriter-sues-tidal-ai-ban-suno-songs-mark-grissom"
   },
   {
    "cat": "instruments",
-   "signal": 1,
-   "auto": true,
+   "date": "2026-12-09",
+   "deep": "Memory is now a cost driver for any hardware with large sample storage or buffers: samplers, recorders, interfaces with onboard DSP and digital consoles. If other makers follow, budgets for kit upgrades in 2027 should allow for it.",
+   "signal": 2,
+   "source": "Synth Anatomy",
+   "take": "Elektron is raising web-shop prices by up to roughly 14%, depending on currency, from 14 December, blaming rising component costs, especially memory. Synth Anatomy gives Tonverk as an example, from about €1,399 to about €1,639, and links the trend to AI data centres pushing up RAM and SSD prices. Retailer timing may differ.",
+   "title": "Elektron raises prices by up to about 14% from 14 December",
+   "todo": "If an Elektron box is already in your 2027 budget, check your dealer's price before 14 December.",
+   "url": "https://synthanatomy.com/2026/12/elektron-will-raise-prices-starting-december-14-due-to-rising-component-costs.html"
+  },
+  {
+   "cat": "plugins",
    "date": "2026-12-11",
-   "title": "Jam Pedals Zenotron Is a Multi-Effects Pedal Designed With Jamiroquai’s Matt Johnson",
-   "take": "Chorus, delay and distortion combine in Jam Pedals Zenotron, an analog multi-effects stompbox for guitars, synths and studio use.",
+   "signal": 1,
+   "source": "Sound On Sound",
+   "take": "Match Peak mode raises perceived loudness without moving peaks; Match Loudness mode lowers peaks at the same loudness to win back headroom before a limiter. A Loud/Thick slider sets the character. Live mode runs at zero latency; Master mode adds look-ahead and up to 8x oversampling. VST, VST3, AU and AAX; $35 until 26 December, then $129.",
+   "title": "Techivation Loudener: more loudness at the same peak, or lower peaks at the same loudness",
+   "url": "https://www.soundonsound.com/news/techivation-introduce-loudener"
+  },
+  {
+   "cat": "plugins",
+   "date": "2026-12-11",
+   "free": true,
+   "signal": 1,
+   "source": "Sound On Sound",
+   "take": "Studio Sessions III adds 200 impulse responses and 128 presets from units including the Quantec Room Simulator, Eventide H3000 and AMS RMX16, for $39 until 7 January (normally $79). A free Studio Sessions pack with 10 IRs and 15 presets from Lexicon 224 and 480, Yamaha SPX990 and H3000 is available until 31 December and runs in the free REmatrix Player.",
+   "title": "Overloud adds classic studio reverb IRs to REmatrix, with a free pack",
+   "url": "https://www.soundonsound.com/news/overloud-add-studio-sessions-iii-rematrix"
+  },
+  {
+   "cat": "plugins",
+   "date": "2026-12-10",
+   "free": true,
+   "signal": 1,
+   "source": "Rekkerd",
+   "take": "Free updates for the 1178, 8200, Echorec, VM-Comp, MP-EQ, Primavera, W495, IPA 25 and Vocal Studio cut CPU use, especially with oversampling, open the interface faster on macOS and fix crashes and undo bugs. Echorec and Primavera gain mono-to-stereo modes. The minimum is now macOS 10.13.",
+   "title": "Pulsar Audio updates its whole range for lower CPU and stability",
+   "url": "https://www.rekkerd.org/pulsar-audio-updates-complete-line-of-effect-plugins/"
+  },
+  {
+   "cat": "plugins",
+   "date": "2026-12-11",
+   "signal": 1,
+   "source": "Rekkerd",
+   "take": "Vyray sets reverb amount, room and algorithm per frequency band on a circular display. Version 2 adds four voice macros that follow the vocal, so the tail can wait for phrase ends, skip consonants or hold long notes. VST3 and AU only, no AAX; $39 until 8 January, normally $99.",
+   "title": "Monosounds Vyray 2: per-band reverb that waits for the singer",
+   "url": "https://www.rekkerd.org/vyray-2-per-band-space-reverb-effect-plugin-by-monosounds/"
+  },
+  {
+   "cat": "post",
+   "date": "2026-12-11",
+   "signal": 1,
+   "source": "postPerspective",
+   "take": "The Juniper Post team on Curry Barker's 'Obsession', led by supervising sound editor David Kitchens and mixer Ben Zarai, had about three weeks for Foley, effects, ADR and premix and a two-day final. They built Foley from scratch, layered and rebuilt screams, processed one voice to sit just short of human and used silence instead of stingers. Tools named include RX, Pro-Q, Speakerphone and MicroPitch Immersive.",
+   "title": "How an indie horror film's sound was built in three weeks",
+   "url": "https://postperspective.com/creating-suspenseful-soundscape-for-curry-barkers-obsession/"
+  },
+  {
+   "cat": "instruments",
+   "date": "2026-12-10",
+   "signal": 1,
    "source": "Gearnews",
-   "url": "https://www.gearnews.com/jam-pedals-zenotron-synth/"
+   "take": "A smaller version of the Apparatus with miniature tubes: two thyratron oscillators with quartz stabilisation, a 2nd-order filter, a VCA built on tube opto compressors and triode overdrive. New are oscillator sync, sample-and-hold filter modes and filter keytracking. $1,199 direct, about $600 less than the original.",
+   "title": "Eternal Engine Apparatus Mini: a $1,199 tube synth",
+   "url": "https://www.gearnews.com/an-affordable-tube-synthesizer-synth-journal/"
+  },
+  {
+   "cat": "instruments",
+   "date": "2026-12-11",
+   "signal": 1,
+   "source": "Synthtopia",
+   "take": "An internal master clock or MIDI/CV clock input feeds four MIDI or DIN Sync outputs with configurable PPQN, plus MIDI-to-CV, two-channel USB-C and Ableton Link with transport for four channels. $599 on Kickstarter; retail is coming.",
+   "title": "Future Retro SWYNX 2 syncs DAW, Ableton Link, DIN Sync and modular",
+   "url": "https://www.synthtopia.com/content/2026/12/11/future-retro-introduces-swynx-2-sync-hub-with-four-midi-din-outputs/"
+  },
+  {
+   "cat": "live",
+   "date": "2026-12-11",
+   "signal": 1,
+   "source": "ProSoundWeb",
+   "take": "Five models, SXi-6, SXi-8, SXi-12/96, SXi-12/66 long-throw and the SXi-15S sub, with 90×60, 60×60 or about 100° coverage and peak SPL from 122 to 132 dB. All have built-in 70/100 V transformers and are IP55 with the supplied cover, tested for salt spray and UV. Shipping spring 2027; no price.",
+   "title": "Electro-Voice SXi: IP55 install speakers with 70/100 V taps",
+   "url": "https://www.prosoundweb.com/electro-voice-introduces-sxi-series-weatherized-loudspeakers/"
+  },
+  {
+   "cat": "live",
+   "date": "2026-12-11",
+   "signal": 1,
+   "source": "TV News Check",
+   "take": "Dale Pro Audio in New York will sell and support IPC's One Connect, the WebRTC matrix intercom formerly sold as Intracom VCOM. It can run on-premises, offline, in the cloud or fully managed, with One Link keypanels. No pricing given.",
+   "title": "IPC's WebRTC intercom gets a broadcast dealer",
+   "url": "https://tvnewscheck.com/tech/article/ipc-dale-pro-audio-expand-access-to-one-connect/"
+  },
+  {
+   "cat": "hearing",
+   "date": "2026-12-12",
+   "signal": 1,
+   "source": "Scienmag",
+   "take": "A narrative review in Frontiers in Cellular and Infection Microbiology finds links between the gut microbiome and age-related hearing loss plausible but unproven in people. No human trial has shown that changing the microbiome preserves hearing. Treat supplements sold as hearing protection with that in mind.",
+   "title": "Review: gut bacteria links to hearing loss are unproven",
+   "url": "https://scienmag.com/gut-inner-ear-links-in-hearing-loss-remain-unproven/"
   }
  ],
- "craft": {
-  "body": "When your calendar is full, every extra job you accept at an old rate pushes out work you could have priced properly. Busy periods are when clients accept a rate rise most easily, because the alternative is waiting for someone else to be free.\n\nUpdate your rate card for new clients, keep existing clients informed in writing with a date, and make the quote say exactly what is included: number of revision rounds, stem and alt-mix versions, loudness passes and turnaround. Anything beyond that is billed. It protects your income and your ears, because unpaid extra passes are also extra hours of listening.",
-  "title": "Price the busy season, not the quiet one"
- }
+ "key": "2026-12-12",
+ "label": "Sat 12 Dec 2026",
+ "lead": "The UK Court of Appeal ruled that Stability AI is not liable in the UK for a model trained abroad, which leaves rights holders with a gap that only Parliament or the Supreme Court can close. For location sound, TASCAM pushed security firmware across its Bluetooth-controlled recorders, and the adapters lock out older firmware once updated, so the whole kit needs updating together. NUGEN's VisLM 3 adds stem metering, dialogue loudness, 9.1.6 and written QC reports, and Bitwig became the latest DAW with ARA 2 and local stem separation. In hearing science, a second OTOF gene-therapy trial lowered hearing thresholds by 33–53 dB in eight patients.",
+ "period": "day",
+ "radar": [
+  {
+   "date": "2026-12-14",
+   "note": "Web-shop prices go up by as much as about 14% depending on currency.",
+   "title": "Elektron price rise takes effect",
+   "url": "https://synthanatomy.com/2026/12/elektron-will-raise-prices-starting-december-14-due-to-rising-component-costs.html"
+  },
+  {
+   "date": "2026-12-14",
+   "note": "Sessions on AC-4 for streaming, dialogue intelligibility, live AI separation and cloud RF monitoring.",
+   "title": "SVG Summit audio workshop, New York",
+   "url": "https://www.sportsvideo.org/2026/12/11/svg-summit-2026-preview-audio-production-and-distribution-workshop-tackles-ai-next-gen-audio-and-virtualized-workflows/"
+  },
+  {
+   "date": "2026-12-30",
+   "note": "The court gave him until 30 December to file a clearer version.",
+   "title": "Grissom must refile his complaint over Tidal's AI removals",
+   "url": "https://muzer.ai/news/songwriter-sues-tidal-ai-ban-suno-songs-mark-grissom"
+  },
+  {
+   "date": "2027-01-28",
+   "note": "Wisycom MPR60 is among the Wireless Technology finalists.",
+   "title": "NAMM TEC Awards, Anaheim",
+   "url": "https://www.prosoundweb.com/wisycom-mpr60-named-2027-namm-tec-award-finalist/"
+  }
+ ],
+ "range": "9–12 Dec 2026"
 }

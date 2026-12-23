@@ -1,319 +1,275 @@
 {
- "period": "day",
- "key": "2026-12-04",
- "label": "Fri 4 Dec 2026",
- "range": "2 Dec – 4 Dec 2026",
- "generated": "2026-12-04T07:00:19+01:00",
- "auto": true,
- "headline": "Today's sound headlines",
- "lead": "30 new stories from 19 sound and audio news sources over the last 48 hours, including Sound On Sound, Production Expert, ProSoundWeb, FOH, TPi and 14 more. This edition is assembled automatically from the outlets' own feeds: titles and summaries are theirs, sorted into sections. Open a story for the full article.",
+ "craft": {
+  "body": "Tools like Cloud 2 make it easy to upload from the cart, but your protection is the record of what you handed over. Make a checksum (MD5 or xxHash) when you offload, and keep the sound report and the checksum list with the media. Then you can prove that what post received matched what you recorded.\n\nAgree the delivery format in writing before the shoot: bit depth, poly or mono, naming, and where the masters live. If a file goes missing three weeks later in the edit, a dated report and matching checksums settle the question in minutes, not arguments. Never let an automatic conversion replace your untouched originals.",
+  "title": "Checksum the handoff, not just the recording"
+ },
+ "generated": "2026-12-04T07:00:00+01:00",
+ "headline": "Lavs go MEMS, societies close in",
  "items": [
   {
-   "cat": "industry",
-   "signal": 2,
-   "auto": true,
-   "date": "2026-12-03",
-   "title": "Lawo To Demonstrate Edge One, HOME & VSM At ISE 2027",
-   "take": "Focus will be on on software-based processing, centralized control and flexible infrastructure for corporate AV, live events, performing arts venues, houses of worship and broadcast applications.",
-   "source": "ProSoundWeb",
-   "url": "https://www.prosoundweb.com/lawo-to-demonstrate-edge-one-home-vsm-at-ise-2027/"
+   "cat": "post",
+   "date": "2026-12-02",
+   "deep": "Professional lavs have used electret capsules for decades. A MEMS capsule is a silicon diaphragm made with semiconductor processes, which is why a maker can promise half-a-decibel matching from one unit to the next. With electrets, matching two lavs for a two-hander or a double usually means sorting by ear or paying for selected pairs.\n\nThe L1 was shown at NAB in April; this is the shipping announcement. For now it only fits the DSSM. TA5 high- and low-sensitivity versions, and versions for other brands' transmitters including TA4, are promised for early 2027. The noise and SPL figures are the maker's; how the capsule sounds under clothing, and how it handles rustle, will only be clear once mixers have used it on real shows.\n\nThe interest for production sound is practical: lavs that match across a cast, survive rain and water scenes, and take a scream without clipping the capsule.",
+   "signal": 3,
+   "source": "Lectrosonics release via Clubalicious",
+   "take": "Lectrosonics' sub-miniature lav, built around Infineon's Sonaura MEMS capsule, is shipping in two versions wired for the DSSM transmitter: mic only (L1-BK-LMO-DS-N) or with an accessory kit (-K). The company says units are matched within 0.5 dB in sensitivity and response, and quotes 83 dB SNR, 11 dBA self-noise and up to 135 dBA SPL in the DSSM's dual-sensitivity mode. The mic keeps working when submerged, and with the IP57 DSSM the whole rig is watertight. No price was given.",
+   "title": "Lectrosonics L1 MEMS lavalier is now shipping",
+   "todo": "Before planning the L1 for loud or wet scenes, ask your dealer for the price and confirm that the 135 dBA figure needs the DSSM's dual-sensitivity mode.",
+   "url": "https://clubalicious.com/lectrosonics-launches-l1-sub-miniature-lavalier"
   },
   {
-   "cat": "gear",
-   "signal": 2,
-   "auto": true,
+   "cat": "ai",
    "date": "2026-12-03",
-   "title": "Sony launch the UAB-C200 DAC",
-   "take": "Sony have just announced the upcoming launch of a new ultra-portable DAC that’s based on technology inherited from their iconic Walkman range.",
-   "source": "Sound On Sound",
-   "url": "https://www.soundonsound.com/news/sony-launch-uab-c200-dac"
+   "deep": "Koda first sued Suno in Copenhagen in November 2025. What is new is cross-border cooperation: a UK collecting society is putting its repertoire into a Danish case, not starting its own. The case rests on outputs that are close to well-known songs, as well as on what went into the training data. Similar output can be shown to a judge; training data is harder to prove.\n\nThere is no ruling, and the article does not say what damages or orders are sought. Even so, European societies are steadily building case law through the courts. That will decide whether AI music firms have to license through collecting societies such as SIAE, and so whether any money flows back to composers and producers.\n\nFor engineers who write or produce, this sits next to the Udio and Suno cases in the US. The European route is moving through society-led suits rather than label deals.",
+   "signal": 3,
+   "source": "Music Business Worldwide",
+   "take": "PRS for Music is adding works by its members to the evidence in Danish society Koda's copyright case against Suno, now before Denmark's Eastern High Court. The works cited include 'Take On Me', 'Fix You', 'Wonderwall' and 'Last Christmas'. A musicological report in the case says one Suno output is clearly a reproduction of 'Take On Me'. MBW's headline says PRS joins the suit; the body describes it as adding evidence.",
+   "title": "PRS adds UK songs to Koda's case against Suno in Denmark",
+   "todo": "If you write or produce for clients, keep dated session files and stems; they are your proof of human authorship if a dispute ever turns on it.",
+   "url": "https://www.musicbusinessworldwide.com/prs-joins-kodas-copyright-lawsuit-against-suno-in-denmark-citing-music-by-a-ha-coldplay-oasis-and-wham/"
   },
   {
    "cat": "post",
-   "signal": 2,
-   "auto": true,
    "date": "2026-12-03",
-   "title": "Can Acon Restoration Suite 3 Build Your Audio Repair Chain?",
-   "take": "Acon Digital's Restoration Suite 3 can listen to a few seconds of your audio, work out what's wrong with it and build the repair chain for you. Paul Maunder takes a look at what's in the bundle, what each module does, and why it’s such an indispensable tool.",
-   "source": "Production Expert",
-   "url": "https://www.production-expert.com/production-expert-1/can-acon-restoration-suite-3-build-your-audio-repair-chain"
-  },
-  {
-   "cat": "science",
-   "signal": 2,
-   "auto": true,
-   "date": "2026-12-03",
-   "title": "Scientists may have finally solved a 50-year-old mystery about nitrogen",
-   "take": "Researchers have uncovered compelling evidence that could resolve a decades-old mystery about the crystal structure of solid nitrogen. The discovery supports a long-standing theoretical prediction and sheds new light on the surprising behavior of matter under extreme conditions.",
-   "source": "ScienceDaily (acoustics)",
-   "url": "https://www.sciencedaily.com/releases/2026/11/261129014730.htm"
-  },
-  {
-   "cat": "instruments",
-   "signal": 2,
-   "auto": true,
-   "date": "2026-12-04",
-   "title": "A Collection Of Funky Grooves And Rhythms : Ueberschall releases Funk Beats, Vol. 5 in their Multitrack Drum Loop Series",
-   "take": "Ueberschall describes Funk Beats as a massive collection of funky grooves and rhyth...",
-   "source": "Sonicstate",
-   "url": "https://sonicstate.com/news/2026/12/04/a-collection-of-funky-grooves-and-rhythms/"
-  },
-  {
-   "cat": "post",
-   "signal": 2,
-   "auto": true,
-   "date": "2026-12-04",
-   "title": "Viviana Cloud 2– all-in-one audio data management solution",
-   "take": "Viviana Sound Solutions has unveiled the brand-new Viviana Cloud 2, engineered by Ambient. Viviana Cloud 2 is an all-in-one audio data management solution that can record, back up, convert, and upload files automatically.",
-   "source": "Newsshooter (audio)",
+   "deep": "Most mixers still hand off dailies by pulling cards, copying on a laptop and uploading at wrap. Cloud 2 does those steps on the cart as the day goes on, with checksums and format changes built in. Coming the day after Sound Devices put mix automation inside the WAV, it shows how much of the production-to-post pipeline now happens on set.\n\nThe automatic conversions are useful and also a risk. Merging monos to polys, cutting bit depth and making MP3s on set changes what post receives, so it has to match what the assistant editor and dialogue editor expect. Also, the battery is a backup to ride through power cuts, not a way to run all day.\n\nFor a freelance mixer, the real value is a verifiable record: checksummed copies and a report that show what left the cart and when. That protects you if media goes missing later down the chain.",
+   "signal": 3,
+   "source": "Newsshooter",
+   "take": "Viviana Sound Solutions' Cloud 2, engineered by Ambient, records, backs up, converts and uploads sound files from the cart. It does instant upload from Sound Devices 833, 888 and Scorpio, and is said to work with most other recorders. Files go to Dropbox, Google Drive, Frame.io, NAS or SSD. It has built-in ZaxConvert, MD5 checksums, 32-to-24 and 24-to-16-bit conversion, mono-to-poly merging, MP3s with timecode and shareable sound reports. It has Wi-Fi 6, Ethernet and a backup battery rated up to 3 hours. Price: €1,299, or €1,599 with a 256GB SSD.",
+   "title": "Viviana Cloud 2 handles cart-to-cloud dailies without a laptop",
+   "todo": "Before turning on any automatic conversion, agree the delivery format (bit depth, poly or mono, naming) with post in writing, and always keep the untouched originals.",
    "url": "https://www.newsshooter.com/2026/12/03/viviana-cloud-2-all-in-one-audio-data-management-solution/"
   },
   {
-   "cat": "hearing",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-12-04",
-   "title": "Samsung Launches Casting Search for Galaxy Buds Hearing Support Users",
-   "take": "Samsung is launching a nationwide casting search for adults who use the hearing enhancement features on Galaxy Buds as part of its upcoming \"Voices of Galaxy\" campaign.",
-   "source": "Hearing Review",
-   "url": "https://hearingreview.com/hearing-products/hearing-aids/otc/samsung-launches-casting-search-for-galaxy-buds-hearing-support-users"
-  },
-  {
-   "cat": "live",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-12-03",
-   "title": "WRAL to Air Documentary on 70 Years of Its News Innovation",
-   "take": "Special airing Dec. 17 looks at the station’s news tech milestones through the years",
-   "source": "TV Technology",
-   "url": "https://www.tvtechnology.com/platform/broadcast/wral-to-air-documentary-on-70-years-of-its-news-innovation"
-  },
-  {
-   "cat": "live",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-12-03",
-   "title": "Muse Tours with Fourier Audio transform.engine",
-   "take": "WORLD – Muse has been touring on both sides of the Atlantic on their Wow! Signal tour, in support of the album by the same name release in June. FOH engineer Marc Carolan has been relying on Fourier Audio’s transform.engine since 2023.",
-   "source": "FOH",
-   "url": "https://fohonline.com/featured/muse-tours-with-fourier-audio-transform-engine/"
-  },
-  {
    "cat": "plugins",
-   "signal": 1,
-   "auto": true,
    "date": "2026-12-03",
-   "title": "LAST CHANCE to save up to 90% on 1000s of sound libraries, plugins & instruments (+ get free sounds with ANY order!)",
-   "take": "Land excellent deals on sound libraries, plugins and instruments here - while you have the chance!",
-   "source": "A Sound Effect",
-   "url": "https://www.asoundeffect.com/sale/",
-   "free": true
-  },
-  {
-   "cat": "instruments",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-12-03",
-   "title": "Isla Electronics VANIX: The AN1x Returns!",
-   "take": "Hot on the heels of ASYX comes VANIX, a software emulation of Yamaha's first Virtual Analog synthesizer, the AN1x. Does it hit the spot?",
-   "source": "Gearnews",
-   "url": "https://www.gearnews.com/isla-electronics-vanix-the-an1x-returns/"
-  },
-  {
-   "cat": "plugins",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-12-03",
-   "title": "Veles Audio’s FREE Feedback Emulator guitar plugin now supports macOS",
-   "take": "Mac users can now try Feedback Emulator, Veles Audio’s free guitar feedback plugin, which was Windows-only when we first covered it. The macOS version comes in AU and VST3 formats for Intel and Apple Silicon Macs.",
-   "source": "Bedroom Producers Blog",
-   "url": "https://bedroomproducersblog.com/2026/12/03/veles-audios-feedback-emulator/",
-   "free": true
-  },
-  {
-   "cat": "live",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-12-03",
-   "title": "Panasonic introduces LUMIX SHX1 full-frame cinema camera",
-   "take": "The new 6K camera combines a partially stacked full-frame sensor with 12G-SDI connectivity, advanced recording formats and remote production capabilities.",
-   "source": "TPi",
-   "url": "https://www.tpimagazine.com/panasonic-introduces-lumix-shx1-full-frame-cinema-camera/"
-  },
-  {
-   "cat": "industry",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-12-04",
-   "title": "Drake to Headline Fortnite Concert and Live Event On December 5",
-   "take": "Drake announces on Instagram that he will headline a one-time-only concert and live event in Fortnite this Saturday, December 5, at 2 PM ET.",
-   "source": "Digital Music News",
-   "url": "https://www.digitalmusicnews.com/2026/12/03/drake-headline-fortnite-concert-2026/"
+   "deep": "Stepped controls and a 0–4 dB meter range point to a gentle bus compressor for the mix or master bus, not a character box. The 0–4 dB mode makes small amounts of gain reduction easy to read. That matters when you are recalling mastering-style moves across an album or a set of stems.\n\nThe sidechain high-pass is the most useful control for mix work. At 80 or 120 Hz, the kick and bass stop pumping the whole mix, which is the usual problem with a bus compressor on dense material. As with any model of a one-off unit, nobody outside Metropolis can check it against the original.",
+   "signal": 2,
+   "source": "Rekkerd",
+   "take": "Plugin Alliance's The Bern Unit models the transformer-coupled compressor Matt Colton uses for mastering at Metropolis, built with designer Richard Bellingham; the hardware has never been sold. The controls are stepped: ratio 1.5:1 to 10:1, attack 0.3–50 ms, release 0.05–0.6 s, make-up gain in 0.25 dB steps. There is a gain-reduction range of 0–4 dB or 0–20 dB, a sidechain high-pass at 60, 80 or 120 Hz, and a Metro mode for strings and piano. Other features: switchable transformers with drive, stereo or dual-mono, parallel mix, external key and oversampling. VST/VST3/AU/AAX; $149, intro $79.99.",
+   "title": "Brainworx models Metropolis's in-house mastering compressor",
+   "url": "https://rekkerd.org/plugin-alliance-releases-metropolis-studios-the-bern-unit-by-brainworx/"
   },
   {
    "cat": "software",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-12-04",
-   "title": "AudioKit Pro Super C80 review: a Yamaha CS-80 emulation for iOS musicians",
-   "take": "AudioKit Pro Super C80 is the first Yamaha CS-80 emulation for iOS; it fits in your trouser pocket and works on macOS. Last week, the new series Blade Runner 2099 premiered on Amazon Prime, with [...]",
-   "source": "Synth Anatomy",
-   "url": "https://synthanatomy.com/2026/12/audiokit-pro-super-c80-review-a-yamaha-cs-80-emulation-for-ios-musicians.html"
-  },
-  {
-   "cat": "instruments",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-12-03",
-   "title": "Unsoniq Adds A New Editor, Librarian And Multitimbral Controller For The Ensoniq ESQ-1",
-   "take": "Unsoniq is an editor, librarian and multitimbral controller for the Ensoniq ESQ-1, with Mac and iPad versions. It adds graphical patch editing, bank management, nine-part setups and a shareable program-tag format.… Read More Unsoniq Adds A New Editor, Librarian And Multitimbral Controller For The…",
-   "source": "Synthtopia",
-   "url": "https://www.synthtopia.com/content/2026/12/03/unsoniq-adds-a-new-editor-librarian-and-multitimbral-controller-for-the-ensoniq-esq-1/"
-  },
-  {
-   "cat": "industry",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-12-03",
-   "title": "Too Lost acquires catalog of Dubai-based electronic label GoodBrother",
-   "take": "The deal also starts a long-term strategic partnership, and the label behind more than 50 artist brands will continue to operate independently. Source",
-   "source": "Music Business Worldwide",
-   "url": "https://www.musicbusinessworldwide.com/too-lost-acquires-catalog-of-dubai-based-electronic-label-goodbrother/"
-  },
-  {
-   "cat": "gear",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-12-03",
-   "title": "Epiphone just quietly brought back its fab four-string in Beatles-inspired Cavern Burst finish",
-   "take": "The Epiphone Viola Bass is a short-scale stunner with mini-humbuckers, a rosewood fingerboard and it's like something Paul McCartney might play",
-   "source": "MusicRadar",
-   "url": "https://www.musicradar.com/guitars/bass-guitars/epiphone-brings-back-the-viola-bass"
-  },
-  {
-   "cat": "ai",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-12-03",
-   "title": "FUJIFILM X-T6: Upgrade or Wait? And David Fincher’s AI Close-Ups – Focus Check ep145",
-   "take": "The FUJIFILM X-T6 reached us at the very last minute, and Johnnie still managed to take it to the Christmas markets in Graz and Vienna to shoot some test footage.",
-   "source": "CineD",
-   "url": "https://www.cined.com/fujifilm-x-t6-upgrade-or-wait-and-david-finchers-ai-close-ups-focus-check-ep145/"
-  },
-  {
-   "cat": "live",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-12-03",
-   "title": "OWC Introduces New ThunderBay Dual Thunderbolt 5 Storage & Dock",
-   "take": "Two-bay storage system with built-in hardware RAID and desktop connectivity supports up to 64 TB of storage using dual 3.5-inch SATA hard drives.",
-   "source": "ProSoundWeb",
-   "url": "https://www.prosoundweb.com/owc-introduces-new-thunderbay-dual-thunderbolt-5-storage-dock/"
-  },
-  {
-   "cat": "software",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-12-03",
-   "title": "Who Asked For Stem Separation And Who Is Using It? Take Our Poll",
-   "take": "Stem separation now ships in most DAWs, but who actually asked for it? Take our poll, tell us if you'd miss it, and see how other engineers really use it.",
-   "source": "Production Expert",
-   "url": "https://www.production-expert.com/production-expert-1/who-asked-for-stem-separation-and-who-is-using-it-take-our-poll"
-  },
-  {
-   "cat": "plugins",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-12-03",
-   "title": "Swivel Audio announce HitStrip 2",
-   "take": "Swivel Audio's already capable channel strip plug-in has just gained a new EQ mode, some extra processing modules and an assortment of new limiter, compressor and clipper modes.",
+   "date": "2026-12-02",
+   "deep": "Checking a delivery usually means opening a DAW session or a heavy metering suite just to confirm a file's loudness, true peak and format. A Finder-level checker with R128 and A/85 presets cuts that step. That helps most when checking stems, podcasts or library deliveries in batches.\n\nThe Tech 3341 claim matters, because that test set is how you know a loudness meter agrees with every other compliant meter. It is the maker's claim, though, and the article mentions no video or multichannel stem handling, so these are not Atmos or broadcast QC tools.",
+   "signal": 2,
    "source": "Sound On Sound",
-   "url": "https://www.soundonsound.com/news/swivel-audio-announce-hitstrip-2"
-  },
-  {
-   "cat": "instruments",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-12-03",
-   "title": "Holiday Modular Recipes with VAV X-WAVE : Experiments With a Crossover-Synched Signal Switcher",
-   "take": "Here's a festive-themed video exploring some \"recipes\" with the VAV X-WAVE. X-Wave is a crossover-...",
-   "source": "Sonicstate",
-   "url": "https://sonicstate.com/news/2026/12/03/holiday-modular-recipes-with-the-vav-x-wave/"
-  },
-  {
-   "cat": "industry",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-12-03",
-   "title": "Lawo Announces Plans for ISE 2027",
-   "take": "RASTATT, Germany – Lawo announced plans for Integrated Systems Europe (ISE) 2027, set for Feb. 2-5 in Barcelona, Spain. At booth 5C700, the company will highlight technologies related to its Edge One (pictured here), HOME Apps and VSM for live production along with its mc² consoles and corporate AV…",
-   "source": "FOH",
-   "url": "https://fohonline.com/newsroom/international-news/lawo-announces-plans-for-ise-2027/"
-  },
-  {
-   "cat": "industry",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-12-03",
-   "title": "DirecTV Ups Amy Leifer to Chief Revenue Officer",
-   "take": "Former chief ad sales officer takes on newly created post overseeing marketing, DirecTV Advertising",
-   "source": "TV Technology",
-   "url": "https://www.tvtechnology.com/business/people/directv-ups-amy-leifer-to-chief-revenue-officer"
-  },
-  {
-   "cat": "hearing",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-12-03",
-   "title": "Oticon Names 2026 Focus on People Award Winners",
-   "take": "Oticon has announced the winners of its 2026 Focus on People Awards, honoring three individuals for their dedication to hearing loss advocacy, mentorship, and expanding care access, alongside a Special Achievement Award for Canine Companions.",
-   "source": "Hearing Review",
-   "url": "https://hearingreview.com/inside-hearing/people/oticon-names-2026-focus-on-people-award-winners"
-  },
-  {
-   "cat": "gear",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-12-03",
-   "title": "How to Read a Dance Floor: 6 Tips to Keep The Crowd Engaged",
-   "take": "One of the most difficult DJ skills to learn is how to read a dance floor. Here are six tips to make sure you never clear out the club.",
-   "source": "Gearnews",
-   "url": "https://www.gearnews.com/how-to-read-a-dance-floor-dj-1/"
-  },
-  {
-   "cat": "plugins",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-12-03",
-   "title": "BOROZ is a FREE parallel saturation and compression plugin from fedDSP",
-   "take": "I already have too many saturators to justify adding another one to my arsenal. That said, I really like the simplicity of BOROZ, fedDSP’s new free saturation, compression, and tone-shaping plugin for macOS and Windows.",
-   "source": "Bedroom Producers Blog",
-   "url": "https://bedroomproducersblog.com/2026/12/03/boroz-feddsp/",
-   "free": true
+   "take": "Tarn Audio, a new company from former Sonnox and Focusrite developer Tim Lloyd, has released two Mac apps (macOS 14 or later). Wavefile auditions, checks and edits WAV, AIFF, FLAC and MP3 straight from Finder. It shows integrated loudness, true peak and format, and does batch normalising with EBU R128 and ATSC A/85 presets. Overview meters the interface output in real time without loopback and ships with an AU. Tarn says the meter passes the EBU Tech 3341 tests. £50 each until 31 December, then £75; 30-day trials.",
+   "title": "Tarn Audio launches Mac tools for file QC and loudness metering",
+   "todo": "Run a known EBU Tech 3341 test file through the trial and compare the reading with your current meter before you trust it for deliveries.",
+   "url": "https://www.soundonsound.com/news/tarn-audio-reveal-wavefile-overview"
   },
   {
    "cat": "live",
-   "signal": 1,
-   "auto": true,
    "date": "2026-12-03",
-   "title": "When show advancing breaks down before show day",
-   "take": "Show advancement should establish the information touring and local teams need to execute a performance. But sending riders, exchanging emails, and discussing requirements does not mean those details have been confirmed.",
-   "source": "TPi",
-   "url": "https://www.tpimagazine.com/when-show-advancing-breaks-down-before-show-day/"
+   "deep": "Flypacks and small OB jobs usually need separate boxes for video gateways, audio embedding and MADI. Putting them in one ST 2110 unit with optional DSP cuts weight, rack space and points of failure. The audio side gets the same timing and network as the video.\n\nOn the console, delay in single samples and a built-in RTA are working tools. Lining up a presenter mic with a camera-mounted mic, or a booth with a remote feed, can now be done without an outboard analyser. These are vendor claims from a pre-show preview, and Lawo gave no price or ship date.",
+   "signal": 2,
+   "source": "Sports Video Group",
+   "take": "Lawo will show Edge One at ISE 2027, a combined audio and video stagebox described as native SMPTE ST 2110, with up to 25 Gbps of network capacity. It has bidirectional SDI, HDMI, MADI, USB-C audio, GPIO and sync. The I/O modules are user-swappable, and it can embed, de-embed and shuffle audio on its own. JPEG XS, frame sync, commentary features and mc²-grade DSP are paid options. New mc² console software adds an RTA, delay set in single samples, external preset recall over Ember+, a browser-based GUI and control of third-party input stages. No price.",
+   "title": "Lawo Edge One: one ST 2110 stagebox for audio and video",
+   "url": "https://www.sportsvideo.org/2026/12/03/lawo-to-show-edge-one-home-apps-and-vsm-at-ise-2027/"
+  },
+  {
+   "cat": "gear",
+   "date": "2026-12-03",
+   "deep": "The pad is the telling detail. It is meant to sit on an interface insert, fed at line level from converters that can put out well above the old +4 dBu nominal. Without a pad, a vintage-style input can clip before the compressor even starts working.\n\nThe price is close to a plugin bundle, so it will compete with budget hardware 1176s and with plugins. Until measurements and reviews appear, the only verified points are the price, the Rev D/E target and the pad.",
+   "signal": 2,
+   "source": "Gearnews",
+   "take": "Behringer's 76 recreates the 1176 Rev D/E (the black-faceplate 'LN') FET limiter, using a mix of SMD and discrete parts and MIDAS transformers. It adds a pad to cope with the hotter outputs of modern interfaces. It costs €189 at Thomann and $199 at Sweetwater, and is on pre-order, shipping 'in the coming months'. Gearnews gives no detailed specs for I/O, timing or power.",
+   "title": "Behringer 76: a two-hundred-dollar 1176 Rev D/E recreation",
+   "url": "https://www.gearnews.com/behringer-76-studio/"
+  },
+  {
+   "cat": "hearing",
+   "date": "2026-12-03",
+   "deep": "Common advice for misophonia is to mask or distract: put music on and the chewing or clicking will bother you less. This study measured the body's response rather than only asking people. It found that once a trigger is recognised, attention to music does not switch off the arousal.\n\nThe study used standard triggers and standard music, not each person's own, and the release gives no effect sizes. Treat it as one well-controlled result, not the last word.\n\nFor dialogue editors and podcast engineers, mouth clicks, lip smacks and breaths are exactly the sounds that cause these reactions in some listeners. A music bed under a voice does not make them acceptable to those listeners. Cleaning the dialogue does.",
+   "signal": 2,
+   "source": "Concordia University via Education News Canada",
+   "take": "A Concordia University study of 60 adults, about half with misophonia, played piano music to one ear and neutral, unpleasant or trigger sounds to the other. Researchers measured skin conductance, pupil size and heart rate. People with misophonia reacted more strongly to triggers than controls did. Adding music did not reduce that, even when participants were told to focus on the piano. The paper is in the International Journal of Psychophysiology.",
+   "title": "Music does not calm the body's response to misophonia triggers",
+   "url": "https://educationnewscanada.com/article/education/level/university/1/1231841/listening-to-music-may-not-ease-the-physiological-effects-of-misophonia-concordia-study-finds.html"
   },
   {
    "cat": "ai",
+   "date": "2026-12-03",
+   "signal": 2,
+   "source": "Music Business Worldwide",
+   "take": "CD Baby, now part of UMG's Virgin Music Group with FUGA as its back end, has relaunched its distribution platform. Automated checks scan metadata, artwork and audio, and human reviewers handle anything flagged. It keeps 9% of streaming and download revenue and says it has served more than 2 million artists across 150+ DSPs. Its president said it is not interested in distributing music made 100% by generative AI.",
+   "title": "CD Baby relaunches with automated checks and a stance against fully AI music",
+   "todo": "When you deliver masters to independent artists, expect automated audio screening at the distributor; deliver clean, correctly labelled files and keep project files that show how the record was made.",
+   "url": "https://www.musicbusinessworldwide.com/virgin-music-groups-cd-baby-relaunches-distribution-platform-with-renewed-focus-on-human-artistry/"
+  },
+  {
+   "cat": "live",
+   "date": "2026-12-02",
+   "deep": "Meyer has long built its loudspeakers in Berkeley, and that has been part of its identity. This is a significant change, although it is limited to China-bound products. The article does not mention tariffs or any effect on pricing or supply elsewhere.\n\nFor European rental and touring, nothing changes yet. It is worth watching whether the same models from two factories are treated as identical for mixed-inventory hires.",
+   "signal": 2,
+   "source": "FOH",
+   "take": "Meyer Sound has opened a wholly owned manufacturing subsidiary in Shanghai, working since November. It builds TIGRA and PANTHER line arrays and the 1800-LFC and 2100-LFC subwoofers, only for the Chinese market. The company cites growth in Chinese venues, festivals and performing-arts investment.",
+   "title": "Meyer Sound opens a factory in Shanghai for the Chinese market",
+   "url": "https://fohonline.com/featured/meyer-sound-opens-shanghai-manufacturing-facility-for-china-market/"
+  },
+  {
+   "cat": "plugins",
+   "date": "2026-12-03",
+   "free": true,
+   "signal": 2,
+   "source": "Rekkerd",
+   "take": "MOI puts the post-EQ vocal chain in one window: tuning that follows a key or MIDI, plus single-knob Squash, Heat, Air, Double, Echo and Space. A Listen mode sets key, de-essing, compression and air after about 10 seconds of singing. Tracking latency is quoted at 3.9 ms, and there is a choir mode and 26 presets. VST3/AU on Windows, macOS and Linux; free.",
+   "title": "Free: 13x Audio MOI, a one-window vocal chain that also runs on Linux",
+   "todo": "Try it as a quick monitor chain for singers while tracking, where the low latency matters, but print the dry vocal too.",
+   "url": "https://rekkerd.org/free-moi-vocal-chain-effect-plugin-by-13x-audio-vst3-au/"
+  },
+  {
+   "cat": "industry",
+   "date": "2026-12-02",
+   "signal": 2,
+   "source": "Mix",
+   "take": "The NAMM Show runs 26–30 January 2027 at the Anaheim Convention Center with about a dozen education summits. New this year: a TEC Tracks Live Sound Summit, a TEC Tracks Sync Summit and an AI marketing summit. A3E, Audinate Dante training, console training and Pro Production Sessions return.",
+   "title": "NAMM 2027 education agenda adds live sound and sync summits",
+   "todo": "If you are going, book the Dante certification sessions early; they count toward a credential that rental companies ask for.",
+   "url": "https://www.mixonline.com/events/education-agenda-set-for-2027-namm-show"
+  },
+  {
+   "breakthrough": true,
+   "cat": "science",
+   "date": "2026-12-02",
+   "deep": "Today an ambisonic recording can be rotated, focused or beamformed, but not edited object by object. You cannot lift a passing car out of a B-format ambience and leave the birds where they were. This work tries to do that natively in the four-channel domain, rather than separating to mono and re-encoding.\n\nIt is a preprint with no published numbers in the abstract, and FOA's low spatial resolution limits how cleanly sources can be told apart. It is early research, not a tool.\n\nIf it matures, it would matter to anyone recording ambisonic atmospheres for film, games or VR. Resolve now handles ambisonics natively, so editable spatial recordings would be the next step.",
    "signal": 1,
-   "auto": true,
-   "date": "2026-12-04",
-   "title": "Universal Music Fires Back Against Nvidia’s Subpoena Opposition, Kicks Off DistroKid Document-Production Process as AI Legal Battles Rage On",
-   "take": "Universal Music has fired back against Nvidia’s motion to quash a Suno-related subpoena, and the distinct UMG v. DistroKid showdown’s document-production wheels are officially in motion. Both developments just recently surfaced on the appropriate (and increasingly crowded) dockets.",
+   "source": "arXiv",
+   "take": "A preprint from a team including Shlomo Dubnov and Qiuqiang Kong proposes a model that works directly on first-order Ambisonics. It pairs an autoencoder for FOA with a flow-matching editor that can move a source's path, remove it or replace it while keeping the rest of the sound field. The authors also release a benchmark. They claim state-of-the-art results, but the abstract gives no numbers.",
+   "title": "NativeFOA: editing single sources inside a first-order Ambisonic recording",
+   "url": "https://arxiv.org/abs/2612.03408"
+  },
+  {
+   "cat": "gear",
+   "date": "2026-12-03",
+   "signal": 1,
+   "source": "Sonic State",
+   "take": "Swedish maker Milab has updated its DC-96, keeping the same capsule and transformerless circuit as the 2010 DC-96C. Changes are a reinforced grille in non-reflective black, an upgraded shockmount and a wooden box. It is still hand-built in Sweden. No new specs or price were given.",
+   "title": "Milab refreshes the DC-96 condenser with a non-reflective finish",
+   "url": "https://sonicstate.com/news/2026/12/03/milab-revamps-their-dc-96-microphone/"
+  },
+  {
+   "cat": "live",
+   "date": "2026-12-03",
+   "signal": 1,
+   "source": "Gearnews",
+   "take": "Yamaha's revised MGP analogue mixers have D-PRE preamps (24 on the 32X A), one-knob compressors on 16 channels and dual effects (REV-X plus SPX). The master compressor works full-band or as a 3-band multiband, with a 14- or 9-band GEQ, two stereo groups, six aux and two matrix buses. USB now only records and plays WAV/MP3; it is not a multitrack interface. Prices: MGP24X A €2,089, MGP32X A €2,490; on pre-order.",
+   "title": "Yamaha's MGP32X A and MGP24X A keep analogue mixing alive",
+   "url": "https://www.gearnews.com/yamaha-mgp-live/"
+  },
+  {
+   "cat": "gear",
+   "date": "2026-12-02",
+   "signal": 1,
+   "source": "MusicRadar",
+   "take": "MusicRadar's review of the £618 Babyface Pro FS covers up to 12 in and 12 out with ADAT, two mic/line inputs with up to 65 dB gain and two Hi-Z inputs. There are separate quarter-inch and 3.5 mm headphone amps and a class-compliant iPad mode, and it weighs 680 g. Measured conversion latency is about 0.1 ms in and 0.15 ms out at 48 kHz. The downsides noted are the price and the side-mounted instrument inputs.",
+   "title": "RME Babyface Pro FS review: still the portable benchmark",
+   "url": "https://www.musicradar.com/music-tech/audio-interfaces/rme-babyface-pro-fs-review"
+  },
+  {
+   "cat": "instruments",
+   "date": "2026-12-03",
+   "signal": 1,
+   "source": "Gearnews",
+   "take": "The EDU DIY Reverb is a fully analogue kit built on two bucket-brigade delay chips, with no spring or plate. Controls are room size, input gain, tone, decay and mix. Decay and room size accept CV, and a wet-only output allows send/return use. €85 plus tax. The same Gearnews roundup notes free Launchkey MK4 and FLkey 2 firmware adding new arp types and NKS support.",
+   "title": "Erica Synths and Moritz Klein's DIY analogue BBD reverb kit",
+   "url": "https://www.gearnews.com/bits-happen-synth-journal/"
+  },
+  {
+   "cat": "industry",
+   "date": "2026-12-03",
+   "signal": 1,
+   "source": "Music Business Worldwide",
+   "take": "Epidemic Sound's royalty-free catalogue is going into Roblox's Creator Store and its 30-second Moments clips, rolling out from 2 December. Terms were not disclosed. Epidemic pays its artists upfront plus a 50/50 royalty split, but they get no extra royalties for use inside Roblox.",
+   "title": "Roblox brings Epidemic Sound's catalogue to its creators",
+   "url": "https://www.musicbusinessworldwide.com/roblox-partners-with-epidemic-sound-to-bring-royalty-free-music-to-games-and-on-platform-creator-content/"
+  },
+  {
+   "cat": "industry",
+   "date": "2026-12-02",
+   "signal": 1,
    "source": "Digital Music News",
+   "take": "In Phono V, which sets US mechanical royalty rates for 2028–2032, Amazon wants the MLC's fraud-detection spending, its vendors and what it paid to convicted streaming fraudster Michael Smith between 2017 and 2024. The MLC halted Smith's payments around March 2023.",
+   "title": "Amazon subpoenas the MLC over streaming fraud in US rate-setting",
+   "url": "https://www.digitalmusicnews.com/2026/12/02/phono-v-mlc-streaming-fraud-information/"
+  },
+  {
+   "cat": "ai",
+   "date": "2026-12-03",
+   "signal": 1,
+   "source": "Digital Music News",
+   "take": "UMG has served DistroKid with its first document requests in the case accusing the distributor of flooding platforms with AI-generated tracks. In the Suno case, UMG and Sony are opposing a motion by NVentures, Nvidia's investment arm, to quash a subpoena. The labels say 4,409 of the 6,324 documents it produced are copies of one newsletter email.",
+   "title": "Labels widen AI litigation to distributors and investors",
    "url": "https://www.digitalmusicnews.com/2026/12/03/nventures-subpoena-response-umg/"
+  },
+  {
+   "cat": "industry",
+   "date": "2026-12-03",
+   "signal": 1,
+   "source": "Music Business Worldwide",
+   "take": "Former Spotify Europe executive Federica Tremolada becomes president of Sony Music Italy on 1 January 2027, succeeding Andrea Rosi after 16 years. FIMI figures put Italy's recorded music market at €513.4 million in 2025, up 10.7%, with a further 7.3% growth in the first half of 2026.",
+   "title": "Federica Tremolada to lead Sony Music Italy",
+   "url": "https://www.musicbusinessworldwide.com/federica-tremolada-named-president-of-sony-music-italy-as-andrea-rosi-retires-after-16-years/"
+  },
+  {
+   "cat": "live",
+   "date": "2026-12-03",
+   "signal": 1,
+   "source": "Sports Video Group",
+   "take": "For music sets at the Miami Grand Prix, Carlson Audio mounted about 160 d&b M4 wedges and B2 subs on fences and race walls, plus 30–40 small fills, instead of flying line arrays. Subs sat in front of the boxes so crew could reach them during the show. Las Vegas used conventional arrays. Changeovers allow only a minute or two on and off.",
+   "title": "F1 Miami used about 160 fence-mounted wedges instead of flown arrays",
+   "url": "https://www.sportsvideo.org/2026/12/03/motorsports-and-music-come-together-at-f1-races/"
+  },
+  {
+   "cat": "live",
+   "date": "2026-12-02",
+   "signal": 1,
+   "source": "FOH",
+   "take": "Clair Global's system for the 'Great Divide' tour uses d&b GSL/KSL with SL-SUB, a Rivage PM10 at FOH and a Quantum 7 for monitors. The lead vocal goes through DynamicEQ6 and an analogue chain, with a de-feedback plugin cutting PA spill into the vocal mic on the C-stage. The engineers tune each zone with a loop of a song with the vocal removed.",
+   "title": "Noah Kahan's tour: zone tuning with a vocal-less song loop",
+   "todo": "Next time you tune, try a familiar song with the vocal muted as well as pink noise: it shows how the low mids sit under a missing voice.",
+   "url": "https://fohonline.com/articles/production-profile/noah-kahans-great-divide-world-tour/"
+  },
+  {
+   "cat": "craft",
+   "date": "2026-12-02",
+   "signal": 1,
+   "source": "IndieWire via Yahoo",
+   "take": "IndieWire's winter sound roundtable brings together production mixers Ed Novick ('Michael') and Willie Burton ('The Odyssey') with Johnnie Burn, Erik Aadahl, Richard King and Margit Pfeiffer. They discuss how production sound and design shaped this year's awards contenders.",
+   "title": "Six sound people on this year's films, including two production mixers",
+   "url": "https://www.yahoo.com/entertainment/movies/articles/shut-eyes-t-shut-ears-233000090.html"
   }
  ],
- "craft": {
-  "body": "Free tools like Plug-in Bench and the new no-iLok Soft Limit make it a good week to clean your plugin folder. Keep a simple list of every plugin you use on paid work, with version, format, licence type and whether it is confirmed on your current OS.\n\nBefore an OS or DAW update, test the list on a spare machine or a cloned drive, and keep old installers and old versions until every live session has been printed or archived. A session that opens with missing plugins in front of a client costs more than any update saves.",
-  "title": "Audit plugins before the session, not during it"
- }
+ "key": "2026-12-04",
+ "label": "Fri 4 Dec 2026",
+ "lead": "Lectrosonics' L1 lav is now shipping. It uses a MEMS capsule matched to half a decibel and keeps working underwater, a real change from the electret lavs used for decades. On set, Viviana's Cloud 2 automates checksummed uploads from the cart to Frame.io, and Tarn Audio offers cheap Mac file QC that it says passes EBU Tech 3341. In Europe, PRS has put UK songs into Koda's case against Suno, adding to society-led pressure on AI music firms. Also: a mastering compressor from Metropolis, a single ST 2110 stagebox for audio and video from Lawo, and a study showing music does not calm misophonia triggers.",
+ "period": "day",
+ "radar": [
+  {
+   "date": "2026-12-15",
+   "note": "Expect a batch of acoustics and hearing research press releases from the Acoustical Society of America.",
+   "title": "ASA meeting, Baltimore (15–17 Dec)"
+  },
+  {
+   "date": "2026-12-18",
+   "note": "The court deadline for Udio to hand over a sample of prompt and output logs.",
+   "title": "Udio log sample due to Sony"
+  },
+  {
+   "date": "2026-12-31",
+   "note": "Wavefile and Overview go from £50 to £75 each.",
+   "title": "Tarn Audio intro price ends",
+   "url": "https://www.soundonsound.com/news/tarn-audio-reveal-wavefile-overview"
+  },
+  {
+   "date": "2027-01-26",
+   "note": "New live sound and sync summits, plus Dante training.",
+   "title": "NAMM Show, Anaheim (26–30 Jan)",
+   "url": "https://www.mixonline.com/events/education-agenda-set-for-2027-namm-show"
+  }
+ ],
+ "range": "2–4 Dec 2026"
 }

@@ -1,0 +1,301 @@
+{
+ "craft": {
+  "body": "Most rejected deliveries fail on mechanical checks, not on taste. Before anything leaves your room, sum the stems and null them against the printmaster, read integrated loudness and true peak against the spec you were actually given, solo the M&E and listen for dialogue bleed, and check channel order in every file.\n\nDo it with fresh ears the next morning if you can, and keep a written checklist per client spec. Ten minutes of checking costs far less than a redelivery, and a clean QC record is what gets you hired again.",
+  "title": "Run your own QC before the QC house does"
+ },
+ "generated": "2026-11-30T07:40:00+01:00",
+ "headline": "Delivery checks and AI lines",
+ "items": [
+  {
+   "cat": "industry",
+   "date": "2026-11-25",
+   "deep": "Until now platforms have mostly demonetised or labelled AI uploads. Deletion is a harder line, and it makes the boundary between 'assisted' and 'generated' a commercial question for anyone delivering masters.\n\nPlatforms do not agree where that boundary sits. Beatport asks for tracks to be majority human-made; Bandcamp bans music made wholly or in substantial part by AI. CMU says Tidal uses Ircam Amplify for detection, while Production Expert says the method has not been published. Detectors have already been shown to misfire on human recordings.\n\nFor engineers, the risk is a false flag on a client's real record, with no clear appeal route. A record of how the track was made, kept at the time, is the best defence.",
+   "signal": 3,
+   "source": "Complete Music Update",
+   "take": "Tidal will remove tracks it judges to be wholly AI-generated and block new deliveries of them, while AI-assisted tracks stay and keep earning. CMU reports that 43% of deliveries over 90 days were wholly AI-generated, that about 27 million tracks on the service are tagged as AI, and that 96% of those had no streams in three months. Production Expert puts the deletion at around 29 million tracks and says Tidal expects to reject 80,000–85,000 new uploads a day.",
+   "title": "Tidal will delete fully AI-generated music from 9 December",
+   "todo": "Keep session files, stems and a short provenance note for every release you mix or master, so a client can contest a false AI flag.",
+   "url": "https://completemusicupdate.com/tidal-has-banned-ai-generated-music-from-its-platform-but-can-the-industry-agree-where-the-line-between-ai-generated-and-ai-assisted-should-be-drawn/"
+  },
+  {
+   "breakthrough": true,
+   "cat": "science",
+   "date": "2026-11-23",
+   "deep": "The standard model, from Békésy's Nobel-winning work, says each frequency peaks at its own place along the basilar membrane: highs near the base, lows near the apex. That 'place code' is why we draw the cochlea as a frequency map, and it underpins how cochlear implants assign frequencies to electrodes.\n\nThis study, building on the same team's 2022 work, suggests the apex, where low frequencies are handled, filters differently. The authors do not claim the place map is wrong; they say low-frequency coding may rely more on timing than on place. It was done in animals, and what the brain does with this signal was not tested.\n\nFor engineers it is a reminder that pitch and bass perception rest on timing as much as on spectrum, which is consistent with why low-end phase and envelope matter so much to how a mix feels.",
+   "signal": 3,
+   "source": "Hearing Health Matters",
+   "take": "Researchers at OHSU, Linköping, Michigan and Washington used optical coherence tomography with new denoising to watch the guinea-pig cochlea vibrate. Low-frequency vibrations appeared at widely separated points along the cochlea almost at the same moment, often in sync, rather than peaking at one place. The paper is in Science Advances; the release reports no sample sizes or frequency figures.",
+   "title": "The cochlea may not sort low frequencies by place alone",
+   "url": "https://hearinghealthmatters.org/hearing-news-watch/2026/inner-ear-sound-processing-study/"
+  },
+  {
+   "cat": "post",
+   "date": "2026-11-25",
+   "deep": "Most delivery rejections are mechanical: stems that do not sum to the printmaster, a true-peak overshoot, dialogue left in the M&E, a malformed ADM. Engineers catch these today with a mix of meters, manual null tests and checklists, often at the end of a long final.\n\nPutting the checks in one app that reads the spec, runs them all and writes a PDF report, with markers sent back to Pro Tools, is the practical step. All analysis is local, which matters for unreleased picture.\n\nIt is new and untested in the field, and a QC house will still run its own checks. Its value is catching the problems before they leave your room.",
+   "signal": 3,
+   "source": "Production Expert",
+   "take": "Master QC is a new macOS app that nulls the sum of stems against the printmaster and reports the residual per channel. It checks loudness and true peak against 21 delivery profiles, including EBU R128, ATSC A/85, Netflix and Free TV OP-59, checks Atmos ADM files against ITU-R BS.2076, and flags dialogue bleed in M&Es. It also QCs picture files. Launch price is $449 perpetual until 31 December, then $599.",
+   "title": "Kraxton Labs Master QC checks stems, ADM and picture against a delivery spec",
+   "todo": "Request the trial and run it on a past delivery that came back with notes, to see whether it would have caught them.",
+   "url": "https://www.production-expert.com/production-expert-1/kraxton-labs-master-qc-runs-delivery-checks-on-audio-and-picture"
+  },
+  {
+   "cat": "ai",
+   "date": "2026-11-26",
+   "deep": "Copyright does not protect a style or a voice, but US state publicity rights protect a person's name and identity from commercial use. If courts accept that prompting a model with an artist's name, or producing a recognisable soundalike, can breach those rights, AI services would have to restrict prompts and outputs far more tightly.\n\nThe ruling is procedural, and Suno will keep arguing that publicity law does not reach these uses. But identity rights are becoming the main legal tool against cloning, and that shapes what session singers and voice actors will ask for in their contracts.",
+   "signal": 3,
+   "source": "Complete Music Update",
+   "take": "The class action led by Jason Isbell argues that Suno exploits artists' names and identities. An amended complaint adds 16 plaintiffs, including The Chicks and Carl Craig, and now targets Suno's v6 model. Judge Angel Kelley denied Suno's motion to dismiss in light of the amended complaint; nothing has been decided on the merits.",
+   "title": "Isbell's publicity-rights suit against Suno survives and gains 16 artists",
+   "url": "https://completemusicupdate.com/judge-declines-to-dismiss-suno-publicity-rights-case-as-sixteen-more-musicians-join-the-legal-battle/"
+  },
+  {
+   "cat": "post",
+   "date": "2026-11-23",
+   "deep": "Re-conforming dialogue after a picture change, and finding the alternate takes a director asks for, are among the slowest jobs in dialogue editing. Dedicated conform tools exist but are expensive. A Mac app that reads a PTX session as one side of the comparison means you can conform from your own cut rather than waiting for a clean EDL.\n\nLocal transcription is the other gain: searching rushes by the words spoken, without uploading them, is both faster and safer for unreleased material. Existing licences and version 2 projects carry over, and there is a seven-day trial to test it on a real reel.",
+   "signal": 2,
+   "source": "Production Expert",
+   "take": "Free Range Audio's PT EDL 3 now compares EDL, AAF, Final Cut XML or Pro Tools PTX versions for conform, detects VFX version changes and offers up to 12 ranked alternate takes per event. Dialogue search transcribes rushes on the Mac with Whisper, or Parakeet on Apple Silicon with macOS 14. It is a $200 lifetime licence for up to three Macs, needs macOS 12 and Pro Tools 2023.12 or later, and has a seven-day trial.",
+   "title": "PT EDL 3 adds PTX conform, multitrack expand and local dialogue search",
+   "url": "https://www.production-expert.com/production-expert-1/pt-edl-3-adds-multitrack-expand-dialogue-search-and-pro-tools-ptx-conform"
+  },
+  {
+   "cat": "plugins",
+   "date": "2026-11-25",
+   "deep": "POWAIR started as a leveller that keeps perceived loudness steady without obvious pumping. Adding a true-peak limiter and LUFS targeting means a dialogue or podcast chain can go from raw level to a compliant master in one plugin.\n\nOne-box loudness compliance is convenient, but check what the leveller does to dynamics that the director wanted. Delivery specs set a target and ceiling, not a requirement to flatten everything. Production Expert lists what existing owners should check before upgrading, including that POWAIR 1 presets load without conversion. Plugin formats were not reported in the coverage, so confirm host support first.",
+   "signal": 2,
+   "source": "Production Expert",
+   "take": "POWAIR 2 adds a true-peak brick-wall limiter, a clipper and saturator stage, a ducking mode and an automatic leveller that targets a LUFS value, with 26 delivery presets including EBU R128, ATSC A/85, Netflix and AES TD1008. Lookahead is selectable at 0, 10, 25 or 50 ms, with 2x oversampling. It is $129 in early access, then $199; POWAIR 1 owners pay $29, rising to $49.",
+   "title": "Sound Radix POWAIR 2 adds true-peak limiting and loudness targeting",
+   "url": "https://www.production-expert.com/production-expert-1/sound-radix-powair-2-and-mutematic-studio-arrive-with-radical-bundle-5-what-existing-owners-should-check"
+  },
+  {
+   "cat": "plugins",
+   "date": "2026-11-24",
+   "deep": "Throwing a delay on one word or distorting a single phrase usually means drawing automation or cutting the word to its own track. Linking effects to the transcript instead of the timeline is a different way to work: you choose the word, not the time.\n\nHow well it handles mumbled or sung words is the open question. Transcription that is fine for speech can miss on melisma and ad-libs. The full version also includes Melodyne Essential, which overlaps with the pitch tools many engineers already own. Formats and system requirements were not reported in the launch coverage.",
+   "signal": 2,
+   "source": "Production Expert",
+   "take": "Nectar 5 adds Moments, an ARA plugin that transcribes the lyric and lets you apply effects to chosen words, in hosts including Pro Tools, Logic, Cubase, Studio One and REAPER. Other new modules are a serial compressor with up to three stages, an adaptive EQ called Vocal Stabiliser, and ducking built into the reverb and delay. It is $249, or $179 until 7 December; the upgrade from Nectar 4 is $119.",
+   "title": "iZotope Nectar 5 applies vocal effects to selected words through ARA",
+   "url": "https://www.production-expert.com/production-expert-1/izotope-nectar-5-adds-moments-an-ara-plugin-that-applies-vocal-effects-to-selected-words"
+  },
+  {
+   "cat": "tech",
+   "date": "2026-11-23",
+   "deep": "IAMF has been backed by Google and Samsung as a royalty-free alternative to Dolby Atmos for streaming and TVs, but until now it lacked true objects. Version 2 closes that gap on paper.\n\nThe ADM import is the practical piece: ADM is what an Atmos master already exports, so the same immersive mix could feed an IAMF deliverable without a separate session. How faithfully a renderer reproduces object metadata on consumer devices is the part to test when tools arrive. The release also updates the reference implementation, so encoder and renderer support in real tools should follow.",
+   "signal": 2,
+   "source": "AOMedia",
+   "take": "AOMedia announced IAMF v2.0.0, the immersive format under Eclipsa Audio. It adds object-based audio alongside channel- and scene-based audio, new profiles and support for more complex speaker layouts, and remains codec-agnostic. It also ships tools for creating IAMF streams from ADM source files, with AOMedia's Open Audio Renderer as the reference.",
+   "title": "IAMF v2 adds objects to the royalty-free format behind Eclipsa Audio",
+   "url": "http://aomedia.org/blog%20posts/AOMedia-Advances-Immersive-Audio-with-IAMF-v2/"
+  },
+  {
+   "cat": "industry",
+   "date": "2026-11-27",
+   "signal": 2,
+   "source": "Digital Music News",
+   "take": "The Dutch society BumaStemra is suing YourNeuroTune, which sells background music to gyms and shops as royalty-free and is alleged to make it with Suno. Summary proceedings are set for 19 February in The Hague. It is the first case in which a European collecting society targets an AI music supplier rather than a model maker.",
+   "title": "BumaStemra sues a seller of 'royalty-free' AI background music",
+   "url": "https://www.digitalmusicnews.com/2026/11/27/bumastemra-yourneurotune-lawsuit/"
+  },
+  {
+   "breakthrough": true,
+   "cat": "speakers",
+   "date": "2026-11-27",
+   "deep": "Most high-output pro drivers use neodymium magnets, which depend on rare earths refined mostly in China; ferrite is the heavy fallback. Iron nitride uses iron and nitrogen. In an AES 2026 simulation paper, a woofer reached its target gap flux with about 460 g less magnet than a ferrite design, and flux changed by under 1% across the modelled temperatures.\n\nThat thermal stability could reduce the flux loss that adds to power compression in long, loud sets. The limits: coercivity is lower than most sintered neodymium grades, the figures are simulations and prototypes, and no shipping pro system uses the material yet. A first plant in Minnesota opens in 2027 at up to 1,500 tons a year; the Alabama plant is what would make it a normal supply option for loudspeaker makers.",
+   "signal": 2,
+   "source": "audioXpress",
+   "take": "Niron Magnetics will build a plant in Alabama to make iron-nitride magnets, up to 10,000 tons a year from 2029. In an AES simulation, an iron-nitride woofer needed about 460 g less magnet than a ferrite design, with under 1% flux change across temperature. FaitalPRO has shown prototype woofers; no shipping pro system uses the material yet.",
+   "title": "Niron plans a $1.8 billion plant for rare-earth-free speaker magnets",
+   "url": "https://audioxpress.com/news/niron-magnetics-announces-1-8-billion-alabama-plant-for-rare-earth-free-magnets"
+  },
+  {
+   "cat": "live",
+   "date": "2026-11-23",
+   "deep": "Conventional line arrays spill a lot of low-mid energy backwards, and on a stage full of open vocal and instrument mics that energy comes back as mud and feedback risk. KSL uses rear-facing drivers to cancel sound behind the box down into the low mids.\n\nThe result is less PA in the open mics, which means more gain before feedback and a cleaner FOH mix. The article does not report consoles or amplification. The FOH engineer has used d&b's SL-Series since 2021, so the choice comes from experience across venues rather than a one-off test.",
+   "signal": 2,
+   "source": "ProSoundWeb",
+   "take": "Jungle's first North American arena tour carries d&b KSL with SL-SUBs, in 12- or 20-box arrays depending on the venue, supplied by Worley Sound and designed in ArrayCalc. The band runs many open mics, and KSL's cardioid dispersion was chosen to cut energy behind the arrays and on stage.",
+   "title": "Jungle's arena tour uses d&b KSL's cardioid pattern to keep the stage quiet",
+   "url": "https://www.prosoundweb.com/jungle-brings-sunshine-to-north-america-with-db-audiotechnik/"
+  },
+  {
+   "cat": "live",
+   "date": "2026-11-24",
+   "deep": "Object-based systems place each voice where the performer stands, but that only works if the processor knows exactly where every loudspeaker is. Measuring positions with a laser and importing them, rather than estimating from drawings, removes a common source of localisation errors.\n\nIt is a useful template for any immersive install: measure positions first, then tune, because delay and level calculations depend on them. Create.Control drives the DS100 processor and lets several operators work at once, which helps during technical rehearsals when the designer and the operator both need access.",
+   "signal": 2,
+   "source": "ETNow",
+   "take": "The West End return of RENT at the 650-seat Tom Stoppard Theatre uses d&b Soundscape En-Scene for band and vocals, with actor tracking, and a matrixed stereo music system for each of three seating banks. The PA includes five AL90 arrays, four XSL-SUBs and U-Series fills and delays. Speaker positions were laser-measured in XYZ and imported into ArrayCalc.",
+   "title": "RENT in London: object-based theatre sound with laser-measured speaker positions",
+   "url": "https://www.etnow.com/news/2026/11/d-and-b-audiotechniks-soundscape-create-control-and-u-series-deliver-fresh-new-sound-for-rents-west-end-return"
+  },
+  {
+   "cat": "industry",
+   "date": "2026-11-23",
+   "signal": 2,
+   "source": "Music Business Worldwide",
+   "take": "Warner Music Group's annual filing shows about 4,700 staff at 30 September, down from about 5,500, its lowest since 2018; part of the drop may come from selling a merchandise business. Revenue was $7.437 billion, and YouTube paid WMG more than $1 billion in a year for the first time. Revenue from its Suno deal is expected to start this fiscal year.",
+   "title": "Warner Music cut about 800 staff in a year as YouTube paid it over $1 billion",
+   "url": "https://www.musicbusinessworldwide.com/1b-from-youtube-record-revenues-smaller-headcount-and-wmg-selling-assets-to-its-bain-jv-what-i-learned-from-warner-music-groups-fy-filings/"
+  },
+  {
+   "cat": "ai",
+   "date": "2026-11-24",
+   "signal": 2,
+   "source": "Production Expert",
+   "take": "Production Expert ran the same mix through the separators built into Pro Tools, Nuendo, Studio Pro and Logic in four-stem mode. There is no clear winner: vocals and drums sometimes come out nearly clean, while bass tends to sound watery. All four run offline and on the computer, so no client audio is uploaded.",
+   "title": "Four DAW stem separators compared on the same mix",
+   "url": "https://www.production-expert.com/production-expert-1/daw-stem-separators-tested-listen-here"
+  },
+  {
+   "cat": "speakers",
+   "date": "2026-11-24",
+   "signal": 1,
+   "source": "audioXpress",
+   "take": "HEDD's open-back HEDDphone DX uses a new 50 mm dynamic driver with a carbon diaphragm whose ply thickness and fibre direction vary to control breakup. It weighs 310 g and costs $1,199 or €1,199, with pre-orders open. A refreshed D1 follows in January.",
+   "title": "HEDDphone DX uses a thin-ply carbon diaphragm",
+   "url": "https://audioxpress.com/news/hedd-audio-introduces-heddphone-dx-with-high-excursion-thin-ply-carbon-driver"
+  },
+  {
+   "cat": "speakers",
+   "date": "2026-11-24",
+   "signal": 1,
+   "source": "audioXpress",
+   "take": "Klipsch's Stratos HP-2 (40 mm, closed-back, $999.99) and HP-3 (50 mm, semi-open, $1,199.99) mount a 10 mm tweeter coaxially in front of a bio-cellulose mid/bass driver. The HP-2 is pitched for studio monitoring. US availability is December and EMEA January; impedance and sensitivity have not been published.",
+   "title": "Klipsch returns to headphones with coaxial two-way designs",
+   "url": "https://audioxpress.com/news/klipsch-returns-to-premium-headphones-with-stratos-hp-2-and-hp-3-coaxial-driver-designs"
+  },
+  {
+   "cat": "live",
+   "date": "2026-11-23",
+   "signal": 1,
+   "source": "FOH",
+   "take": "FOH's round-up covers the Allen & Heath SQ+ range (48 inputs at 96 kHz), DiGiCo Quantum638 and the 80-input Quantum112 Flypack, Yamaha DM5, d&b's DS110 Dante interface, DirectOut ACE with Milan, Shure WAVETOOL 4 and L-Acoustics Source Intelligence vocal isolation. It also notes that the Spectera handheld is now shipping.",
+   "title": "AES Nashville: the season's consoles, networking and wireless in one list",
+   "url": "https://fohonline.com/newsroom/news/show-report-live-audio-hits-from-aes-nashville-2026/"
+  },
+  {
+   "cat": "live",
+   "date": "2026-11-24",
+   "signal": 1,
+   "source": "TPi",
+   "take": "Geese's world tour carries two Quantum225 DS Pulse consoles linked by an analogue split, for a 32-input show. The second screen holds patch, EQ and dynamics so the main screen stays on auxes and snapshots. Onboard Mustard, Spice Rack and Nodal processing is replacing most outboard on fly dates.",
+   "title": "Geese run fly dates on two compact DiGiCo Quantum225 desks",
+   "url": "https://www.tpimagazine.com/digicos-quantum225-ds-pulse-makes-sure-geese-deliver-on-fly-dates/"
+  },
+  {
+   "cat": "live",
+   "date": "2026-11-23",
+   "signal": 1,
+   "source": "SVG",
+   "take": "The TGL broadcast mics all six players, plus 12 hole mics, 8 crowd mics and stereo mics on 30 cameras, mixed on a Calrec Artemis. Each player has a personal IFB that mutes automatically when they address the ball, and a six-second profanity delay runs on player mics only. New this season, AI voice activation on an RTS frame shows which player is talking.",
+   "title": "TGL arena golf mixes six player mics with auto-mute IFB and AI voice activation",
+   "url": "https://www.sportsvideo.org/2026/11/23/tgl-wtgl-are-sounding-as-interesting-as-they-look/"
+  },
+  {
+   "cat": "live",
+   "date": "2026-11-24",
+   "signal": 1,
+   "source": "Sound Forums",
+   "take": "The rebuilt Baroeg club uses two hangs of four TORUS boxes deployed horizontally and angled into the room, with four SX218 subs, FP15 stage fill and three FP12 balcony delays. The room is about 16 m deep and was designed in SketchUp and Martin Audio's DISPLAY.",
+   "title": "Rotterdam's Baroeg flies Martin Audio TORUS horizontally to avoid wall reflections",
+   "url": "https://soundforums.net/news/martin-audio-torus-delivers-massive-impact-at-rotterdams-reborn-baroeg-venue-259051/"
+  },
+  {
+   "cat": "industry",
+   "date": "2026-11-25",
+   "signal": 1,
+   "source": "Music Business Worldwide",
+   "take": "PRS for Music has signed a licence covering music use across Roblox's game and creation platform, with royalties to songwriters, composers and publishers starting in 2027. Territory and financial terms were not disclosed.",
+   "title": "PRS for Music licenses Roblox",
+   "url": "https://www.musicbusinessworldwide.com/prs-for-music-signs-roblox-licensing-deal/"
+  },
+  {
+   "cat": "industry",
+   "date": "2026-11-23",
+   "signal": 1,
+   "source": "Complete Music Update",
+   "take": "The UK–EU summit produced only a pledge to explore solutions for touring artists and crews, plus an annual culture meeting. A UK government report found British artists' 2024 performances in Europe were 21% below 2019. Permits, customs and haulage rules stay as they are for UK crews working in Italy and the rest of the EU.",
+   "title": "UK–EU summit ends with no touring deal",
+   "url": "https://completemusicupdate.com/no-deal-on-post-brexit-touring-after-uk-eu-summit-spells-disappointment-for-music-industry/"
+  },
+  {
+   "cat": "instruments",
+   "date": "2026-11-25",
+   "free": true,
+   "signal": 1,
+   "source": "Synth Anatomy",
+   "take": "The free Tonverk 1.5 update adds a time-stretch source, a detuned wavetable source, a channel EQ, a parametric EQ, a transient shaper and a pulse gate. It also adds USB MIDI host, per-subtrack send routing and per-pattern snapshots.",
+   "title": "Elektron Tonverk 1.5 adds time-stretch and mixing EQ",
+   "url": "https://synthanatomy.com/2026/11/elektron-tonverk-a-polyphonic-multi-sampler-with-the-potential-to-be-a-spiritual-octatrack.html"
+  },
+  {
+   "cat": "instruments",
+   "date": "2026-11-25",
+   "signal": 1,
+   "source": "MusicRadar",
+   "take": "MusicRadar reports that Elektron has banned sharing modified firmware on its forum, citing copyright and damaged units, while inMusic says Akai welcomes modding and has released SDKs for MPC hardware. Community firmware for cheap devices has spread quickly, with much of it written using AI coding tools.",
+   "title": "Akai invites firmware modding while Elektron bans it",
+   "url": "https://www.musicradar.com/music-tech/300-nerds-with-claude-are-going-to-outcompete-any-synth-manufacturer-on-the-market-the-ai-revolution-is-coming-for-your-electronic-instruments"
+  },
+  {
+   "cat": "gear",
+   "date": "2026-11-25",
+   "signal": 1,
+   "source": "Sonic State",
+   "take": "The battery-powered Threshold Receiver from Berlin picks up electromagnetic fields, VLF natural radio and vibrations through a wire antenna, an induction coil or a contact mic. Its headphone output doubles as a line feed to a recorder. A DIY kit is €99 and a finished unit €149, shipping in the first week of December.",
+   "title": "Sonic Artefacts Threshold Receiver turns electromagnetic fields into sound",
+   "url": "https://sonicstate.com/news/2026/11/25/sonic-artefacts-releases-the-threshold-receiver/"
+  },
+  {
+   "cat": "plugins",
+   "date": "2026-11-25",
+   "free": true,
+   "signal": 1,
+   "source": "KVR Audio",
+   "take": "ValhallaSupermassive 6.0 adds one new mode with 20 presets, in VST, VST3, AU and AAX. KVR named it Helios; Gearnews later reported it renamed Sól, bringing the total to 23 modes.",
+   "title": "Valhalla Supermassive 6.0 adds a new reverb mode, free",
+   "url": "https://www.kvraudio.com/news/valhalla-dsp-releases-valhallasupermassive-v6-0-free-vst-au-and-aax-70160"
+  },
+  {
+   "cat": "science",
+   "date": "2026-11-24",
+   "signal": 1,
+   "source": "The Morning Science",
+   "take": "A CNRS study in Acta Acustica had a soloist play one violin 1–2 hours a day for about six months while two others were kept as controls. Laser vibrometry, recordings and blind listening tests found no meaningful change beyond the controls, though the soloist felt it became easier to play. The sample was three instruments.",
+   "title": "Six months of daily playing did not change a violin's sound",
+   "url": "https://themorning.science/story/do-a-violin-s-physical-characteristics-really-improve-with-regular-playing-2336b5d849b1018c"
+  }
+ ],
+ "key": "2026-W48",
+ "label": "Week 48 · 2026",
+ "lead": "Tidal became the first major subscription streamer to say it will delete fully AI-generated music, and a Dutch collecting society and a US class action pushed AI music fights into licensing and identity rights. For post, the week brought serious delivery tools: an automated QC app that nulls stems against the printmaster, a conform and alt-take tool for Pro Tools, and a loudness leveller with true-peak limiting. The science story was a challenge to the textbook picture of how the cochlea sorts low frequencies. Live news was mostly about cardioid arrays and compact desks on fly dates.",
+ "period": "week",
+ "radar": [
+  {
+   "date": "2026-12-02",
+   "note": "Generative systems on the market before 2 August must mark synthetic output, including audio, in machine-readable form.",
+   "title": "EU AI Act marking deadline for existing generative tools",
+   "url": "https://www.reedsmith.com/our-insights/blogs/viewpoints/102nbz0/transparency-obligations-for-ai-generated-content-the-code-of-practice-adequacy/"
+  },
+  {
+   "date": "2026-12-09",
+   "note": "AI-assisted tracks stay; check that client releases are not misflagged.",
+   "title": "Tidal begins deleting fully AI-generated tracks",
+   "url": "https://www.production-expert.com/production-expert-1/tidal-will-remove-fully-ai-generated-music-from-9-december-deleting-around-29-million-tracks"
+  },
+  {
+   "date": "2026-12-14",
+   "note": "The event itself runs 18–22 January at the EBU in Geneva.",
+   "title": "IPMX certification event submissions close",
+   "url": "https://www.tvtechnology.com/standards/aims-announces-winter-2027-ipmx-product-testing-and-certification-event"
+  },
+  {
+   "date": "2026-12-31",
+   "note": "$449 perpetual until then, $599 after.",
+   "title": "Kraxton Master QC launch price ends",
+   "url": "https://www.production-expert.com/production-expert-1/kraxton-labs-master-qc-runs-delivery-checks-on-audio-and-picture"
+  }
+ ],
+ "range": "23–29 Nov 2026"
+}

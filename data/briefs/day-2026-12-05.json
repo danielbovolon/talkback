@@ -1,319 +1,280 @@
 {
- "period": "day",
- "key": "2026-12-05",
- "label": "Sat 5 Dec 2026",
- "range": "3 Dec – 5 Dec 2026",
- "generated": "2026-12-05T15:26:18+01:00",
- "auto": true,
- "headline": "Today's sound headlines",
- "lead": "30 new stories from 18 sound and audio news sources over the last 48 hours, including Sound On Sound, Production Expert, ProSoundWeb, FOH, TV Technology and 13 more. This edition is assembled automatically from the outlets' own feeds: titles and summaries are theirs, sorted into sections. Open a story for the full article.",
+ "craft": {
+  "body": "Two stories today point the same way. In Italy, the paperwork after a gig now carries real fines, and on YouTube, proof that a track is human-made now decides who gets paid. In both cases the person with the dated record is the one who is protected.\n\nAfter each show, save the final setlist with the date, venue and artist. After each session, keep the project file, the raw takes and a short note of who played and sang what. It takes five minutes, costs nothing, and turns a future dispute into a quick email instead of a long argument.",
+  "title": "Keep a paper trail for every show and session"
+ },
+ "generated": "2026-12-05T07:15:00+01:00",
+ "headline": "Paperwork and proof start paying",
  "items": [
   {
-   "cat": "post",
-   "signal": 2,
-   "auto": true,
-   "date": "2026-12-05",
-   "title": "Atmospheres 2 From Zak Sound - Free Reverb Plugin Using Text Prompts",
-   "take": "Zak Sound has released an interesting free reverb plugin where you imagine a space, describe it in a text prompt, and it generates a reverb based on your description. We explore what it does and try it out.",
-   "source": "Production Expert",
-   "url": "https://www.production-expert.com/production-expert-1/atmospheres-2-from-zak-sound-free-reverb-plugin-using-text-prompts",
-   "free": true
-  },
-  {
-   "cat": "gear",
-   "signal": 2,
-   "auto": true,
-   "date": "2026-12-05",
-   "title": "SongFlip launch music link converter",
-   "take": "SongFlip is a new privacy-first, zero-click mobile utility app that aims to simplify the process of sharing tracks among users of different streaming platforms.",
-   "source": "Sound On Sound",
-   "url": "https://www.soundonsound.com/news/songflip-launch-music-link-converter"
-  },
-  {
    "cat": "industry",
-   "signal": 2,
-   "auto": true,
-   "date": "2026-12-04",
-   "title": "Yorkville Sound To Present A Range Of New Developments At NAMM 2027",
-   "take": "New product introductions will include the EL24S 24-inch subwoofer, white finish options for the IP-rated Paraline Compact Array series, the battery-powered EXM Pro6 and Pro8 loudspeakers, and more.",
-   "source": "ProSoundWeb",
-   "url": "https://www.prosoundweb.com/yorkville-sound-to-present-a-range-of-new-developments-at-namm-2027/"
-  },
-  {
-   "cat": "science",
-   "signal": 2,
-   "auto": true,
-   "date": "2026-12-04",
-   "title": "Popular joint pain supplement glucosamine linked to faster Alzheimer’s progression",
-   "take": "Researchers have uncovered a troubling link between glucosamine, a popular joint health supplement, and a 25% higher likelihood of progressing from mild cognitive impairment to dementia.",
-   "source": "ScienceDaily (hearing)",
-   "url": "https://www.sciencedaily.com/releases/2026/12/261203012316.htm"
-  },
-  {
-   "cat": "gear",
-   "signal": 2,
-   "auto": true,
-   "date": "2026-12-05",
-   "title": "DBridge is a FREE diode-bridge compressor from Analog Obsession",
-   "take": "You can now download DBridge, Analog Obsession’s new diode-bridge compressor for macOS and Windows, for free from their Patreon. The download links are in the public Patreon post, including a Mac installer and a choice of an installer or ZIP for Windows.",
-   "source": "Bedroom Producers Blog",
-   "url": "https://bedroomproducersblog.com/2026/12/05/dbridge-analog-obsession/",
-   "free": true
-  },
-  {
-   "cat": "gear",
-   "signal": 2,
-   "auto": true,
-   "date": "2026-12-05",
-   "title": "Kondor Blue Mini Mic Mount",
-   "take": "The Kondor Blue Mini Mic Mount allows you to place your shotgun mic where you want it. It has silicone grip pads which feature a tooth-like design that firmly holds your microphone while creating air pockets to help dampen vibration and prevent contact with the aluminum frame.",
-   "source": "Newsshooter (audio)",
-   "url": "https://www.newsshooter.com/2026/12/04/kondor-blue-mini-mic-mount/"
-  },
-  {
-   "cat": "industry",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-12-05",
-   "title": "The 2028 NAMM Show: A New Stage for Live Production",
-   "take": "ANAHEIM, CA – Toward the end of each year, the January NAMM Show set for just a few weeks away naturally becomes top-of-mind for most show attendees. But NAMM is already making plans for the event set for Jan.",
-   "source": "FOH",
-   "url": "https://fohonline.com/newsroom/news/the-2028-namm-show-a-new-stage-for-live-production/"
+   "date": "2026-12-02",
+   "deep": "Under article 23 of Legislative Decree 35/2017, organisers must report the works performed to every collecting body that represents rights in them, not only SIAE, and do it within 90 days of the event. Since the market opened, Soundreef (and its LEA management body) represents a slice of the Italian repertoire, so a SIAE-only routine no longer meets the rule.\n\nThis is the first time we have seen AGCOM put a real number on that obligation. It is the organiser who is fined, not the engineer, but setlists usually come from the band, the stage manager or the FOH desk, and small promoters often lean on the technical crew to fill in the paperwork.\n\nIf you run festivals, corporate events or club nights in Alto Adige where you also handle production paperwork, make sure the organiser knows which societies the artists belong to and keep a dated setlist from the show. That record protects everyone if a report is later questioned.",
+   "signal": 3,
+   "source": "All Music Italia",
+   "take": "Italy's communications regulator fined an event organiser €60,000 (delibera 245/26/CONS of 21 October) for not sending borderò to Soundreef for events between August 2024 and August 2025. The fine is three times the legal minimum, and the company also received a formal warning. Dealing only with SIAE was treated as an aggravating factor.",
+   "title": "AGCOM fines an Italian promoter €60,000 for skipping Soundreef setlist reports",
+   "todo": "For any event where you hand over setlists, ask the organiser in writing who is filing borderò with SIAE and Soundreef, and keep a dated copy of the setlist.",
+   "url": "https://www.allmusicitalia.it/discografia/agcom-soundreef-sanzione-bordero.html"
   },
   {
    "cat": "live",
-   "signal": 1,
-   "auto": true,
    "date": "2026-12-04",
-   "title": "Orbital Studios Grows Chicago Presence",
-   "take": "Strikes partnership with The Fields Studios to give its clients access to Orbital’s virtual production",
-   "source": "TV Technology",
-   "url": "https://www.tvtechnology.com/production/virtual-production/orbital-studios-grows-chicago-presence"
-  },
-  {
-   "cat": "software",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-12-04",
-   "title": "These extensions add extra digging and playback features to Bandcamp",
-   "take": "It's the last Bandcamp Friday of the year -- and every day is a good day to support artists and independent labels directly. Own, don't stream.",
-   "source": "CDM",
-   "url": "https://cdm.link/bandcamp-extensions/"
-  },
-  {
-   "cat": "gear",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-12-04",
-   "title": "ASM Hydrasynth Deluxe Oxygène 50th Anniversary Edition: Breathe it in",
-   "take": "Celebrate half a century of Jean-Michele Jarre’s groundbreaking album with the Hydrasynth Deluxe Oxygène 50th Anniversary Edition featuring original sounds recreated from the album.",
-   "source": "Gearnews",
-   "url": "https://www.gearnews.com/asm-hydrasynth-deluxe-oxygene-synth/"
-  },
-  {
-   "cat": "hearing",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-12-04",
-   "title": "Orka O1 Pro Hearing Aid Takes Best Technology Design at 2026 Wallpaper* China Design Awards",
-   "take": "The Orka O1 Pro hearing aid, which integrates Bose QuietControl active noise cancellation, has received the Best Technology Design honor at the 2026 Wallpaper* China Design Awards.",
-   "source": "Hearing Review",
-   "url": "https://hearingreview.com/hearing-products/hearing-aids/orka-o1-pro-hearing-aid-takes-best-technology-design-at-2026-wallpaper-china-design-awards"
-  },
-  {
-   "cat": "software",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-12-04",
-   "title": "Friday FUN - Arturia Minifreak 49 And M-Vave FM-1 : All the fun of the firmware (video)",
-   "take": "Its been a while since we've had time for a noodle. This time we grab the *Arturia MiniFreak 49* with the lates...",
-   "source": "Sonicstate",
-   "url": "https://sonicstate.com/news/2026/12/04/friday-fun-arturia-minifreak-49-and-m-vave-fm-1/"
-  },
-  {
-   "cat": "instruments",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-12-05",
-   "title": "ASM Hydrasynth Deluxe Oxygène Edition: celebrating 50 years of a groundbreaking album",
-   "take": "ASM (Ashun Sound Machines) celebrates the 50th anniversary of Jean-Michel Jarre’s Oxygène album with a special edition of the Hydrasynth Deluxe Synthesizer. When Jean-Michel Jarre released the album Oxygène in 1976, few believed it would [...]",
-   "source": "Synth Anatomy",
-   "url": "https://synthanatomy.com/2026/12/asm-hydrasynth-deluxe-oxygene-edition.html"
-  },
-  {
-   "cat": "post",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-12-05",
-   "title": "Awards Season 2026/27 for Cinematographers – Every Key Date From BIFA to the Oscars",
-   "take": "Awards season 2026/27 is underway, and for those of us who care most about the cinematography categories, it runs from the BIFA ceremony in London on December 6 all the way to the 99th Oscars on March 14, 2027.",
-   "source": "CineD",
-   "url": "https://www.cined.com/awards-season-2026-27-for-cinematographers-every-key-date-from-bifa-to-the-oscars/"
-  },
-  {
-   "cat": "gear",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-12-05",
-   "title": "“Slash is a talented cat”: Iggy Pop on his hard-rocking collaborations with Slash and Duff McKagan",
-   "take": "“They pulled up in a white stretch limo with my demo CD and a gallon of vodka!”",
-   "source": "MusicRadar",
-   "url": "https://www.musicradar.com/artists/slash-has-a-pretty-highly-developed-sense-of-timing-and-rhythm-he-knows-his-way-around-the-song-form-hes-a-talented-cat-and-he-had-access-to-a-lot-of-good-records-as-a-kid-iggy-pop-on-his-hard-rocking-collaborations-with-slash-and-duff-mckagan"
+   "deep": "The AR2412 and AR84 have been standard stage boxes on SQ, Qu and older A&H systems for more than a decade, and they run at 48 kHz. The GX2412 connects to the mixer on one cable and has two DX ports, so you can hang up to four more expanders off it. Those ports can also feed the ME personal monitor system from Avantis, SQ and Qu.\n\nFor rental companies this means a fleet decision. Existing AR stock still works, but a 96 kHz system needs 96 kHz I/O throughout. Expect AR boxes to drop in second-hand value as the new range ships.\n\nFor freelance FOH work, check rider compatibility. A venue or hire company quoting an SQ or Avantis with 'stage box' may now send either generation, and mixing AR and GX/DX units depends on the console's sample rate and port types.",
+   "signal": 3,
+   "source": "ProSoundWeb",
+   "take": "Allen & Heath announced the GX2412 (3U, 24 mic preamps and 12 line outputs), the DX168-R (2U, 16 in and 8 out, with redundant and cascade links) and the DX84 (1U, 8 XLR in and 4 out). All run at 96 kHz and work with dLive, Avantis, SQ, Qu and AHM processors. The company calls them the 96 kHz replacement for the long-running AR2412 and AR84 boxes. No prices or ship dates were given.",
+   "title": "Allen & Heath adds three 96 kHz expanders to replace the AR2412 and AR84",
+   "todo": "If you advance shows on A&H desks, ask the hire company which expander generation and sample rate they are supplying before you build the show file.",
+   "url": "https://www.prosoundweb.com/allen-heath-adds-three-expanders-to-everything-i-o-ecosystem/"
   },
   {
    "cat": "ai",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-12-05",
-   "title": "YouTube is cutting fully AI-generated tracks out of its subscription payouts – and launching a tool to detect AI clones of artists’ singing voices",
-   "take": "\"When fans pay for a music subscription on YouTube, that money should benefit the people who make the music,\" says Google giant Source",
+   "date": "2026-12-04",
+   "deep": "Until now the large platforms have mostly labelled AI music or limited how it is recommended. This is the first time one of the biggest payers has split the money: human-made work shares the subscription pool, and fully synthetic tracks do not. It follows Tidal's move to remove fully AI-generated tracks from 9 December.\n\nThe open question is how YouTube will decide what counts as fully AI. Most commercial records now involve some AI tool somewhere (stem separation, pitch correction, mastering assistants), so the line will be drawn by policy and by detection systems, not by engineers.\n\nFor anyone who records, mixes or produces for clients, proof of human work starts to carry a cash value. Session files, stems, track sheets and credits are the evidence a label or distributor will ask for if a release is flagged. The voice-detection part also matters for session singers and voice artists whose sound is easy to clone.",
+   "signal": 3,
+   "source": "The Outpost (reporting Axios and The Hollywood Reporter)",
+   "take": "YouTube will leave fully AI-generated tracks out of the royalty pool funded by Premium and YouTube Music subscriptions, according to reports of an Axios story. Such tracks can still earn from ads. YouTube is also adding singing voice to its likeness-detection tool, so artists who opt in can flag AI imitations and ask for removal. No start date or definition of 'fully AI-generated' has been published.",
+   "title": "YouTube stops paying subscription royalties on fully AI-generated music",
+   "todo": "Keep session files, raw takes and dated credits for every release you work on; they are your evidence if a track is challenged as AI.",
+   "url": "https://theoutpost.ai/news-story/youtube-cuts-ai-music-out-of-royalties-but-stops-short-of-a-ban-34638/"
+  },
+  {
+   "breakthrough": true,
+   "cat": "hearing",
+   "date": "2026-12-03",
+   "deep": "Most hearing-damage research measures thresholds: how quiet a tone you can still detect. This work looks at something closer to what engineers do all day, which is learning to hear a new difference. Modulation rate is a useful test because it relates to rhythm, roughness and the envelope cues that carry speech.\n\nThe finding that threshold shift did not predict the learning delay supports a growing view that a normal-looking audiogram can hide real damage in how the auditory system processes sound.\n\nLimits: this is an animal study with a very heavy exposure, the sample size is not shown on the early-access page, and the paper may still be edited. It does not tell us what happens at concert or studio levels. Still, it adds to the argument for protecting your ears before the session rather than counting on a clean hearing test afterwards.",
+   "signal": 2,
+   "source": "Scientific Reports",
+   "take": "A Rutgers study in Scientific Reports exposed adult gerbils to 2 hours of 120 dB SPL broadband noise, causing permanent hearing loss. The animals then took about 1.7 times as many sessions and 2.5 times as many trials (group medians) to learn to tell 4 Hz from 12 Hz amplitude-modulated noise. How much their hearing thresholds shifted did not predict how slowly they learned.",
+   "title": "Noise-damaged ears learn new sound distinctions more slowly",
+   "url": "https://www.nature.com/articles/s41598-026-82233-y"
+  },
+  {
+   "cat": "ai",
+   "date": "2026-12-04",
+   "deep": "UMG's case says DistroKid let uploaders flood services with infringing and AI-generated tracks, and seeks up to $150,000 per infringed work. DistroKid's reply relies on two lines of law: courts have often held that a fully automated service does not 'copy' in the legal sense, and the Cox ruling narrowed when a service provider is liable for what its users do.\n\nThis is a filing, not a ruling. But the result will set how much screening distributors must do before a release goes out. Tighter screening means more automated checks, more false flags on legitimate records, and slower releases for independent clients.\n\nIf you deliver masters for self-releasing artists, expect distributors to ask for more metadata, proof of rights in samples and, increasingly, a statement about AI use.",
+   "signal": 2,
    "source": "Music Business Worldwide",
-   "url": "https://www.musicbusinessworldwide.com/youtube-is-cutting-fully-ai-generated-tracks-out-of-its-subscription-payouts-and-launching-a-tool-to-detect-ai-clones-of-artists-singing-voices/"
+   "take": "DistroKid filed a motion to dismiss UMG's September lawsuit in Delaware federal court. It argues that automated upload processing is not 'volitional' copying, that the Supreme Court's March 2026 ruling for Cox blocks UMG's contributory-infringement claim, and that UMG wants to hobble a competitor of its own CD Baby, FUGA and Soundrop. DistroKid says it delivers about 30–40% of all new music. No hearing date has been reported.",
+   "title": "DistroKid asks the court to throw out Universal's 'AI slop' lawsuit",
+   "url": "https://www.musicbusinessworldwide.com/distrokid-asks-court-to-throw-out-umgs-ai-slop-lawsuit-claiming-universal-filed-it-to-hobble-a-rival/"
   },
   {
-   "cat": "industry",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-12-05",
-   "title": "Let the Drake v. UMG Fireworks Continue — Appeals Battle Heats Up in Billion-Dollar ‘Not Like Us’ Defamation Dispute",
-   "take": "Let the Drake v. Universal Music fireworks continue: Following a lower-court dismissal, the rapper’s appeal – complete with a contentious argument about precisely when diss tracks may cross the line and constitute defamation – is now in full swing.",
-   "source": "Digital Music News",
-   "url": "https://www.digitalmusicnews.com/2026/12/04/drake-umg-lawsuit-appeal-hearing/"
-  },
-  {
-   "cat": "instruments",
-   "signal": 1,
-   "auto": true,
+   "breakthrough": true,
+   "cat": "science",
    "date": "2026-12-04",
-   "title": "Super C80 Brings CS-80-Inspired Polyphonic Synthesis To iPhone, iPad And Mac",
-   "take": "AudioKit Pro’s Super C80 is a CS-80-inspired virtual instrument for iPhone, iPad and Mac, with two-layer synthesis, expressive aftertouch, MPE, microtonal tuning, effects and built-in sequencing.… Read More Super C80 Brings CS-80-Inspired Polyphonic Synthesis To iPhone, iPad And Mac",
-   "source": "Synthtopia",
-   "url": "https://www.synthtopia.com/content/2026/12/04/super-c80-brings-cs-80-inspired-polyphonic-synthesis-to-iphone-ipad-and-mac/"
-  },
-  {
-   "cat": "speakers",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-12-04",
-   "title": "Sonarworks launch Best Studio Headphones 2026 report",
-   "take": "Room- and headphone-correction experts Sonarworks have just released the Best Studio Headphones 2026 report, a free guide to the top 30 pro studio headphones across three price tiers.",
-   "source": "Sound On Sound",
-   "url": "https://www.soundonsound.com/news/sonarworks-launch-best-studio-headphones-2026-report"
-  },
-  {
-   "cat": "speakers",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-12-04",
-   "title": "IK Multimedia Now Shipping New iLoud Micro Monitor 2",
-   "take": "Upgraded version of the company's compact reference studio monitor offers USB-C audio, Bluetooth connectivity, built-in ARC room correction and updated drivers.",
-   "source": "ProSoundWeb",
-   "url": "https://www.prosoundweb.com/ik-multimedia-now-shipping-new-iloud-micro-monitor-2/"
+   "deep": "Finite-element and boundary-element models are how enclosures, rooms and noise barriers are designed, but each frequency must be solved again, which makes interactive design slow. A network that has learned the physics can return the field for a new frequency almost instantly.\n\nThe 'physics-informed' part matters. Pure data-driven models can produce fields that look plausible but break the wave equation. Penalising those errors during training is what produced the large accuracy gain here.\n\nLimits: only three simple geometries were tested, the speed figures leave out training time, and the paper appeared in Advances in Engineering Software in September; this week's news is the press release. Nothing here is in commercial acoustics software yet. If it gets there, live system design and room modelling could become interactive at low frequencies, where today's ray-based tools are least reliable.",
+   "signal": 2,
+   "source": "PR Newswire (Jeonbuk National University)",
+   "take": "Researchers at Jeonbuk National University built a deep operator network that is checked against the Helmholtz wave equation and the boundary conditions during training. In 2D sound-radiation tests its error was about 91% lower than a purely data-driven model (R² 0.99); in two 3D cases R² was 0.96 and 0.98. Once trained, each frequency query takes about 1 ms, against 1–2 s (2D) and 14 s (3D) for finite-element simulation.",
+   "title": "Physics-informed AI answers acoustic simulations in about a millisecond",
+   "url": "https://www.prnewswire.com/news-releases/jeonbuk-national-university-researchers-develop-physics-informed-ai-for-faster-acoustic-simulations-302957463.html"
   },
   {
    "cat": "plugins",
-   "signal": 1,
-   "auto": true,
    "date": "2026-12-04",
-   "title": "3 Ways To Control Vocal Vibrato In AutoTune Advanced",
-   "take": "Created in the image of an industry titan of tuning, Antares’ AutoTune Advanced features a raft of functions to help vocal producers. Following on from our exploration of advanced earlier this year, here we revisit the plugin to explore its brand new functionality for all-things vibrato-based.",
-   "source": "Production Expert",
-   "url": "https://www.production-expert.com/production-expert-1/3-ways-to-control-vocal-vibrato-in-autotune-advanced"
-  },
-  {
-   "cat": "speakers",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-12-04",
-   "title": "dBTechnologies’ 15”/18” Active OPERA Family Subwoofers",
-   "take": "dBTechnologies introduces OPERA SUB 1015 and OPERA SUB 1018, expanding the loudspeaker family with dedicated low-frequency reinforcement",
-   "source": "FOH",
-   "url": "https://fohonline.com/blogs/new-gear/dbtechnologies-15-18-active-opera-family-subwoofers/"
-  },
-  {
-   "cat": "live",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-12-04",
-   "title": "U.K. Post Studio Makes Color Team’s Expertise Available Remotely in U.S.",
-   "take": "Creative Outpost is bringing its CO-Stream remote grading platform stateside",
-   "source": "TV Technology",
-   "url": "https://www.tvtechnology.com/production/postproduction/u-k-post-studio-makes-color-teams-expertise-available-remotely-in-u-s"
-  },
-  {
-   "cat": "instruments",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-12-04",
-   "title": "Motorola Synths: These Gorgeous Classic Synthesizers Are All Powered by the Same DSP Chips",
-   "take": "These are the Motorola synths - and some are still being made today.",
-   "source": "Gearnews",
-   "url": "https://www.gearnews.com/motorola-synths/"
-  },
-  {
-   "cat": "software",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-12-04",
-   "title": "On “the chemo sessions,” Samir Ghobril chronicles relapse at its most raw",
-   "take": "Music production is often glossy, hyper-edited, a display of technique. But \"the chemo sessions\" captures something different -- pure emotion in the moment, facing challenges that test our ability to find musical inspiration. The results feel restorative.",
-   "source": "CDM",
-   "url": "https://cdm.link/the-chemo-sessions-samir-ghobril/"
-  },
-  {
-   "cat": "plugins",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-12-04",
-   "title": "Riemann Dub Techno 5 sample pack is FREE for a limited time",
-   "take": "Riemann Dub Techno 5 gives you loops, one-shots, and MIDI for building dub techno tracks, and the €29.95 sample pack is currently free.",
+   "deep": "Until now this kind of bench work meant Plugin Doctor, an audio analyser, or REW and a lot of patience. Earlier this week we covered the free OD Examer; VISTA adds compressor timing and reverb decay to the same idea.\n\nThe practical use is checking claims. You can see whether an emulation actually aliases when driven, whether a 'clean' compressor adds harmonics, or how close a plugin gets to the hardware unit you own.\n\nMeasurements are not taste. A plugin that measures 'wrong' can still be the right choice. But knowing which processors in your chain fold distortion back into the audio band helps when a mix sounds harsh and you cannot say why.",
+   "free": true,
+   "signal": 2,
    "source": "Bedroom Producers Blog",
-   "url": "https://bedroomproducersblog.com/2026/12/04/riemann-dub-techno-5-free/",
-   "free": true
+   "take": "Acustica Audio released VISTA, a free standalone app that measures plugins (loaded as VST3) and hardware through your interface. It plots EQ response, harmonics and aliasing, compressor attack and release, and reverb impulse responses with decay plots. Expert mode chains up to six processors in each of two chains and runs automated sweeps. It exports PNG, JSON and CSV, on Windows x64 and Apple Silicon Macs only.",
+   "title": "Free: Acustica VISTA measures plugins and outboard on your own bench",
+   "todo": "Run your three most-used saturation or compressor plugins through an aliasing sweep and note which need oversampling turned on.",
+   "url": "https://bedroomproducersblog.com/2026/12/04/acustica-audio-vista-analyzer/"
   },
   {
-   "cat": "plugins",
-   "signal": 1,
-   "auto": true,
+   "cat": "post",
    "date": "2026-12-04",
-   "title": "VANIX - Yamaha AN1x as a Plugin : ISLA Electronics new instrument out now",
-   "take": "We're certainly spoiled for choice when it comes to software emulations in 2026 - here is <a href=\"https://islaelectr...",
-   "source": "Sonicstate",
-   "url": "https://sonicstate.com/news/2026/12/04/vanix-yamaha-an1x-plugin-now-available/"
-  },
-  {
-   "cat": "gear",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-12-04",
-   "title": "Shure MV360 Spatial Audio Microphone Kit",
-   "take": "The Shure MV360 Spatial Audio Microphone Kit provides mono, stereo, immersive binaural, and full 360° spatial audio recording to USB-C phones and computers. Key features It was designed for content creators, field recordists, musicians, ASMR artists, and mobile filmmakers.",
-   "source": "Newsshooter (audio)",
+   "deep": "Choosing mic angles after the fact used to mean an ambisonic mic, a recorder and a decoder. Here it is a USB-C device and a plug-in. For ambiences, interviews and small documentary shoots, you can capture once and decide later whether it becomes a stereo pair, a mono interview mic or a 7.1.4 bed.\n\nThe arrival is well timed: Resolve 21.2.1 has just added ambisonic mic support, so immersive field material can go straight into an Atmos timeline.\n\nWhat we do not know yet is self-noise, how it handles wind outdoors, and how clean a steered virtual mic sounds against a real shotgun. Treat it as a fast immersive ambience tool, not a dialogue mic.",
+   "signal": 2,
+   "source": "Newsshooter",
+   "take": "The Shure MV360 is a USB-C spatial mic for phone or computer, with mono, stereo, binaural, auto-tracking and full 360° modes. After recording you can place and steer up to four virtual mics in Shure's apps or the free Virtual Mic Editor plug-in (VST, AU, AAX). Outputs run from mono to 5.1, 7.1, 7.1.2 and 7.1.4. The kit is $349 at B&H and available now.",
+   "title": "Shure MV360 kit records 360° audio and outputs up to 7.1.4",
    "url": "https://www.newsshooter.com/2026/12/03/shure-mv360-spatial-audio-microphone-kit/"
   },
   {
-   "cat": "science",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-12-03",
-   "title": "Misophonia Research Fund Announces Inaugural Consortium Awards and New Impact Awardees",
-   "take": "The Misophonia Research Fund has surpassed $22 million in total research commitments, awarding nearly $3 million in inaugural Consortium Awards to multi-site teams at two universities.",
-   "source": "Hearing Review",
-   "url": "https://hearingreview.com/hearing-loss/hearing-disorders/misophonia-research-fund-announces-inaugural-consortium-awards-and-new-impact-awardees"
+   "cat": "live",
+   "date": "2026-12-04",
+   "deep": "This is a rare on-the-record warning from a large broadcast audio maker. Component shortages and end-of-life parts mean desks, stage boxes and processing hardware will cost more and take longer to arrive, and that holds across the industry, not only for Lawo.\n\nThe other theme is software. Lawo now runs console DSP on the same servers as video functions, and licenses them by credit that returns to a shared wallet when a function stops. That is the direction many broadcast and live vendors are moving: fewer dedicated boxes, more rented software.\n\nFor freelancers and small rental companies, budget for longer waits on new hardware and read subscription terms carefully. A show that depends on a credit wallet stops when the licence does.",
+   "signal": 2,
+   "source": "TV Tech",
+   "take": "In a TV Tech interview, Lawo CEO Jamie Dunn said lead times are 'huge' and getting worse, with vendors asked to commit to orders two years ahead that they cannot cancel and at prices that may change. He called ST 2110 just one transport among NDI, SRT and Dante. Lawo's HOME platform has grown from four apps to more than 20, sold through a credit-based subscription called Lawo Flex alongside perpetual licences.",
+   "title": "Lawo's CEO says broadcast hardware lead times are getting worse",
+   "todo": "If a 2027 job depends on new console or I/O hardware, confirm delivery dates in writing now.",
+   "url": "https://www.tvtechnology.com/business/lawos-jamie-dunn-on-why-software-not-just-st-2110-is-the-real-broadcast-endgame"
   },
   {
-   "cat": "ai",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-12-05",
-   "title": "YouTube’s New AI Guardrails Demonetize Fully AI-Generated Tracks While Protecting Human Artist Voices",
-   "take": "YouTube is rolling out three major updates designed to keep human artistry and compensation in focus and build on its Content ID framework. The biggest is the demonetization of fully AI-generated tracks from the royalty pool.",
+   "cat": "industry",
+   "date": "2026-12-04",
+   "deep": "The ELVIS Act was written with AI voice clones in mind, but this case shows it reaching an ordinary soundalike session. The case ended without a ruling, so we do not know how a court would have decided, only that a major brand chose to settle rather than test it.\n\nFor engineers and producers this matters on ad and sync sessions where the brief is 'make it sound like' a famous voice. The legal risk sits mostly with the advertiser and agency, but you may be the one who records and processes the take.\n\nIt is worth knowing that voice-likeness laws are spreading in the US and that the EU and UK are debating similar rights.",
+   "signal": 2,
    "source": "Digital Music News",
-   "url": "https://www.digitalmusicnews.com/2026/12/04/youtube-ai-guardrails-announced/"
+   "take": "The parties filed a joint dismissal with prejudice on 3 December in the dispute over Coca-Cola's 'Go the Distance' ad. The estate's claims were under Tennessee's ELVIS Act, and the ad used a human tribute singer, not AI. Terms were not disclosed.",
+   "title": "Coca-Cola and the Johnny Cash estate end a voice case over a human soundalike",
+   "todo": "On soundalike ad sessions, ask the agency to confirm in writing that clearance for the vocal style is theirs.",
+   "url": "https://www.digitalmusicnews.com/2026/12/04/coca-cola-johnny-cash-estate-voice-lawsuit-resolution/"
+  },
+  {
+   "cat": "plugins",
+   "date": "2026-12-03",
+   "deep": "The reviewer found it a capable, affordable perpetual-licence suite but named clear limits. It does not separate dialogue from footsteps or doors, where he prefers dedicated dialogue-extraction tools. DeHum in Auto sometimes left artefacts around 150 Hz. DeClip can push peaks over 0 dBFS, so you need a limiter or a gain trim after it.\n\nFor post and podcast work it is a reasonable second toolkit next to RX, especially where a subscription is not wanted. Treat the Analyse chain as a starting point and check every stage by ear, especially on dialogue.",
+   "signal": 2,
+   "source": "Production Expert",
+   "take": "Production Expert reviewed Acon Restoration Suite 3. Its Analyse feature listens to up to 10 s of audio, detects noise, hum, clicks or clipping and builds an editable chain. DeNoise 3 adds an automatic machine-learning mode, and DeHum 3 has Automatic, Precision and zero-latency Notch modes. It costs $99 ($49 upgrade), with a $69 sale until 8 December.",
+   "title": "Acon Restoration Suite 3 builds a repair chain for you, with limits",
+   "todo": "If you add DeClip to a delivery chain, put a true-peak limiter after it and check the final file on a true-peak meter.",
+   "url": "https://www.production-expert.com/production-expert-1/can-acon-restoration-suite-3-build-your-audio-repair-chain"
+  },
+  {
+   "cat": "software",
+   "date": "2026-12-04",
+   "deep": "Built-in stem separation is turning into a standard DAW feature: Logic, Ableton, Studio One and Resolve already offer it. For engineers who receive FL projects from producers, the bigger change may be the 25-slot inserts, since session exchanges and stem prints from FL users can now carry longer chains, and slots can be reordered by drag and drop. When you take over an FL session, ask for printed stems as well as the project, because a 25-plugin chain of third-party effects is unlikely to open cleanly on your system.\n\nAs with all built-in separators, quality varies by material. Use them for remix prep and references, not as a fix for missing multitracks on a paid mix.",
+   "signal": 2,
+   "source": "Rekkerd",
+   "take": "FL Studio 2026.2 adds PitchHiker, a real-time pitch corrector with harmonies, formant control and an arpeggiator, and Pressure, a compressor with 10 algorithms and automatic threshold and gain. The All Plugins Edition gets six-stem separation (vocals, drums, bass, guitar, piano, instruments); Producer and above get faster four-stem separation. Every mixer track now takes up to 25 effects, up from 10. It is a free update for licence holders.",
+   "title": "FL Studio 2026.2 adds six-stem separation and 25 insert slots",
+   "url": "https://rekkerd.org/fl-studio-2026-2-pitchhiker-pitch-correction-pressure-compressor-and-6-stem-separation/"
+  },
+  {
+   "cat": "speakers",
+   "date": "2026-12-03",
+   "deep": "EQ can lower a room-mode peak but cannot fill a null, because the null is caused by a reflection cancelling the direct sound. Active cancellation tackles the reflection itself by sending an inverted, delayed signal from another speaker. Products such as Dirac ART work on the same principle.\n\nThe claims here come from the developer. Results will depend on speaker placement, the room and how well the measurements are done, and active cancellation usually works best at a single listening position.\n\nFor small Atmos and mix rooms that already have more speakers than a stereo room, it is a cheap experiment. Measure before and after with REW and listen at more than one seat.",
+   "signal": 2,
+   "source": "Rekkerd",
+   "take": "Umami Audio's Perfect Soup is room calibration that drives additional speakers or subs to cancel low-frequency reflections, rather than only applying EQ. Spare monitors or subs can serve as the support speakers, and it works in stereo and immersive rooms. It runs on Windows, macOS and Linux, with a calibration loader plug-in in VST3, AU, AAX, CLAP and LV2. A perpetual licence starts at $59.",
+   "title": "Umami Perfect Soup uses extra speakers to cancel bass reflections",
+   "url": "https://rekkerd.org/umami-audio-perfect-soup-cancels-low-frequency-room-reflections/"
+  },
+  {
+   "cat": "speakers",
+   "date": "2026-12-04",
+   "free": true,
+   "signal": 1,
+   "source": "Sound On Sound",
+   "take": "Sonarworks published a free guide to 30 pro headphones in three price bands, from about €25 to €5,500, based on measurements of more than 800 pairs. Its top pick is the Sennheiser HD 490 Pro. It notes that calibration corrects frequency response but not harmonic distortion, and recommends closed-backs such as the DT 270 Pro and ATH-M50x for tracking.",
+   "title": "Sonarworks' free headphone report: calibration fixes response, not distortion",
+   "url": "https://www.soundonsound.com/news/sonarworks-launch-best-studio-headphones-2026-report"
+  },
+  {
+   "cat": "industry",
+   "date": "2026-12-04",
+   "signal": 1,
+   "source": "Digital Music News",
+   "take": "An IMPF report puts global publishing revenue for 2025 at €11.44 bn, up 11.3%. Digital rose 27.9% (partly because MLC data was counted for the first time), live and background rose 7.3%, radio and TV fell 3%, private copying fell 6.8% and sync fell 5.4%. Western Europe brought in $6.88 bn.",
+   "title": "Music publishing income hit €11.44 bn in 2025, but sync and private copy fell",
+   "url": "https://www.digitalmusicnews.com/2026/12/04/global-music-publishing-revenue-2025/"
+  },
+  {
+   "cat": "live",
+   "date": "2026-12-04",
+   "signal": 1,
+   "source": "ProSoundWeb",
+   "take": "The Italian maker's OPERA SUB 1015 and SUB 1018 are bass-reflex subs with 4-inch voice coils and 900 W RMS Class-D amplification. Max SPL is 134 and 135 dB (AES75), low-frequency limits are 45 and 42 Hz, and the crossover switches between 80 and 100 Hz. US shipping starts in early January 2027.",
+   "title": "dBTechnologies adds 15-inch and 18-inch OPERA subs",
+   "url": "https://www.prosoundweb.com/dbtechnologies-adds-two-new-active-subwoofers-to-opera-family/"
+  },
+  {
+   "cat": "live",
+   "date": "2026-12-03",
+   "signal": 1,
+   "source": "ProSoundWeb",
+   "take": "Marc Carolan uses a Fourier Audio transform.engine to host plugins on Muse's tour. One show file switches between an analogue-outboard setup and a standalone plugin show for smaller club dates. Plugins are sandboxed, so one crashing should not take down the rest.",
+   "title": "Muse's FOH engineer runs one show file from stadium to club",
+   "url": "https://www.prosoundweb.com/fourier-audio-at-the-heart-of-the-workflow-for-muse-on-tour/"
+  },
+  {
+   "cat": "post",
+   "date": "2026-12-03",
+   "signal": 1,
+   "source": "Newsshooter",
+   "take": "The Solidcom SE 2 runs on 1.9 GHz DECT with up to 280 m line of sight and up to 11 full-duplex users. Headsets weigh 123 g, with 10 hours runtime on remotes and swappable batteries, and a 3.5 mm port for IFB or monitoring. A two-headset set is $259; no ship date was given.",
+   "title": "Hollyland Solidcom SE 2: an 11-person DECT intercom for small crews",
+   "url": "https://www.newsshooter.com/2026/12/03/hollyland-solidcom-se-2/"
+  },
+  {
+   "cat": "software",
+   "date": "2026-12-04",
+   "signal": 1,
+   "source": "KVR Audio",
+   "take": "Audiofile Engineering's SoundEdit 1.4 adds an editable spectrogram with brush, lasso and tone-following selection, click and dropout repair, and recording of up to 64 inputs at once. The Pro version adds an optional MCP server so AI agents can drive some tasks.",
+   "title": "SoundEdit 1.4 brings spectral repair to a low-cost Mac editor",
+   "url": "https://www.kvraudio.com/news/audiofile-engineering-updates-soundedit-to-v1-4-and-fidelia-to-v2-14-70362"
+  },
+  {
+   "cat": "plugins",
+   "date": "2026-12-04",
+   "free": true,
+   "signal": 1,
+   "source": "Rekkerd",
+   "take": "UMBRA covers six compressor styles (opto, FET, VCA, vari-mu, dual-stage and clean) from one set of controls. MAGNETAR combines levelling, compression, transient shaping, harmonics, clipping and true-peak limiting. Both are VST3 and AU for Windows and macOS; there is no AAX.",
+   "title": "Free: MYR's UMBRA compressor and MAGNETAR dynamics processor",
+   "url": "https://rekkerd.org/free-umbra-compressor-and-magnetar-dynamics-processor-by-myr/"
+  },
+  {
+   "cat": "industry",
+   "date": "2026-12-04",
+   "signal": 1,
+   "source": "FOH",
+   "take": "NAMM will reorganise its 2028 show (18–22 January, Anaheim) around three communities, with Pro Production expanding into lighting, video and staging and adding live event technology demos. NAMM says pro audio was the top interest for 40.1% of 2026 attendees.",
+   "title": "NAMM 2028 adds a 'Pro Production' pillar for live events",
+   "url": "https://fohonline.com/newsroom/news/the-2028-namm-show-a-new-stage-for-live-production/"
+  },
+  {
+   "cat": "industry",
+   "date": "2026-12-04",
+   "signal": 1,
+   "source": "TVBEurope",
+   "take": "ISE (2–5 February 2027, Barcelona) will run an Enterprise Broadcast Studio and a Broadcast AV Tech Zone, with a DPP-programmed track on interoperability, software-defined production and AI in workflows.",
+   "title": "ISE 2027 adds a working broadcast studio in Hall 4",
+   "url": "https://www.tvbeurope.com/business/ise-2027-to-include-working-studio-and-dedicated-content-programme"
+  },
+  {
+   "cat": "craft",
+   "date": "2026-12-03",
+   "signal": 1,
+   "source": "SoundWorks Collection",
+   "take": "SoundWorks Collection talks to Richard King, Jon Taylor, Tony Lamberti, Lloyd Dudley and Johnnie Burn about Iñárritu's film. The director triggered effects live during takes, voices are treated as instruments in the mix, and the surrounds are used to widen the world.",
+   "title": "'Digger': Iñárritu played sound effects live on set",
+   "url": "https://soundworkscollection.com/posts/the-sound-of-digger"
+  },
+  {
+   "cat": "instruments",
+   "date": "2026-12-03",
+   "signal": 1,
+   "source": "Synth Anatomy",
+   "take": "Behringer says the Enigma, a Eurorack synth modelled on the Buchla Music Easel 208, is in production. Behringer describes it as a modified clone rather than a replica. Price and launch date are not confirmed; the $399 figure dates from 2022.",
+   "title": "Behringer's Buchla Easel-style Enigma enters production",
+   "url": "https://synthanatomy.com/2026/12/behringer-enigma-a-399-buchla-easel-208-synthesizer-clone-replica-for-eurorack.html"
   }
  ],
- "craft": {
-  "body": "Tools like VoxSplit and FFT can now get things out of a recording that used to be impossible. That makes it easy to forget that every separation is a guess at what was there. Always keep the untouched original on its own track or playlist, and print the separated result next to it, not in its place. Judge the result in the mix at the playback level and on the system it will be heard on, not soloed on headphones. Artefacts that disappear in context are fine, and ones that only show up in the mix are not.\n\nWrite down which tool, version and profile you used in the session notes or clip names. If the editor, mixer or QC flags something weeks later, you can repeat the process or undo it in minutes instead of guessing.",
-  "title": "Treat separation as a destructive edit"
- }
+ "key": "2026-12-05",
+ "label": "Sat 5 Dec 2026",
+ "lead": "A quiet end to the week for gear, but a busy one for rules and money. Italy's regulator fined a promoter €60,000 for filing setlists only with SIAE, and YouTube will stop paying subscription royalties on fully AI-made music, both of which make records of human work worth keeping. Allen & Heath finally gave SQ, Qu, Avantis and dLive rigs 96 kHz stage boxes. On the science side, a gerbil study shows noise damage slows learning to hear new differences, and physics-informed AI brings acoustic simulation down to about a millisecond per frequency.",
+ "period": "day",
+ "radar": [
+  {
+   "date": "2026-12-08",
+   "note": "The $69 price returns to $99 after 8 December.",
+   "title": "Acon Restoration Suite 3 sale ends",
+   "url": "https://www.production-expert.com/production-expert-1/can-acon-restoration-suite-3-build-your-audio-repair-chain"
+  },
+  {
+   "date": "2026-12-09",
+   "note": "The first major streaming service to take fully synthetic music off its catalogue.",
+   "title": "Tidal starts removing fully AI-generated tracks"
+  },
+  {
+   "date": "2026-12-15",
+   "note": "Expect acoustics and hearing research press releases next week.",
+   "title": "ASA meeting, Baltimore (15–17 Dec)"
+  },
+  {
+   "date": "2027-02-02",
+   "note": "Now with a working broadcast studio and a second venue.",
+   "title": "ISE 2027, Barcelona (2–5 Feb)",
+   "url": "https://www.tvbeurope.com/business/ise-2027-to-include-working-studio-and-dedicated-content-programme"
+  }
+ ],
+ "range": "3–5 Dec 2026"
 }

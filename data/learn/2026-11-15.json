@@ -1,166 +1,169 @@
 {
+ "generated": "2026-11-15T07:05:00+01:00",
  "key": "2026-11-15",
  "label": "Sun 15 Nov 2026",
- "generated": "2026-11-15T13:48:13+01:00",
- "auto": true,
  "lesson": {
-  "title": "Dolby Atmos: beds, objects and re-renders",
-  "topic": "Film and post",
-  "level": "deeper",
-  "summary": "Dolby Atmos mixes combine beds, which are channel-based stems tied to fixed speaker positions, with objects, which are audio plus position metadata. A renderer turns both into speaker feeds or a binaural headphone signal at playback, so one master can play on many speaker layouts.",
-  "body": "A bed is a channel-based stem, up to 7.1.2: L, R, C, LFE, two side surrounds, two rear surrounds and two top surrounds. Each bed channel goes to a fixed place. Beds suit ambiences, music stems and anything you would mix in channels anyway. The LFE channel exists only in a bed. An object is a mono signal with metadata, mainly X, Y and Z position and size. It has no fixed speaker. The renderer works out which speakers play it, based on the layout in the room.\n\nThe Dolby Atmos Renderer accepts 128 inputs. A typical session uses one 7.1.2 bed (10 channels), which leaves 118 objects. Every extra bed costs inputs: two 7.1.2 beds leave 108. Dialogue is often kept as objects or in the bed centre, depending on the facility and the deliverable. Because the speaker feeds are computed at playback, the same master plays on 7.1.4, 9.1.6 or a soundbar. The master is delivered as an ADM BWF file or a Dolby Atmos master file set. Consumer codecs such as Dolby Digital Plus with Joint Object Coding use spatial coding, which groups objects into a smaller number of elements.\n\nHeadphones get a binaural render. Each object has a binaural render mode: Off, Near, Mid or Far. This setting only changes the headphone render. It does nothing to speaker playback. Near keeps a sound close to the head; Far adds more distance and room. Check the binaural render on real headphones, because many listeners will hear the mix that way.\n\nThe renderer can also make channel-based re-renders, such as 7.1, 5.1 and 2.0. Trim and downmix controls set how heights and surrounds fold into smaller layouts. A standard Lo/Ro stereo downmix (ITU-R BS.775) adds the centre and surrounds to left and right at −3 dB. Lt/Rt instead matrix-encodes surround information for a decoder. Re-renders are where problems appear: dialogue masked by folded-down effects, phasey height content, or a loudness change. Listen to every re-render you deliver and measure its loudness separately.",
+  "body": "An earplug or earmuff blocks airborne sound in the ear canal. Its rating comes from tests on human subjects in a lab, with the protector fitted by trained staff. In Europe the single-number rating is the SNR. A quick estimate of the A-weighted level at your ear is the C-weighted level of the noise minus the SNR. For example, 103 dB(C) with an SNR 25 plug gives about 78 dB(A). The HML method gives separate figures for high, medium and low frequencies, which helps when the noise is bass-heavy, as at a PA or a drum riser.\n\nField performance is lower than the lab number, often by a wide margin, because people insert plugs shallowly or break the seal with glasses, hair or jaw movement. US guidance (NIOSH) suggests derating labelled values: by 25% for earmuffs, 50% for foam plugs and 70% for other plugs. Custom moulded plugs fitted by an audiologist are the most consistent. Over-protection is also a problem: EN 458 guidance aims for a protected level of roughly 70–80 dB(A), not as low as possible. If you can't hear the band or the talkback, you'll pull the plugs out.\n\nThere is a hard ceiling. Sound also reaches the inner ear through bone and tissue. With a perfect plug, bone conduction limits total attenuation to roughly 40–50 dB, and less around 2 kHz. That's why a plug plus a muff only adds about 5–10 dB over the better of the two, not the sum of their ratings. It's also why the vibration-heavy sources in this week's surgical drilling study get past any plug.\n\nThe legal frame in the EU is Directive 2003/10/EC. Action values are 80 and 85 dB(A) LEX,8h, with peaks of 135 and 137 dB(C). The exposure limit value, which accounts for the protection actually worn, is 87 dB(A) and 140 dB(C) peak. Flat-response musician plugs (nominally 9, 15 or 25 dB) cut level fairly evenly across the band, so you can still judge a mix tonally while wearing them.",
+  "inPractice": "Put in your usual plugs, play pink noise at a moderate level, then press the tragus or a muff over them: if the level drops noticeably, your plug's fit is poor. Re-seat it deeper (pull the ear up and back) and repeat.",
   "keyPoints": [
-   "Bed = channels at fixed positions, up to 7.1.2; object = mono audio + position metadata.",
-   "Renderer: 128 inputs. One 7.1.2 bed (10 ch) leaves 118 objects.",
-   "LFE exists only in a bed; objects have no LFE send.",
-   "Binaural render mode (Off/Near/Mid/Far) affects headphones only.",
-   "Re-renders (5.1, 2.0) depend on trim and downmix settings: always listen to them.",
-   "Lo/Ro stereo adds centre and surrounds at −3 dB."
+   "SNR (EU) and NRR (US) are lab ratings; real-world attenuation is usually lower",
+   "Quick estimate: dB(C) of the noise minus SNR ≈ dB(A) at the ear",
+   "Bone conduction caps total protection at roughly 40–50 dB",
+   "Plug plus muff adds about 5–10 dB, not the sum of ratings",
+   "EU limit value: 87 dB(A) LEX,8h and 140 dB(C) peak, with protection worn",
+   "Aim for a protected level around 70–80 dB(A); over-protection gets plugs removed"
   ],
-  "sayIt": "In Atmos, some sounds are locked to channels and others carry their own position, so the same mix adapts to cinemas, living rooms and headphones.",
-  "inPractice": "On your next Atmos mix, solo the 2.0 re-render for a dialogue-heavy scene and compare it with the 7.1.4 playback. Note where effects mask speech and adjust the trims or the object balance, then re-measure loudness on each deliverable.",
-  "mistake": "Assuming the binaural setting also changes the speaker mix. It only changes the headphone render, so judge Near/Mid/Far on headphones, not on the room speakers.",
+  "level": "core",
+  "mistake": "People think doubling up gives double the protection, so 30 + 30 = 60 dB. In practice you get a few dB more than the better protector, because bone conduction is the limit.",
+  "sayIt": "An earplug's number is a lab best case; how well it's fitted decides what you actually get, and even a perfect one can't beat the sound that travels through your skull.",
+  "summary": "Hearing protectors are rated by attenuation measured in the lab: SNR in Europe (EN 352 / ISO 4869) and NRR in the US. The real protection at your ear is usually lower, because of fit, and it can never exceed the limit set by sound reaching the cochlea through the skull.",
   "terms": [
    {
-    "term": "Bed",
-    "def": "Channel-based stem (up to 7.1.2) with each channel tied to a fixed speaker position."
+    "def": "Single Number Rating: the EU attenuation figure for a hearing protector, applied to C-weighted levels.",
+    "term": "SNR"
    },
    {
-    "term": "Object",
-    "def": "Mono audio plus metadata (position, size) that the renderer places at playback."
+    "def": "Noise Reduction Rating: the US label figure, usually derated for real-world use.",
+    "term": "NRR"
    },
    {
-    "term": "Renderer",
-    "def": "Software or hardware that turns beds and object metadata into speaker or headphone feeds."
+    "def": "Three attenuation values for high, medium and low-frequency noise, for more accurate estimates.",
+    "term": "HML"
    },
    {
-    "term": "Re-render",
-    "def": "A channel-based version (e.g. 5.1, 2.0) generated from the Atmos mix."
+    "def": "Sound reaching the cochlea through skull vibration instead of the ear canal, which sets a ceiling on protection.",
+    "term": "Bone conduction"
    },
    {
-    "term": "ADM BWF",
-    "def": "Broadcast WAV file carrying audio plus Audio Definition Model metadata; a common Atmos master format."
+    "def": "Your own voice and body sounds become louder and boomier when the ear canal is blocked.",
+    "term": "Occlusion effect"
+   },
+   {
+    "def": "Daily noise exposure level normalised to an 8-hour working day.",
+    "term": "LEX,8h"
    }
-  ]
+  ],
+  "title": "Hearing protection ratings, and where bone conduction caps them",
+  "topic": "Hearing and psychoacoustics"
  },
  "quiz": {
   "questions": [
    {
-    "level": "advanced",
-    "topic": "Immersive",
-    "q": "You change a dialogue object's binaural render mode from Mid to Near. What changes when the mix plays on a 7.1.4 speaker system?",
-    "options": [
-     "Nothing: the setting only affects the binaural headphone render",
-     "The object moves closer to the centre speaker",
-     "The object gets less reverb in all speakers",
-     "The object is routed to the bed instead"
-    ],
-    "answer": 0,
-    "explain": "Binaural render mode is metadata used only by the headphone renderer. Speaker playback ignores it, so check it on headphones."
-   },
-   {
-    "level": "advanced",
-    "topic": "Immersive",
-    "q": "In a 5.1 re-render, a dialogue line sits only in the centre channel and peaks at −10 dBFS. With a standard Lo/Ro downmix that adds the centre at −3 dB, what is its peak in the left output?",
-    "options": [
-     "−10 dBFS",
-     "−16 dBFS",
-     "−7 dBFS",
-     "−13 dBFS"
-    ],
-    "answer": 3,
-    "explain": "The centre feeds each side at −3 dB, so −10 − 3 = −13 dBFS. On stereo speakers the two equal feeds rebuild a phantom centre."
-   },
-   {
-    "level": "advanced",
-    "topic": "Professional practice",
-    "q": "Your session is on a two-disk RAID 1 in the studio, and a second copy is on a USB drive on the same desk. Does this meet the 3-2-1 rule?",
-    "options": [
-     "Yes, because RAID 1 already counts as two copies",
-     "Yes, because there are three physical disks",
-     "No, because USB drives cannot be used for backup",
-     "No: the RAID mirror is effectively one copy, and nothing is off site"
-    ],
-    "answer": 3,
-    "explain": "A mirror reflects deletions and corruption instantly, so it counts as one copy. A fire or theft in the room would also take both remaining copies."
-   },
-   {
-    "level": "intermediate",
-    "topic": "Immersive",
-    "q": "A sound designer wants a sub-heavy explosion to feed the LFE channel in an Atmos mix. Where must that LFE content go?",
-    "options": [
-     "Into an object with its size set to maximum",
-     "Into an object placed at floor height",
-     "Into the LFE channel of a bed",
-     "Into the binaural render with mode set to Far"
-    ],
-    "answer": 2,
-    "explain": "Only beds have an LFE channel. Objects have no LFE send, though bass management may still route their low end to subwoofers in playback."
-   },
-   {
-    "level": "intermediate",
-    "topic": "Microphones",
-    "q": "Why does a figure-8 ribbon show more proximity effect than a cardioid at the same distance?",
-    "options": [
-     "Its ribbon is heavier than a condenser diaphragm",
-     "It has a lower output impedance",
-     "It needs phantom power",
-     "It is a pure pressure-gradient mic, while a cardioid is only partly gradient"
-    ],
-    "answer": 3,
-    "explain": "Proximity effect comes from the gradient part of a mic's response. A figure-8 is all gradient. A cardioid is half pressure and half gradient, so its bass rise is about 6 dB smaller at very low frequencies."
-   },
-   {
-    "level": "intermediate",
-    "topic": "Synthesis",
-    "q": "How does a granular instrument stretch a sound to twice its length without changing pitch?",
-    "options": [
-     "It plays the whole sample at half speed",
-     "It moves the read position through the source at half speed while each grain plays at its original pitch",
-     "It lowers the grain size to 1 ms",
-     "It adds reverb to fill the gaps"
-    ],
     "answer": 1,
-    "explain": "Read position and grain playback rate are independent, so time and pitch can be controlled separately. Half-speed playback would drop the pitch by an octave."
+    "explain": "The SNR method subtracts the rating from the C-weighted level: 103 − 25 ≈ 78 dB(A). Real-world fit usually gives less attenuation than this lab estimate.",
+    "level": "advanced",
+    "options": [
+     "88 dB(A)",
+     "78 dB(A)",
+     "73 dB(A)",
+     "53 dB(A)"
+    ],
+    "q": "Drum-riser noise measures 103 dB(C) Leq. Using the simple SNR method, what A-weighted level should reach the ear of a monitor engineer wearing correctly fitted SNR 25 plugs?",
+    "topic": "Hearing protection"
    },
    {
-    "level": "basic",
-    "topic": "Immersive",
-    "q": "What is a Dolby Atmos object?",
+    "answer": 2,
+    "explain": "Ratings don't add. Once the ear canal is well sealed, sound arriving through the skull dominates, so a second protector adds only a few dB.",
+    "level": "advanced",
     "options": [
-     "A fixed channel in the bed",
-     "A reverb return used for height",
-     "A stereo stem printed for delivery",
-     "Audio plus metadata, such as position and size, that the renderer places at playback"
+     "About 63 dB, the sum of the two",
+     "No more than the plug alone, 33 dB",
+     "Roughly 5–10 dB more than the better protector, with bone conduction capping the total near 40–50 dB",
+     "Exactly 30 dB, the lower of the two"
     ],
+    "q": "A worker wears SNR 33 foam plugs under SNR 30 earmuffs in very loud noise. What combined attenuation can they realistically expect?",
+    "topic": "Hearing protection"
+   },
+   {
     "answer": 3,
-    "explain": "An object is not tied to a speaker. Its metadata tells the renderer where to place it in whatever layout is used."
+    "explain": "The first null is where the delay equals half a period: f = 1/(2 × 0.0025 s) = 200 Hz. Further nulls fall at 600 Hz, 1 kHz and so on, at odd multiples.",
+    "level": "advanced",
+    "options": [
+     "100 Hz",
+     "400 Hz",
+     "800 Hz",
+     "200 Hz"
+    ],
+    "q": "Two mics pick up the same source, and one signal arrives 2.5 ms later than the other. Summed at equal level, where is the first comb-filter cancellation?",
+    "topic": "Phase & polarity"
    },
    {
-    "level": "basic",
-    "topic": "Professional practice",
-    "q": "Which item belongs in a session handover note?",
-    "options": [
-     "The client's personal phone contacts",
-     "Your hourly rate",
-     "A list of unused takes deleted from the session",
-     "Sample rate, frame rate and start timecode"
-    ],
-    "answer": 3,
-    "explain": "The recipient needs the technical settings to open, sync and continue the session correctly."
-   },
-   {
-    "level": "basic",
-    "topic": "Digital audio",
-    "q": "In a studio with several interconnected digital devices, how many should act as the clock master?",
-    "options": [
-     "One",
-     "Two, for redundancy",
-     "Every device with a word-clock output",
-     "None; each device should use its internal clock"
-    ],
     "answer": 0,
-    "explain": "One device sets the timing and every other device follows it. Two masters, or devices on internal clocks, will drift apart and cause clicks."
+    "explain": "80 and 85 dB(A) are the lower and upper action values, measured without protection. The 87 dB(A) limit value, and 140 dB(C) peak, apply at the ear with protection taken into account.",
+    "level": "intermediate",
+    "options": [
+     "87 dB(A) LEX,8h",
+     "85 dB(A) LEX,8h",
+     "80 dB(A) LEX,8h",
+     "90 dB(A) LEX,8h"
+    ],
+    "q": "Under EU Directive 2003/10/EC, what is the daily exposure limit value that takes the hearing protection actually worn into account?",
+    "topic": "Hearing protection"
+   },
+   {
+    "answer": 1,
+    "explain": "32-bit float removes clipping inside the digital file, but the mic, preamp and converter input still have a maximum level. If they overload, the float file faithfully records the distortion.",
+    "level": "intermediate",
+    "options": [
+     "It doesn't: float recording makes gain settings irrelevant",
+     "The analogue stage before the converter can still clip or add noise",
+     "Float files are stored as 16-bit internally",
+     "Float recording turns off the anti-aliasing filter"
+    ],
+    "q": "Why does a 32-bit float field recorder still need sensible input gain or pad settings?",
+    "topic": "Digital audio"
+   },
+   {
+    "answer": 3,
+    "explain": "Delaying the rear box by the spacing time makes it line up with the front box's sound heading backwards, and inverting polarity makes the two cancel there. At the front the two arrive offset by twice the spacing time, so over the design band they largely reinforce rather than cancel.",
+    "level": "intermediate",
+    "options": [
+     "Same polarity, no delay",
+     "Delayed by twice the spacing, same polarity",
+     "Lower in level by 6 dB, no delay",
+     "Polarity inverted and delayed by the time sound takes to cross the spacing"
+    ],
+    "q": "In a two-box gradient (cardioid) subwoofer pair, with one box behind the other and both facing forward, how is the rear box usually processed to cancel sound behind the array?",
+    "topic": "Live sound"
+   },
+   {
+    "answer": 1,
+    "explain": "Foam plugs cut treble much more than bass, which muffles the sound. Flat-attenuation filters keep the balance close to natural, which matters when you need to judge a mix.",
+    "level": "basic",
+    "options": [
+     "They give more total attenuation",
+     "They reduce level fairly evenly across frequency, so tonal balance is kept",
+     "They block only low frequencies",
+     "They need no seal in the ear canal"
+    ],
+    "q": "What is the main advantage of flat-response musician earplugs over cheap foam plugs?",
+    "topic": "Hearing protection"
+   },
+   {
+    "answer": 0,
+    "explain": "Blocking the ear canal traps low-frequency bone-conducted sound from your voice and chewing. Deeper insertion reduces the effect.",
+    "level": "basic",
+    "options": [
+     "The occlusion effect",
+     "The precedence effect",
+     "The proximity effect",
+     "Acoustic reflex"
+    ],
+    "q": "With earplugs in, your own voice sounds louder and boomier. What is this called?",
+    "topic": "Hearing protection"
+   },
+   {
+    "answer": 2,
+    "explain": "Pin 1 is the shield or ground, pin 2 is hot and pin 3 is cold. Some old US gear wired pin 3 hot, which is one cause of polarity flips.",
+    "level": "basic",
+    "options": [
+     "Pin 1",
+     "Pin 3",
+     "Pin 2",
+     "The connector shell"
+    ],
+    "q": "In a standard balanced XLR connection (IEC 60268-12 / AES14), which pin carries the hot (+) signal?",
+    "topic": "Connectors"
    }
   ]
  }

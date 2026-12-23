@@ -1,318 +1,278 @@
 {
- "period": "day",
- "key": "2026-11-18",
- "label": "Wed 18 Nov 2026",
- "range": "16 Nov – 18 Nov 2026",
- "generated": "2026-11-18T15:08:24+01:00",
- "auto": true,
- "headline": "Today's sound headlines",
- "lead": "30 new stories from 16 sound and audio news sources over the last 48 hours, including Sound On Sound, Production Expert, ProSoundWeb, FOH, TPi and 11 more. This edition is assembled automatically from the outlets' own feeds: titles and summaries are theirs, sorted into sections. Open a story for the full article.",
+ "craft": {
+  "body": "More cameras now hide phantom power and mic/line switching in menus, with nothing on the main screen to show what is set. At camera prep, sit with the operator and set each input yourself: input type, +48V on or off, level and which channel carries what. Photograph the menu page so you can check it again after a reset or firmware update.\n\nOn the day, send a tone before rolling and confirm it on the camera's meters, not just yours. Write the camera input settings on the sound report, so post knows whether the camera track is a usable backup or only a guide.",
+  "title": "Agree the camera's audio settings at prep"
+ },
+ "generated": "2026-11-18T07:30:00+01:00",
+ "headline": "Ambisonics in your pocket",
  "items": [
   {
-   "cat": "live",
-   "signal": 2,
-   "auto": true,
-   "date": "2026-11-18",
-   "title": "Martin Audio Leads Sonic Upgrade At Historic Michigan Church",
-   "take": "Integration firm BC Sound implements new system utilizing a O-Line compact array to support growing use of live music during services at First Presbyterian Church in Battle Creek.",
-   "source": "ProSoundWeb",
-   "url": "https://www.prosoundweb.com/martin-audio-leads-sonic-upgrade-at-historic-michigan-church/"
-  },
-  {
-   "cat": "software",
-   "signal": 2,
-   "auto": true,
-   "date": "2026-11-18",
-   "title": "Track Pin In Pro Tools For Audio Post",
-   "take": "The larger a Pro Tools session gets, the more scrolling you inevitably have to do in order to locate the tracks you need to work on. This is especially a problem in large post-production sessions where track counts can easily run into the hundreds and beyond.",
-   "source": "Production Expert",
-   "url": "https://www.production-expert.com/production-expert-1/track-pin-in-pro-tools-for-audio-post"
-  },
-  {
-   "cat": "gear",
-   "signal": 2,
-   "auto": true,
-   "date": "2026-11-18",
-   "title": "IK Multimedia announce Tonex Parametric",
-   "take": "IK Multimedia have just announced the launch of Parametric Tone Models, a new technology that captures not only the sound of guitar amps and pedals, but also how their controls respond and interact.",
-   "source": "Sound On Sound",
-   "url": "https://www.soundonsound.com/news/ik-multimedia-announce-tonex-parametric"
-  },
-  {
-   "cat": "live",
-   "signal": 2,
-   "auto": true,
-   "date": "2026-11-18",
-   "title": "Monthly Subscription Streaming Service Prices Up Just 8% Since 2022",
-   "take": "Parks Associate's report shows the influence of bundling, AVOD on keeping streaming subscription prices relatively stable over the four-year period",
-   "source": "TV Technology",
-   "url": "https://www.tvtechnology.com/platform/streaming/monthly-subscription-streaming-service-prices-up-just-8-percent-since-2022"
-  },
-  {
-   "cat": "live",
-   "signal": 2,
-   "auto": true,
-   "date": "2026-11-18",
-   "title": "Production Futures launches Switched On Campaign",
-   "take": "To mark its tenth anniversary, Production Futures will launch Switched On at its ON TOUR careers event at Production Park, Wakefield, on Thursday 19 November 2026.",
-   "source": "TPi",
-   "url": "https://www.tpimagazine.com/production-futures-launches-switched-on-campaign/"
-  },
-  {
-   "cat": "gear",
-   "signal": 2,
-   "auto": true,
-   "date": "2026-11-18",
-   "title": "Shure MV360: A Plug-and-Play Spatial Mic for Any Situation",
-   "take": "The Shure MV360 is a versatile ambisonic microphone for creators that delivers clarity and realism with a straightforward capture workflow.",
-   "source": "Gearnews",
-   "url": "https://www.gearnews.com/shure-mv360-tech/"
-  },
-  {
-   "cat": "instruments",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-11-18",
-   "title": "Knob Knobs - Artisinal Knobs for Your Gear : An Interview with Designer Violeta Azevedo",
-   "take": "Knobs are a way of life; your *synth came with knobs, your pedal came with knobs and sometimes - you might think...",
-   "source": "Sonicstate",
-   "url": "https://sonicstate.com/news/2026/11/18/knob-knobs-artisinal-knobs-for-your-gear/"
-  },
-  {
-   "cat": "live",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-11-18",
-   "title": "PAMA Introduces ‘Give Sound a Voice;’ Open Forum Set for Dec. 3",
-   "take": "LEMOYNE, PA – The Professional Audio Manufacturers Alliance (PAMA) is inviting manufacturers, consultants, designers, engineers, integrators, producers, educators, students and other audio professionals to participate in “Give Sound a Voice,” an open forum set for Dec. 3, 2026.",
-   "source": "FOH",
-   "url": "https://fohonline.com/newsroom/news/pama-introduces-give-sound-a-voice-open-forum-set-for-dec-3/"
-  },
-  {
-   "cat": "ai",
-   "signal": 1,
-   "auto": true,
+   "cat": "post",
    "date": "2026-11-17",
-   "title": "Auditdata and Neurotone AI Partner to Integrate Lace Pro Auditory Training into Manage PMS",
-   "take": "The collaboration streamlines patient license provisioning, enabling clinics to seamlessly incorporate cognitive hearing therapy into routine hearing aid fittings.",
-   "source": "Hearing Review",
-   "url": "https://hearingreview.com/practice-building/practice-management/auditdata-and-neurotone-ai-partner-to-integrate-lace-pro-auditory-training-into-manage-pms"
+   "deep": "Ambisonic capture has mostly meant dedicated tetrahedral mics such as the Sennheiser Ambeo or Rode NT-SF1 feeding a separate multitrack recorder. The MV360 puts the array, converter and B-format output into one phone-sized USB-C device, and Shure's MOTIV apps and Virtual Mic Editor plug-in let you choose the pattern or render format after the fact. Shure has not said how many capsules the array uses or what ambisonic order it captures, so do not assume it matches a dedicated first-order mic for spatial accuracy.\n\nFor field recordists and post mixers the interest is cheap, fast ambience capture: a 7.1.4 bed or a binaural walk-through recorded on a phone, with the option to re-point it in post. The MV360+ matters more for location work because it records on its own, with only control over the phone link, not the audio. Treat both as a sketchbook or B-roll ambience tool until independent tests show noise floor and spatial image.",
+   "signal": 3,
+   "source": "Shure",
+   "take": "Shure's MV360 is a small all-metal USB-C mic with an internal array that records up to 32-bit float/96 kHz. Besides mono patterns, stereo, binaural and an auto-tracking virtual mic, it captures full AmbiX B-format that can be rendered later to mono, stereo, binaural, 5.1 or up to 7.1.4. It costs $349 and is available now; a battery-powered MV360+ that records to microSD is due early 2027 at $449.",
+   "title": "Shure MV360: a $349 USB-C mic that records ambisonics and renders up to 7.1.4",
+   "todo": "Before trusting it for beds, record the same room tone with the MV360 and your usual ambience rig and compare noise floor and image in a 7.1.4 render.",
+   "url": "https://www.shure.com/en-US/newsroom/shure-launches-mv360-and-previews-mv360-plus-spatial-audio-microphones"
   },
   {
-   "cat": "ai",
-   "signal": 1,
-   "auto": true,
+   "cat": "plugins",
    "date": "2026-11-17",
-   "title": "Berlin’s largest electronic music venue, now a stage for debuting military AI",
-   "take": "Berlin Kraftwerk, the former power plant in Berlin Mitte associated with Tresor and Ohm, was the venue last week for Helsing's launch of new agentic technology, Clarity.",
-   "source": "CDM",
-   "url": "https://cdm.link/berlin-clarity-launch-at-kraftwerk/"
-  },
-  {
-   "cat": "gear",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-11-17",
-   "title": "MTHRBORD releases ACL2500, a FREE API 2500-style bus compressor",
-   "take": "MTHRBORD.STUDIO has released ACL2500, a free stereo VCA bus compressor for macOS and Windows, modeled from measurements and recordings of a real API 2500. The developer measured how the hardware responds across different threshold, ratio, attack, release, and knee settings.",
-   "source": "Bedroom Producers Blog",
-   "url": "https://bedroomproducersblog.com/2026/11/17/mthrbord-acl2500/",
-   "free": true
-  },
-  {
-   "cat": "gear",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-11-18",
-   "title": "“I said, ‘Let’s get Prince to produce our album.’ Prince’s reply was, ‘I don’t produce no white boys!’”",
-   "take": "“Maybe we could have become one of the biggest bands in the world, butwe just wanted to be the coolest”",
-   "source": "MusicRadar",
-   "url": "https://www.musicradar.com/artists/i-said-lets-get-prince-to-produce-our-album-it-would-be-so-cool-so-outrageously-different-but-princes-reply-was-i-dont-produce-no-white-boys-singer-michael-monroe-relives-the-glory-days-of-hanoi-rocks-the-band-guns-n-roses-wanted-to-be"
-  },
-  {
-   "cat": "instruments",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-11-18",
-   "title": "Pikoto Four-Operator FM Groovebox For iOS, Android",
-   "take": "Pikoto is a new FM groovebox for iPhone, iPad and Android. It pairs a four-operator FM synth with a four-track step sequencer, inspired by the Elektron Digitone, OP-Z, Volca FM, and Akemie’s Castle, rolled into an interface drawn like a handheld game cartridge.",
-   "source": "Synthtopia",
-   "url": "https://www.synthtopia.com/content/2026/11/18/pikoto-four-operator-fm-groovebox-for-ios-android/"
+   "deep": "The first SplitEQ, from 2021, used a transient/tonal separation so you could, for example, brighten a snare's attack without lifting its ring, or tame a guitar's pick noise without dulling the note. Version 2 turns that into a full dynamic EQ: bands can now react to level, with six sidechain options, so the separation is no longer a static tone tool.\n\nThe spatial targeting is the more useful change for mixing. Being able to cut a frequency only in the side channel, or only where an instrument sits in the stereo image, saves splitting tracks into M/S chains. The masking display joins similar views in FabFilter Pro-Q and iZotope Neutron. Tracking Bypass gives zero latency for recording. For dialogue, the transient/tonal split remains the interesting part: it can soften mouth clicks or plosive edges separately from the voice's body, which is worth testing against a dedicated de-click.",
+   "signal": 3,
+   "source": "KVR Audio",
+   "take": "SplitEQ 2 keeps the original's split of each band into transient and tonal parts, and adds six dynamic bands plus global dynamics that can sit before or after the EQ. Any of the eight EQ bands can be pointed at left, right, mid, side or a continuous pan/width position, and a real-time display shows where other tracks mask the signal. It runs as AU, AAX and VST3 and costs $199, or $99 until 3 January 2027.",
+   "title": "Eventide SplitEQ 2 adds dynamics, mid/side bands and a masking display",
+   "todo": "Try it on a dialogue track with lip noise: cut only the transient part around 2–5 kHz and compare with your current de-click.",
+   "url": "https://www.kvraudio.com/news/eventide-releases-spliteq-2---dynamic-eq-plugin-aax-au-and-vst3-69904"
   },
   {
    "cat": "post",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-11-18",
-   "title": "Magic Lantern for Canon DSLRs in 2026 – 14-Bit RAW Video, Film Roll, Soup Engine and M-Film",
-   "take": "More than 15 years after it first ran on the Canon EOS 5D Mark II, Magic Lantern is still the base for new camera software, and a César-winning filmmaker still shoots 14-bit RAW with it on a 5D Mark III.",
-   "source": "CineD",
-   "url": "https://www.cined.com/magic-lantern-canon-2026-raw-video-film-roll-soup-engine-m-film/"
-  },
-  {
-   "cat": "industry",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-11-18",
-   "title": "TikTok says 94% of songs that entered the Billboard Global 200 in 2025 went viral on its platform first",
-   "take": "That figure is up from 84% in 2024, according to the platform's 2026 Music Impact Report, which was prepared by Luminate and published on Wednesday (November 18). Source",
-   "source": "Music Business Worldwide",
-   "url": "https://www.musicbusinessworldwide.com/tiktok-says-94-of-songs-that-entered-the-billboard-global-200-in-2025-went-viral-on-its-platform-first/"
-  },
-  {
-   "cat": "instruments",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-11-18",
-   "title": "AARMTEC ADEPT: a multi-playhead hardware MIDI/CV sequencer playground",
-   "take": "AARMTEC ADEPT, a multi-playhead hardware MIDI/CV sequencer playground with eleven different sequencer types, is now on Kickstarter: Hardware MIDI-to-CV sequencers are found in many studios. Most of them are based on sequencing notes in a [...]",
-   "source": "Synth Anatomy",
-   "url": "https://synthanatomy.com/2026/11/aarmtec-adept-a-multi-playhead-hardware-midi-cv-sequencer-playground.html"
-  },
-  {
-   "cat": "live",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-11-18",
-   "title": "Dynacord Launches New PowerMate 3000-X Digital Mixer",
-   "take": "Includes a four-channel DSP amplifier, eight-input digital mixer, onboard effects and browser-based control combined in a rack-mount platform designed for installed sound and live applications.",
-   "source": "ProSoundWeb",
-   "url": "https://www.prosoundweb.com/dynacord-launches-new-powermate-3000-x-digital-mixer/"
-  },
-  {
-   "cat": "instruments",
-   "signal": 1,
-   "auto": true,
    "date": "2026-11-17",
-   "title": "Nektar Launches Impact GX49 And GX61 mk3 MIDI Controllers",
-   "take": "Nektar has today announced the Impact GX49 mk3 and Impact GX61 mk3, the third generation of its compact USB MIDI controller keyboards.",
+   "deep": "Checking Atmos or immersive mixes on headphones relies on an HRTF, the filtering your head and ears apply to sound from each direction. Generic HRTFs often cause front/back confusion, poor elevation and a coloured top end. Until now a personal HRTF meant a lab measurement with in-ear mics, or services that scan the head from video, such as Genelec's Aural ID.\n\nAPL's approach estimates the HRTF from photos with a trained model, and outputs the open SOFA format, so it is not locked to one renderer. APL claims less treble colouration and better front/back and elevation localisation; the endorsements in the launch come from users, not independent listening tests. If it works, it makes headphone checks of 7.1.4 mixes while travelling or on location more reliable, but it does not replace a calibrated room for final decisions.",
+   "signal": 3,
    "source": "Production Expert",
-   "url": "https://www.production-expert.com/production-expert-1/nektar-launches-impact-gx49-and-gx61-mk3-midi-controllers"
+   "take": "Applied Psychoacoustics Lab, run by Prof Hyunkook Lee at Huddersfield, has launched an add-on that creates a personalised HRTF from two side photos of your ears and a head-circumference measurement. A deep-learning engine returns standard .sofa files in seconds, usable in APL VIRTUOSO or any SOFA-compatible binaural renderer. It costs $149, $49 for VIRTUOSO customers, or $99 standalone in a Black Friday sale ending 4 December.",
+   "title": "APL VIRTUOSO builds a personal HRTF file from two ear photos",
+   "todo": "If you already monitor binaurally, A/B your current generic HRTF against the personalised SOFA on a known Atmos reference before relying on it.",
+   "url": "https://www.production-expert.com/production-expert-1/apl-launches-virtuoso-personalised-hrtf-add-on-that-builds-sofa-files-from-ear-photos"
+  },
+  {
+   "breakthrough": true,
+   "cat": "science",
+   "date": "2026-11-16",
+   "deep": "The idea comes from MIT research showing that flickering light and 40 Hz clicks can drive gamma-band brain rhythms in mice and reduce amyloid markers. This is the largest human test so far, and it uses sound as a therapy signal, not just a carrier.\n\nThe result is mixed: the main group showed no benefit, and the positive figures come from a subgroup, which needs confirmation. For sound designers the practical point is that clients already ask for \"40 Hz\" wellness audio. There is no evidence that a 40 Hz tone in ordinary music does anything; the trial used a specific clinical protocol, and claims made for commercial tracks are not supported by it.",
+   "signal": 2,
+   "source": "Boston Globe",
+   "take": "Cognito Therapeutics tested an at-home headset of glasses and headphones that delivers 40 Hz audio-visual stimulation, used at least 50 minutes a day, five days a week, in a one-year trial of more than 600 people against a sham device. There was no overall effect in mild-to-moderate Alzheimer's, but people in the early symptomatic stage declined 56% and 47% more slowly on two measures. Results are not yet peer-reviewed; the company plans an FDA filing in 2027.",
+   "title": "Large trial of 40 Hz sound-and-light stimulation for Alzheimer's: mixed results",
+   "url": "https://bostonglobe.com/2026/11/16/metro/alzheimers-treatment-brain-gamma-waves-cognito"
+  },
+  {
+   "cat": "ai",
+   "date": "2026-11-17",
+   "deep": "The first case, from June 2024, covers Suno's early models. The second, filed in September, targets the newer ones, including v6. If the judge freezes it, nothing about how those models were trained will come out in court for at least a year and a half.\n\nFor engineers this sets how long AI music tools stay in a legal grey zone. Until courts rule on training, any client who wants AI-generated stems or AI-assisted production carries risk that is hard to price. A separate hearing on 1 December will consider whether Apple must testify about AI terms in its label deals.",
+   "signal": 2,
+   "source": "Music Business Worldwide",
+   "take": "In a 13 November filing in Boston, Universal and Sony opposed Suno's request to pause their second lawsuit, which alleges Suno copied 60,202 recordings to train its models. Summary judgment motions in the first case are not due until 22 June 2027, and the labels say a full stay could push the second case into 2028. They propose a partial stay: deferring proof of ownership while discovery goes ahead on Suno's later models, licensing efforts and finances.",
+   "title": "Labels ask for Suno discovery now, warning a full pause could run to 2028",
+   "todo": "If a client asks for Suno or similar output in a deliverable, put in writing who carries the rights risk.",
+   "url": "https://www.musicbusinessworldwide.com/universal-and-sony-fight-sunos-bid-to-freeze-second-lawsuit-warning-its-latest-ai-models-could-escape-scrutiny-until-at-least-2028/"
+  },
+  {
+   "cat": "post",
+   "date": "2026-11-17",
+   "deep": "Box cameras are becoming common B and C cameras, and they increasingly take a scratch or backup mix from the sound cart. 32-bit float recording inside the camera makes that backup more useful, because clipping is far less likely.\n\nThe risk is the interface. With phantom and line/mic only in a menu, and no status on the audio page, a camera operator can send +48V into a device that should not have it, or feed a line-level return into a mic input. Production sound should agree the camera audio settings at prep and check them on the day, and jam timecode over the BNC connection until Bluetooth sync is proven.",
+   "signal": 2,
+   "source": "Newsshooter",
+   "take": "Newsshooter's review of Panasonic's LUMIX SHX1 box cinema camera notes internal 32-bit float audio and an optional AU-XHU1 XLR handle at $699 that adds two XLR inputs over one USB-C cable, for up to four channels. The handle has no physical Mic/Line or +48V switches, and the audio screen does not show whether phantom is on, which the reviewer calls dangerous. Timecode is on BNC in/out; Bluetooth timecode could not be selected on the pre-production firmware tested.",
+   "title": "Panasonic SHX1 review: 32-bit float inside, but phantom power is hidden in a menu",
+   "todo": "Add 'confirm camera +48V and input level in the menu' to your camera-feed checklist for any SHX1 on set.",
+   "url": "https://www.newsshooter.com/2026/11/17/panasonic-shx1-review/"
+  },
+  {
+   "cat": "gear",
+   "date": "2026-11-17",
+   "deep": "The CL 1B is a standard vocal and bass compressor in large studios and on many broadcast desks' outboard lists, and it costs several times this price. Behringer has cloned other classics before with mixed results on build and consistency, so wait for measured reviews and look at how close the opto timing curves are, since that is where the original's character lives.",
+   "signal": 2,
+   "source": "Gearnews",
+   "take": "Behringer's BE-1B recreates the Tube-Tech CL 1B: an optical gain cell, a push-pull tube make-up stage, the same controls and three attack/release modes. Gearnews reports a price under $500, with a retailer listing of €469. It is on pre-order, with shipping expected in the coming months.",
+   "title": "Behringer BE-1B copies the Tube-Tech CL 1B opto compressor for under $500",
+   "url": "https://www.gearnews.com/behringer-be-1b-studio/"
   },
   {
    "cat": "speakers",
-   "signal": 1,
-   "auto": true,
+   "date": "2026-11-16",
+   "deep": "AVAA traps do not cancel sound with an inverted signal. The sensor measures pressure and the driver moves to present a low acoustic impedance, so the unit behaves like a much larger absorber at the frequencies where porous traps need to be very deep. PSI claims it matches a porous absorber 40 times its size.\n\nThe C225 was first shown earlier this autumn; audioXpress now has the full specifications. The higher level handling makes active traps realistic for dub stages, home cinemas and immersive rooms run loud. They still need placing where the modal pressure is high, usually corners, and they do nothing for early reflections.",
+   "signal": 2,
+   "source": "audioXpress",
+   "take": "PSI's new AVAA C225 uses two 10-inch drivers and a pressure sensor to absorb low-frequency energy, working from 12 to 130 Hz at up to 135 dB SPL. PSI gives a peak absorbing area of about 8 m² near 30 Hz, about twice the existing C214, which handles 115 dB SPL. It needs no calibration; price and availability are not announced.",
+   "title": "PSI Audio's AVAA C225 active bass trap absorbs room modes from 12 to 130 Hz at up to 135 dB SPL",
+   "url": "https://audioxpress.com/news/psi-audio-introduces-avaa-c225-high-power-active-bass-trap-for-home-cinemas-and-high-end-listening-rooms"
+  },
+  {
+   "cat": "plugins",
    "date": "2026-11-17",
-   "title": "Studio 5X: Debut monitors from Teufel Audio",
-   "take": "The Studio 5X and Studio 5X BT both feature active three-way designs that pair a coaxial midrange/high-frequency driver with a 5.25-inch woofer, while the latter offers wireless connectivity via Bluetooth 5.0.",
-   "source": "Sound On Sound",
-   "url": "https://www.soundonsound.com/news/studio-5x-debut-monitors-teufel-audio"
+   "deep": "Dereverb has improved quickly, but most tools only remove. ReSpace pairs removal with re-placement, which suits remixing archive recordings or matching a cue recorded in a live room to a drier score.\n\nFor production dialogue, stick with dialogue-trained tools; this one separates by instrument stem, and its own makers do not aim it at speech. Production Expert names Acon DeVerberate as a cheaper alternative.",
+   "signal": 2,
+   "source": "Production Expert",
+   "take": "ReSpace removes the room from a single track or a full stereo mix, splitting audio into six parts with four removal strengths each, and can then place it in one of 500 MoReVoX rooms or your own impulse responses. It runs locally as AU, VST3, AAX, ARA 2 and standalone, and costs $199. The developer says it was built for music rather than dialogue.",
+   "title": "WaveMachine Labs ReSpace removes recorded reverb, then puts the track in a new room",
+   "url": "https://www.production-expert.com/production-expert-1/wavemachine-labs-respace-removes-and-replaces-reverb-on-single-tracks-and-full-mixes"
   },
   {
    "cat": "live",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-11-18",
-   "title": "A Small Production Workflow Has to Work Beyond the Shoot",
-   "take": "Professional video production includes the entire path from choosing an appropriate setup to recording, organizing, editing, and delivering the result",
-   "source": "TV Technology",
-   "url": "https://www.tvtechnology.com/insights/opinion/a-small-production-workflow-has-to-work-beyond-the-shoot"
+   "date": "2026-11-17",
+   "deep": "Catwalks put the vocal mic in front of the PA, so gain before feedback drops sharply. Gardner uses dynamic processing, not static notches, to pull back the bands that ring only when the singer is out front, which keeps the vocal open the rest of the time.\n\nThe no-snapshot approach is worth noting for shows with changing guests: a stable base mix and hands-on faders can be safer than a show file that assumes who is on stage.",
+   "signal": 2,
+   "source": "ProSoundWeb",
+   "take": "Ron Gardner chose SSL's Live L550 Plus after comparing four consoles at Sound Image. He runs about 90 inputs over ML 32.32 MADI stage racks, uses SSL Revival 4000 channel strips on vocals, and relies on the de-esser and sidechain compression to control feedback when the singer walks the catwalk. He mixes live without snapshots because guests change every night.",
+   "title": "Jelly Roll's FOH engineer mixes 90 inputs on an SSL L550 Plus without snapshots",
+   "url": "https://www.prosoundweb.com/ssl-live-for-foh-engineer-ron-gardner-on-tour-with-jelly-roll/"
   },
   {
-   "cat": "instruments",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-11-18",
-   "title": "Hamlet Hail to the Thief : Shakespeare's masterpiece & Radiohead album collide",
-   "take": "An unlikely coming together of worlds, Radiohead's 6th album 'Hail to The Thief' and Hamlet will be performed to...",
-   "source": "Sonicstate",
-   "url": "https://sonicstate.com/news/2026/11/18/hamlet-hail-to-the-thief/"
-  },
-  {
-   "cat": "gear",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-11-18",
-   "title": "Epiphone Joe Bonamassa Skinnerburst: Another ’59 Les Paul Standard!",
-   "take": "New Epiphone Joe Bonamassa Skinnerburst '59 Les Paul Standard limited run signature model",
-   "source": "Gearnews",
-   "url": "https://www.gearnews.com/epiphone-joe-bonamassa-skinnerburst/"
-  },
-  {
-   "cat": "live",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-11-18",
-   "title": "FOH Engineer Ron Gardner Using SSL Live L550 for Jelly Roll’s Shows",
-   "take": "ESCONDIDO, CA – After comparing consoles in an April 2025 shootout at the headquarters for Sound Image, a Clair Global Brand, FOH engineer Ron Gardner chose an SSL Live L550 Plus desk. He’s since used it for Jelly Roll’s Little Ass Shed Tour 2026, which wrapped up in late July.",
-   "source": "FOH",
-   "url": "https://fohonline.com/newsroom/news/foh-engineer-ron-gardner-using-ssl-live-l550-for-jelly-rolls-shows/"
+   "cat": "industry",
+   "date": "2026-11-17",
+   "deep": "AI impersonation and misattributed uploads have grown fast: Spotify says it removed more than 50 million spam tracks from recommendations this year, and Sony said it had sought removal of more than 260,000 AI tracks impersonating its artists by the end of September.\n\nFor engineers who release their own work or manage profiles for artist clients, the 28-day window is the catch: someone has to watch new releases. Credit and metadata problems can be fixed, but only if spotted.",
+   "signal": 2,
+   "source": "Music Business Worldwide",
+   "take": "Spotify has opened Artist Profile Protection to all artists. By default new releases go live and the artist has 28 days to remove themselves from any that are not theirs; a stricter mode that requires approval first is still in limited testing. Trusted distributors can be given an 'artist key' to pre-approve releases.",
+   "title": "Spotify lets every artist remove their name from releases that are not theirs",
+   "todo": "If you release music or manage an artist profile, turn on review and set a monthly reminder to check new releases.",
+   "url": "https://www.musicbusinessworldwide.com/spotify-expands-access-to-artist-profile-protection-letting-all-artists-remove-their-name-from-ai-fakes-and-other-misattributed-releases/"
   },
   {
    "cat": "hearing",
+   "date": "2026-11-16",
+   "deep": "The background is the 2012 Royal Opera House rehearsal where brass levels passed 135 dB SPL and a viola player suffered a career-ending injury, which led to a landmark UK court ruling.\n\nFor monitor engineers working with orchestras, the requests are changing: musicians increasingly ask for ambient-mic in-ears and exposure monitoring rather than plain earplugs. In Italy the same noise-at-work rules under D.Lgs. 81/08 apply to orchestral players, so the employer is responsible for assessment and protection.",
+   "signal": 2,
+   "source": "FOH",
+   "take": "Oregon Symphony runs a hearing programme with evaluations and custom earplugs on a three-year cycle; an audiologist spent a week on site and saw 71 musicians. Colorado Symphony has 100 Sensaphonics active-ambient in-ear systems, also used at Red Rocks. The Met Opera orchestra has had hearing protection in its union contract since 2021. The piece is supplied by Sensaphonics.",
+   "title": "US orchestras write hearing programmes and ambient in-ears into working life",
+   "url": "https://fohonline.com/newsroom/news/professional-orchestras-using-sensaphonics-products"
+  },
+  {
+   "cat": "hearing",
+   "date": "2026-11-16",
    "signal": 1,
-   "auto": true,
+   "source": "The Hearing Wire",
+   "take": "An updated Cochrane review finds hearing aids likely give a large benefit to hearing-specific quality of life and listening ability in adults with mild-to-moderate loss. Evidence on loneliness and working memory was insufficient. The summary does not give study counts or effect sizes.",
+   "title": "Cochrane update: hearing aids clearly help mild-to-moderate loss",
+   "url": "https://news.hearingtracker.com/news/1cde0fc1-4232-45ba-8b65-000ba98a4f4c"
+  },
+  {
+   "cat": "hearing",
+   "date": "2026-11-16",
+   "signal": 1,
+   "source": "The Hearing Wire",
+   "take": "A meta-analysis in the Journal of Speech, Language, and Hearing Research found that mindfulness-based stress reduction and mindfulness-based cognitive therapy significantly reduced tinnitus-related distress. The authors note inconsistent reporting across trials and suggest mindfulness alongside CBT. It eases the distress; it does not remove the tinnitus.",
+   "title": "Meta-analysis: mindfulness courses reduce tinnitus distress",
+   "url": "https://news.hearingtracker.com/news/660410cc-0cd2-42c8-883a-49ef45c029c5"
+  },
+  {
+   "cat": "hearing",
    "date": "2026-11-17",
-   "title": "ShokzHear’s OpenHear BM420 Named a CES 2027 Innovation Awards Honoree",
-   "take": "ShokzHear’s OpenHear BM420 bone conduction hearing aid has been named a CES 2027 Innovation Awards Honoree in the Accessibility & Longevity category.",
-   "source": "Hearing Review",
-   "url": "https://hearingreview.com/hearing-products/implants-bone-conduction/bone-conduction-solutions/shokzhears-openhear-bm420-named-a-ces-2027-innovation-awards-honoree"
+   "signal": 1,
+   "source": "GlobeNewswire",
+   "take": "Comply's SoundBarrier line has three foam models: Vibe (NRR 12 dB) with a filter meant to reduce level evenly for concerts, Sentry (NRR 16 dB) with an impulse filter, and Revel (NRR 23 dB). The ratings are US NRR; the EU SNR figures used in Italy, prices and availability are not reported.",
+   "title": "Comply launches SoundBarrier foam earplugs, including a 12 dB concert model",
+   "url": "https://globenewswire.com/news-release/2026/11/17/3405157/0/en/comply-introduces-comply-soundbarrier-a-new-line-of-hearing-protection-for-every-environment.html"
   },
   {
-   "cat": "instruments",
-   "signal": 1,
-   "auto": true,
+   "cat": "ai",
    "date": "2026-11-17",
-   "title": "zc devices releases thicket modular synth at a $99 intro price",
-   "take": "zc devices has released thicket, a polyphonic modular synthesizer for Windows, macOS, and Linux, with a $99 introductory price through November (regularly $159). We covered thicket’s free open beta back in October.",
-   "source": "Bedroom Producers Blog",
-   "url": "https://bedroomproducersblog.com/2026/11/17/zc-devices-thicket-2/"
-  },
-  {
-   "cat": "gear",
    "signal": 1,
-   "auto": true,
-   "date": "2026-11-18",
-   "title": "Korg's Phase8 gets a free web-based editor with 32-step sequencing, Euclidean rhythms and visual automation",
-   "take": "Phase8 enters a new phase",
-   "source": "MusicRadar",
-   "url": "https://www.musicradar.com/music-tech/korgs-phase8-gets-a-free-web-based-editor-with-32-step-sequencing-euclidean-rhythms-and-visual-automation",
-   "free": true
-  },
-  {
-   "cat": "industry",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-11-18",
-   "title": "rushes Rentals Launched – Vimeo On Demand Alternative with 90% Revenue Share and Rentals from Your Own Website",
-   "take": "Today, video-hosting and review platform rushes launches Rentals, a way for filmmakers to rent their films directly to audiences, two days before Vimeo On Demand closes for good on November 20, 2026.",
-   "source": "CineD",
-   "url": "https://www.cined.com/rushes-rentals-launched-vimeo-on-demand-alternative-with-90-revenue-share-and-rentals-from-your-own-website/"
-  },
-  {
-   "cat": "industry",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-11-18",
-   "title": "Carlyle-backed Litmus Music secures $475m in new capital, with KKR joining as an investor",
-   "take": "Litmus' portfolio includes more than 100,000 copyrights and recordings, featuring music from Katy Perry, Benny Blanco, Randy Newman, and Keith Urban. Source",
    "source": "Music Business Worldwide",
-   "url": "https://www.musicbusinessworldwide.com/carlyle-backed-litmus-music-secures-475m-in-new-capital-with-kkr-joining-as-an-investor/"
+   "take": "ElevenLabs will buy all of Kotoba Technologies, whose Koto model does Japanese speech recognition, synthesis and speech-to-speech for simultaneous interpretation. The price was not disclosed; Nikkei reports more than $100M. The deal is expected to close in Q4 2026, subject to approval.",
+   "title": "ElevenLabs agrees to buy Japanese speech-to-speech specialist Kotoba",
+   "url": "https://www.musicbusinessworldwide.com/elevenlabs-agrees-to-acquire-japan-focused-voice-ai-company-kotoba-in-reported-100m-deal/"
   },
   {
-   "cat": "software",
+   "cat": "industry",
+   "date": "2026-11-17",
    "signal": 1,
-   "auto": true,
+   "source": "Digital Music News",
+   "take": "UK Music's 'This Is Music' report puts the UK industry's 2025 gross value added at a record £8.4bn and music tourism at £11.2bn, but employment grew only 0.3% and 74% of recording studios reported flat or falling revenue. It asks the government for AI rules with strong copyright and easier EU touring.",
+   "title": "UK Music: record £8.4bn industry, but 74% of studios report flat or falling revenue",
+   "url": "https://www.digitalmusicnews.com/2026/11/17/uk-music-urges-government-action-ai-brexit-funding/"
+  },
+  {
+   "cat": "industry",
+   "date": "2026-11-16",
+   "signal": 1,
+   "source": "MPR News / NPR",
+   "take": "Best Engineered Album, Non-Classical nominees include Rosalía's Lux, Nine Inch Noize and Kacey Musgraves' Middle of Nowhere. Best Immersive Audio Album includes catalogue remixes of Elton John and Frank Zappa alongside the Ghost of Yōtei game soundtrack. The ceremony is on 7 February 2027.",
+   "title": "Grammy nominations: a game score lands in Best Immersive Audio Album",
+   "url": "https://mprnews.org/story/2026/11/16/npr-2027-grammy-nominations-complete-list"
+  },
+  {
+   "cat": "live",
+   "date": "2026-11-16",
+   "signal": 1,
+   "source": "SVG",
+   "take": "At SVG Live in Los Angeles, Michael MacDonald called ST 2110 a major transition arriving when budgets are tight, and Dave Van Hoy put audio at about 10% of video budgets. Panelists questioned immersive spending while standards across decoders remain inconsistent, and said repeated compression between control room and soundbar audibly degrades mixes.",
+   "title": "Broadcast audio leaders: the ST 2110 move is landing on thin budgets",
+   "url": "https://www.sportsvideo.org/2026/11/16/heard-at-svg-live-audio-needs-to-make-more-noise/"
+  },
+  {
+   "cat": "live",
    "date": "2026-11-18",
-   "title": "LinkEffekt Lets You Route Audio & MIDI Between iPhone, iPad & Mac",
-   "take": "LinkEffekt 2.1 expands its audio-routing system with MIDI controller sharing, virtual MIDI ports and MIDI clock distribution, connecting iPhone, iPad and Mac music setups with Ableton Link synchronization.… Read More LinkEffekt Lets You Route Audio & MIDI Between iPhone, iPad & Mac",
-   "source": "Synthtopia",
-   "url": "https://www.synthtopia.com/content/2026/11/17/linkeffekt-lets-you-route-audio-midi-between-iphone-ipad-mac/"
+   "signal": 1,
+   "source": "TASCAM",
+   "take": "Japan's broadcast show runs 18–20 November. TASCAM is showing the Sonicview Rack, a 4U mixer and routing matrix that converts analog, AES and MADI to and from Dante and SMPTE ST 2110, as a reference exhibit; specs, price and date are not given. Audio-Technica is showing its D50 digital UHF wireless in Japan for the first time.",
+   "title": "Inter BEE opens with a TASCAM box that bridges MADI, AES, Dante and ST 2110",
+   "url": "https://tascam.jp/jp/learn/detail/160908"
+  },
+  {
+   "cat": "plugins",
+   "date": "2026-11-17",
+   "signal": 1,
+   "source": "KVR Audio",
+   "take": "A stepped eight-band graphic EQ (50 Hz to 10 kHz, −12 to +15 dB) whose bandwidth narrows as gain increases and whose bands interact like the original hardware. It has level-compensated drive and L/R, mono and M/S modes. VST2, VST3, AU and AAX; $179, $89 at launch.",
+   "title": "Metric Halo MB Angus 404: an eight-band graphic EQ with M/S",
+   "url": "https://www.kvraudio.com/news/metric-halo-releases-mb-angus-404---eight-band-graphic-eq-plugin-69892"
+  },
+  {
+   "cat": "plugins",
+   "date": "2026-11-17",
+   "free": true,
+   "signal": 1,
+   "source": "Bedroom Producers Blog",
+   "take": "A free stereo VCA compressor built from measurements of an API 2500, with Thrust sidechain filter, feed-forward and feedback modes, three knees, 0.03–30 ms attack, stereo-link shape and dry/wet. VST3 and AU on Mac, VST3 on Windows; needs an email sign-up and one online activation.",
+   "title": "Free: MTHRBORD ACL2500, modelled on an API 2500 bus compressor",
+   "url": "https://bedroomproducersblog.com/2026/11/17/mthrbord-acl2500/"
+  },
+  {
+   "cat": "plugins",
+   "date": "2026-11-17",
+   "free": true,
+   "signal": 1,
+   "source": "Bedroom Producers Blog",
+   "take": "HoRNet's TrackUtility (normally €9.90) is free with code TRACKFREE: ±60 dB gain, DC removal, per-channel polarity, L/R swap, width, peak and RMS meters, and a clipper and limiter. AAX, AU, VST2 and VST3, no copy protection. A HoRNet account is needed.",
+   "title": "Free until 19 Nov: HoRNet TrackUtility trim, polarity and meter plugin",
+   "url": "https://bedroomproducersblog.com/2026/11/17/hornet-trackutility-free-again/"
   },
   {
    "cat": "instruments",
-   "signal": 1,
-   "auto": true,
    "date": "2026-11-17",
-   "title": "Magerit Laniakea Pro: multi-engine polyphonic Synthesizer for standalone and Eurorack",
-   "take": "Magerit Laniakea Pro is a new multi-engine polyphonic Synthesizer that works as a battery-powered standalone instrument or as a Eurorack module. In 2022, the Spanish company Magerit released the digital Laniakea synth voice for Eurorack, [...]",
-   "source": "Synth Anatomy",
-   "url": "https://synthanatomy.com/2026/11/magerit-laniakea-pro-multi-engine-polyphonic-synthesizer-for-standalone-and-eurorack.html"
+   "signal": 1,
+   "source": "Sonicstate",
+   "take": "The updated Exquis has 61 hexagonal keys with new sensing for strike and release velocity, pressure and two-axis tilt, an MPE arpeggiator, USB-C, MIDI in/out and monophonic CV. Scripts cover Ableton Live, Bitwig and REAPER. It costs €359, or €399 for the Deluxe.",
+   "title": "Intuitive Instruments Exquis+: a 61-key hex MPE controller with CV out",
+   "url": "https://sonicstate.com/news/2026/11/17/intuitive-instruments-introduces-exquis/"
   }
  ],
- "craft": {
-  "body": "The HSE findings are a useful mirror: most failures were not missing earplugs but plugs worn badly, taken out mid-shift or so effective that people could not hear alarms. A roll-down foam plug that is only half inserted can give a fraction of its labelled rating.\n\nBefore a loud shift, fit plugs properly (roll, pull the ear up and back, hold until expanded) and do a quick check: your own voice should sound boomy and the room noticeably duller. Then confirm you can still hear comms and the venue alarm. For mixing, a custom moulded set with flat filters keeps the balance honest at a lower level, and lets you leave them in all day.",
-  "title": "Check your plugs, not just your levels"
- }
+ "key": "2026-11-18",
+ "label": "Wed 18 Nov 2026",
+ "lead": "Shure has launched the MV360, a $349 USB-C mic that records ambisonic B-format and renders it to anything up to 7.1.4, putting spatial ambience capture within reach of any field kit. On the monitoring side, APL can now build a personal HRTF from ear photos, which could make headphone checks of immersive mixes more trustworthy, and Eventide's SplitEQ 2 turns its transient/tonal EQ into a full dynamic, mid/side tool. A review of Panasonic's new box camera is a reminder to check phantom power on camera feeds, and the labels want discovery on Suno's newest models now rather than in 2028.",
+ "period": "day",
+ "radar": [
+  {
+   "date": "2026-12-04",
+   "note": "The standalone add-on is $99 until 4 December, then $149.",
+   "title": "APL personalised HRTF sale ends",
+   "url": "https://www.production-expert.com/production-expert-1/apl-launches-virtuoso-personalised-hrtf-add-on-that-builds-sofa-files-from-ear-photos"
+  },
+  {
+   "date": "2026-12-15",
+   "note": "Sessions include theatre acoustics without walls and hearing aids at altitude; expect research releases.",
+   "title": "Acoustical Society of America meeting, Baltimore (15–17 Dec)",
+   "url": "https://acoustics.org/asa-invites-media-to-acoustics-meeting-in-baltimore-dec-15-17/"
+  },
+  {
+   "date": "2027-01-03",
+   "note": "$99 until 3 January, then $199.",
+   "title": "Eventide SplitEQ 2 intro price ends",
+   "url": "https://www.kvraudio.com/news/eventide-releases-spliteq-2---dynamic-eq-plugin-aax-au-and-vst3-69904"
+  },
+  {
+   "date": "2027-02-02",
+   "note": "Audio in Halls 7 and 8.1, 21 demo rooms and an outdoor PA area.",
+   "title": "ISE 2027, Barcelona (2–5 Feb)",
+   "url": "https://www.prosoundweb.com/ise-2027-in-spain-to-highlight-connected-audio-live-sound-more/"
+  }
+ ],
+ "range": "16–18 Nov 2026"
 }

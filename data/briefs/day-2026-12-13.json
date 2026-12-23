@@ -1,169 +1,268 @@
 {
- "period": "day",
- "key": "2026-12-13",
- "label": "Sun 13 Dec 2026",
- "range": "11 Dec – 13 Dec 2026",
- "generated": "2026-12-13T20:59:12+01:00",
- "auto": true,
- "headline": "Today's sound headlines",
- "lead": "15 new stories from 8 sound and audio news sources over the last 48 hours, including Sound On Sound, CineD, Gearnews, Sonicstate, Synthtopia and 3 more. This edition is assembled automatically from the outlets' own feeds: titles and summaries are theirs, sorted into sections. Open a story for the full article.",
+ "craft": {
+  "body": "The Gotye complaint describes a track released while the sample terms were still being negotiated. Engineers rarely negotiate clearances, but we do see every sample go into the session. Keep a simple log for each project: source track, timecode used, who supplied it and whether it was replayed or lifted.\n\nBefore final masters leave your room, ask the client to confirm in writing that every sample and interpolation is cleared, and file that confirmation with the session. It takes two minutes, it protects your name on the credits, and it gives the label the paper trail it will need if the track is ever challenged.",
+  "title": "Keep a sample log and get clearance in writing"
+ },
+ "generated": "2026-12-13T07:05:00+01:00",
+ "headline": "Free conform, live dialogue isolation",
  "items": [
   {
-   "cat": "science",
-   "signal": 2,
-   "auto": true,
-   "date": "2026-12-13",
-   "title": "Astronomers discover a record-breaking pair of supermassive black holes",
-   "take": "NASA’s Chandra X-ray Observatory has helped uncover the closest confirmed pair of supermassive black holes from the first two billion years of cosmic history. Separated by just 570 light-years, the two giants could eventually collide and merge, shedding light on how enormous black holes grow.",
-   "source": "ScienceDaily (acoustics)",
-   "url": "https://www.sciencedaily.com/releases/2026/12/261209235644.htm"
-  },
-  {
-   "cat": "plugins",
-   "signal": 2,
-   "auto": true,
-   "date": "2026-12-13",
-   "title": "EarPark from Audified",
-   "take": "Audified's latest utility plug-in offers a way for users to manage their listening time in an effort to avoid ear fatigue, and includes some built-in tools for helping 'reset' their ears.",
-   "source": "Sound On Sound",
-   "url": "https://www.soundonsound.com/news/earpark-audified"
-  },
-  {
-   "cat": "instruments",
-   "signal": 2,
-   "auto": true,
-   "date": "2026-12-13",
-   "title": "5 Great Vintage ‘Toy’ Synths That Punched Above Their Weight",
-   "take": "A big price tag and brand don't always mean a synth is better. Sometimes, so-called toy synths have what it takes!",
-   "source": "Gearnews",
-   "url": "https://www.gearnews.com/5-vintage-toy-synths/"
-  },
-  {
-   "cat": "plugins",
-   "signal": 2,
-   "auto": true,
-   "date": "2026-12-13",
-   "title": "Relic grows to 22 FREE effects with a new tape machine and leveling amp",
-   "take": "Tube saturation and echoes are the latest additions to Relic, RiverFlux Audio’s growing collection of free effects. Version 0.5.5 adds the RF-37 tape machine and RF-3A leveling amplifier, bringing the bundle to 22 plugins.",
-   "source": "Bedroom Producers Blog",
-   "url": "https://bedroomproducersblog.com/2026/12/13/relic-tape-machine/",
-   "free": true
-  },
-  {
-   "cat": "instruments",
-   "signal": 2,
-   "auto": true,
+   "cat": "post",
    "date": "2026-12-12",
-   "title": "midiphy LoopA v3 - Expandable Expression Sequencer for Eurorack : New Monster Modular Sequencer",
-   "take": "You might have heard of midiphy; they design Eurorack gear like <a href=\"https://modulargr...",
-   "source": "Sonicstate",
+   "deep": "In a normal handover, the picture AAF carries the mix track or a few embedded channels, and the dialogue editor rebuilds the isos with a paid conform tool or by hand. Tools for this job already exist, but they cost money and many copy media into a new folder. AAFmonger links straight to the files from the set, so you keep the recorder's metadata and don't fill a drive with duplicates.\n\nIt also does first-pass sorting: it labels clips as dialogue, production effects or quiet, can leave booms out of that analysis by name, and puts booms and lavs on separate named tracks. For editors on older Pro Tools versions it can export an AAF with mono WAVs and handles.\n\nIt is new, it is free, and one person wrote it, so test it on a finished reel before you trust it on a deadline. It only works if the original recordings sit on a drive the Mac can see and their names and timecode haven't changed since the shoot.",
+   "free": true,
+   "signal": 3,
+   "source": "Production Expert",
+   "take": "AAFmonger is a free macOS 13+ app by dialogue editor Branko Neskov CAS, and it needs no name or email to download. It reads AAF, Premiere/FCP7 XML or OpenTimelineIO and conforms each clip to the production recordings by file name, timecode, roll or scene/take, including timecode at a different frame rate from picture. It then builds a Pro Tools session (2025.06 or later) whose clips point at the original polyWAVs, with no copying, and puts each channel on its own named track. Unmatched embedded audio goes to marked FALLBACK tracks.",
+   "title": "AAFmonger builds a Pro Tools dialogue session from AAF, linked to the original polyWAVs",
+   "todo": "Run it on a reel you already conformed, then compare clip placement and track layout against your delivered session before using it on live work.",
+   "url": "https://www.production-expert.com/production-expert-1/aafmonger-aaf-to-pro-tools-session-free-tool-from-loudness-films"
+  },
+  {
+   "cat": "live",
+   "date": "2026-12-10",
+   "deep": "Stem separation has so far been an offline job in post or a DAW feature. Running it live in the broadcast chain is a different use. Crowd, PA bleed and stadium ambience can be pulled down under a presenter or sideline mic, and the background can go to its own stem for immersive or personalised mixes, such as MPEG-H dialogue enhancement.\n\nAt 11 ms the delay is small enough to correct against picture, but it is a fixed offset that the OB has to compensate, like any other processing. The latency figure comes from the vendor, and so far there is no independent report on artefacts on hard material such as shouted commentary, overlapping voices or music under speech.\n\nFor OB and live-to-air work, the useful question is where this sits: before or after the mix, and whether a bypass path is kept. An AI model in the dialogue chain is one more thing that can fail during a show.",
+   "signal": 3,
+   "source": "Sports Video Group",
+   "take": "Telos Alliance is the first partner to put AudioShake Dialogue RT into its MXL real-time environment. It runs on Telos's Linux-based DMF platform, which can sit on-premises, in the cloud or in a mix of the two. The model splits a feed into a clean dialogue stream and a background stream that can be routed separately, and AudioShake states 11 ms end-to-end latency. DMF handles SDI, AES, MADI, NDI, Dante, ST 2110, Livewire and MXL, with PCM, Dolby and MPEG-H; a demo is planned at the SVG Summit in New York this week. No price or release date was given.",
+   "title": "AudioShake's real-time dialogue separation goes into Telos's broadcast platform at 11 ms",
+   "todo": "If you mix OB or sport, ask your facility whether any separation is in the chain and request a bypass path and a measured latency figure before the show.",
+   "url": "https://www.sportsvideo.org/2026/12/10/telos-alliance-integrates-audioshake-dialogue-rt-source-separation-into-mxl-library/"
+  },
+  {
+   "cat": "industry",
+   "date": "2026-12-11",
+   "deep": "Sample disputes usually settle quietly. This complaint puts real negotiating numbers on the record. A heavily sampled bed can be valued at most of a track's royalties, and the original artist may also want performer credit, master income and approval of future uses.\n\nThe central allegation is about process: the track went out while terms were still being discussed, and the label later claimed an earlier offer had been accepted. Whatever the court decides, releasing before a signed licence leaves everyone exposed, including the people who made the record.\n\nEngineers and producers are usually not defendants in these cases, but sessions are evidence. A clear log of which samples were used, where they came from and when, and written confirmation from the client that clearance is done before you deliver masters, protects your credit and your reputation if a release is challenged.",
+   "signal": 3,
+   "source": "Digital Music News",
+   "take": "Wouter De Backer (Gotye) filed in California federal court (case 2:26-cv-14420) over Doechii's 'Anxiety', which uses 'Somebody That I Used to Know'. The complaint says clearance company DMG Clearances contacted his team only two days before the March 2025 release, and that no deal was ever signed. It also says his side proposed 80% of royalties against a 50% counter, and later turned down a $15,000 advance with 75% of net streaming receipts and a 15% physical rate. He seeks at least $10 million plus profits; these are allegations, not findings.",
+   "title": "Gotye sues Doechii, Universal and Top Dawg for at least $10 million over an uncleared sample",
+   "todo": "Add a line to your delivery checklist: written confirmation from the client that every sample and interpolation is cleared before masters leave your studio.",
+   "url": "https://www.digitalmusicnews.com/2026/12/11/gotye-doechii-anxiety-lawsuit/"
+  },
+  {
+   "cat": "plugins",
+   "date": "2026-12-11",
+   "deep": "Most time-stretch tools are built for music, where transients and pitch stability matter most. Post has different problems: fitting an ADR line to a gap, conforming a 25 fps mix to 24, or stretching an ambience without hearing it phase. Separate engines for dialogue and ambience, and frame-based length targets, are aimed squarely at that work.\n\nProcessing multichannel files as one, up to 9.1.6, matters for conforming immersive stems, where stretching each channel separately can smear the image.\n\nThe limits: AudioSuite only, Mac only for now, and neural processing that has not yet been tested widely. Try it on exposed dialogue and on a 5.1 ambience before trusting it on a final.",
+   "signal": 2,
+   "source": "Production Expert",
+   "take": "Re-recording mixer Andrew Kantos CAS made The Big Rip, which has four neural engines (Dialogue, Music, FX, Ambience). Dialogue stretches 0.5–2×, the others 0.25–4×, and pitch moves ±24 semitones with formant adjustable separately by ±5. Lock to Length takes samples, seconds, timecode or feet+frames, and 12 conform presets (e.g. 24→23.976, 25→24) can run pitch-preserved or varispeed, on formats up to 9.1.6 with the LFE passed through. It is AAX AudioSuite only, for Apple silicon with macOS 15+ and Pro Tools 2020.3+, at a $499 founder price until 31 January 2027, then $599, with a 14-day trial.",
+   "title": "The Big Rip: a neural time-stretch and pitch AudioSuite plugin built for film conforms",
+   "todo": "In the trial, run the same 25→24 conform on a dialogue stem with this and with your current tool, then compare consonants and room tone at matched level.",
+   "url": "https://www.production-expert.com/production-expert-1/big-rip-audio-launches-the-big-rip-a-neural-time-and-pitch-audiosuite-plugin-for-pro-tools"
+  },
+  {
+   "breakthrough": true,
+   "cat": "science",
+   "date": "2026-12-10",
+   "deep": "Locally resonant metamaterials can block sound far below the frequency that their mass alone would suggest, but most designs handle either airborne sound or vibration in a structure. This one does both in one thin panel: the resonators trap vibration in the plate, and the backing plate stops sound in the air.\n\nThe catch is bandwidth. Resonant designs work around a tuned frequency, and the summary gives no figure for how wide the useful band is. The original aluminium design targets about 7.5 kHz, roughly the whine of EV motors, but the measured result was at 410 Hz on a scaled plastic model.\n\nFor studio and installation work, the interest is in thin covers and enclosures for a known tonal source: a projector, a fan or an amp rack with a fixed whine. Broadband isolation still needs mass, decoupling and air gaps.",
+   "signal": 2,
+   "source": "Acoustical Society of America",
+   "take": "Georgia Tech and University of Vermont researchers built a thin plate with ring-shaped slots that leave small resonator discs on narrow tabs, joined by pillars to a solid backing plate. In simulation it cut vibration through the structure by up to 69 dB and blocked about 15 dB more airborne sound than the same panel with its slots filled. A 3D-printed version scaled up five times measured about 46 dB of sound blocking near 410 Hz, close to the prediction. It is a lay summary of a paper for this week's ASA meeting and may not yet be peer reviewed.",
+   "title": "Thin metamaterial panel blocks both vibration and airborne noise",
+   "url": "https://acoustics.org/small-built-in-resonators-help-thin-panels-block-both-noise-and-vibration/"
+  },
+  {
+   "cat": "hearing",
+   "date": "2026-12-10",
+   "deep": "Crew health has mostly been handled through emergency grants after something goes wrong. Moving to preventive care on site, including hearing tests at the venue, changes the model. For engineers it means hearing checks happen where the exposure happens, not months later in a clinic.\n\nThe figures come from MusiCares' own survey work and describe US touring staff. But the pattern of freelancers with no benefits and no routine screening fits most of Europe's live sector too, Italy included.\n\nNothing here applies directly to an Italian freelancer, but it is a useful model to point to when asking promoters or rental houses for hearing checks and protection as part of a tour or festival contract.",
+   "signal": 2,
+   "source": "Music Business Worldwide",
+   "take": "MusiCares' expanded 'Resilience on the Road' programme covers the crew, production and logistics staff behind live music. It plans on-site preventive care at festivals and venues, preventive hearing, dental, vision and physiotherapy services, financial coaching, and need-based aid for medical and mental-health care and basic living costs. Its own survey figures: 40–70% of touring professionals have missed key health screenings, about a third live with a chronic condition, 90% lack supplemental benefits and 70% cannot comfortably cover expenses from music work alone. No funding amount was given, and the programme is US-based.",
+   "title": "MusiCares expands health support for touring crew, hearing care included",
+   "todo": "Book a baseline audiogram before next festival season if your last one is over a year old, and keep the result to compare against.",
+   "url": "https://www.musicbusinessworldwide.com/musicares-expands-resilience-on-the-road-initiative-for-touring-professionals-as-irving-azoff-marty-hom-and-coran-capshaw-lead-advisory-group/"
+  },
+  {
+   "cat": "ai",
+   "date": "2026-12-11",
+   "deep": "Most news about voice cloning concerns theft: soundalikes, deepfakes, lawsuits. This is the consent-based case, where the person whose voice is cloned is the one using it. It shows how little source material a singing model now needs, a few minutes of old recordings or even speech alone.\n\nThat cuts both ways for working engineers. Archival vocal takes, demos and interview audio are now raw material for a voice model, so who controls those files matters. Contracts that say nothing about voice models leave the question open.\n\nNo commercial or licensing terms for these releases were reported.",
+   "signal": 2,
+   "source": "AImusicpreneur",
+   "take": "ElevenLabs released 'Impact Album, Vol. 1' on ElevenMusic: seven songs by seven musicians with ALS, brain cancer or cerebral palsy. Most voices were rebuilt from a few minutes of old recordings, one singing voice was recreated from speech recordings, and one artist designed a voice from scratch. People with permanent voice loss can use ElevenMusic free through the '1 Million Voices' programme, now extended from speech to singing, with Songwriters of North America checking eligibility.",
+   "title": "ElevenLabs releases songs sung with rebuilt voices of musicians who lost theirs",
+   "todo": "When you hand over session files with isolated vocals or dialogue, note in writing that they are not licensed for voice-model training without the performer's consent.",
+   "url": "https://www.aimusicpreneur.com/ai-tools-news/elevenmusic-impact-album-voice-loss-musicians-december-2026/"
+  },
+  {
+   "cat": "hearing",
+   "date": "2026-12-12",
+   "deep": "Cochlear synaptopathy, often called hidden hearing loss, is damage to the synapses between hair cells and the auditory nerve. It can leave the audiogram normal while hearing in noise gets worse. This study adds evidence that the brain partly makes up for a weaker signal from the ear, and that how well it does so varies between individuals.\n\nThat helps explain why two engineers with similar exposure and similar audiograms can report very different trouble following speech in a loud room. It does not offer a treatment: the drug effect was weak, and these are mice.\n\nThe practical message has not changed. A normal audiogram does not mean undamaged ears, so protection matters even when your test results look fine.",
+   "signal": 2,
+   "source": "Scienmag (Frontiers in Neuroscience)",
+   "take": "A study in Frontiers in Neuroscience looked at middle-aged mice (10–16 months) with cochlear synaptopathy, defined by a small ABR wave I. Some animals, the 'high compensators', had larger wave IV responses and better ASSR signal-to-noise, along with stronger plasticity in the hippocampus. A PDE9A inhibitor partly kept that plasticity higher, but the treatment effect was not statistically significant, groups were 3–5 mice, and the authors make no claim for humans.",
+   "title": "Mouse study: some ears with synapse loss compensate further up the brain",
+   "url": "https://scienmag.com/middle-aged-mice-with-auditory-compensation-show-distinct-hippocampal-plasticity/"
+  },
+  {
+   "cat": "science",
+   "date": "2026-12-11",
+   "deep": "Exciters that turn surfaces into speakers are common in installations and consumer products. Using a piano soundboard as the radiator means the remote sound takes on the local instrument's resonances and spreads like the piano itself, not like a speaker in the room.\n\nNetwork latency is the obvious limit for live duets, and the project works around it by freezing and looping sound rather than trying to play in tight time.\n\nFor installation and electroacoustic work it is a practical recipe: a contact mic, an exciter and an open network link can turn any resonant object into a remote, site-specific speaker.",
+   "signal": 2,
+   "source": "Acoustical Society of America",
+   "take": "Researchers at the University of Southern Mississippi and Södertörn University linked two acoustic pianos in Mississippi and Stockholm. A mic inside each piano picks up the soundboard, software freezes and loops that sound, and a tactile transducer on the other piano's soundboard plays it into the wood, with audio carried over WebRTC by a custom low-latency app. Each room hears a different version of the duet. No latency figure is given; it is an ASA lay paper for this week's meeting.",
+   "title": "Two pianos 5,000 miles apart play each other through soundboard exciters",
+   "url": "https://acoustics.org/two-pianos-an-ocean-apart-sound-through-each-other-and-each-room-hears-a-different-duet/"
+  },
+  {
+   "cat": "live",
+   "date": "2026-12-11",
+   "deep": "Two full production feeds plus language versions from one stadium means duplicated audio mixes, more commentary positions and an RF plan that has to fit a lot of camera links alongside wireless mics and IEMs.\n\nThe report gives almost no audio detail, but the scale is a good guide to where large live sport production is heading in Europe: streamers running separate regional shows from one venue, each with its own mix and presentation.",
+   "signal": 2,
+   "source": "Sports Video Group",
+   "take": "Netflix will produce one feed for the US and Canada and another for the UK and the rest of the world from the Principality Stadium, using NEP's Ceres and Mercury OB units and four extra language feeds. The camera plan is 30 cameras, including five RF cameras, two RF cable-cams and an RF rail cam. On audio, the report mentions only upgraded audio systems hung from the lighting truss.",
+   "title": "Netflix produces two separate feeds for Fury vs Joshua in Cardiff",
+   "url": "https://www.sportsvideo.org/2026/12/11/clash-of-titans-netflix-to-produce-two-separate-feeds-for-tyson-fury-vs-anthony-joshua-in-wales/"
+  },
+  {
+   "cat": "plugins",
+   "date": "2026-12-11",
+   "signal": 1,
+   "source": "Rekkerd",
+   "take": "AXIS adds side information without delay, reverb, chorus or EQ, up to a stated 90° spread, and the developer says summing to mono returns the original audio. It costs $15 with a seven-day trial, in VST3, AU and AAX on Windows and macOS.",
+   "title": "A2D Sound AXIS widens stereo while summing back to the original in mono",
+   "todo": "Check the mono claim yourself: widen a mono source, sum to mono and null it against the dry track.",
+   "url": "https://rekkerd.org/a2d-sound-releases-axis-stereo-widener-effect-plugin/"
+  },
+  {
+   "cat": "plugins",
+   "date": "2026-12-10",
+   "signal": 1,
+   "source": "Rekkerd",
+   "take": "A-Plate models four plate types (Steel, Gold, Bronze and Copper) with tails up to 10 s, modulation, drive and high- and low-pass filters. It needs no Antelope hardware, runs as AU, VST3 and AAX on macOS and Windows, and costs $129, or $39 at Plugin Boutique until 31 December.",
+   "title": "Antelope Audio releases A-Plate, a native plate reverb",
+   "url": "https://rekkerd.org/antelope-audio-launches-a-plate-reverb-effect-plugin/"
+  },
+  {
+   "cat": "plugins",
+   "date": "2026-12-11",
+   "signal": 1,
+   "source": "Rekkerd",
+   "take": "Patchyard is in early access with over 100 modules, a Host module for third-party plugins and a set of test-equipment modules based on vintage lab gear. It runs as VST2, VST3, AU, AAX, CLAP and standalone on Windows, macOS and Linux, plus iOS and iPadOS, for $/€59 for a limited time (regular $/€129).",
+   "title": "AudioThing Patchyard: a modular rack that also hosts your plugins",
+   "url": "https://rekkerd.org/audiothing-patchyard-modular-instrument-and-effects-rack/"
+  },
+  {
+   "cat": "plugins",
+   "date": "2026-12-11",
+   "signal": 1,
+   "source": "KVR Audio",
+   "take": "The Grenoble developer's range includes Philharmonia (€79), an orchestral mixer for stage placement, Nebula (€99) for trailer sound design, a granular choir, a cinematic synth, a velocity humaniser and a notation exporter, from €39 to €99. Formats are AU and VST3 on macOS 12+ and Windows.",
+   "title": "Stradal Audio launches seven plugins for scoring and trailer work",
+   "url": "https://www.kvraudio.com/news/stradal-audio-launches-seven-plug-ins-for-film-scoring-trailer-music-and-sound-design-70512"
+  },
+  {
+   "cat": "post",
+   "date": "2026-12-10",
+   "signal": 1,
+   "source": "Mix",
+   "take": "Mix's awards-season video talks to Gary Rydstrom (re-recording mixer, sound designer and supervising sound editor), supervising sound editor Brian Chumney and production mixer Drew Kunin about the film. The summary mentions a wrestling-ring opening and alien sounds; the detail is in the video itself.",
+   "title": "Gary Rydstrom's team on the sound of Spielberg's Disclosure Day",
+   "url": "https://www.mixonline.com/news/video-the-sound-of-disclosure-day-mix-sound-for-film-awards-season-2026"
+  },
+  {
+   "cat": "software",
+   "date": "2026-12-11",
+   "signal": 1,
+   "source": "CineD",
+   "take": "The adaptive-music app now runs natively on Mac, with Windows promised later. It gives keyframeable Momentum, Depth and Power controls, video sync, snap-to-beat editing, stems, MIDI control and WAV export, all processed locally. Plans start at $14.99 a month; Creator is $143 a year and PRO $364 a year.",
+   "title": "Filmstro PRO arrives as a desktop app for Mac",
+   "url": "https://www.cined.com/filmstro-pro-for-mac-desktop-app/"
+  },
+  {
+   "cat": "instruments",
+   "date": "2026-12-10",
+   "signal": 1,
+   "source": "Sound On Sound",
+   "take": "The €650 mixer, developed with Richie Hawtin, has two mono and two stereo inputs, each with gain, EQ, level, FX send, mute and cue. It adds delay, reverb, a master compressor with blend, DJ-style filters, two stereo send/returns and two headphone outputs. Orders are open, with shipping from 11 December.",
+   "title": "Erica Synths Bullfrog Mix: a six-input mixer with effects for hardware sets",
+   "url": "https://www.soundonsound.com/news/erica-synths-unveil-bullfrog-mix"
+  },
+  {
+   "cat": "speakers",
+   "date": "2026-12-10",
+   "signal": 1,
+   "source": "Gearnews",
+   "take": "The closed over-ear model has a 42 mm dynamic driver, 44 Ω impedance and a quoted 5 Hz–24 kHz response. It has a detachable 3 m straight cable, and the pads, headband padding and cable can all be replaced. It sells at Thomann only, for €79.",
+   "title": "beyerdynamic DT-265 Thomann Edition: a €79 closed headphone with replaceable parts",
+   "url": "https://www.gearnews.com/beyerdynamic-dt-265-thomann-edition-studio/"
+  },
+  {
+   "cat": "instruments",
+   "date": "2026-12-12",
+   "signal": 1,
+   "source": "Sonic State",
+   "take": "LoopA v3 offers 64 tracks across 32 scenes, 8 CV/gate outputs and 4 inputs, four MIDI ins and outs, ghost recording with a 15-minute buffer, unquantised recording, Lua scripting, MPE and two hall-effect joysticks. It is due on 1 January; price to be announced.",
+   "title": "midiphy LoopA v3: a 38HP MIDI and CV loop recorder for Eurorack",
    "url": "https://sonicstate.com/news/2026/12/12/midiphy-loopa-v3-expandable-expression-sequencer-for-eurorack/"
   },
   {
    "cat": "instruments",
-   "signal": 2,
-   "auto": true,
-   "date": "2026-12-13",
-   "title": "JoySynth Turns Your Game Controller Into A Music Workstation",
-   "take": "Eric Polley’s JoySynth 1.1.1 turns a game controller into a music workstation, adding customizable sound controls, expanded drum arranging, guided tutorials and two music-learning games.… Read More JoySynth Turns Your Game Controller Into A Music Workstation",
-   "source": "Synthtopia",
-   "url": "https://www.synthtopia.com/content/2026/12/13/joysynth-turns-your-game-controller-into-a-music-workstation/"
-  },
-  {
-   "cat": "post",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-12-13",
-   "title": "OpenAI GPT-6.3 Astra Released – Native Video and Audio Understanding, Storyboard-Based Video Editing, Persistent Mode",
-   "take": "OpenAI’s new flagship model, GPT-6.3 Astra, no longer needs a transcript or a pile of still frames to understand footage: it watches and listens to video and audio directly. OpenAI also says the model is substantially better at creating and editing video and follows storyboards more closely.",
-   "source": "CineD",
-   "url": "https://www.cined.com/openai-gpt-6-3-astra-video-audio-understanding-storyboard-editing/"
-  },
-  {
-   "cat": "industry",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-12-11",
-   "title": "The Game Awards Reinforce Music’s Crucial Role in Video Gaming",
-   "take": "The Game Awards’ 2026 edition set a new viewership record with 25% more viewers than last year. Numerous major music reveals reinforce the vital overlap between the two industries.",
-   "source": "Digital Music News",
-   "url": "https://www.digitalmusicnews.com/2026/12/11/the-game-awards-music-whos-who/"
-  },
-  {
-   "cat": "plugins",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-12-13",
-   "title": "Universal Audio launches UA Universe public beta for LUNA",
-   "take": "Developer Universal Audio has launched the UA Universe public beta for LUNA. Universal Audio has launched the public beta of UA Universe, a new platform for creating, sharing, and discovering custom tools for LUNA.",
-   "source": "Bedroom Producers Blog",
-   "url": "https://bedroomproducersblog.com/2026/12/13/universal-audio-universe-luna/"
-  },
-  {
-   "cat": "plugins",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-12-13",
-   "title": "Keyspike, Amped Omni Free, DBridge: Free Plugins of the Week",
-   "take": "Keyspike is a secret weapon for drums, Amped Omni Free features 3 essential guitar amps, and DBridge models a diode bridge compressor: Free Plugins of the Week!",
-   "source": "Gearnews",
-   "url": "https://www.gearnews.com/keyspike-free-plugins/",
-   "free": true
-  },
-  {
-   "cat": "software",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-12-13",
-   "title": "Steve Reich’s Electric Counterpoint On M-VAVE FM-1",
-   "take": "Steve Reich’s Electric Counterpoint is performed on an M-VAVE FM-1 running Shrub firmware, with MIDI control from Cubase.… Read More Steve Reich’s Electric Counterpoint On M-VAVE FM-1",
-   "source": "Synthtopia",
-   "url": "https://www.synthtopia.com/content/2026/12/13/steve-reichs-electric-counterpoint-on-m-vave-fm-1/"
-  },
-  {
-   "cat": "industry",
-   "signal": 1,
-   "auto": true,
    "date": "2026-12-12",
-   "title": "The New York Times to Acquire Letterboxd – Platform Stays Free, Founders Stay On, Base Remains in New Zealand",
-   "take": "The film world’s favorite place to log, rate and argue about movies is about to get a new owner. The New York Times Company has agreed to buy Letterboxd in an all-cash deal worth $330 million, its biggest acquisition since The Athletic.",
-   "source": "CineD",
-   "url": "https://www.cined.com/new-york-times-to-acquire-letterboxd-stays-free-founders-stay-new-zealand/",
-   "free": true
+   "signal": 1,
+   "source": "Synthtopia",
+   "take": "The AQ64L has 64 RGB pads and 16 function keys, ships with Ableton and FL Studio scripts and is class-compliant and bus-powered over USB-C. A developer kit includes the schematic, example firmware and tools for loading custom firmware, while the factory firmware stays closed. Price and ship date have not been announced.",
+   "title": "Behringer AQ64L grid controller opens up to custom firmware",
+   "url": "https://www.synthtopia.com/content/2026/12/12/first-look-behringer-aq64l-64-pad-clip-launch-grid-with-custom-firmware-support/"
+  },
+  {
+   "cat": "science",
+   "date": "2026-12-11",
+   "signal": 1,
+   "source": "Acoustical Society of America",
+   "take": "An ASA lay paper on Seattle chickadee and robin recordings found that hand-drawn spectrogram selections showed birds singing higher in noisier places, while automated peak-frequency measurement in Raven Pro found no significant trend. The authors put the difference down to masking by background noise; no sample sizes are given.",
+   "title": "Background noise can bias spectrogram measurements of bird song",
+   "todo": "When you log or measure field recordings, note the noise floor next to any frequency measurement, because masking can bias where you place selection boxes.",
+   "url": "https://acoustics.org/changing-how-scientists-should-examine-bird-songs/"
+  },
+  {
+   "cat": "hearing",
+   "date": "2026-12-11",
+   "signal": 1,
+   "source": "LCGC",
+   "take": "A study in OTO Open compared 70 people with chronic tinnitus and 30 controls and found lower gut fungal diversity, with more opportunistic types, in the tinnitus group. A classifier combining fungal and bacterial data reached an AUC of 0.978. It shows an association, not a cause, in a small sample.",
+   "title": "Small study links gut fungi to chronic tinnitus",
+   "url": "https://www.chromatographyonline.com/view/lc-ms-study-ties-gut-fungi-imbalance-tinnitus"
   },
   {
    "cat": "industry",
-   "signal": 1,
-   "auto": true,
    "date": "2026-12-11",
-   "title": "Universal Music and Singapore’s Temasek Unveil $800 Million+ ‘Strait Music’ Catalog JV Targeting IP ‘From Greater China and the Chinese Diaspora’",
-   "take": "Universal Music Group (UMG) and Singapore’s Temasek are officially set to pursue catalog investments across “Greater China and the Chinese diaspora” via Strait Music, a JV with approximately $800 million in initial equity funding.",
-   "source": "Digital Music News",
-   "url": "https://www.digitalmusicnews.com/2026/12/11/universal-music-temasek-strait-music/"
-  },
-  {
-   "cat": "instruments",
    "signal": 1,
-   "auto": true,
-   "date": "2026-12-13",
-   "title": "Noaidi Is An Open-Hardware 32-Voice FPGA Synthesizer (First Look)",
-   "take": "Noaidi is a 32-voice virtual-analog synthesizer built around an FPGA, with eight oscillator elements and dual filters per voice. Its hardware designs, firmware and sound engine are open.… Read More Noaidi Is An Open-Hardware 32-Voice FPGA Synthesizer (First Look)",
-   "source": "Synthtopia",
-   "url": "https://www.synthtopia.com/content/2026/12/13/noaidi-is-an-open-hardware-32-voice-fpga-synthesizer-first-look/"
-  },
-  {
-   "cat": "live",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-12-12",
-   "title": "Circuit Happy Introduces Missing Link Packs For Wireless Studio Sync",
-   "take": "Circuit Happy’s three Missing Link bundles combine its wireless Ableton Link desktop and Eurorack hardware to synchronize separate rigs, modular cases and hybrid studios, with a 15% saving over individual purchases.… Read More Circuit Happy Introduces Missing Link Packs For Wireless Studio Sync",
-   "source": "Synthtopia",
-   "url": "https://www.synthtopia.com/content/2026/12/12/circuit-happy-introduces-missing-link-packs-for-wireless-studio-sync/"
+   "source": "New Industry Focus",
+   "take": "A NITO, NIVA and Bandsintown survey of 77 promoters, venue operators and buyers found 86.7% of clubs value local openers and nearly 60% dislike holds longer than six months. Also: Live Nation, C3 and UT Austin plan a 6,000-capacity Austin arena for 2029, Colombia's proposed 19% VAT on tickets passed a first vote, and TRNSMT will not return to Glasgow Green in 2027.",
+   "title": "Promoter survey and venue news from the live business week",
+   "url": "https://newindustryfocus.com/articles/the-live-world-fyre-rises-from-the-ashes-nito-drops-promoter-survey-live-nation-aeg-presents-up-their-venue-game"
   }
  ],
- "craft": {
-  "body": "Integrated loudness tells you the whole programme hits -23 LUFS, but not whether viewers can follow the words. A quiet, dynamic film can pass the target while dialogue sits far below the explosions, and that is the mix that comes back with complaints or gets squashed by a broadcaster's processor.\n\nOn your next mix, measure dialogue loudness on its own alongside the full programme and note the gap. Agree a target range with the client before the final, keep the loudest effects in proportion to the words rather than to the meter, and listen once at a low living-room level. It is quicker than a remix after QC.",
-  "title": "Meter the dialogue, not just the mix"
- }
+ "key": "2026-12-13",
+ "label": "Sun 13 Dec 2026",
+ "lead": "Dialogue editors got a free Mac tool that turns a picture AAF or XML into a Pro Tools session linked to the original polyWAVs, with every iso on its own track. In broadcast, AudioShake's real-time dialogue separation is now inside Telos's software platform at a stated 11 ms. Gotye's $10 million suit against Doechii and Universal shows what can happen when a sample is released before its clearance is signed. Elsewhere, there is a neural time-and-pitch AudioSuite plugin built for film conforms, an ASA metamaterial panel that blocks both airborne and structure-borne noise, and an expanded health programme for touring crew.",
+ "period": "day",
+ "radar": [
+  {
+   "date": "2026-12-15",
+   "note": "Runs 15–17 December; more lay-language papers on noise, hearing and spatial audio are being posted daily.",
+   "title": "Acoustical Society of America meeting, Baltimore",
+   "url": "https://acoustics.org/small-built-in-resonators-help-thin-panels-block-both-noise-and-vibration/"
+  },
+  {
+   "date": "2026-12-31",
+   "note": "$39 at Plugin Boutique until 31 December, then $129.",
+   "title": "Antelope A-Plate intro price ends",
+   "url": "https://rekkerd.org/antelope-audio-launches-a-plate-reverb-effect-plugin/"
+  },
+  {
+   "date": "2027-01-06",
+   "note": "Runs 6–9 January; expect acoustic-simulation, transducer and hearing-tech launches.",
+   "title": "CES 2027, Las Vegas",
+   "url": "https://audioxpress.com/news/treble-showcases-acoustic-intelligence-platform-for-robots-and-physical-ai-at-ces-2027"
+  },
+  {
+   "date": "2027-01-31",
+   "note": "$499 until 31 January, then $599.",
+   "title": "The Big Rip founder price ends",
+   "url": "https://www.production-expert.com/production-expert-1/big-rip-audio-launches-the-big-rip-a-neural-time-and-pitch-audiosuite-plugin-for-pro-tools"
+  }
+ ],
+ "range": "10–13 Dec 2026"
 }

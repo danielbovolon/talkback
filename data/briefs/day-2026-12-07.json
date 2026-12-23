@@ -1,320 +1,249 @@
 {
- "period": "day",
- "key": "2026-12-07",
- "label": "Mon 7 Dec 2026",
- "range": "4 Dec – 7 Dec 2026",
- "generated": "2026-12-07T18:07:44+01:00",
- "auto": true,
- "headline": "Today's sound headlines",
- "lead": "30 new stories from 14 sound and audio news sources over the last 72 hours, including Sound On Sound, Production Expert, FOH, TV Technology, CineD and 9 more. This edition is assembled automatically from the outlets' own feeds: titles and summaries are theirs, sorted into sections. Open a story for the full article.",
+ "craft": {
+  "body": "When talent or a director wants a mic used in a way that hurts the sound, 'that's wrong' rarely wins. Explain the cost in their terms: more sibilance and handling noise that will need cleaning, a risk of dropouts on a live feed, and a voice that won't match the rest of the show.\n\nThen offer a way to get the look and the sound: a hidden lav as the real mic, the visible one as a prop, or a quick test recording they can hear. Write down what was agreed on the sound report, so if the edit has problems later, the decision is on record.",
+  "title": "Defend mic placement with reasons, not rules"
+ },
+ "generated": "2026-12-07T07:20:00+01:00",
+ "headline": "Hold the lav, lose the sound",
  "items": [
   {
-   "cat": "gear",
-   "signal": 2,
-   "auto": true,
-   "date": "2026-12-07",
-   "title": "Dronar 1.5 from Gothic Instruments",
-   "take": "Gothic Instruments have recently announced the long-awaited return of their flagship virtual instrument, which now boasts an overhauled GUI, an array of new features and presets and a free movement-based MIDI control app named Dronar Hand.",
-   "source": "Sound On Sound",
-   "url": "https://www.soundonsound.com/news/dronar-15-gothic-instruments"
-  },
-  {
    "cat": "post",
-   "signal": 2,
-   "auto": true,
-   "date": "2026-12-07",
-   "title": "Immersive Master Pro 1.5.1.0 Adds 4K Visualizer Export And Fixes 3.1.2 IAMF Export",
-   "take": "Immersive Machines has today announced Immersive Master Pro 1.5.1.0, a recommended update to its macOS app for batch processing and managing Dolby Atmos and Eclipsa Audio files. It follows version 1.5, which added IAMF and Eclipsa Audio authoring.",
-   "source": "Production Expert",
-   "url": "https://www.production-expert.com/production-expert-1/immersive-master-pro-1510-adds-4k-visualizer-export-and-fixes-312-iamf-export"
+   "date": "2026-12-04",
+   "deep": "Nothing here is new physics, but it is the first time a trade outlet has put the trend's technical cost in one place. A lav is voiced and placed for the chest: off-axis, at 15–25 cm, under clothing. Held at the mouth it becomes a close mic with an EQ curve meant for something else, and with no shock mounting at all.\n\nThe RF point is the one producers underestimate. A transmitter inside a closed hand, or an all-in-one unit whose antenna is the body of the device, loses range unpredictably, and on a live broadcast that can mean dropouts on the presenter and on anything sharing that frequency plan.\n\nGomez's advice is simply not to do it for the main transmission feed. If the look is wanted, run a properly placed lav as the real mic and treat the held one as a prop or a backup.",
+   "signal": 3,
+   "source": "TVBEurope",
+   "take": "TVBEurope asked sound engineer Angela Gomez about presenters holding clip-on wireless lavs like tiny handhelds, a look copied from social video. She lists the costs: the 4–12 kHz presence lift many lavs have gets exaggerated, sibilance and plosives rise, cardioid lavs add proximity effect and are easily mis-aimed, and hand movement couples straight into the capsule. Gripping the transmitter, or an all-in-one clip-on, also invites RF dropouts because the body absorbs RF.",
+   "title": "Hand-held lavs: a broadcast sound engineer explains why the trend hurts audio",
+   "todo": "If a director asks for the hand-held lav look, offer a hidden body lav as the record mic and the visible one as a prop, and note it on the sound report.",
+   "url": "https://www.tvbeurope.com/audio/clip-it-or-lose-it-the-impact-of-the-tiny-mic-trend-on-professional-audio"
   },
   {
-   "cat": "gear",
-   "signal": 2,
-   "auto": true,
+   "cat": "speakers",
    "date": "2026-12-07",
-   "title": "Why do we still use Leveling Amplifiers in the Recording Process?",
-   "take": "We check out the different types, formats, and applications of leveling amplifiers and how they are used in the recording process.",
-   "source": "Gearnews",
-   "url": "https://www.gearnews.com/leveling-amplifiers-studio/"
-  },
-  {
-   "cat": "live",
-   "signal": 2,
-   "auto": true,
-   "date": "2026-12-07",
-   "title": "Sinclair Taps Adam Ware as EVP of Programming and Content Strategy",
-   "take": "Former Growth Networks Group chief adds content responsibilities at local stations",
-   "source": "TV Technology",
-   "url": "https://www.tvtechnology.com/business/people/sinclair-taps-adam-ware-as-evp-of-programming-and-content-strategy"
-  },
-  {
-   "cat": "plugins",
-   "signal": 2,
-   "auto": true,
-   "date": "2026-12-07",
-   "title": "PitchNet 1.0 adds polyphonic editing to the FREE pitch correction plugin",
-   "take": "With version 1.0, PitchNet expands its pitch correction capabilities with polyphonic editing, which lets you change individual notes within recorded chords. The open-source pitch editor from Session Loops is available both as a standalone application and a plugin for Windows, macOS, and Linux.",
-   "source": "Bedroom Producers Blog",
-   "url": "https://bedroomproducersblog.com/2026/12/07/pitchnet-polyphonic-pitch-correction/",
-   "free": true
-  },
-  {
-   "cat": "instruments",
-   "signal": 2,
-   "auto": true,
-   "date": "2026-12-07",
-   "title": "COOLGEEK P1 Cassette Player With Bluetooth : Get retro and see the moving parts",
-   "take": "Hong Kong based COOLGEEK has successfully funded the P1 - exceeding their initial target of around...",
-   "source": "Sonicstate",
-   "url": "https://sonicstate.com/news/2026/12/07/coolgeek-p1-transparent-cassette-player-with-bluetooth-screen/"
-  },
-  {
-   "cat": "live",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-12-07",
-   "title": "The 2026 Parnelli Golf Classic",
-   "take": "LAS VEGAS – The entire Las Vegas valley may have experienced a rare and drenching downpour just days before the event, but by Dec. 5, when the annual PLSN/FOH Parnelli Golf Classic returned to the Rhodes Ranch Golf Club, the fairways were dry enough for play.",
-   "source": "FOH",
-   "url": "https://fohonline.com/featured/the-2026-parnelli-golf-classic/"
-  },
-  {
-   "cat": "software",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-12-06",
-   "title": "female:pressure has a new website, one that has grown with the collective",
-   "take": "female:pressure has grown -- intersecting with issues beyond just being female, for one, and expanding in its reach and projects. Their website has been a resource of incalculable impact, so this ground-up rebuild is absolutely newsworthy. Here's what's new, and some music, too.",
-   "source": "CDM",
-   "url": "https://cdm.link/femalepressure-has-a-new-website/"
-  },
-  {
-   "cat": "plugins",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-12-07",
-   "title": "1010music Bento multi-track sampler: new plugin SDK for custom effects",
-   "take": "1010music Bento is a portable, battery-powered creative multi-track sampler with granular and more: a new plugin SDK allows custom effects. Over the past few months, the world of digital music instruments has shifted dramatically. Access [...]",
-   "source": "Synth Anatomy",
-   "url": "https://synthanatomy.com/2026/12/1010music-bento-flagship-multi-track-granular-sampler-and-groovebox.html"
-  },
-  {
-   "cat": "instruments",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-12-07",
-   "title": "The Legacy of Moog trivia cards will put your vintage synth knowledge to the test",
-   "take": "Every one depicts a classic Moog instrument",
-   "source": "MusicRadar",
-   "url": "https://www.musicradar.com/music-tech/synths/think-you-know-everything-about-the-history-of-moog-synths-the-legacy-of-moog-instruments-trivia-cards-will-put-that-knowledge-to-the-test"
-  },
-  {
-   "cat": "software",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-12-07",
-   "title": "Free First Circuit Sampler, Synth & Sequencer Now Available For Mac & Windows",
-   "take": "First Circuit is a free eight-track sampler, drum synth and step sequencer inspired by hardware beatmaking workflows. Version 0.18.8 adds Windows support and a redesigned, resizable interface.… Read More Free First Circuit Sampler, Synth & Sequencer Now Available For Mac & Windows",
-   "source": "Synthtopia",
-   "url": "https://www.synthtopia.com/content/2026/12/07/free-first-circuit-sampler-synth-sequencer-now-available-for-mac-windows/",
-   "free": true
-  },
-  {
-   "cat": "ai",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-12-07",
-   "title": "Indie artist Zanther sues Udio, alleging AI generator recreated his song’s chorus from a prompt naming only him",
-   "take": "The Iowa-based artist is seeking up to USD $150,000 per song and wants every copy destroyed, including the ones in Udio's datasets. Source",
-   "source": "Music Business Worldwide",
-   "url": "https://www.musicbusinessworldwide.com/indie-artist-zanther-sues-udio-alleging-ai-generator-recreated-his-songs-chorus-from-a-prompt-naming-only-him/"
-  },
-  {
-   "cat": "post",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-12-07",
-   "title": "Golden Globes 2027 Nominations – The Cameras Behind the Best Motion Picture Nominees, From IMAX 65mm to ALEXA 35",
-   "take": "The nominations for the 84th Golden Globes are out, and Christopher Nolan’s The Odyssey leads the film field with nine nominations.",
-   "source": "CineD",
-   "url": "https://www.cined.com/golden-globes-2027-nominations-the-cameras-behind-the-best-motion-picture-nominees-from-imax-65mm-to-alexa-35/"
+   "deep": "The interesting part is the DSP. EV splits the bands with a steep FIR crossover, which can be linear-phase and gives consistent off-axis behaviour through the crossover region, and runs IIR filtering alongside to keep the speaker's latency low. Pure FIR monitors usually add several milliseconds, which matters when you are tracking or editing to picture with the speakers in the loop.\n\nThere are boundary-EQ presets for desk, wall and stand placement, LF and HF trims of ±2 dB, XLR, TRS and RCA inputs and a VESA mount. It is a live-sound brand's first serious try at small studio monitors, timed for the company's centenary.\n\nUntil latency, price and independent measurements are published, treat the phase claims as the manufacturer's. Ask for the latency figure before you plan to use them for tracking.",
+   "signal": 3,
+   "source": "Mixdown",
+   "take": "EV's CENTURY 55A and 65A are two-way bi-amped nearfields with carbon-fibre woofers (5.5 in and 6.5 in) and a 1 in silk-dome tweeter. Quoted response is 46 Hz–20 kHz and 44 Hz–22 kHz at −3 dB, with maximum SPL of 104 dB and 106 dB. They are on sale in the US from 3 December and in other regions in spring 2027; no price was given.",
+   "title": "Electro-Voice enters studio monitoring with FIR-crossover CENTURY nearfields",
+   "todo": "If you shortlist them, ask EV or the distributor for the total input-to-output latency and an off-axis polar plot before buying.",
+   "url": "https://mixdownmag.com.au/news/electro-voice-launches-century-nearfield-monitors-ahead-of-its-100th-anniversary/"
   },
   {
    "cat": "industry",
-   "signal": 1,
-   "auto": true,
+   "date": "2026-12-04",
+   "deep": "The case tests a question every producer and mix engineer lives with: can a genre-defining groove be owned? The September ruling, now confirmed, says the plaintiffs cannot proceed on the composition theory they pleaded. What survives is narrower and older law: if a track actually contains audio copied from the recording, that can still be infringement.\n\nThe practical line is therefore between writing a pattern and lifting a sound. Re-playing or re-programming a common rhythm is much safer than dropping in a loop from someone else's master. An appeal to the Ninth Circuit could still change this, so it is not settled.\n\nFor anyone working on client productions, the useful habit is documenting where every drum loop and sample came from, and whether it was licensed, programmed or recorded in the session.",
+   "signal": 3,
+   "source": "Matrix News (citing Rolling Stone)",
+   "take": "At a 4 December hearing, Judge André Birotte Jr. refused Steely & Clevie's request to reconsider his September ruling in their suit over the 1989 'Fish Market' rhythm, which the plaintiffs say appears in about 1,800 songs by more than 100 artists. Claims based on the composition stay barred from trial; claims of direct sampling of the original recording can go ahead. The plaintiffs' lawyer says they will appeal. This report comes via an aggregator citing Rolling Stone.",
+   "title": "Reggaeton 'Fish Market' case: judge refuses to restore the composition claims",
+   "todo": "Add a 'source of loops and samples' line to your session notes for every production you mix or produce.",
+   "url": "https://web.matrixnews.in/news/6bbtje3jrpqys/judge-keeps-limits-on-reggaeton-copyright-lawsuit"
+  },
+  {
+   "cat": "speakers",
    "date": "2026-12-07",
-   "title": "The Strange Business of Awarding Art",
-   "take": "How the entertainment industry monetized the insecurities of creative people — and why we continue to cooperate… Every year when the Grammy nominations are announced, I get 10–20 messages from people who say, “Wow, I can’t believe you weren’t nominated.” I can.",
-   "source": "Digital Music News",
-   "url": "https://www.digitalmusicnews.com/2026/12/06/the-strange-business-of-awarding-art/"
+   "deep": "Small monitors usually trade bass extension for size; the claim here is bass to 49 Hz within ±2 dB from a 3 in woofer, which will come from DSP and port tuning and limits how loud they can play that low. Independent measurements will show whether the response holds at working levels.\n\nWhat makes them useful is that the correction travels with the speakers. Set them up in a hotel room or edit suite, measure with the supplied mic, and the curve is stored in the boxes, with USB-C feeding audio straight from a laptop and no interface in the chain.\n\nAs a travel reference for dialogue edits, rough mixes and checking on location, that is a practical package. Bluetooth is SBC only, so do not judge anything over it.",
+   "signal": 2,
+   "source": "Sonic State",
+   "take": "IK's second-generation 3 in desktop monitor is now shipping. It quotes 49 Hz–28 kHz ±2 dB, 50 W RMS from four Class-D amps, a linear-phase digital crossover and phase within ±20° from 220 Hz to 23 kHz. ARC room correction lives in the speakers' DSP, and inputs are USB-C digital audio, RCA and Bluetooth. Prices are $/€349.99 a pair with the ARC mic, $/€299.99 without, excluding tax.",
+   "title": "IK iLoud Micro Monitor 2 ships with room correction stored in the speaker",
+   "url": "https://sonicstate.com/news/2026/12/07/-ik-multimedia-ships-iloud-micro-monitor-2/"
+  },
+  {
+   "cat": "post",
+   "date": "2026-12-04",
+   "deep": "Critics Choice is the first major sound shortlist of the season and tends to preview the Oscar conversation. It credits the whole team, so the production mixer is named alongside supervising editors and re-recording mixers, which still is not universal.\n\nThe list is a useful study guide. Godzilla Minus Zero brings a small Japanese team (Natsuko Inoue and Hisafumi Takeuchi) into a field of large Hollywood crews, and Tuner is credited to a single sound designer. Behemoth!'s supervising sound editor and re-recording mixer David Acord talked through the film on the Tonebenders podcast the same day.\n\nFor freelancers, the season is when interviews and breakdowns appear: worth bookmarking for technique and for how teams on these films divide production, editorial and mix work.",
+   "signal": 2,
+   "source": "CBR",
+   "take": "The 32nd Critics Choice Awards nominated Behemoth!, Dune: Part Three, Godzilla Minus Zero, The Odyssey, Project Hail Mary and Tuner for Best Sound. Credited names include production mixers Stuart Wilson (Project Hail Mary), Willie Burton (The Odyssey) and Gareth John (Dune: Part Three), and Johnnie Burn alone for Tuner. The ceremony is on 3 January 2027.",
+   "title": "Critics Choice Best Sound shortlist names production mixers alongside post teams",
+   "url": "https://www.cbr.com/the-odyssey-breaks-barbie-critics-choice-awards-record/"
   },
   {
    "cat": "hearing",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-12-07",
-   "title": "Looking After Your Hearing: Why Your Daily Exposure Matters More Than Peak Volume",
-   "take": "Hearing damage builds from your total exposure across the day, not just the loud moments. We set out a daily noise budget based on guidance from Genelec's Thomas Lund and LimitEar's Stephen Wheatley.",
-   "source": "Production Expert",
-   "url": "https://www.production-expert.com/production-expert-1/looking-after-your-hearing-why-your-daily-exposure-matters-more-than-peak-volume"
+   "date": "2026-12-06",
+   "deep": "The headline number mixes fleeting ringing with persistent tinnitus, which is why it drops from 42% to 15% once occasional cases are removed. That second figure is the more comparable one with other studies.\n\nThe study is cross-sectional, self-reported and based on a convenience sample collected online, so it shows associations, not causes, and probably over-represents people with an interest in the topic. It still adds a dose-response style signal for regular loud-venue exposure, measured as attendance rather than decibels.\n\nFor engineers the lesson is the familiar one: the occasional ring after a show is common, and frequency of exposure is part of the risk, not only peak level. That is the case for wearing protection on routine gigs, not just on the loud ones.",
+   "signal": 2,
+   "source": "Bioengineer.org",
+   "take": "An online survey published in the Journal of Epidemiology and Global Health found some tinnitus in 42.3% of 2,494 adults aged 18–64 (Syria 52.1%, Lebanon 40.5%, Jordan 30.7%), falling to 15.2% when occasional-only cases are excluded. Going to loud places more than once a week raised the adjusted odds by 1.61; dizziness or vertigo (2.62) and reported hearing problems (2.53) were the strongest links.",
+   "title": "Survey of 2,494 adults finds tinnitus in 42% across Lebanon, Jordan and Syria",
+   "url": "https://bioengineer.org/online-survey-reports-42-3-tinnitus-prevalence-in-lebanon-jordan-and-syria"
   },
   {
    "cat": "plugins",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-12-07",
-   "title": "Luma Audio introduce Luma FX",
-   "take": "Luma Audio have recently introduced a new effects plug-in that delivers a standalone version of the processing engine used in their sample-based instrument.",
-   "source": "Sound On Sound",
-   "url": "https://www.soundonsound.com/news/luma-audio-introduce-luma-fx"
+   "date": "2026-12-05",
+   "deep": "Visual mixers are an old idea, going back to David Gibson's sphere diagrams, but most plugin meters look at one track or the sum. Mixsphere's sender-and-bus design gives it a session-wide picture, and the Pro version's masking view names the five frequency bands where two chosen tracks overlap most.\n\nIt is a diagnostic aid, not a mixing method. Dominant-frequency placement simplifies complex sources, and a busy picture can push you toward spreading things out that sound fine together. Running a sender on every track also costs CPU and adds setup to big sessions.\n\nThe free tier is enough to test whether the masking view tells you anything your ears and an analyser do not. The launch price runs to 13 December.",
+   "free": true,
+   "signal": 2,
+   "source": "KVR Audio",
+   "take": "Mixsphere puts a sender at the end of each track and a viewer on the mix bus, drawing every track as a sphere placed by pan, dominant frequency and level; you can change pan and level from the view. The free version handles two tracks over 60 Hz–8 kHz; the full version handles 256 tracks over 20 Hz–20 kHz for $111.75 at launch (MSRP $149), and Pro adds two-track masking analysis for $164.25 (MSRP $219). VST3, AU and AAX on macOS and Windows.",
+   "title": "RAWL Mixsphere shows a whole mix as 3D spheres, with a free two-track tier",
+   "url": "https://www.kvraudio.com/news/rawl-releases-mixsphere-plugin-vst3-au-and-aax-70359"
   },
   {
-   "cat": "instruments",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-12-07",
-   "title": "KV331 Audio SynthMaster 2 is FREE for a Week!",
-   "take": "KV331 Audio is giving away SynthMaster 2 for free for a week! Grab the powerful hybrid software synth for Mac, Windows and iOS as an early Xmas present!",
-   "source": "Gearnews",
-   "url": "https://www.gearnews.com/kv331-audio-synthmaster-2-deal/",
-   "free": true
+   "breakthrough": true,
+   "cat": "science",
+   "date": "2026-12-04",
+   "deep": "Light-based 3D printing cannot reach far into tissue because light scatters. Ultrasound penetrates much further, and a focused beam concentrates energy in a small volume, so the idea is to trigger hardening only where the beam converges, by heating or by collapsing bubbles in the ink.\n\nThis is biomedical acoustics, not audio, but it rests on the same physics engineers use: focusing, interference and how energy builds where wavefronts arrive in phase. It is also a reminder that ultrasound is a power-delivery tool at high intensity, which is why the safety limits on ultrasonic devices are strict.\n\nIt is a conference preview without peer review or numbers, so treat it as a direction, not a result. The ASA meeting in Baltimore later this month should bring more acoustics research releases.",
+   "signal": 2,
+   "source": "Acoustical Society of America",
+   "take": "UC Davis researcher Mohsen Habibi will present 'sound printing' at the 191st Acoustical Society of America meeting: focused ultrasound solidifies an injected liquid only at its focal point, aiming to build tissue scaffolds deep in the body without surgery. The ASA's lay-language summary says the work has not yet been peer reviewed and gives no performance figures.",
+   "title": "Focused ultrasound 'prints' solid structures at a hidden point inside material",
+   "url": "https://acoustics.org/sound-waves-can-remotely-3dprint-inside-the-body/"
   },
   {
-   "cat": "live",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-12-07",
-   "title": "2026 MLB World Series Ratings Down 26%",
-   "take": "Small market finalists, NFL competition and change in measuring methodology all contributed to decline according to researcher GlobalData",
-   "source": "TV Technology",
-   "url": "https://www.tvtechnology.com/business/2026-mlb-world-series-ratings-down-26-percent"
-  },
-  {
-   "cat": "plugins",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-12-07",
-   "title": "The full SynthMaster 2 synth plugin is FREE for Windows, macOS, and iPad",
-   "take": "The full version of SynthMaster 2, KV331 Audio’s hybrid synthesizer plugin for Windows and macOS, is now available for free instead of $49. The offer ends on December 14.",
-   "source": "Bedroom Producers Blog",
-   "url": "https://bedroomproducersblog.com/2026/12/07/synthmaster-free-december-14/",
-   "free": true
-  },
-  {
-   "cat": "instruments",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-12-07",
-   "title": "Behringer ENIGMA Is Now In Production : Their version of the Buchla Easel synth is coming closer",
-   "take": "Behringer announced the ENIGMA , a desktop synthesizer inspired by the Buchla E...",
-   "source": "Sonicstate",
-   "url": "https://sonicstate.com/news/2026/12/07/behringer-enigma-is-now-in-production/"
-  },
-  {
-   "cat": "live",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-12-07",
-   "title": "Gift Ideas for the FOH Reader: THE MEGA EDITION!",
-   "take": "By George Petersen Let’s face it — sound reinforcement pros are not easy to shop for. We already have rack drawers full of cutesy chachkas, pocket Mini Maglites, Swiss Army knives, Leathermen and useless trinkets to last another century.",
-   "source": "FOH",
-   "url": "https://fohonline.com/newsroom/news/gift-ideas-for-the-foh-reader-the-mega-edition/"
-  },
-  {
-   "cat": "plugins",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-12-07",
-   "title": "1010music blackbox 2: compact sampler workstation: plugin SDK for custom effects",
-   "take": "1010music blackbox 2 is available now: the next generation of the compact sampler workstation with twice the power, new hardware, and more – new plugin SDK for custom effects. As you know, the new 1010music [...]",
-   "source": "Synth Anatomy",
-   "url": "https://synthanatomy.com/2026/12/1010music-blackbox-2-compact-sampler-workstation.html"
-  },
-  {
-   "cat": "gear",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-12-07",
-   "title": "“We had an actual tiger on the stage!”: Carl Palmer recalls the most bizarre performance of ELP’s career",
-   "take": "“Greg said, ‘Tell them if they get a tiger in the studio, we’ll do it.’ Well, they did”",
-   "source": "MusicRadar",
-   "url": "https://www.musicradar.com/artists/the-song-wasnt-earth-shattering-in-any-way-its-basically-a-12-bar-to-be-honest-but-we-had-an-actual-tiger-on-the-stage-in-the-studio-carl-palmer-recalls-the-most-bizarre-performance-of-elps-career"
+   "cat": "science",
+   "date": "2026-12-05",
+   "deep": "Most product sound design work is about masking or replacing mechanical noise. These studies treat the added sound as a communication layer, and measure how people's judgements change, including over repeated encounters, which is rarer in the literature.\n\nThe finding that speech inflates expectations is the useful one for sound designers: a voice implies understanding the device may not have, and users are disappointed later. Nonverbal cues set a lower but steadier expectation.\n\nThe article gives no effect sizes, so read it as direction rather than magnitude. For anyone designing UI sounds, earcons for installations or robot and toy audio, it is a well-sourced argument for character sounds over synthetic speech when the device is not actually conversational.",
+   "signal": 2,
+   "source": "IEEE Spectrum",
+   "take": "In IEEE Spectrum, Oregon State's Naomi Fitter summarises her lab's studies: adding character-like nonverbal sound raised ratings of happiness, warmth and competence for every robot tested. Raising the pitch of a UR5e arm made it seem cuter with no annoyance ceiling found. Speech gave the best first impressions of competence and trust, but those impressions fell further over time than with nonverbal sound.",
+   "title": "Designed sounds make robots seem warmer and more competent, and expectations hold up better",
+   "url": "https://spectrum.ieee.org/robot-sounds"
   },
   {
    "cat": "industry",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-12-07",
-   "title": "One year on, Johnny Cash estate and Coca-Cola end ELVIS Act lawsuit over ‘sound-alike’ singer in ad",
-   "take": "The court filings don't say whether Coca-Cola paid the Cash trust to end the case, and each side will cover its own legal costs. Source",
-   "source": "Music Business Worldwide",
-   "url": "https://www.musicbusinessworldwide.com/one-year-on-johnny-cash-estate-and-coca-cola-end-elvis-act-lawsuit-over-sound-alike-singer-in-ad/"
+   "date": "2026-12-04",
+   "signal": 2,
+   "source": "KVR Audio",
+   "take": "KVR's 2026 Readers' Choice Awards named Bitwig Studio 6 favourite DAW, Acon Digital Acoustica 8 favourite audio editor and TDR Limiter 6 GE favourite mastering plugin. FabFilter Pro-Q 4 (EQ), u-he Presswerk (dynamics) and ValhallaFutureVerb (reverb/delay) won their categories, and RME's Babyface Pro FS was favourite interface. Free winners were Illformed Glitch and Surge XT.",
+   "title": "KVR readers pick Bitwig, Acoustica and TDR Limiter 6 GE over the usual names",
+   "url": "https://www.kvraudio.com/best-audio-and-midi-software---2026-kvr-readers-choice-awards-winners-announced"
+  },
+  {
+   "cat": "ai",
+   "date": "2026-12-04",
+   "deep": "Copyright protects recordings and songs, not the sound of a voice, which is why artists are reaching for other tools: publicity rights in some US states, new voice-likeness laws, and now trademark filings on specific voice clips. Whether trademarks actually stop AI imitations is untested and depends on use in commerce and consumer confusion.\n\nFor session work, the trend means more contract language about voice. Expect agreements that restrict use of recorded vocals and spoken takes for AI training or synthetic replicas, and that require consent and payment for any digital replica, as in the UK Equity–Pact deal ratified last week.\n\nIf you record voice talent, keep clear records of what each take was licensed for, and do not hand raw vocal stems to third parties without checking the terms.",
+   "signal": 2,
+   "source": "CP24 (CNN)",
+   "take": "In a Hollywood Reporter conversation reported by CNN, Taylor Swift said she will do whatever she needs to stop her music being repurposed by AI, and discussed her trademark filings covering voice clips and an image. She described removing fakes as a constant game of whack-a-mole.",
+   "title": "Taylor Swift points to voice trademarks as protection against AI misuse",
+   "url": "https://www.cp24.com/news/entertainment/2026/12/04/taylor-swift-speaks-out-against-ai-and-the-internet/"
+  },
+  {
+   "cat": "live",
+   "date": "2026-12-04",
+   "deep": "Emergency voice in a fire station is a hard brief: announcements must be intelligible over trucks and alarms, but not deafening in quiet offices at night. Ambient sensing raises paging level when background noise rises and lowers it when the space is quiet, which keeps the signal-to-noise ratio roughly constant.\n\nLoad-based power sharing lets one amplifier frame feed zones with very different speaker counts without sizing every channel for the worst case. The 100 V line approach suits long runs to many small speakers.\n\nThe article names no integrator and cites no standard, so it is not clear whether the system is certified as a voice alarm system under EN 54. For installers in Italy that distinction matters for any building where paging doubles as evacuation.",
+   "signal": 2,
+   "source": "ProSoundWeb",
+   "take": "The Aosta Valley Fire Brigade's 24-hour headquarters at the Erik Mortara Barracks now runs on AtlasIED's Atmosphere platform, built around an AZMP8-DW 8-zone DSP amplifier. Three touchscreen paging stations in the operations room feed around 100 indoor 100 V wall speakers plus horns in the courtyards and garages. The system uses ambient-noise sensing and shares amplifier power across zones by load.",
+   "title": "Aosta fire brigade HQ gets an AtlasIED paging system with ambient-noise sensing",
+   "url": "https://www.prosoundweb.com/atlasied-supports-emergency-communications-at-the-erik-mortara-barracks-in-italy/"
   },
   {
    "cat": "instruments",
-   "signal": 1,
-   "auto": true,
    "date": "2026-12-07",
-   "title": "SynthMaker Filament Is A Browser-Based Modular Synthesizer With Real Circuit Simulation",
-   "take": "SynthMaker Filament is a browser-playable modular synthesizer with circuit-simulated modules, a self-playing Kestrel case and guided lessons that explore its hardware-inspired design.… Read More SynthMaker Filament Is A Browser-Based Modular Synthesizer With Real Circuit Simulation",
-   "source": "Synthtopia",
-   "url": "https://www.synthtopia.com/content/2026/12/07/synthmaker-filament-is-a-browser-based-modular-synthesizer-with-real-circuit-simulation/"
+   "signal": 1,
+   "source": "Gearnews",
+   "take": "The updated step sequencer adds MIDI In, so it can follow a DAW's clock, and USB-C for power and data. New Transpose changes key during playback per lane, and Custom Scale stores user scales. The two lanes, CV/Gate out and MIDI-to-CV conversion remain. Gearnews lists it at €149.",
+   "title": "Korg SQ-1 mkII adds MIDI In and per-lane transpose for €149",
+   "url": "https://www.gearnews.com/korg-sq-1-mkii-synth/"
+  },
+  {
+   "cat": "instruments",
+   "date": "2026-12-06",
+   "free": true,
+   "signal": 1,
+   "source": "Synth Anatomy",
+   "take": "A free update for UDO Audio's hybrid poly adds a free-running 'Sup6' oscillator mode, a looping ENV3, tempo or MIDI-clock sync for LFO1, modulatable delay time with a low cut, beat-locked arpeggiator modes with true triplets, RBN-1 ribbon support and 256 patch and performance memories.",
+   "title": "UDO DMNO firmware 1.71 adds a Super 6 oscillator mode and clock-synced LFO",
+   "url": "https://synthanatomy.com/2026/12/udo-audio-dmno-the-two-in-one-hybrid-synthesizer-with-oberheim-influences.html"
+  },
+  {
+   "cat": "speakers",
+   "date": "2026-12-07",
+   "signal": 1,
+   "source": "Mixdown",
+   "take": "The T7 pairs one balanced-armature and one dynamic driver per side in a shell printed in a single pass, and works with Xvive's or other wireless IEM packs or wired. Price, impedance, sensitivity and frequency response were not given.",
+   "title": "Xvive T7 hybrid IEM uses a 3D-printed shell",
+   "url": "https://mixdownmag.com.au/news/xvive-launches-the-t7-a-hybrid-in-ear-monitor-with-a-3d-printed-shell/"
+  },
+  {
+   "cat": "craft",
+   "date": "2026-12-04",
+   "signal": 1,
+   "source": "Tonebenders",
+   "take": "Episode 388 of the Tonebenders podcast is a live conversation with Behemoth!'s supervising sound editor and re-recording mixer David Acord, covering effects cut rhythmically to the score and sound used to mark time jumps. It was recorded the day the film earned a Critics Choice sound nomination.",
+   "title": "Tonebenders: David Acord on the sound of Behemoth!, recorded live in Toronto",
+   "url": "https://tonebenderspodcast.com/388-behemoth-with-david-acord-live-in-toronto/"
+  },
+  {
+   "cat": "plugins",
+   "date": "2026-12-06",
+   "signal": 1,
+   "source": "KVR Audio",
+   "take": "Lyssa offers Triode, Pentode and Lyssa modes with three tube sets, Bias, Drive, Mix and Output, plus auto-gain, a matched-channel mastering mode and an Eco CPU mode. It costs $50 with a 14-day trial; AU and VST3 on macOS 11+, and VST3 on Windows, where it is still in beta.",
+   "title": "Adrestia Lyssa Saturator models a full tube circuit per sample",
+   "url": "https://www.kvraudio.com/news/adrestia-audio-releases-lyssa-saturator---tube-saturation-plugin-70390"
+  },
+  {
+   "cat": "plugins",
+   "date": "2026-12-06",
+   "free": true,
+   "signal": 1,
+   "source": "Gearnews",
+   "take": "Mantra is a free tempo-synced LFO and gate that can shape volume, a resonant filter, pan and width, with eight curve slots switchable by MIDI note and draggable as MIDI clips (VST3/AU). Sinnah 2.0 is a free synth that uses a resonant delay network in place of a filter, now native on Apple Silicon.",
+   "title": "Free: Sacred Audio Mantra trance gate and NUSofting Sinnah 2.0",
+   "url": "https://www.gearnews.com/mantra-free-plugins/"
+  },
+  {
+   "cat": "plugins",
+   "date": "2026-12-04",
+   "free": true,
+   "signal": 1,
+   "source": "KVR Audio",
+   "take": "Chopped detects key and tempo, follows the project tempo and splits a sample across 16 pads in four banks, with five machine-style colour modes and drag-out of loops, chops or MIDI. The free version includes 20 chop recipes; Pro costs $39. VST3/AU on macOS 12+, VST3 on Windows.",
+   "title": "Scramble Chopped: a free auto-chop sampler with a paid Pro tier",
+   "url": "https://www.kvraudio.com/news/scramble-releases-chopped---auto-chop-sampler-free-and-pro-au-and-vst3-70369"
   },
   {
    "cat": "post",
+   "date": "2026-12-06",
    "signal": 1,
-   "auto": true,
-   "date": "2026-12-07",
-   "title": "SmallRig Cage Kit for FUJIFILM X-T6 Introduced – Three-Point Lock, HawkLock NATO Rails, Arca-Type Base",
-   "take": "Only days after FUJIFILM announced the X-T6, SmallRig has a cage for it ready for pre-order. The new cage fits the camera with a three-point lock, adds HawkLock NATO rails on the top and side, and has an Arca-type plate built into the base.",
-   "source": "CineD",
-   "url": "https://www.cined.com/smallrig-cage-kit-for-fujifilm-x-t6-introduced-three-point-lock-hawklock-nato-rails-arca-type-base/"
+   "source": "Next Best Picture",
+   "take": "The British Independent Film Awards ceremony on 6 December confirmed the winners, with Best Sound going to Mark Jenkin and Ian Wilson for Rose of Nevada; the craft results had been announced on 24 November. I See Buildings Fall Like Lightning won Best British Independent Film.",
+   "title": "BIFA 2026: Rose of Nevada's sound team takes the award home at the ceremony",
+   "url": "https://nextbestpicture.com/the-2026-british-independent-film-awards-bifa-winners/"
   },
   {
-   "cat": "industry",
+   "cat": "software",
+   "date": "2026-12-04",
    "signal": 1,
-   "auto": true,
-   "date": "2026-12-05",
-   "title": "Global Music Publishing Revenue Topped $12 Billion in 2025 — With 10.4% Growth for Indie Publishers, IMPF Report Shows",
-   "take": "Global music publishing revenue increased by 11.3% year over year (YoY) to approach $12.4 billion in 2025, when indie publishers achieved 10.4% YoY revenue growth despite experiencing a small market-share decrease.",
-   "source": "Digital Music News",
-   "url": "https://www.digitalmusicnews.com/2026/12/04/global-music-publishing-revenue-2025/"
-  },
-  {
-   "cat": "live",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-12-07",
-   "title": "FCC Announces Fee Increases",
-   "take": "Fees up nearly 25% since 2021",
-   "source": "TV Technology",
-   "url": "https://www.tvtechnology.com/regulatory-legal/fcc/fcc-announces-fee-increases"
-  },
-  {
-   "cat": "instruments",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-12-07",
-   "title": "Analog Mixing & Mastering From Start To Finish : Studio 478 shows the full process",
-   "take": "Here we have a rundown of the process of mixing and mastering music with <a href=\"https://www.youtube.com/@_stud...",
-   "source": "Sonicstate",
-   "url": "https://sonicstate.com/news/2026/12/07/analog-mixing-mastering-from-start-to-finish/"
-  },
-  {
-   "cat": "instruments",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-12-07",
-   "title": "KORG SQ-1 mkII: Back in Black With New Functionality",
-   "take": "KORG’s workhorse hardware sequencer returns as SQ-1 mkII, bolstered with transpose, custom scales, USB-C connectivity and MIDI in.",
-   "source": "Gearnews",
-   "url": "https://www.gearnews.com/korg-sq-1-mkii-synth/"
+   "source": "Newsshooter",
+   "take": "Hedge's new app indexes media across local and network drives, reads camera and recorder metadata and lets you edit scene and take fields. It costs $179 for one activation, then $119 a year, with a 10-day trial. The article does not say how it handles standalone audio files or sound reports.",
+   "title": "Hedge Canopy: a media manager for footage across drives, in early access",
+   "url": "https://www.newsshooter.com/2026/12/04/hedge-canopy/"
   }
  ],
- "craft": {
-  "body": "The Gorillaz dropouts were found by recording the RF picture over time, not by staring at a scan during soundcheck. Interference between IEM and mic transmitters often appears only at one stage position or one moment in the show, when packs and transmitters line up. Start every show with your scanner or coordination software logging, and note cue times when you hear a problem, so you can line them up afterwards.\n\nKeep IEM transmitters and their antennas well away from mic receive antennas, and treat the IEM bands as part of the coordination, not something you add at the end. When a problem appears, change one thing at a time and keep the log running so you can prove the fix.",
-  "title": "Log your RF before you chase it"
- }
+ "key": "2026-12-07",
+ "label": "Mon 7 Dec 2026",
+ "lead": "A quiet weekend, so today's brief leans on craft and monitoring. A broadcast sound engineer sets out why presenters holding clip-on lavs like handhelds damages tone, adds handling noise and risks RF dropouts, and two new monitor lines arrived: Electro-Voice's first studio nearfields with a hybrid FIR/IIR crossover, and IK's tiny iLoud Micro Monitor 2 with room correction stored in the speaker. A US judge kept the reggaeton 'Fish Market' case limited to actual sampling, not the rhythm itself, and the awards season started naming sound teams, production mixers included.",
+ "period": "day",
+ "radar": [
+  {
+   "date": "2026-12-09",
+   "note": "Check that client releases are not misflagged; keep provenance notes ready.",
+   "title": "Tidal begins removing fully AI-generated tracks",
+   "url": "https://www.production-expert.com/production-expert-1/youtube-latest-to-take-aim-at-ai-generated-music"
+  },
+  {
+   "date": "2026-12-10",
+   "note": "Nominees include GTA VI, Resident Evil Requiem and Control Resonant.",
+   "title": "The Game Awards, including Best Audio Design",
+   "url": "https://gameinformer.com/2026/11/17/here-are-the-nominees-for-the-game-awards-2026"
+  },
+  {
+   "date": "2026-12-13",
+   "note": "The launch discount on the full and Pro versions runs to 13 December (Japan time).",
+   "title": "Mixsphere launch pricing ends",
+   "url": "https://www.kvraudio.com/news/rawl-releases-mixsphere-plugin-vst3-au-and-aax-70359"
+  },
+  {
+   "note": "The 191st ASA meeting usually brings a batch of acoustics and hearing research releases.",
+   "title": "Acoustical Society of America meeting in Baltimore",
+   "url": "https://acoustics.org/sound-waves-can-remotely-3dprint-inside-the-body/",
+   "when": "Mid-December"
+  }
+ ],
+ "range": "4–7 Dec 2026"
 }

@@ -1,319 +1,258 @@
 {
- "period": "day",
- "key": "2026-11-13",
- "label": "Fri 13 Nov 2026",
- "range": "11 Nov – 13 Nov 2026",
- "generated": "2026-11-13T14:10:47+01:00",
- "auto": true,
- "headline": "Today's sound headlines",
- "lead": "30 new stories from 16 sound and audio news sources over the last 48 hours, including Sound On Sound, Production Expert, ProSoundWeb, FOH, TPi and 11 more. This edition is assembled automatically from the outlets' own feeds: titles and summaries are theirs, sorted into sections. Open a story for the full article.",
+ "craft": {
+  "body": "Built-in correction like Audient's RoomTune makes it tempting to plug in, measure and trust the new curve. Correction EQ can only cut peaks well. It cannot fill a null caused by a reflection cancelling the direct sound, and it does not shorten bass decay.\n\nSo work in order. First move the speakers and the listening position to fix the worst dips, keeping the distances to the front and side walls different and staying off the room's halfway points. Then add whatever bass trapping you can. Only then measure and correct, keep the correction curve gentle, and always compare with it switched off on references you know well.",
+  "title": "Move the speakers before you correct the room"
+ },
+ "generated": "2026-11-13T07:20:00+01:00",
+ "headline": "Converters that fold instead of clip",
  "items": [
   {
-   "cat": "plugins",
-   "signal": 2,
-   "auto": true,
-   "date": "2026-11-13",
-   "title": "Studio Subscription Cost Tracker for Audio Pros - Find Out How Much You Are Spending",
-   "take": "Our calculator totals your DAW, plugin and cloud subscriptions in one place. See your true monthly and yearly spend.",
-   "source": "Production Expert",
-   "url": "https://www.production-expert.com/production-expert-1/what-does-your-studio-software-really-cost"
-  },
-  {
-   "cat": "live",
-   "signal": 2,
-   "auto": true,
-   "date": "2026-11-13",
-   "title": "HLabs reveal the CL089",
-   "take": "HLabs' new CL089 module recreates the PWM compressor found in the iconic Studer 089 console, and joins their Studer 169-based preamp and EQ offerings.",
-   "source": "Sound On Sound",
-   "url": "https://www.soundonsound.com/news/hlabs-reveal-cl089"
-  },
-  {
-   "cat": "live",
-   "signal": 2,
-   "auto": true,
+   "cat": "gear",
    "date": "2026-11-12",
-   "title": "Shure Wireless Deployed For 2026 MTV Video Music Awards In Los Angeles",
-   "take": "Axient Digital systems handled the production’s microphone channels while PSM 1000 systems provided performers with in-ear monitoring.",
-   "source": "ProSoundWeb",
-   "url": "https://www.prosoundweb.com/shure-wireless-deployed-for-2026-mtv-video-music-awards-in-los-angeles/"
+   "deep": "In this price range, room correction has usually meant a separate box or software on the computer (Sonarworks, IK ARC). Audient runs RoomTune on the interface's own DSP. So the correction applies to everything that comes out of the monitor outputs, whichever app is playing: a DAW, a browser review link or a client's video call. RoomTune comes free with every model. The RM1 measurement mic is bundled with the iD2+ and iD4+, or costs £39.99 on its own. At launch it corrects stereo speakers only. Headphone correction is promised as a free update later.\n\nThe limits are the usual ones. EQ correction can tame peaks from room modes, but it cannot fill nulls caused by speaker-boundary cancellation, and it does nothing about decay time. The iD4+ also has two balanced inserts and four cue mixes, which makes it a serious option as a small location or overdub rig. Audient has not published the correction filter type or latency figures. Measure before and after with REW rather than trusting the curve on screen.",
+   "signal": 3,
+   "source": "MusicRadar",
+   "take": "Audient replaced its iD desktop line with four models: iD1, iD2, iD2+ and iD4+. All of them have 75 dB of preamp gain, 32-bit conversion quoted at 128 dB dynamic range, sample rates up to 192 kHz and USB-C bus power. They also run zero-latency EQ, compression and reverb onboard, plus RoomTune monitor correction. The iD4+ (20 in, 24 out, four preamps, 16 channels of ADAT) costs £499 / €549. The iD2 starts at £229 / €249, and the iD1 follows in early 2027.",
+   "title": "Audient's new iD interfaces put room correction and DSP effects in the box",
+   "todo": "If you buy one for a mobile rig, fix the worst SBIR problems by moving the speakers first, then run RoomTune, and A/B with correction bypassed on known reference tracks.",
+   "url": "https://www.musicradar.com/music-tech/this-isnt-a-spec-refresh-its-a-completely-new-technology-platform-audient-launches-next-generation-of-id-audio-interfaces-with-onboard-dsp-and-built-in-monitor-correction"
   },
   {
-   "cat": "plugins",
-   "signal": 2,
-   "auto": true,
-   "date": "2026-11-13",
-   "title": "Hainbach & AudioThing: Seconds : 48-band spectral sound design effect out now",
-   "take": "Hainbach and Audiothing are back with another plugin - <a hr...",
-   "source": "Sonicstate",
-   "url": "https://sonicstate.com/news/2026/11/13/hainbach-audiothing-seconds-/"
+   "breakthrough": true,
+   "cat": "science",
+   "date": "2026-11-11",
+   "deep": "Every converter since the early days of PCM has had a hard ceiling. Exceed it and the waveform is flattened, and declipping software can only guess what was lost. The Unlimited Sensing Framework changes how the signal is captured. A folding circuit maps any voltage back into the converter's range, like a counter that wraps around. Because audio changes smoothly between closely spaced samples, the jumps that wrapping creates can be detected and undone in software. That recovers the full waveform.\n\nThe figures are early. The reported 18 dB is measured against a 6-bit converter, not a 24-bit studio ADC. Public summaries do not state the sample rate, the oversampling ratio or the test conditions. Recovery generally relies on oversampling, so expect a trade against sample rate or bandwidth. Nothing here ships yet.\n\nIf the idea scales, it targets the problem field and live recordists hedge against with dual-gain preamps and 32-bit float recorders: the unexpected transient that the safety track also misses. It is worth following, not buying into.",
+   "signal": 3,
+   "source": "Xenospectrum (Imperial College London research)",
+   "take": "Researchers at Imperial College London (Ruiming Guo, Yuliang Zhu and Ayush Bhandari) describe USF-Audio in IEEE Transactions on Audio, Speech and Language Processing. A modulo stage wraps the input before the converter, so overloads fold back into range instead of clipping, and an algorithm unfolds them afterwards. A 6-bit prototype built from off-the-shelf parts gained at least 18 dB of dynamic range, about eight times the amplitude range. A listening test used 52 participants.",
+   "title": "Imperial's 'unlimited sensing' converter folds loud peaks instead of clipping them",
+   "url": "https://xenospectrum.com/usf-audio-modulo-wrapping-adc/"
   },
   {
-   "cat": "industry",
-   "signal": 2,
-   "auto": true,
-   "date": "2026-11-13",
-   "title": "Disguise joins the Yamaha group",
-   "take": "Yamaha Corporation has announced that it has decided to acquire Disguise. The acquisition brings together Yamaha’s heritage in music and Disguise’s leadership in visual technology, creating one partner for ambitious venues, attractions, and live events.",
-   "source": "TPi",
-   "url": "https://www.tpimagazine.com/disguise-joins-the-yamaha-group/"
-  },
-  {
-   "cat": "plugins",
-   "signal": 2,
-   "auto": true,
-   "date": "2026-11-13",
-   "title": "DZTL8 releases Merg, a FREE stereo-to-mono plugin for macOS and Windows",
-   "take": "DZTL8 has released Merg, a free stereo-to-mono utility plugin for macOS and Windows that lets you adjust how much of each channel makes it into the mono mix.",
-   "source": "Bedroom Producers Blog",
-   "url": "https://bedroomproducersblog.com/2026/11/13/dztl8-merg/",
-   "free": true
+   "cat": "ai",
+   "date": "2026-11-12",
+   "deep": "Both figures are simply works multiplied by $150,000, the US statutory maximum for wilful infringement. So the headline numbers are a ceiling, not a likely award. What matters is the direction. Each amendment adds more catalogue, and the claims now cover a lyrics model as well as a music generator.\n\nFor a working engineer, the practical exposure is downstream. If generated material ends up in a cue, a jingle or a sound-design layer you deliver, the client's licence terms and indemnities decide who carries the risk if these cases go against the platforms. Most standard AI-tool terms push that risk onto the user. US statutory damages also depend on the work being registered on time, which is one reason the copyright office's new fees (below) matter to rights holders.",
+   "signal": 3,
+   "source": "Digital Music News",
+   "take": "Publisher Reservoir filed amended complaints on 11 November in the two suits it brought on 22 October. Against Suno, the number of works rises from 1,050 to 1,368, which means up to $205.2 million in statutory damages. Against Anthropic, it rises from 853 to 1,143 works and $171.5 million, with claims that lyrics were reproduced word for word. With the DMCA claims added, the total sought tops $445 million.",
+   "title": "Reservoir raises its claims against Suno and Anthropic to more than $445 million",
+   "todo": "Add a line to your delivery notes or contract saying which AI tools, if any, generated material in the deliverable, and get the client's written approval for their use.",
+   "url": "https://www.digitalmusicnews.com/2026/11/12/reservoir-suno-lawsuit-anthropic-amended/"
   },
   {
    "cat": "gear",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-11-13",
-   "title": "Drum Replacement Tools: New Sound, Same Feel",
-   "take": "We check out some essential drum replacement tools that can save the day when you're working with recordings captured in less-than-ideal spaces.",
-   "source": "Gearnews",
-   "url": "https://www.gearnews.com/drum-replacement-tools-studio/"
+   "date": "2026-11-12",
+   "deep": "PWM compressors switch the signal on and off at a rate far above the audio band, and the duty cycle sets the gain. Done well, they are very clean and fast, with none of the colour of an optical or FET gain cell. That is why broadcast consoles used them. Few have been cloned. Most 500 Series compressors copy VCA, FET or opto designs.\n\nThe 120 Hz sidechain filter and stereo linking point to bus or two-track use. Because the op-amp is socketed, you can swap it for any 2520-format part to change the output character. Wait for measurements and a price before assuming it is a cheaper route to clean bus control than a VCA unit.",
+   "signal": 2,
+   "source": "ProSoundWeb",
+   "take": "HLABS has released a 500-format compressor based on the pulse-width-modulation gain cell in the Studer 089 broadcast console. It has ratios of 1.5:1, 2:1, 5:1 and limit, five release settings including auto, a slow-attack mode, a 120 Hz sidechain high-pass filter and stereo 'Tandem' linking. The output uses a socketed H101 discrete op-amp feeding a Lundahl LL1588 transformer. No price or ship date has been published.",
+   "title": "HLABS CL089 brings the Studer 089's PWM compressor to 500 Series",
+   "url": "https://www.prosoundweb.com/hlabs-introduces-new-cl089-pwm-compressor-for-500-series/"
   },
   {
-   "cat": "post",
-   "signal": 1,
-   "auto": true,
+   "cat": "science",
    "date": "2026-11-12",
-   "title": "Funktion-One Commended at the 2026 AV Awards",
-   "take": "At the 2026 AV Awards, Funktion-One was “highly commended” in the “Venue Project of the Year” category for its work on the installation of an immersive audio system at Neushoorn, a 750-capacity live venue in Leeuwarden, Netherlands.",
-   "source": "FOH",
-   "url": "https://fohonline.com/newsroom/international-news/funktion-one-commended-at-the-2026-av-awards/"
+   "deep": "The study confirms, with standard sound-quality metrics (Zwicker loudness, sharpness, tonality, fluctuation strength), something sound designers rely on by ear. Two sounds at the same A-weighted level can be judged very differently, because dB(A) ignores spectral shape and how the sound moves over time.\n\nThis is relevant on location, where drones are now a routine noise source. A drone at a modest dB(A) reading can still ruin a take. It also matters for noise complaints and permits, which are usually written in dB(A) alone. Only the abstract is open, and it is a lab comparison with three annoyance models, not a listening panel. Treat it as support for using psychoacoustic metrics alongside dB(A), not as a new standard.",
+   "signal": 2,
+   "source": "JASA",
+   "take": "Peking University researchers compared recordings from two drone-propeller setups with sustained violin tones, all normalised to 75 dB(A) Leq. The propellers had more broadband energy and scored higher for loudness and sharpness. The violin scored higher for tonality and fluctuation strength. All three annoyance models rated the propellers as more annoying, and the authors warn against reading too much into simple metrics.",
+   "title": "JASA study: at the same dB(A), propeller noise rates as more annoying than violin tones",
+   "url": "https://pubs.aip.org/asa/jasa/article-abstract/160/5/4207/3408651/Comparative-psychoacoustic-analysis-of-drone-noise"
+  },
+  {
+   "cat": "industry",
+   "date": "2026-11-12",
+   "deep": "Since Brexit, a UK crew working in the EU, or an EU crew touring the UK, has faced carnets for equipment, varying work-permit rules, and cabotage limits on trucks moving between EU countries. Smaller tours were hit hardest, and fewer tours means fewer days for freelance FOH, monitor and system engineers on both sides.\n\nThe letter asks for a deal at the political level rather than more studies. Any change would take months to implement. Still, if the summit statement mentions touring, carnets or a cultural exemption, that is the first concrete signal since 2021.",
+   "signal": 2,
+   "source": "CMU",
+   "take": "UK Music, LIVE, the Musicians' Union and others signed a Cultural Exchange Coalition letter asking leaders to break the deadlock on touring at the UK–EU summit next week. They cite a UK government report: British artists played 21% fewer shows in Europe in 2024 than in 2019. UK music and performing arts lost £208 million in GVA and about 2,490 jobs over 2022–24. Combined losses across the UK and 20 EU states are put at about £1.04 billion.",
+   "title": "More than 300 culture groups push the UK–EU summit to fix touring rules",
+   "todo": "If you quote for UK tours, keep the carnet, transport and permit costs as separate lines so they can be adjusted if the rules change.",
+   "url": "https://completemusicupdate.com/political-leaders-should-use-uk-eu-summit-to-break-the-deadlock-over-touring-the-uk-and-the-eu-say-300-cultural-industry-groups/"
   },
   {
    "cat": "live",
-   "signal": 1,
-   "auto": true,
    "date": "2026-11-12",
-   "title": "Tegna Promotes 3 Sales Executives to President and GM",
-   "take": "Ryan Drake, Tony Motta and Angela New to lead stations in Iowa, Arizona and Virginia",
-   "source": "TV Technology",
-   "url": "https://www.tvtechnology.com/business/people/tegna-promotes-3-sales-executives-to-president-and-gm"
+   "deep": "A temporary stadium built for a residency is closer to a festival site than to a touring arena. There is no roof, the audience area is long, and neighbours are close. That puts most of the work on delay towers and on keeping the low end off the stage and out of the surrounding area. The GSL and SL-SUB are cardioid by design, and ArrayProcessing shapes the level drop over distance so the delay towers can be timed in cleanly.\n\nThe article gives no SPL limits or measurement data, so it is a reference for the approach rather than the numbers.",
+   "signal": 2,
+   "source": "FOH",
+   "take": "For 13 shows from September to mid-October, playing to more than 700,000 people at a temporary 'Shakira Stadium' in Madrid, Clair Global supplied d&b GSL main and side hangs, flown and ground-stacked SL-SUBs, KSL delay towers and D90 amplifiers, tuned with ArrayProcessing. Bill Sheppell mixed FOH and Matt 'Slag' Fradley was systems engineer. Box counts and console were not reported.",
+   "title": "Shakira's 13-show Madrid residency ran on a d&b GSL system in a purpose-built stadium",
+   "url": "https://fohonline.com/featured/shakiras-madrid-residency-heard-via-db-sl-series-system/"
+  },
+  {
+   "cat": "instruments",
+   "date": "2026-11-12",
+   "deep": "Until now, standalone MPCs could only run Akai's own instruments and effects. With an SDK, developers could bring their processors to computer-free rigs used on stage, in playback systems and for sound design on the road. SSH access also makes these units easier to script and back up.\n\nHow much this matters depends on which developers port their plugins, and on what the MPC's ARM processor can actually run. Wait for a list of supported plugins before treating an MPC as a live plugin host.",
+   "signal": 2,
+   "source": "Sonic State",
+   "take": "At ADC26 Akai showed an SDK that lets developers port VST2-style plugins to standalone first- and second-generation MPCs, with auto-generated interfaces. The same OS update adds USB mouse support, unlimited audio and plugin tracks, a Linux terminal with SSH access, CPU and voice monitoring, and screen mirroring to a computer. No release date was given.",
+   "title": "Akai opens standalone MPC hardware to third-party plugins",
+   "url": "https://sonicstate.com/news/2026/11/12/adc26-akais-new-mpc-os-opens-up-all-models/"
+  },
+  {
+   "cat": "live",
+   "date": "2026-11-11",
+   "deep": "Auracast is the broadcast mode of Bluetooth LE Audio. One transmitter can stream to any number of compatible receivers, earbuds and hearing aids, with no pairing. Theatres have mostly used it as a modern hearing loop. Here it is the main way the audience hears the show, which turns it into a design tool: every listener gets the same close, dry mix.\n\nThe open questions are latency against any acoustic sound in the room, reliability with a full house of phones, and how many hearing aids in the audience actually support it. The article gives claims, not measurements.",
+   "signal": 2,
+   "source": "Hearing Health Matters",
+   "take": "Drew Michael's 'Love Me' at New York's SoHo Playhouse, with sound design by Daniel Kluger, sends its audio over Auracast using Listen Technologies and Ampetronic's Auri system. Two broadcast channels reach headphone receivers and Auracast-capable hearing aids and cochlear implants directly. The performer's own hearing aids receive a separate feed and work as in-ears. The makers say it is the first US production to use Auracast this way. It runs until 22 November.",
+   "title": "Off-Broadway show uses Auracast as its main audio delivery, including to hearing aids",
+   "url": "https://hearinghealthmatters.org/hearing-news-watch/2026/auri-drew-michael/"
+  },
+  {
+   "cat": "live",
+   "date": "2026-11-12",
+   "deep": "Stadium PA is usually also the life-safety voice-alarm system, so it has to prove it works. Pilot-tone monitoring runs an inaudible tone through each amp channel and speaker line, and impedance checks catch a failed driver or a cut cable before match day.\n\nUsing a modified touring box in a permanent install gives intelligibility much closer to concert quality than the usual weatherproof column speakers. The job was designed in CODA's System Optimiser. Specific level or STI results were not published.",
+   "signal": 2,
+   "source": "ProSoundWeb",
+   "take": "Adlib installed more than 100 CODA APSi-Pro boxes across all four stands at the 20,000-seat stadium, with subs in selected arrays and HOPS and D5 Cube boxes in two corners. 46 LINUS6.4i amplifiers run impedance checks and pilot-tone monitoring, reported into Q-SYS. APSi-Pro is the touring APS-Pro with the flying hardware removed, to save weight and reduce the places water can get in.",
+   "title": "Burnley's Turf Moor gets a weatherised CODA APS install with live amplifier monitoring",
+   "url": "https://www.prosoundweb.com/adlib-upgrades-turf-moor-in-england-with-coda-audio/"
+  },
+  {
+   "cat": "live",
+   "date": "2026-11-11",
+   "deep": "In a very reverberant room you cannot win by pushing more level, because the reverberant field grows with it. What works is direct-to-reverberant ratio: put the energy only on the audience, and move speakers closer to listeners with delays so each seat sits nearer its source. Optimisation software that sets hard 'avoid' zones on walls and ceilings does the first part. Short, regular delay spacing does the second.\n\nLow stage volume matters too, because wedge spill excites the same room. It is a useful case study for anyone mixing in churches or historic halls.",
+   "signal": 2,
+   "source": "ProSoundWeb",
+   "take": "For summer concerts in a building with roughly 13 seconds of reverb, dBS Solutions flew two six-box Wavefront Precision arrays on 6 m towers. Eight FP12 delays went down the nave at 6 m spacing, and the dome had its own small array and sub. DISPLAY 3 coverage limits kept energy off the roof and other hard surfaces. Wedges were kept to a minimum and in-ears were encouraged.",
+   "title": "Liverpool Cathedral concerts: how Martin Audio tamed a 13-second reverb",
+   "url": "https://www.prosoundweb.com/martin-audio-helps-address-acoustic-challenges-at-liverpool-cathedral-in-england/"
+  },
+  {
+   "cat": "plugins",
+   "date": "2026-11-11",
+   "deep": "Most tape plugins model analogue machines. Early digital multitracks and DAT had a different signature: band-limiting, low-bit grit and hard ceilings rather than soft saturation. This is useful for period-correct sources in film (a late-80s or 90s scene), for lo-fi textures in sound design, and for making a clean source sit as a 'recording' inside the story.\n\nPulsar's analogue models are well regarded, so this is worth a try at no cost. Check whether it supports AAX before relying on it in Pro Tools sessions.",
+   "free": true,
+   "signal": 2,
+   "source": "Production Expert",
+   "take": "Pulsar's free DigiTape models early digital tape machines, with two algorithms (Contour and Grain) and five tape types. It includes drive with automatic gain compensation, oversampling, instance grouping and more than 20 presets. It uses no iLok; you get a licence code by filling in a form. The article does not list formats.",
+   "title": "Free: Pulsar Audio DigiTape emulates early digital tape",
+   "url": "https://www.production-expert.com/production-expert-1/pulsar-audio-releases-digitape-a-free-early-digital-tape-plugin"
+  },
+  {
+   "cat": "industry",
+   "date": "2026-11-11",
+   "signal": 1,
+   "source": "Hypebot",
+   "take": "New US Copyright Office fees took effect on 11 November. A single application rose from $45 to $55, a standard application from $65 to $85, and a GRAM album registration from $65 to $130. Electronically recording a transfer or contract rose from $95 to $215, and a termination notice from $125 to $275.",
+   "title": "US copyright registration and recordation fees rose on 11 November",
+   "todo": "If you co-own masters or compositions released in the US, register them early: US statutory damages and fee recovery generally need registration before infringement or within three months of publication.",
+   "url": "https://www.hypebot.com/us-copyright-fees-jump-nov-11-one-month-left-to-save.md"
+  },
+  {
+   "cat": "live",
+   "date": "2026-11-13",
+   "signal": 1,
+   "source": "PRONEWS",
+   "take": "At Inter BEE in Japan (18–20 November) Sennheiser will show Spectera, its wideband bidirectional WMAS system, and hold a keynote on 19 November on the state of WMAS, including its route to approval in Japan. Neumann's KH 310 II three-way monitor goes on sale on 18 November, and the KH 350 opens for pre-orders the same day.",
+   "title": "Sennheiser brings Spectera WMAS to Inter BEE; Neumann KH 310 II ships 18 November",
+   "url": "https://en.pronews.com/events/20261113141616674.html"
+  },
+  {
+   "cat": "instruments",
+   "date": "2026-11-12",
+   "signal": 1,
+   "source": "Synth Anatomy",
+   "take": "The Audrey III makes its sound with three voices of Karplus-Strong feedback synthesis instead of oscillators or samples. It has a filter, stereo tape echo, reverb and a sidechain 'pump' stage. A stereo input sends any audio into the resonators, which makes it a tool for field recordings and stems as well as playing. The design is open source.",
+   "title": "Synthux Audrey III: a €499 string-resonator synth that also processes external audio",
+   "url": "https://synthanatomy.com/2026/11/synthux-academy-audrey-iii-the-evolution-of-the-feedback-driven-synthesizer.html"
+  },
+  {
+   "cat": "instruments",
+   "date": "2026-11-12",
+   "signal": 1,
+   "source": "Gearnews",
+   "take": "Three former DIY designs now ship assembled, at €315 plus tax each, in limited numbers direct from the Greek maker. Hypnosis combines a BBD chorus/flanger, a hybrid delay and a real spring reverb. Dysphonia is a compact analogue voice. Antiphon has eight sine oscillators with their own outputs and can process external audio. All three work on the desk or in Eurorack.",
+   "title": "Dreadbox sells its Hypnosis, Dysphonia and Antiphon kits fully built",
+   "url": "https://www.gearnews.com/dreadbox-reissues-synth-journal/"
+  },
+  {
+   "cat": "plugins",
+   "date": "2026-11-12",
+   "free": true,
+   "signal": 1,
+   "source": "Bedroom Producers Blog",
+   "take": "MasterTone is a free tone EQ with a transformer-balanced output. Its low band runs from 50 to 400 Hz and its high band from 3 to 10 kHz, each with ±16 dB. An input control drives the transformer, with gain compensation. It runs as VST3, AU and AAX (including AudioSuite) on macOS, and VST3 and AAX on Windows.",
+   "title": "Free: Analog Obsession MasterTone, a two-band Baxandall EQ with AAX",
+   "url": "https://bedroomproducersblog.com/2026/11/12/analog-obsession-mastertone/"
+  },
+  {
+   "cat": "plugins",
+   "date": "2026-11-11",
+   "signal": 1,
+   "source": "KVR Audio",
+   "take": "FreqLift does upward and downward compression in two bands split by a linear-phase crossover. It adds FreqTube saturation, either emulated in software or routed through Freqport's FT1 hardware tube, plus oversampled clipping and a dry/wet mix. It costs €99, or €74.25 with the launch code FreqLift25. No end date was given for the offer.",
+   "title": "Freqport FreqLift combines two-band dynamics, tube saturation and clipping",
+   "url": "https://www.kvraudio.com/news/freqport-releases-freqlift---multiband-dynamics-tube-saturation-and-clipping-69756"
+  },
+  {
+   "cat": "industry",
+   "date": "2026-11-11",
+   "signal": 1,
+   "source": "Music Business Worldwide",
+   "take": "DistroKid users with at least one release and more than $50 in streaming income over 12 months can pay a one-time $75 to have Kobalt collect their mechanical and performance royalties, keeping 80%. There is no long-term commitment. Covers, remixes and fully AI-generated tracks are excluded. The first payment arrives about six to nine months after earnings pass $10.",
+   "title": "DistroKid launches $75 publishing administration, run by Kobalt",
+   "url": "https://www.musicbusinessworldwide.com/distrokid-launches-music-publishing-service-powered-by-kobalt/"
+  },
+  {
+   "cat": "tech",
+   "date": "2026-11-12",
+   "signal": 1,
+   "source": "Notebookcheck",
+   "take": "NTT's clip-on mic uses two MEMS capsules with its 'Magic Focus Voice' beamforming and filtering, three pickup modes, Bluetooth 5.3, IP54 protection and a claimed 15 hours of battery life. NTT says speech stays intelligible above 100 dB of ambient noise. It is on sale only in Japan, by enquiry, at ¥24,000 plus tax.",
+   "title": "NTT's 29 g SonoVo mic uses beamforming for speech above 100 dB of noise",
+   "url": "https://www.notebookcheck.net/NTT-s-tiny-microphone-is-designed-to-pick-out-speech-in-100dB-noise.1448649.0.html"
   },
   {
    "cat": "hearing",
+   "date": "2026-11-11",
    "signal": 1,
-   "auto": true,
-   "date": "2026-11-12",
-   "title": "Vybronics Introduces 4mm Coin LRA Claimed as Smallest-Diameter Haptic Motor on the Market",
-   "take": "Vybronics has launched the VG0415001W-240H to provide crisp haptic feedback for ultra-compact hearables.",
-   "source": "Hearing Review",
-   "url": "https://hearingreview.com/hearing-products/accessories/components/vybronics-introduces-4mm-coin-lra-claimed-as-smallest-diameter-haptic-motor-on-the-market"
-  },
-  {
-   "cat": "instruments",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-11-13",
-   "title": "Can't get into Berghain? Download this free warehouse techno sample pack instead",
-   "take": "Our latest SampleRadar drop is inspired by the industrial sounds of heavyweight techno",
-   "source": "MusicRadar",
-   "url": "https://www.musicradar.com/music-tech/samples/cant-get-into-berghain-download-this-free-warehouse-techno-sample-pack-instead",
-   "free": true
+   "source": "HearingTracker",
+   "take": "A double-blind, sham-controlled crossover trial in Brain Stimulation tested high-definition transcranial random-noise stimulation of the auditory cortex in adults with chronic tinnitus. It compared stimulating one side of the brain with both sides. The summary available gives no sample size or effect size, and the reviewing site rates the evidence for benefit as unclear.",
+   "title": "Tinnitus trial compares two forms of noise brain stimulation",
+   "url": "https://news.hearingtracker.com/news/4720df1e-4d99-4ab3-a6e1-d48481c01904"
   },
   {
    "cat": "software",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-11-13",
-   "title": "Nikon Z30 Wonder Lantern Mod Adds Higher Bitrates – 200 Mbps 4K, 25-Minute Slow Motion, Photo Zebras",
-   "take": "Wonder Lantern is an experimental firmware mod for the Nikon Z30 that raises bitrates to up to 200 Mbps in 4K and 108 Mbps in Full HD, extends slow-motion recording from 3 to 25 minutes and adds zebras, a date stamp and custom aspect ratios.",
-   "source": "CineD",
-   "url": "https://www.cined.com/nikon-z30-wonder-lantern-mod-adds-higher-bitrates-200-mbps-4k-25-minute-slow-motion-photo-zebras/"
-  },
-  {
-   "cat": "industry",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-11-13",
-   "title": "A Strange Kind of Blindness",
-   "take": "Jensen Huang, Arthur Schopenhauer, and all the things we risk losing. On November 12, 2026, Jensen Huang resigned as president and CEO of Nvidia, the company he co-founded in 1993 and spent thirty-three years transforming into one of the most valuable enterprises in the world.",
-   "source": "Digital Music News",
-   "url": "https://www.digitalmusicnews.com/2026/11/12/jensen-huang-strange-kind-of-blindness/"
-  },
-  {
-   "cat": "instruments",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-11-13",
-   "title": "Patchwerk Turns The M-VAVE FM-1 Into A Modular Synthesizer",
-   "take": "Patchwerk is a modular synthesizer firmware project for the M-VAVE FM-1, adding more than 80 modules, including oscillators, filters, samplers, sequencers and effects, along with a browser-based editor and emulator.… Read More Patchwerk Turns The M-VAVE FM-1 Into A Modular Synthesizer",
-   "source": "Synthtopia",
-   "url": "https://www.synthtopia.com/content/2026/11/12/patchwerk-turns-the-m-vave-fm-1-into-a-modular-synthesizer/"
-  },
-  {
-   "cat": "plugins",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-11-13",
-   "title": "Melodee: a custom MPC Sample groovebox firmware with VST support",
-   "take": "Melodee by Keremimo is a new custom firmware that turns the Akai MPC Sample into a 16-track groovebox with VST3 plugins, running from a microSD card. Yesterday, Akai took a major step toward an open [...]",
-   "source": "Synth Anatomy",
-   "url": "https://synthanatomy.com/2026/11/melodee-a-custom-mpc-sample-groovebox-firmware-with-vst-support.html"
-  },
-  {
-   "cat": "ai",
-   "signal": 1,
-   "auto": true,
    "date": "2026-11-12",
-   "title": "beatBread forms advisory board including executives from Meta and Suno",
-   "take": "Announcement follows the appointment of Andreea Gleeson as CEO of beatBread in September Source",
-   "source": "Music Business Worldwide",
-   "url": "https://www.musicbusinessworldwide.com/beatbread-forms-advisory-board-including-executives-from-meta-and-suno/"
-  },
-  {
-   "cat": "live",
    "signal": 1,
-   "auto": true,
-   "date": "2026-11-12",
-   "title": "Audient launch the iD Mk3 line-up",
-   "take": "The third-generation iD range includes four units: the iD1, iD2, iD2+ and iD4+, all of which feature a front end derived from Audient's ASP8024-HE console and boast onboard room correction.",
-   "source": "Sound On Sound",
-   "url": "https://www.soundonsound.com/news/audient-launch-id-mk3-line"
-  },
-  {
-   "cat": "gear",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-11-12",
-   "title": "Audient iD MKIII First Look 2026: RoomTune and Smart Gain",
-   "take": "The third generation of Audient’s well-loved iD audio interfaces is here. With some exclusive sweeteners that cannot be found anywhere else, here we explore iD MKIII for anyone looking for desktop audio production done better.",
    "source": "Production Expert",
-   "url": "https://www.production-expert.com/production-expert-1/audient-id-mkiii-first-look-2026-roomtune-and-smart-gain"
-  },
-  {
-   "cat": "gear",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-11-12",
-   "title": "Audient Launches New iD MK3 Audio Interface Range",
-   "take": "The four models in the series offer mic preamps with 75 dB of gain, 32-bit conversion with 128 dB of dynamic range, onboard DSP for EQ, compression and reverb, and USB-C bus power.",
-   "source": "ProSoundWeb",
-   "url": "https://www.prosoundweb.com/audient-launches-new-id-mk3-audio-interface-range/"
-  },
-  {
-   "cat": "instruments",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-11-13",
-   "title": "Sounds Of The Behringer MS-5 - 5 Minutes With : Unique routing, unusual sounds (video)",
-   "take": "Chris Black of Battery Operated Orchestra, has a new synth on the table - the Behringer MS-5 - a rem...",
-   "source": "Sonicstate",
-   "url": "https://sonicstate.com/news/2026/11/13/sounds-of-the-behringer-ms-5-5-minutes-with/"
-  },
-  {
-   "cat": "gear",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-11-13",
-   "title": "Behringer AQ64L: Open-Source Clip Launcher With 64 Pads – How Much Will it Cost?",
-   "take": "Behringer has announced the AQ64L, an AKAI APC-like clip launcher controller. It’s open source too!",
-   "source": "Gearnews",
-   "url": "https://www.gearnews.com/behringer-aq64l-synth/"
-  },
-  {
-   "cat": "live",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-11-12",
-   "title": "The Studio B&H, Riedel to Equip SMPTE Media Tech Summit",
-   "take": "B&H will design and integrate production systems, while Riedel supplies video infrastructure and comms tech",
-   "source": "TV Technology",
-   "url": "https://www.tvtechnology.com/events/the-studio-b-and-h-riedel-to-equip-smpte-media-tech-summit"
-  },
-  {
-   "cat": "live",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-11-12",
-   "title": "Jerry Harvey Audio Universal Plus",
-   "take": "Jerry Harvey Audio (JH Audio) announced Universal Plus, a new personalization program bringing many of the customization options available for JH Audio custom IEMs to its universal-fit range.",
-   "source": "FOH",
-   "url": "https://fohonline.com/blogs/new-gear/jerry-harvey-audio-universal-plus/"
-  },
-  {
-   "cat": "plugins",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-11-12",
-   "title": "Freakshow Industries releases Dicksmasher with FREE download option",
-   "take": "No Freakshow Industries release comes without a certain level of implied danger. This time, with Dicksmasher, we get an explicit warning that this weaponised distortion is “unsafe for use,” and confirmation that safety is just an illusion.",
-   "source": "Bedroom Producers Blog",
-   "url": "https://bedroomproducersblog.com/2026/11/12/freakshow-industries-dicksmasher/",
-   "free": true
-  },
-  {
-   "cat": "live",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-11-12",
-   "title": "Florence + the Machine’s Everybody Scream Tour supported by Cohesion",
-   "take": "Earlier this year, Florence + the Machine debuted the Everybody Scream tour in support of their titular 2025 album. The theatrical extravaganza, which Pitchfork named one of the most anticipated tours of the year, was replete with an ethereal folk-horror aesthetic, a cloaked quartet of dancers, and…",
-   "source": "TPi",
-   "url": "https://www.tpimagazine.com/florence-the-machines-everybody-scream-tour-supported-by-cohesion/"
-  },
-  {
-   "cat": "gear",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-11-13",
-   "title": "A rechristened Beach Boys play their first show without any of the founding members",
-   "take": "With Mike Love unable to perform, it was left to 'John Stamos and the California Sound' to fill the void",
-   "source": "MusicRadar",
-   "url": "https://www.musicradar.com/artists/bands/a-rechristened-beach-boys-play-their-first-show-without-any-of-the-founding-members-and-cancel-all-remaining-2026-dates"
-  },
-  {
-   "cat": "post",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-11-13",
-   "title": "ARRI Publishes Legacy Analog Camera Archive – ARRIFLEX 35, 16SR and 416 Manuals, Brochures and Specs Online",
-   "take": "ARRI has opened a Legacy Analog Cameras section on its website, with history, technical data and archive downloads for its film cameras from the ARRIFLEX 35 of 1937 to the ARRIFLEX 416 Plus HS of 2008.",
-   "source": "CineD",
-   "url": "https://www.cined.com/arri-publishes-legacy-analog-camera-archive-arriflex-35-16sr-and-416-manuals-brochures-and-specs-online/"
-  },
-  {
-   "cat": "industry",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-11-13",
-   "title": "Rock Isn’t Dead, It Just Has A Very Stable Floor — Takeaways From The Value of Rock Webinar",
-   "take": "Rock has been declared dead so many times that the declaration has become a tradition of its own, though the catalog deals, sold-out arenas, and streaming numbers keep refusing to flatline.",
-   "source": "Digital Music News",
-   "url": "https://www.digitalmusicnews.com/2026/11/12/the-value-of-rock-webinar-transcript/"
-  },
-  {
-   "cat": "instruments",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-11-13",
-   "title": "Konstrukt 1.2 Combines MIDI Sequencing, AUv3 Instruments And Modular Audio Routing",
-   "take": "Konstrukt combines customizable performance interfaces, MIDI processing, sequencing, sound generation, third-party plugin hosting and audio routing within a single environment.… Read More Konstrukt 1.2 Combines MIDI Sequencing, AUv3 Instruments And Modular Audio Routing",
-   "source": "Synthtopia",
-   "url": "https://www.synthtopia.com/content/2026/11/12/konstrukt-1-2-combines-midi-sequencing-auv3-instruments-and-modular-audio-routing/"
-  },
-  {
-   "cat": "ai",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-11-12",
-   "title": "NVIDIA’s venture arm asks court to block UMG and Sony’s demand for testimony in Suno lawsuit, calling itself a ‘passive minority investor’",
-   "take": "NVentures says it has already handed the labels 6,324 documents running to 28,194 pages. Source",
-   "source": "Music Business Worldwide",
-   "url": "https://www.musicbusinessworldwide.com/nvidias-venture-arm-asks-court-to-block-umg-and-sonys-demand-for-testimony-in-suno-lawsuit-calling-itself-a-passive-minority-investor/"
+   "take": "In an opinion piece, Production Expert says the open-source Pro Tools clone it tried cannot open Pro Tools sessions, run AAX plugins or work with EUCON controllers. It also reports that Audio Damage found two near-copies of its AD-202 plugin within two weeks of launch. The verdict: if you object to subscription pricing, switch to another DAW such as Ardour rather than use a clone.",
+   "title": "Production Expert tests an open-source Pro Tools clone and finds it can't swap sessions",
+   "url": "https://www.production-expert.com/production-expert-1/why-cloning-pro-tools-is-not-a-protest-our-verdict"
   }
  ],
- "craft": {
-  "body": "Today's tinnitus trial is a reminder that hearing problems are treatable, but only if someone measures them. A baseline audiogram, done when your ears feel fine, gives you and any future audiologist something to compare against. Book it after a quiet day, not the morning after a show, or you will measure temporary threshold shift instead of your real hearing.\n\nKeep a copy of the result with your work records and repeat it every year or two. If a ringing lasts more than a day after a job, or one ear starts to sound duller than the other, go back early. Changes caught soon are easier to manage, and your ears are the one tool you cannot replace.",
-  "title": "Get a baseline audiogram before you need one"
- }
+ "key": "2026-11-13",
+ "label": "Fri 13 Nov 2026",
+ "lead": "Imperial College researchers showed an audio converter that folds overloads back into range and unfolds them in software, a new approach to clipping, though still only a 6-bit prototype. Audient's new iD interfaces put monitor correction and zero-latency effects inside desktop units from €249. Reservoir raised its claims against Suno and Anthropic to more than $445 million. In live sound, more than 300 groups asked next week's UK–EU summit to fix touring rules, and a New York show used Auracast to deliver its audio straight to hearing aids.",
+ "period": "day",
+ "radar": [
+  {
+   "date": "2026-11-18",
+   "note": "Sennheiser's WMAS keynote is on 19 November, and KH 350 pre-orders open on 18 November.",
+   "title": "Inter BEE opens; Neumann KH 310 II on sale",
+   "url": "https://en.pronews.com/events/20261113141616674.html"
+  },
+  {
+   "note": "Watch the joint statement for any mention of touring, carnets or a cultural exemption.",
+   "title": "UK–EU summit",
+   "url": "https://completemusicupdate.com/political-leaders-should-use-uk-eu-summit-to-break-the-deadlock-over-touring-the-uk-and-the-eu-say-300-cultural-industry-groups/",
+   "when": "Next week"
+  },
+  {
+   "date": "2026-11-22",
+   "note": "Last chance to hear a show whose main audio delivery is Auracast, if you are in New York.",
+   "title": "'Love Me' Auracast run ends",
+   "url": "https://hearinghealthmatters.org/hearing-news-watch/2026/auri-drew-michael/"
+  },
+  {
+   "note": "Audient's entry model, the iD1, follows the three larger iD models, which are on sale now.",
+   "title": "Audient iD1 ships",
+   "url": "https://audient.com/news/2026/11/12/id-desktop-launch/",
+   "when": "Early 2027"
+  }
+ ],
+ "range": "11–13 Nov 2026"
 }

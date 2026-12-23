@@ -1,322 +1,278 @@
 {
- "period": "day",
- "key": "2026-12-22",
- "label": "Tue 22 Dec 2026",
- "range": "20 Dec – 22 Dec 2026",
- "generated": "2026-12-22T13:46:02+01:00",
- "auto": true,
- "headline": "Today's sound headlines",
- "lead": "30 new stories from 13 sound and audio news sources over the last 48 hours, including Sound On Sound, Production Expert, ProSoundWeb, FOH, TV Technology and 8 more. This edition is assembled automatically from the outlets' own feeds: titles and summaries are theirs, sorted into sections. Open a story for the full article.",
+ "craft": {
+  "body": "Today's suits against Jovani and DSW show that labels now go after brands for music in social posts, including tracks taken from a platform's own library. An in-app licence usually covers personal use, not advertising, and the creator or editor is rarely the one who checks.\n\nBefore you mix branded content, ask who licensed the music and for which uses. Write the answer into your quote or delivery note. If the client uses a temp track, keep it labelled TEMP in the session and the file name, so it can't be uploaded by accident. Keeping a short paper trail costs you a minute; leaving it out can drag you into someone else's dispute.",
+  "title": "Put music clearance in writing before you mix"
+ },
+ "generated": "2026-12-22T07:10:00+01:00",
+ "headline": "A publisher takes AI to court",
  "items": [
   {
-   "cat": "post",
-   "signal": 2,
-   "auto": true,
-   "date": "2026-12-22",
-   "title": "Audio Pros' Products Of 2026: Monitors, Reverb, Immersive FX",
-   "take": "Naming their standout audio products from 2026, the Experts’ perfect picks once again present an enormous range of audio items.",
-   "source": "Production Expert",
-   "url": "https://www.production-expert.com/production-expert-1/audio-pros-products-of-2026-monitors-reverb-immersive-fx"
-  },
-  {
-   "cat": "gear",
-   "signal": 2,
-   "auto": true,
-   "date": "2026-12-22",
-   "title": "Panorama Labs release Panomatrix",
-   "take": "Panomatrix is centred around a processing matrix that allows users to apply dynamics and saturation processing to both the Mid and Sides element of a stereo signal, as well as its transient and sustain components.",
-   "source": "Sound On Sound",
-   "url": "https://www.soundonsound.com/news/panorama-labs-release-panomatrix"
-  },
-  {
-   "cat": "science",
-   "signal": 2,
-   "auto": true,
-   "date": "2026-12-21",
-   "title": "Pan Acoustics Delivers At Teaching & Events Space At Brunel University In West London",
-   "take": "150-capacity room at the Michael Stirling building equipped with Pan Beam PB08-D loudspeakers in support of applications such as staff and student briefings, applicant presentations, guest talks, and employer workshops.",
-   "source": "ProSoundWeb",
-   "url": "https://www.prosoundweb.com/pan-acoustics-delivers-at-teaching-events-space-brunel-university-in-west-london/"
-  },
-  {
-   "cat": "instruments",
-   "signal": 2,
-   "auto": true,
-   "date": "2026-12-22",
-   "title": "Terra - A New Kind of Drum Synth : Neutone distil hundreds of hits into continuous maps",
-   "take": "Neutone are based in Japan, and have been on the cutting edge of music te...",
-   "source": "Sonicstate",
-   "url": "https://sonicstate.com/news/2026/12/22/terra-a-new-kind-of-drum-synth/"
-  },
-  {
-   "cat": "software",
-   "signal": 2,
-   "auto": true,
-   "date": "2026-12-22",
-   "title": "1010music bento – New Beta Firmware Brings Further Enhancements",
-   "take": "The bento just keeps on growing as a new beta firmware adds more features to make this already powerful unit even more so!",
-   "source": "Gearnews",
-   "url": "https://www.gearnews.com/1010music-bento-synths/"
-  },
-  {
-   "cat": "live",
-   "signal": 2,
-   "auto": true,
-   "date": "2026-12-22",
-   "title": "Dante Multicast Explained",
-   "take": "In his Nov. 2026 “On the Digital Edge” column, Steve La Cerra offered some tips for improving the performance of a Dante network. Part of that discussion was using unicast vs. multicast for data traffic management. With his Dec. 2026 column, he takes a closer look at those two options.",
-   "source": "FOH",
-   "url": "https://fohonline.com/blogs/tip-of-the-week/dante-multicast-explained-2/"
-  },
-  {
-   "cat": "live",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-12-21",
-   "title": "PR Veteran Jim Weiss Retires from Scripps",
-   "take": "Former Turner Broadcasting, AMC spokesman to shift to consulting projects",
-   "source": "TV Technology",
-   "url": "https://www.tvtechnology.com/business/people/pr-veteran-jim-weiss-retires-from-scripps"
-  },
-  {
    "cat": "ai",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-12-21",
-   "title": "ClearCast Introduces AI-Powered Listening Aids Designed to Isolate Human Speech",
-   "take": "Chicago-based ClearCast has launched a line of FDA-registered, AI-powered listening aids designed to isolate human speech and suppress background noise in challenging acoustic environments. Available in behind-the-ear and neckband form factors, the devices are meant to be worn only when needed.",
-   "source": "Hearing Review",
-   "url": "https://hearingreview.com/hearing-products/amplification/assistive-devices/clearcast-introduces-ai-powered-listening-aids-designed-to-isolate-human-speech"
-  },
-  {
-   "cat": "software",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-12-21",
-   "title": "Free BLEASS Spectral Gate on Mac, Windows, Linux, and iOS",
-   "take": "The beautifully designed lineup from BLEASS, across desktop and mobile, continues to blossom. Today, you can grab a free spectral gate -- band-by-band transformation of an input signal. It's out now as a VST3, AU, and AAX plug-in, with iOS on its way soon (nudge, nudge, Apple App Store).",
-   "source": "CDM",
-   "url": "https://cdm.link/free-bleass-spectral-gate/",
-   "free": true
-  },
-  {
-   "cat": "instruments",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-12-21",
-   "title": "Build a guitar rig around your NAM captures with Aurora DSP DriveThru FREE",
-   "take": "DriveThru FREE is Aurora DSP’s new modular guitar and bass rig. Don’t let the price at the top of the product page confuse you. That’s the price for DriveThru PRO, but it took me a few moments to realize there’s a fully functional version at the bottom of the same page.",
-   "source": "Bedroom Producers Blog",
-   "url": "https://bedroomproducersblog.com/2026/12/21/aurora-drivethru-free/",
-   "free": true
-  },
-  {
-   "cat": "post",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-12-22",
-   "title": "Sony Drops Tamron Takeover Bid – Lens Maker Stays Independent",
-   "take": "Sony has withdrawn its proposal to buy Tamron and turn the Japanese lens maker into a wholly owned subsidiary. Tamron stays an independent company that builds lenses for Sony, Nikon, Canon, and FUJIFILM cameras, while Sony remains one of its biggest shareholders with roughly 15%.",
-   "source": "CineD",
-   "url": "https://www.cined.com/sony-drops-tamron-takeover-bid-lens-maker-stays-independent/"
-  },
-  {
-   "cat": "gear",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-12-22",
-   "title": "How Neil Young created his biggest hit – with love in his heart and an ache in his back",
-   "take": "“Two passes, and it was finished. It took less than two hours to record that song”",
-   "source": "MusicRadar",
-   "url": "https://www.musicradar.com/artists/best-of-2026-neil-sat-in-the-control-room-and-played-it-we-looked-at-each-other-and-we-both-knew-it-was-a-number-one-record-it-was-incredible-how-neil-young-created-his-biggest-hit-with-love-in-his-heart-and-an-ache-in-his-back-clone"
-  },
-  {
-   "cat": "instruments",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-12-22",
-   "title": "CLOCKstep:MULTI 2.0 Adds Assisted Beat Matching For MIDI And Eurorack",
-   "take": "JMK Music Pedals’ CLOCKstep:MULTI is a hardware hub for synchronizing DAWs, MIDI instruments and Eurorack gear. Version 2.0 adds Tempo Match and improved tools for following live drummers.… Read More CLOCKstep:MULTI 2.0 Adds Assisted Beat Matching For MIDI And Eurorack",
-   "source": "Synthtopia",
-   "url": "https://www.synthtopia.com/content/2026/12/21/clockstepmulti-2-0-adds-assisted-beat-matching-for-midi-and-eurorack/"
+   "date": "2026-12-20",
+   "deep": "Most AI music suits so far have come from the majors and their trade bodies. Wise is a large independent publisher, and its complaints go beyond training on its catalogue. It alleges the use of pirated material, scraping and stream rippers, and that metadata was stripped to hide what was used. Against Suno it also claims that lyric prompts were passed to third-party models, including Claude through Amazon Bedrock, with artist names added to steer the style.\n\nThese are allegations, and neither defendant had responded in the coverage. Digital Music News counts this as the 18th copyright suit against Anthropic. The number of works at issue is not stated.\n\nThe copyright-management-information claim matters to anyone who handles masters and stems. Embedded ISRC, ISWC, composer and publisher fields are what such claims rest on, and they are often lost in conversion, bouncing and delivery.",
+   "signal": 3,
+   "source": "Digital Music News",
+   "take": "Wise Music Group has filed two suits in the Northern District of California, one against Suno and one against Anthropic. It claims willful copyright infringement, DMCA circumvention and removal of copyright management information. It seeks $547.6 million from Suno and $492.2 million from Anthropic in statutory damages, and demands a jury trial in both cases.",
+   "title": "Wise Music Group sues Suno and Anthropic for about $1.04 billion",
+   "todo": "Check that your bounce and delivery templates keep BWF/iXML and ID3 rights fields, rather than writing files without them.",
+   "url": "https://www.digitalmusicnews.com/2026/12/20/wise-music-group-suno-anthropic-lawsuit/"
   },
   {
    "cat": "live",
-   "signal": 1,
-   "auto": true,
    "date": "2026-12-21",
-   "title": "Vienna Symphonic Library Announces New Lyrics Choir – Tenors",
-   "take": "First release in a planned four-part collection is a sample-based choir instrument that allows users to enter lyrics and perform them in English, German or Latin.",
+   "deep": "Until now, immersive live mixes were mostly built in the venue during rehearsal time, or on headphones with L-ISA Studio. L-ISA Studio was launched in 2021 and runs up to 96 objects on a laptop with head-tracked binaural monitoring. The network turns that preparation into a listed, certified service: members appear in a worldwide directory and can host workshops and client playback sessions.\n\nThe article names only five of the six founding members: DASDUR (Berlin), Intelligence Audio (Bayonne, an 18.1.5 room), MixLab360 (Le Mans), the Puy du Fou creation studio and Delacroix Studio (Paris/London). It gives no cost to join and no details of certification.\n\nThe entry criteria are modest. A 5+4 loudspeaker layout is within reach of many 7.1 or Atmos-capable post rooms, so a studio that already mixes film could offer show and installation pre-mixing.",
+   "signal": 3,
    "source": "ProSoundWeb",
-   "url": "https://www.prosoundweb.com/vienna-symphonic-library-announces-new-lyrics-choir-tenors/"
+   "take": "The L-ISA Creative Studio network certifies rooms where immersive content for venues can be composed, mixed and approved before it reaches the PA. A member room needs at least five frontal channels and four surrounds, L-ISA processing, and at least one certified L-ISA engineer. Six founding members are in France, Germany, the UK and the US, including DASDUR in Berlin.",
+   "title": "L-Acoustics launches a certified network of L-ISA studios",
+   "todo": "If your room already runs 7.1 or more, ask L-Acoustics what the L-ISA engineer certification and network membership cost.",
+   "url": "https://www.prosoundweb.com/l-acoustics-launches-creative-studio-network/"
   },
   {
-   "cat": "software",
-   "signal": 1,
-   "auto": true,
+   "cat": "plugins",
    "date": "2026-12-21",
-   "title": "Sound Radix MuteØmatic Studio: Talkback And Cue Mix Routing In Your DAW",
-   "take": "Offering a complete studio communication system for your DAW, MuteØmatic Studio sets out to turbo-boost talkback for smoother sessions. Here we load it into our session to explore what exactly what it can do for better communication for everyone in the studio.",
-   "source": "Production Expert",
-   "url": "https://www.production-expert.com/production-expert-1/sound-radix-mutematic-studio-talkback-and-cue-mix-routing-in-your-daw"
+   "deep": "Resonance suppressors work like a dynamic EQ with many bands. They compare the spectrum to a smoothed target and attenuate only the bands that stick out at that moment. Curves Equator lets you learn that target from the material, which tends to work better on dialogue and vocals than a fixed curve.\n\nThe sidechain mode cuts matching frequencies on a bed or guitar bus when the voice is present, and a Rider switch lets them come back between phrases. This is useful for keeping VO clear over music without broadband ducking.\n\nThe main limit is the usual one for this kind of processor: if pushed hard it thins out the sound and blurs transients, so use the audition button to listen to what it removes. The offer ends after tomorrow.",
+   "free": true,
+   "signal": 3,
+   "source": "Bedroom Producers Blog",
+   "take": "Waves' resonance suppressor, normally $79, is free on 21, 22 and 23 December. A Learn function analyses the material and builds a threshold curve, and one main control pulls down peaks above it. It also works with a sidechain, and the zero-latency Curves Equator Live is included. VST3 and AAX on Windows and macOS, AU on Mac; it needs a Waves account and Waves Central.",
+   "title": "Waves Curves Equator is free until 23 December",
+   "todo": "Claim it today, then try the Live version on a harsh lav track to check how it compares to your usual de-esser or dynamic EQ.",
+   "url": "https://bedroomproducersblog.com/2026/12/21/waves-79-curves-equator-free/"
   },
   {
-   "cat": "gear",
-   "signal": 1,
-   "auto": true,
+   "breakthrough": true,
+   "cat": "science",
    "date": "2026-12-21",
-   "title": "Out of the Box Audio reveal the Stereo Program Tube Equalizer",
-   "take": "Out of the Box Audio's new Pultec-inspired outboard boasts stereo operation and full DAW recall.",
-   "source": "Sound On Sound",
-   "url": "https://www.soundonsound.com/news/out-box-audio-reveal-stereo-program-tube-equalizer"
-  },
-  {
-   "cat": "instruments",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-12-22",
-   "title": "New Music Cartridge for Game Boy : Designed in Tokyo for GBC & DMG models",
-   "take": "A new kickstarte...",
-   "source": "Sonicstate",
-   "url": "https://sonicstate.com/news/2026/12/22/music-cartridge-for-game-boy/"
-  },
-  {
-   "cat": "live",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-12-22",
-   "title": "Legendary FOH Engineer Buford Jones Publishes Autobiography",
-   "take": "Buford Jones, the award-winning FOH engineer and educator has released his autobiography, “Mama Bakes the Cake and I Serve It: Fifty Years Behind the Console with Rock and Roll's Greatest Artists.\"",
-   "source": "FOH",
-   "url": "https://fohonline.com/blogs/new-gear/legendary-foh-engineer-buford-jones-publishes-biography/"
-  },
-  {
-   "cat": "instruments",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-12-22",
-   "title": "Acustica Audio BOY-8: Eight Huge Voices of Pinstripe Power",
-   "take": "Acustica Audio is back with another software synthesizer emulation, this time taking on the big Oberheim polys with BOY-8.",
-   "source": "Gearnews",
-   "url": "https://www.gearnews.com/acustica-audio-boy-8-synth/"
-  },
-  {
-   "cat": "live",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-12-21",
-   "title": "Samba Names Arthur Stein as CFO",
-   "take": "15-year B2B tech finance veteran tasked with accelerating viewing data provider’s growth",
-   "source": "TV Technology",
-   "url": "https://www.tvtechnology.com/business/people/samba-names-arthur-stein-as-cfo"
+   "deep": "Most auditory models predict a single answer, such as a direction or a pitch. This work, led by Lakshmi Govindarajan with Josh McDermott, trains models to estimate a full probability distribution, using an idea first proposed in the 1990s. A wider distribution means the stimulus is more ambiguous. Betting with real money made participants report how confident they were, not just what they heard.\n\nThe tasks were simple lab tasks with single sounds. The team says multiple sources, attention, speech, noise and hearing impairment come next, so links to real listening conditions or hearing loss are not shown yet. MIT's write-up gives no participant numbers.\n\nFor spatial audio work, a model of when a listener's localisation is uncertain, for example at front/back confusions or elevation, could help predict where binaural or object rendering will fail. It also gives listening tests a more careful way to read confidence ratings.",
+   "signal": 2,
+   "source": "MIT News",
+   "take": "Researchers at MIT trained neural networks to output a range of possible answers, not one best guess, for sound localisation and pitch tasks. Human volunteers bet money on their own answers. Their confidence went up and down in line with the model's uncertainty, which suggests that people's sense of how sure they are tracks how uncertain the sound really is. The paper is in Nature Human Behaviour.",
+   "title": "MIT: listeners know when their own localisation and pitch judgements are unreliable",
+   "url": "https://news.mit.edu/2026/study-finds-brain-knows-when-its-sensory-perceptions-may-be-off-1221"
   },
   {
    "cat": "hearing",
-   "signal": 1,
-   "auto": true,
    "date": "2026-12-21",
-   "title": "Study Explores How Altitude and Ear Canal Temperature Influence Hearing Aid Acoustics",
-   "take": "New research presented at the 191st meeting of the Acoustical Society of America reveals that altitude and ear canal temperature gradients can significantly impact hearing aid acoustic output and perceived loudness for travelers.",
-   "source": "Hearing Review",
-   "url": "https://hearingreview.com/inside-hearing/research/study-explores-how-altitude-and-ear-canal-temperature-influence-hearing-aid-acoustics"
-  },
-  {
-   "cat": "plugins",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-12-21",
-   "title": "Magnetic Matter is the FREE saturation plugin RiverFlux Audio",
-   "take": "A few weeks ago, RiverFlux Audio showed off some of the plugins they’d developed but never released. Many viewers asked for Magnetic Matter, so RiverFlux decided to release the saturation plugin for free.",
-   "source": "Bedroom Producers Blog",
-   "url": "https://bedroomproducersblog.com/2026/12/21/magnetic-matter-riverflux/",
-   "free": true
-  },
-  {
-   "cat": "industry",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-12-22",
-   "title": "“Is that worth going to court for $100,000 in legal fees?”: Christmas Wrapping writer has the hump",
-   "take": "“Is that worth going to court for $100,000 in legal fees?”",
-   "source": "MusicRadar",
-   "url": "https://www.musicradar.com/artists/singers-songwriters/christmas-wrapping-writer-has-the-hump-with-gwen-stefani-over-shake-the-snow-globe"
-  },
-  {
-   "cat": "gear",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-12-22",
-   "title": "SplitRig 1.1.13 Released – Better Bluetooth Mic Sound for the Free iPhone Dual Camera App",
-   "take": "SplitRig, the free app that records the front and rear iPhone cameras into one video, has just been updated to version 1.1.13.",
-   "source": "CineD",
-   "url": "https://www.cined.com/splitrig-1-1-13-released-better-bluetooth-mic-sound-for-the-free-iphone-dual-camera-app/",
-   "free": true
-  },
-  {
-   "cat": "plugins",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-12-22",
-   "title": "Fovea Acoustics Releases Free LensVox Vocal Effects Plugin",
-   "take": "LensVox combines reverb, tempo-synced delay and stereo ambience in a free vocal plugin. Its three effects automatically duck while a singer performs and rise in the gaps between phrases.… Read More Fovea Acoustics Releases Free LensVox Vocal Effects Plugin",
-   "source": "Synthtopia",
-   "url": "https://www.synthtopia.com/content/2026/12/21/fovea-acoustics-releases-free-lensvox-vocal-effects-plugin/",
-   "free": true
+   "deep": "In a conventional implant, a microphone sits on an external processor behind the ear. Putting everything under the skin raises transducer problems engineers will recognise. A microphone under the scalp picks up body noise such as chewing and the user's own voice. Envoy avoids this by sensing vibration of the middle-ear bones, so the ear canal and eardrum still do their usual acoustic work.\n\nThe article notes that Cochlear's second-generation system still did worse than external processors on word recognition, especially in quiet. Med-El says its battery should still give at least 24 hours per charge after 15 years, but a battery that cannot be replaced means surgery if it fails. Envoy plans to file with the FDA once its 56-person trial is finished.\n\nFor colleagues who are implant users, it is worth knowing that a fully internal device cannot connect to an external audio feed the way a processor can.",
+   "signal": 2,
+   "source": "IEEE Spectrum",
+   "take": "IEEE Spectrum reviews the race to make cochlear implants invisible. Med-El's TICI Unico went on sale in Europe in September 2026: a full charge lasts up to 40 hours and the battery cannot be replaced. Envoy's Acclaim picks up sound with a piezo sensor on the incus. In its first 10 trial patients, average word recognition rose from 15% to 53% after 12 months. Cochlear's third-generation device is in two trials with 92 patients.",
+   "title": "Fully implantable cochlear implants: where Med-El, Envoy and Cochlear stand",
+   "url": "https://spectrum.ieee.org/fully-implantable-cochlear-implant-device"
   },
   {
    "cat": "live",
-   "signal": 1,
-   "auto": true,
    "date": "2026-12-21",
-   "title": "Church Sound Podcast, Episode 156: Drum Compression",
-   "take": "Tips and tricks for properly deploying compression – which can be helpful in controlling dynamic range – so that drums fit properly in the mix.",
+   "deep": "Broadcast plants are moving to ST 2110-30, while live rigs and most stage boxes speak Dante. Joining the two today usually means a third-party gateway, or running Dante in AES67 mode and dealing with PTP profiles and multicast set-up by hand. A bridge from a console maker inside its own I/O range simplifies OB and hybrid live/broadcast systems.\n\nThe preview gives no channel counts, sample rates, latency or prices for the bridge, and none for TCA Tour either, so wait for ISE before planning around them. SSL also mentions Media eXchange Layer (MXL) support for its virtual Tempest engine, part of the push to run broadcast audio processing in software, on premises or in the cloud.\n\nFor engineers who work on both live shows and broadcast, a System T sized for touring could make broadcast-style workflows practical for smaller productions.",
+   "signal": 2,
    "source": "ProSoundWeb",
-   "url": "https://www.prosoundweb.com/church-sound-podcast-episode-156-drum-compression/"
-  },
-  {
-   "cat": "plugins",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-12-22",
-   "title": "Free Waves Plugin For The Holidays : Curves Equator resonance suppressor is free for a limited time",
-   "take": "Waves are giving away Curves Equator for three days only. They describe it as ...",
-   "source": "Sonicstate",
-   "url": "https://sonicstate.com/news/2026/12/22/free-waves-plugin-for-the-holidays/",
-   "free": true
+   "take": "SSL's ISE 2027 preview (Barcelona, Hall 4, stand 4P880) lists an ST 2110 Bridge in the Net I/O range that converts between ST 2110 and Dante. TCA Tour is a compact System T package with a 16-fader surface, onboard I/O and audio-over-IP. Live consoles get SolidPitch vocal processing and KLANG immersive monitor-mix control, and the Odyssey analogue console makes its ISE debut.",
+   "title": "SSL will show an ST 2110-to-Dante bridge and a touring System T at ISE",
+   "url": "https://www.prosoundweb.com/solid-state-logic-previews-audio-platforms-at-ise-2027/"
   },
   {
    "cat": "ai",
-   "signal": 1,
-   "auto": true,
    "date": "2026-12-21",
-   "title": "Gracenote, Jascent Introduce AI-Powered Video Intelligence Platform",
-   "take": "Patform leverages Gracenote’s metadata to enhance and structure scene-level attributes",
-   "source": "TV Technology",
-   "url": "https://www.tvtechnology.com/platform/streaming/gracenote-jascent-introduce-ai-powered-video-intelligence-platform"
+   "deep": "Deezer has tagged AI music since 2025 and kept it out of recommendations. More than 42 million tracks were held back between January 2025 and August 2026. The new step hands the choice to listeners. Deezer says its detector has almost no false positives and can identify output from Suno, Udio and similar systems.\n\nThe filter targets fully generated tracks, not productions that use AI-assisted tools such as stem separation, pitch correction or mastering assistants. Deezer has not published how its detector draws that line or how artists can appeal a wrong flag.\n\nWhen you deliver a release, the provenance of every element is starting to affect where it can appear. It is worth keeping records of how a track was made.",
+   "signal": 2,
+   "source": "Digital Music News",
+   "take": "Deezer has switched on a one-click filter that removes tracks its detector flags as fully AI-generated. It still receives nearly 90,000 such tracks a day, more than half of daily deliveries on peak days. AI music makes up 1–3% of streams, and Deezer found that up to 85% of 2025 streams on fully AI tracks were fraudulent.",
+   "title": "Deezer lets listeners hide fully AI-generated tracks",
+   "todo": "Keep project files and session notes for releases you mix, so a client can show human authorship if a platform flags a track.",
+   "url": "https://www.digitalmusicnews.com/2026/12/21/deezer-activates-ai-music-filter/"
   },
   {
    "cat": "post",
-   "signal": 1,
-   "auto": true,
    "date": "2026-12-21",
-   "title": "‘Celestia’ Opens at St. John’s Cathedral in Denver with FLUX:: SPAT Revolution",
-   "take": "DENVER – Celestia, a large-scale immersive AV experience presented inside St. John’s Cathedral in Denver, features a 19.1 immersive soundscape with FLUX:: SPAT Revolution.",
+   "deep": "Final Cut Pro uses audio roles and lanes rather than a channel mixer, so editors who finish their own audio usually export to a DAW for bus work and loudness control. This tool adds the familiar model of channels, VCAs, inserts and a loudness meter inside the editor.\n\nThe ducking-to-fader-moves idea is useful because the result can be seen and trimmed as automation, rather than staying hidden in a dynamics processor. The limits are clear: it has no support, has been tested only on the latest macOS, and does not replace a proper conform to a DAW for broadcast or theatrical deliveries.\n\nIt makes sense for corporate, social and documentary jobs where the editor delivers the final mix.",
+   "free": true,
+   "signal": 2,
+   "source": "Production Expert",
+   "take": "Russ Hughes of Production Expert has released FCP Mixer Pro, a channel mixer that runs inside Final Cut Pro. It has faders, VCAs, automation, Audio Unit inserts, sidechain ducking and LUFS metering. An auto-ride feature turns ducking into fader moves you can see and edit. It is free with no support, and needs FCP 13, macOS 27 and Apple silicon. FaderPort 8 control is optional.",
+   "title": "Free: FCP Mixer Pro adds a real mixer inside Final Cut Pro",
+   "url": "https://www.production-expert.com/production-expert-1/i-built-a-mixer-for-final-cut-pro-and-its-free"
+  },
+  {
+   "cat": "plugins",
+   "date": "2026-12-21",
+   "deep": "A broadband gate opens fully whenever the signal crosses the threshold. A spectral gate can keep the strong harmonics of a voice while closing quiet bins in between, which makes it a simple noise reducer and also a texture tool. Block size sets the trade-off: larger blocks give finer frequency resolution but smear transients and add latency.\n\nPushed hard, spectral gating gives the 'underwater' artefacts familiar from early noise reduction. It is not a replacement for a trained dialogue denoiser on location tracks. For sound design, freeze and extreme thresholds turn field recordings into tonal beds.",
+   "free": true,
+   "signal": 2,
+   "source": "KVR Audio",
+   "take": "BLEASS has released a free spectral gate. It splits the signal into many narrow FFT bands and gates each one on its own. Controls include block size, hop and smoothing, threshold with an auto mode, tilt, sharpness, attack and release, mid/side processing, freeze and a delta mode for hearing what is removed. VST3, AU, AAX and CLAP on macOS and Windows; KVR also lists Linux and iOS.",
+   "title": "Free: BLEASS Spectral Gate gates thousands of thin bands separately",
+   "url": "https://www.kvraudio.com/news/bleass-releases-spectral-gate---free-spectral-gate-plug-in-70652"
+  },
+  {
+   "cat": "industry",
+   "date": "2026-12-21",
+   "deep": "This is the second brand case from Universal in a week, after the coffee-brand suit covered on 20 December. The labels' argument is that a platform's in-app music licence covers personal use, not brand marketing. The DSW case also tests whether a brand is liable for posts by influencers it pays.\n\nNo damages figure is given for Jovani. In the DSW case, a magistrate judge ordered Warner to disclose its settlements with other companies, which may eventually show what these claims are worth.\n\nFor engineers who cut and mix branded social content, the risk sits with the client. Still, a delivery note stating who licensed the music protects you.",
+   "signal": 2,
+   "source": "Digital Music News",
+   "take": "Universal has sued Jovani Fashion in New York federal court over more than 540 social posts that used at least 187 recordings and 196 compositions. Some of the clips were labelled 'Original audio'. On the same day Warner widened its suit against the retailer DSW to more than 300 works, including influencer posts it says DSW paid for and directed.",
+   "title": "Universal sues a dressmaker over music in 540 social posts",
+   "todo": "Add a line to your quotes for branded content saying the client is responsible for clearing all music, including tracks taken from a platform library.",
+   "url": "https://www.digitalmusicnews.com/2026/12/21/universal-music-jovani-lawsuit/"
+  },
+  {
+   "cat": "post",
+   "date": "2026-12-21",
+   "signal": 2,
+   "source": "Mix",
+   "take": "The Academy's Sound shortlist includes Dune: Part Three, The Odyssey, Project Hail Mary, Spider-Man: Brand New Day, Michael, Disclosure Day, Behemoth!, Digger, Tuner and The Further Mis-Adventures of Cliff Booth. Sound Branch members will see excerpt screenings on 8 January in New York, 9 January in the San Francisco Bay Area and 10 January in Los Angeles and London.",
+   "title": "Oscar Sound shortlist names ten films",
+   "url": "https://www.mixonline.com/news/oscar-shortlists-for-music-and-sound-announced"
+  },
+  {
+   "cat": "ai",
+   "date": "2026-12-21",
+   "signal": 1,
+   "source": "Digital Music News",
+   "take": "Suno's browser DAW now has Vocal Tune pitch correction with adjustable retune speed and two modes: Live for tracking with monitoring, and Quality for the final pass. New one-click Actions add parts, write MIDI, convert clips to other instruments and split stems. Video Tracks let you play picture in sync on the timeline. It is available to Premier and Platinum users; no pricing was given.",
+   "title": "Suno Studio 2.1 adds pitch correction and video tracks",
+   "url": "https://www.digitalmusicnews.com/2026/12/21/suno-releases-studio-version-2-1/"
+  },
+  {
+   "cat": "live",
+   "date": "2026-12-21",
+   "signal": 1,
    "source": "FOH",
+   "take": "At Theatre Royal Drury Lane (until 9 January), sound designer Adam Fisher runs a pair of Fourier transform.engine VST3 hosts under a DiGiCo Quantum7T. The console recalls plugin presets on each cue and can share one preset across several cues. LiquidSonics Seventh Heaven is among the reverbs. Fisher says he now uses Fourier on every show.",
+   "title": "West End Jesus Christ Superstar runs its plugins from the console's cue list",
+   "url": "https://fohonline.com/featured/jesus-christ-superstar-staged-in-uk-with-transform-engine/"
+  },
+  {
+   "cat": "live",
+   "date": "2026-12-21",
+   "signal": 1,
+   "source": "FOH",
+   "take": "Celestia, at St. John's Cathedral in Denver until 17 January, plays more than 3,500 object-level tracks over a 19.1 system. The Montréal studio 3.6 Studio mixed it in FLUX:: SPAT Revolution, testing in software first so that little corrective EQ would be needed in the reverberant building.",
+   "title": "A 19.1 installation in a Denver cathedral was pre-mixed in SPAT Revolution",
    "url": "https://fohonline.com/featured/celestia-opens-at-st-johns-cathedral-in-denver-with-flux-spat-revolution/"
   },
   {
-   "cat": "gear",
-   "signal": 1,
-   "auto": true,
+   "cat": "live",
    "date": "2026-12-21",
-   "title": "5 Ways to Spot Bad NAM Captures Before You Download",
-   "take": "NAM Captures - there are so many! Almost 1 million at TONE3000! How do you tell good ones from bad ones? We've got a few tips!",
+   "signal": 1,
+   "source": "ProSoundWeb",
+   "take": "For the 60th CMA Awards at Bridgestone Arena, Nashville, ATK/Clair Global and RF coordinator Stephen Vaughn ran 18 channels of Axient Digital handhelds across two stages, 38 channels of PSM 1000 in-ears and 110 bodypacks. The four host mics used KSM11 capsules. No frequency plan was published.",
+   "title": "CMA Awards RF count: 18 Axient handhelds, 38 PSM 1000 mixes, 110 packs",
+   "url": "https://www.prosoundweb.com/shure-deployed-in-support-of-cma-awards-performances/"
+  },
+  {
+   "cat": "hearing",
+   "date": "2026-12-21",
+   "signal": 1,
+   "source": "The Hearing Review",
+   "take": "A University of Colorado Boulder simulation, presented at the ASA meeting on 17 December, found that thinner air at high altitude cuts hearing-aid output by about 5.7 dB near 3 kHz. Adding the ear canal's temperature gradient cut that to under 3 dB. The effect on predicted speech audibility was smaller still. It was not tested with real hearing-aid users.",
+   "title": "At altitude, ear-canal temperature halves the predicted hearing-aid loss",
+   "url": "https://hearingreview.com/inside-hearing/research/study-explores-how-altitude-and-ear-canal-temperature-influence-hearing-aid-acoustics"
+  },
+  {
+   "cat": "hearing",
+   "date": "2026-12-21",
+   "signal": 1,
+   "source": "Hearing Health & Technology Matters",
+   "take": "Cilcare's SAPHIR study looks at cochlear synaptopathy, difficulty with speech in noise despite a near-normal audiogram, in people aged 50–85 with mild cognitive impairment, people with Parkinson's, and matched controls. It started in 2025 at Montpellier and Nîmes and now adds Monaco's Princesse Grace hospital. It is observational, and no sample size was given.",
+   "title": "A French study of hidden hearing loss adds a Monaco site",
+   "url": "https://hearinghealthmatters.org/hearing-news-watch/2026/cilcare-saphir-alzheimers-parkinsons/"
+  },
+  {
+   "cat": "gear",
+   "date": "2026-12-21",
+   "signal": 1,
    "source": "Gearnews",
-   "url": "https://www.gearnews.com/5-ways-to-spot-bad-nam-captures-before-you-download/"
+   "take": "Templo Devices' 4 Track has four analogue preamps, a two-band EQ and compander-style dynamics on each track, and records 24-bit/48 kHz to SD. It works as a USB-C interface and runs on three 18650 cells, a 15 V supply or 9 V pedalboard power. Channel outputs work as splits or inserts. CAD $669 in the current pre-order tier; estimated delivery is August 2027.",
+   "title": "Templo 4 Track: a battery-powered four-track recorder and interface",
+   "url": "https://www.gearnews.com/templo-devices-4-track-studio/"
+  },
+  {
+   "cat": "gear",
+   "date": "2026-12-22",
+   "signal": 1,
+   "source": "Mixdown",
+   "take": "The ATV-AD1USB is a USB-C interface built into a cold-shoe adapter, with a second shoe on top for a mic. It takes a 3.5 mm mono or stereo mic with plug-in power, converts at 24-bit/48 kHz, and has three-step gain, mute and a headphone out with direct monitoring. It went on sale in Japan on 11 December; this is the Australian launch, with no local price given.",
+   "title": "Audio-Technica's first phone interface mounts in a cold shoe",
+   "url": "https://mixdownmag.com.au/news/audio-technica-launches-its-first-audio-interface-for-smartphones/"
+  },
+  {
+   "cat": "plugins",
+   "date": "2026-12-21",
+   "free": true,
+   "signal": 1,
+   "source": "KVR Audio",
+   "take": "accSone's free crusher-X update fixes a fault in the 7.1.4 Atmos (Logic) mode where the left top rear speaker played the wrong side of the grains. It also fixes memory piling up when VST3 instances are closed and reopened, and new programs now play at their own pitch.",
+   "title": "crusher-X 12.34 fixes a 7.1.4 channel bug",
+   "url": "https://www.kvraudio.com/news/accsone-updates-crusher-x-to-v12-34-70733"
+  },
+  {
+   "cat": "plugins",
+   "date": "2026-12-21",
+   "free": true,
+   "signal": 1,
+   "source": "Bedroom Producers Blog",
+   "take": "RiverFlux Audio's Magnetic Matter is pay-what-you-want, and you can enter zero. Its controls set when the low end starts to saturate, the drive, how long a loud hit affects what follows, and 1 to 8 dub passes that darken the sound like copied cassettes. It has a delta button and auto gain. VST3 and CLAP on Windows, macOS and Linux, AAX on Windows and Mac, AU on Mac.",
+   "title": "Free: Magnetic Matter models tape saturation and repeated dubs",
+   "url": "https://bedroomproducersblog.com/2026/12/21/magnetic-matter-riverflux/"
+  },
+  {
+   "cat": "instruments",
+   "date": "2026-12-22",
+   "signal": 1,
+   "source": "Sonic State",
+   "take": "ADDAC System's ADDAC322 pairs a handheld joystick controller with a 10HP receiver module that is 4.5 cm deep and draws 80 mA on +12 V and 30 mA on −12 V. The system costs €260 and an extra controller €140. It is available now.",
+   "title": "ADDAC322 brings a wireless game-style controller to Eurorack",
+   "url": "https://sonicstate.com/news/2026/12/22/gaming-style-controller-for-your-modular/"
+  },
+  {
+   "cat": "industry",
+   "date": "2026-12-21",
+   "signal": 1,
+   "source": "SVG",
+   "take": "SMPTE and Lawo ran two-day ST 2110 classes in six Asia-Pacific cities between 24 November and 8 December, covering multicast, PTP, SDP, NMOS and ST 2022-7. A follow-up ST 2110 Boot Camp runs online from 26 January to 27 April 2027, with 23 live sessions in European time slots.",
+   "title": "SMPTE and Lawo finish an ST 2110 training tour, with an online boot camp next",
+   "url": "https://www.sportsvideo.org/2026/12/21/smpte-and-lawo-complete-six-city-st-2110-training-tour-across-asia-pacific/"
+  },
+  {
+   "cat": "tech",
+   "date": "2026-12-21",
+   "signal": 1,
+   "source": "audioXpress",
+   "take": "Questyle's Qbit USB-C transmitter sends uncompressed PCM up to 24-bit/192 kHz over ultra-wideband radio to compatible speakers, bypassing Bluetooth codecs. It calls the link low-latency but gives no figure. It will also show early research into room calibration using UWB position sensing. No prices were given.",
+   "title": "Questyle will show uncompressed audio over ultra-wideband at CES",
+   "url": "https://audioxpress.com/news/questyle-unleashes-high-quality-wireless-audio-options-at-ces-2027-including-native-audio-over-uwb"
   }
  ],
- "craft": {
-  "body": "Two stories this week point the same way. The Frankfurt court decided a lyrics case on sworn evidence of a human draft, and Reservoir's suits turn on what was copied into training data. In both, records decided the argument.\n\nMake it routine: keep dated drafts, session notes saying who played, wrote or generated each part, and the exact tool and version for anything AI-assisted. Store them with the project backup, and put a line in your contracts about whether recordings may be used to train AI. It costs minutes per session and can be worth a lot later.",
-  "title": "Keep a paper trail of who made what"
- }
+ "key": "2026-12-22",
+ "label": "Tue 22 Dec 2026",
+ "lead": "The biggest story is legal: Wise Music Group has filed two suits seeking about $1.04 billion in statutory damages from Suno and Anthropic, with claims that include stripping copyright metadata. Deezer has given listeners a one-click switch to hide fully AI-generated tracks. On the tools side, L-Acoustics launched a certified network of L-ISA studios, so immersive live shows can be mixed before load-in, and SSL previewed an ST 2110-to-Dante bridge for ISE. The pre-Christmas lull brought a good crop of free tools, including Waves Curves Equator, which is free only until 23 December.",
+ "period": "day",
+ "radar": [
+  {
+   "date": "2026-12-23",
+   "note": "The $79 resonance suppressor is free until the end of 23 December.",
+   "title": "Last day to claim Waves Curves Equator for free",
+   "url": "https://bedroomproducersblog.com/2026/12/21/waves-79-curves-equator-free/"
+  },
+  {
+   "date": "2027-01-10",
+   "note": "Screenings run 8–10 January in New York, the Bay Area, Los Angeles and London before nomination voting.",
+   "title": "Oscar Sound Branch excerpt screenings",
+   "url": "https://www.mixonline.com/news/oscar-shortlists-for-music-and-sound-announced"
+  },
+  {
+   "date": "2027-01-26",
+   "note": "Rossum Electro-Music is teasing a product said to descend from the 1980 E-MU Audity; no specs have been given yet.",
+   "title": "NAMM 2027 opens in Anaheim",
+   "url": "https://synthanatomy.com/2026/12/e-mu-audity-will-dave-rossums-analog-polysynth-finally-arrive-at-namm-2027.html"
+  },
+  {
+   "note": "SSL will show its ST 2110-to-Dante bridge and TCA Tour; expect channel counts and prices there.",
+   "title": "ISE 2027, Barcelona",
+   "url": "https://www.prosoundweb.com/solid-state-logic-previews-audio-platforms-at-ise-2027/",
+   "when": "February"
+  }
+ ],
+ "range": "19–22 Dec 2026"
 }

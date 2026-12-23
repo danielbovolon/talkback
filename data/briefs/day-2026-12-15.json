@@ -1,0 +1,275 @@
+{
+ "craft": {
+  "body": "A one-decibel lift is enough to make a chain seem clearer, wider and more finished. Before you decide whether a processor helps, match its output to its input by loudness, not by peak, and switch between them without looking at the screen. If you can't say what improved, take it out.\n\nMatch on the section you are judging, because a compressor that is level-matched in the verse will not be in the chorus. Then clear any matching gain before you print. The same habit works with clients: when you send two versions, send them at the same loudness, or you are only asking which one is louder.",
+  "title": "Match the level before you judge the sound"
+ },
+ "generated": "2026-12-15T07:00:46+01:00",
+ "headline": "Vocal mics learn to ignore the crowd",
+ "items": [
+  {
+   "cat": "live",
+   "date": "2026-12-14",
+   "deep": "Source Intelligence runs on the L-ISA Processor II Core. A machine-learning model picks the voice out of the mic signal and removes the rest in real time. That is a different job from a gate or an expander, which can only turn the whole channel down between phrases. Brener says the biggest gain was in the effects: reverbs and delays sounded cleaner because crowd and PA spill no longer fed them.\n\nThe cost is time. The tour report gives no latency, but L-Acoustics' own product page states under 8.5 ms end to end over MADI. The company says the figure stays the same when the processing is bypassed, so snapshot changes don't shift timing. That is workable for a PA, but it is a lot to add to a singer's in-ear feed, where direct and delayed sound mix in the head.\n\nBoth the tour story and the latency figure come from the maker's side, and nobody has published independent tests of artefacts. The 103 dB figure also comes without weighting, averaging time or measuring position, so don't compare it with your own limits.",
+   "signal": 3,
+   "source": "FRONT of HOUSE",
+   "take": "FOH engineer Derek Brener used L-Acoustics Source Intelligence on the vocal for the European leg of the After Hours til Dawn tour, with the artist often singing on a runway in front of the PA at about 103 dB. He set its single 0–100% slider to 80% and left it there. The same leg toured a pilot L1/CS1 system from Britannia Row. L1, L1D and CS1 reach qualified partners in January 2027.",
+   "title": "The Weeknd's stadium tour ran AI voice separation on the lead vocal",
+   "todo": "If you try live voice separation, feed it to the PA and effects sends only, keep the singer's in-ears on the direct path, and measure the delay between the two.",
+   "url": "https://fohonline.com/featured/the-weeknds-world-tour-included-l-acoustics-l1-and-source-intelligence/"
+  },
+  {
+   "breakthrough": true,
+   "cat": "science",
+   "date": "2026-12-14",
+   "deep": "Laser microphones normally read one spot, and what they hear is coloured by that spot. A solid object resonates strongly at a few of its own modes and damps everything else. Adding more points doesn't fix this by itself. The team found that averaging 100 points sounded worse than using one, because different parts of a surface move in opposite directions at the same frequency and cancel.\n\nTheir answer is to estimate the object's vibration modes first, work out how each audio frequency drives them, and then reverse the process. The project page shows a drum, a picture frame, a partly covered guitar and a bin, and it claims better results than single-point capture, averaging or delay-and-sum.\n\nThe limits are clear. Rigid objects work better than soft ones, and wrongly estimated modes create obvious artefacts. The material we read gives no audio bandwidth or noise figures, so this is not a recording tool yet. For sound designers the idea is familiar from contact mics and worldizing: an object is a filter, and here someone has measured the filter well enough to undo it.",
+   "signal": 3,
+   "source": "EurekAlert / Weizmann Institute",
+   "take": "Weizmann Institute researchers recover audio by filming laser dots on an ordinary object that vibrates in a sound field. Their system tracks a grid of points instead of one and reads only the lit pixels, which gives tens of thousands of frames per second from hardware built for about 2,000. Test clips were music played quietly from 1.5 m away. The work was presented at CVPR 2026.",
+   "title": "A laser camera rebuilds sound from 100 vibrating points on an object",
+   "todo": "Put a contact mic on three places on one resonant object, play the same clip into it, and compare: you will hear the mode pattern this method has to solve.",
+   "url": "https://www.eurekalert.org/news-releases/1155959"
+  },
+  {
+   "cat": "plugins",
+   "date": "2026-12-14",
+   "deep": "Louder almost always sounds better at first, so an A/B with a level difference mostly tells you which version is louder. Some plugins have auto gain, but it only covers that plugin and its accuracy varies. Level Mirror does the job for a whole chain of any maker's plugins, and it lets you hear the untouched signal in time with the processed one.\n\nTwo details matter in use. First, the match is taken from the last three seconds you played and is not tracked continuously. A verse match will be wrong in the chorus, and a dialogue match will be wrong in the next scene. Second, the matching gain is saved with the session and printed in bounces until you clear it. Forget that and your stem leaves at the wrong level.\n\nThe article says it was tested in Pro Tools, Logic Pro and Ableton Live, and it mentions no Windows version. Licence keys obtained in the free period keep working afterwards.",
+   "free": true,
+   "signal": 3,
+   "source": "Production Expert",
+   "take": "Tokyomeltdown's Level Mirror uses two instances, one before and one after a plugin or chain. They find each other on the track, align in time and match loudness, with no sidechain routing and no added latency. It runs as AU, VST3 and AAX on macOS 12 or later. It is free until 10 January 2027, then $13 once for up to five Macs.",
+   "title": "Level Mirror matches loudness before and after any plugin chain",
+   "todo": "Get the free key before 10 January, and add 'clear Level Mirror match' to your bounce checklist.",
+   "url": "https://www.production-expert.com/production-expert-1/level-mirror-level-matches-before-and-after-any-plugin-chain-free-until-10-january"
+  },
+  {
+   "cat": "ai",
+   "date": "2026-12-13",
+   "deep": "The policy itself was reported last week. What is new is the collateral damage. The line between 'fully AI-generated' and 'made with AI' is drawn by automated detection, and the first complaints come from people near that line. Some say their tracks contained no AI at all.\n\nThe cause is hard to pin down. DistroKid has been removing tracks since at least October during its dispute with Universal, so some removals may have nothing to do with YouTube. The distributor says songs flagged as fully AI-generated should lose Premium royalties but should not have been taken down. Users say appeals are difficult.\n\nFor engineers, the practical risk is a client asking you to prove that a track was performed. Raw takes, session files and dated exports are the best evidence you can offer, and they cost nothing to keep.",
+   "signal": 2,
+   "source": "Digital Music News",
+   "take": "YouTube no longer pays Premium royalties on music it classes as fully AI-generated, though ad-funded plays still earn. Digital Music News reports that some artists who write their own lyrics and use AI for the recording have lost income or had tracks removed. At least one was told the cut goes back to July. DistroKid admits it pulled some music in error.",
+   "title": "YouTube's AI royalty rule is also catching songs with human writers",
+   "todo": "Keep raw multitracks and dated session files for every release you work on, and tell clients you have them.",
+   "url": "https://www.digitalmusicnews.com/2026/12/13/youtube-ai-music-royalty-policy/"
+  },
+  {
+   "cat": "speakers",
+   "date": "2026-12-14",
+   "deep": "A compression-driver diaphragm has to be light, stiff and well damped, and no single metal or plastic gives all three. Titanium is tough but tends to ring in the top octave. Stacking very thin carbon plies lets the designer set stiffness, thickness and mass distribution together and vary them across the part, rather than accept what a uniform sheet gives.\n\nThat is the promise, not a result. The page is an issue preview: it has no distortion or breakup measurements, no driver models and no dates. It says the three Italian and Spanish driver makers gave input, not that they have adopted the material.\n\nHigh-frequency harshness at level is one of the main things engineers correct with EQ on a PA. EQ can lower a resonance on average, but it can't remove the distortion that comes with breakup, so better diaphragms would be worth more than another filter.",
+   "signal": 2,
+   "source": "audioXpress",
+   "take": "audioXpress's January 2027 issue covers Composite Sound's Thin-Ply Carbon Diaphragm for compression drivers, with input from engineers at B&C, Eighteen Sound and Beyma. It also looks again at Niron's rare-earth-free iron-nitride magnets. Scan-Speak has moved into a new 7,000 m² factory in Herning, Denmark, and now offers complete loudspeaker assembly.",
+   "title": "Thin-ply carbon aims at the weak point of compression drivers",
+   "url": "https://audioxpress.com/news/rare-earth-free-magnets-and-a-new-era-for-speaker-making-in-audioxpress-january-2027"
+  },
+  {
+   "cat": "post",
+   "date": "2026-12-14",
+   "deep": "A normal sidechain ducker reacts to level: when the voice crosses a threshold, the music drops by whatever the ratio and range dictate. If the music is already quiet, it still drops, and if it is loud it may not drop enough. Delta Duck works on the difference instead, so quiet music is left alone and loud music is pulled further down. Attack, recovery, response and maximum attenuation are adjustable, and the detection is meant to ignore breaths and mic bleed.\n\nThat matches how documentary and broadcast mixes are judged, where the question is how far the bed sits below the voice. It won't replace riding: a fixed gap doesn't know that a line matters or that a music swell should win.\n\nRead the review with care. It is tagged 'Partner', has no criticism and gives no price. Lookahead options run from a live mode to 50 ms.",
+   "signal": 2,
+   "source": "Production Expert",
+   "take": "Production Expert reviews Sound Radix's POWAIR 2. Its Delta Duck mode keeps a target loudness difference between the ducked audio and its key, for example music under dialogue. There is also a true-peak limiter, a LUFS-based leveller that can learn from a section of the programme, and 26 delivery targets. Formats are AU, VST3 and AAX on macOS and Windows.",
+   "title": "POWAIR 2 ducks music to a set loudness gap, not a threshold",
+   "todo": "Measure the loudness gap between dialogue and music in a mix you like, then try that number as the Delta Duck target on your next bed.",
+   "url": "https://www.production-expert.com/production-expert-1/sound-radix-powair-2-review-delta-duck-mastering-grade-limiter-and-more"
+  },
+  {
+   "cat": "plugins",
+   "date": "2026-12-14",
+   "deep": "The limiter has been a free staple for years. The news is what you can do with the code. MIT is a permissive licence: you can read it, change it and build it into a commercial product as long as you keep the notice. The release also includes a single-header C++17 version with no dependencies, meant for dropping into other software.\n\nOne caution for developers: the bundled copy of JUCE stays under JUCE's own licence, so the MIT terms cover the limiter, not the framework around it. For users, the page calls it a peak limiter and doesn't claim true-peak detection, so check deliverables with a true-peak meter.\n\nAt 48 kHz, 64 samples is about 1.3 ms, short enough for a safety limiter on a monitor path.",
+   "free": true,
+   "signal": 2,
+   "source": "KVR Audio",
+   "take": "George Yohng has released W1 Limiter 3.1 with full source code on GitHub under the MIT licence. It is a look-ahead peak limiter with threshold, ceiling, release and adaptive release, and 64 samples of latency. KVR lists VST2, VST3, AU and AAX for macOS and Windows. Sessions and presets from older versions load unchanged.",
+   "title": "Free and open source: W1 Limiter 3.1 is now MIT-licensed",
+   "todo": "If you build your own tools, start from the single-header version and compare your limiter with it on the same material.",
+   "url": "https://www.kvraudio.com/news/george-yohng-releases-free-w1-limiter-v3-1-as-open-source---mit-licence-source-code-on-github-70572"
+  },
+  {
+   "cat": "live",
+   "date": "2026-12-14",
+   "deep": "A walled stone courtyard is hard on low end. Bass that leaves the back of the subs hits masonry and returns late, so the stage and the front rows get a smeared second arrival. A cardioid array reduces that rear energy before it reaches the wall, which no EQ can do afterwards.\n\nThe programme is the other half of the problem. A system tuned for concerts in a reverberant space is rarely right for speech or film dialogue. With one rig for the whole season, each format needs its own recallable preset.\n\nThe article is a supplier story. It doesn't name the array model, amplifiers or processing, and it gives no sound-level limits or measurements. The setup is still a fair reference for courtyard and piazza work in northern Italy.",
+   "signal": 2,
+   "source": "LSi Online",
+   "take": "Sonique used a single system for Milan's Estate al Castello last summer: 70 events over 107 days, for audiences of up to 2,300. It comprised 16 mid-size three-way JBL line array boxes, eight VTX S28 subs in cardioid and eight compact front fills. Exhibo supplied it. The same rig handled concerts, talk and 25 film screenings.",
+   "title": "One JBL rig covered 70 nights at Milan's Castello Sforzesco",
+   "todo": "For your next courtyard show, measure low-frequency decay on stage with the subs in normal and cardioid setups before choosing.",
+   "url": "https://www.lsionline.com/news/jbl-professional-reinforces-milans-estate-al-castello-festival/"
+  },
+  {
+   "cat": "hearing",
+   "date": "2026-12-14",
+   "deep": "Read the number carefully. This is a total burden, probably counted in disability-adjusted life years, and the summary doesn't say whether it is corrected for population growth and ageing. A doubling of the total is therefore not proof that an individual worker's risk has doubled.\n\nIt does show that the problem isn't fading, even though the main fix, limiting dose, has been known for decades. Under EU rules, 85 dBA averaged over eight hours is the level at which hearing protection becomes mandatory, and employers must offer it from 80 dBA.\n\nFreelancers often fall outside the employer's monitoring. If you mix loud shows, load in next to a running PA and then work on headphones, nobody else is adding up your day.",
+   "signal": 2,
+   "source": "HearingTracker",
+   "take": "A global study reported by HearingTracker links occupational noise at or above 85 dBA to a disability burden from hearing loss that nearly doubled between 1990 and 2021. It doesn't change the existing 85 dBA reference. The summary names no journal or sample size.",
+   "title": "Study: burden of hearing loss from work noise nearly doubled since 1990",
+   "todo": "Wear a dosimeter or run a calibrated SPL app for one full working day this week, including load-in and travel, and write down the total.",
+   "url": "https://news.hearingtracker.com/news/f36202f5-06ef-47fb-a3e6-0f7b87759d86"
+  },
+  {
+   "cat": "plugins",
+   "date": "2026-12-14",
+   "deep": "Feedback routing between effect slots is what sets this kind of tool apart from a channel strip of separate plugins. Most DAWs don't allow a loop between inserts, so the resonances and self-evolving textures you get from feeding a delay into a filter and back need a plugin that does it internally. An output peak limiter is built in, which is sensible when patches can run away.\n\nThe update is also a lesson in plugin survival. Anyone with old sessions that used the original can import those presets into a native version, rather than keep an Intel machine alive. Not every discontinued plugin gets that second life.\n\nFormats are VST, VST3, AU and AAX, on Windows 10 and macOS 10.15 or later.",
+   "signal": 2,
+   "source": "Sound On Sound",
+   "take": "PSPaudioware has revived its semi-modular multi-effect. Version 1.1 has four processing slots in series, parallel or feedback, 19 algorithms, a 16-slot modulation matrix and an external sidechain. It imports presets from the original. The intro price is $69 until 27 December, then $149. Anyone who bought in the last five years upgrades free.",
+   "title": "PSP N20 returns with native Apple silicon and VST3",
+   "todo": "Open an old session that used the original and check that imported presets sound the same before you retire the old machine.",
+   "url": "https://www.soundonsound.com/news/pspaudioware-reintroduce-psp-n20"
+  },
+  {
+   "cat": "live",
+   "date": "2026-12-14",
+   "signal": 1,
+   "source": "LSi Online",
+   "take": "The 60th CMA Awards ran 18 channels of Shure Axient Digital handhelds and 38 channels of PSM 1000 in-ears with 110 bodypacks across two stages. Clair Global's ATK supplied the system. It is a useful scale reference for a live TV show. The article gives no frequency plan.",
+   "title": "CMA Awards: 18 Axient channels, 38 PSM 1000 channels, 110 packs",
+   "url": "https://www.lsionline.com/news/shure-axient-digital-powers-vocalists-at-60th-cma-awards/"
+  },
+  {
+   "cat": "industry",
+   "date": "2026-12-14",
+   "signal": 1,
+   "source": "ProSoundWeb",
+   "take": "NSCA surveyed 115 North American integrators on 46 positions. Most categories expect raises of about 3%, and fewer firms pay annual bonuses, down 7.9 percentage points. Uncapped reimbursement of actual travel costs rose to 45.2% from 38.7% in 2024. The survey covers employed staff, not freelancers.",
+   "title": "AV pay survey: 45% of firms pay actual travel costs without a cap",
+   "todo": "Quote travel at actual cost, as a separate line from your day rate, in your 2027 offers.",
+   "url": "https://www.prosoundweb.com/nsca-releases-2026-compensation-benefits-report/"
+  },
+  {
+   "cat": "industry",
+   "date": "2026-12-14",
+   "signal": 1,
+   "source": "Music Business Worldwide",
+   "take": "The deal covers about 1,500 copyrights, including works by Sido, Fler and Frauenarzt. Geto Gold was founded in 2004 as the publishing home for Aggro Berlin's artists. The price is not disclosed. If you hold a writer or producer share in that repertoire, check who now administers it.",
+   "title": "Sony Music Publishing Germany buys Berlin's Geto Gold catalogue",
+   "url": "https://www.musicbusinessworldwide.com/sony-music-publishing-acquires-geto-gold-catalog-of-around-1500-copyrights-including-works-by-fler-and-sido/"
+  },
+  {
+   "cat": "ai",
+   "date": "2026-12-14",
+   "signal": 1,
+   "source": "Complete Music Update",
+   "take": "An update on Mark Grissom's suit over AI-music labelling and removal. The Alabama court struck his complaint and told him to refile by the end of the month with more concision and clarity. The defendants include the RIAA, Suno, Tidal, Apple and YouTube. This is procedural, not a ruling on the merits.",
+   "title": "Court strikes Suno user's Tidal complaint and asks for a clearer one",
+   "url": "https://completemusicupdate.com/records-label-industry-controllers-are-operating-a-market-exclusion-scheme-to-edge-out-ai-creators-says-upset-suno-user-in-lawsuit/"
+  },
+  {
+   "cat": "tech",
+   "date": "2026-12-14",
+   "signal": 1,
+   "source": "Android Authority",
+   "take": "A user photo shows Amazon Music playing with the Atmos logo through Android Auto in a Mahindra XEV 9e. Google announced the feature in May and named brands including BMW, Mercedes-Benz, Renault, Škoda and Volvo. The evidence is one report, and wider availability is unclear. Cars are still a growing place for Atmos mixes to be heard.",
+   "title": "Dolby Atmos playback appears in Android Auto",
+   "url": "https://androidauthority.com/android-auto-dolby-atmos-3746240"
+  },
+  {
+   "cat": "gear",
+   "date": "2026-12-14",
+   "signal": 1,
+   "source": "Mix",
+   "take": "Mix profiles New York immersive mixer Giovanni 'Blu' Rottier, who swapped several converters and preamps for a Focusrite ISA C8X, an interface built around the company's ISA preamps. It can switch between two preamp types and be controlled from a phone. The piece reads like a user story and gives no price.",
+   "title": "An Atmos mixer replaces a rack of outboard with one interface",
+   "url": "https://www.mixonline.com/recording/music-production/blu-streamlines-his-mix-studio"
+  },
+  {
+   "cat": "software",
+   "date": "2026-12-13",
+   "signal": 1,
+   "source": "Noizefield",
+   "take": "One searchable window covers libraries, tracks and Vienna Ensemble Pro instances in Cubase Pro 14–16 and Nuendo 14–15. Selecting an instrument shows its articulations, mic positions and quick controls. It costs €99 plus VAT at launch, then €149, with a 14-day trial, on Windows and macOS.",
+   "title": "Studio Connect finds and loads instruments in huge Cubase templates",
+   "url": "https://www.noizefield.com/news/studio-connect-orchestral-workflow-tool-for-cubase-nuendo"
+  },
+  {
+   "cat": "software",
+   "date": "2026-12-14",
+   "signal": 1,
+   "source": "Synthtopia",
+   "take": "This Mac app runs over Overbridge and gives eight channels of drive, EQ and compression plus send effects, controlled from the Elektron's own knobs. The processed mix returns through the instrument's outputs. It costs $49.99 until 31 December, then $69.99. No latency figure is given, and a live rig would depend on the laptop.",
+   "title": "Strange Eight adds a channel strip per track to Elektron Digitakt and Digitone II",
+   "url": "https://www.synthtopia.com/content/2026/12/14/strange-eight-adds-a-mixing-desk-to-elektron-digitakt-digitone/"
+  },
+  {
+   "cat": "plugins",
+   "date": "2026-12-14",
+   "free": true,
+   "signal": 1,
+   "source": "Bedroom Producers Blog",
+   "take": "fedDSP's cabinet loader has two slots, 25 included cabinets and support for your own files. Its Align control delays either cabinet by up to 2 ms and can flip polarity, which tackles the thin sound you often get when blending IRs. It runs as AU, VST3 and AAX on macOS, and VST3 and AAX on Windows. It needs an account.",
+   "title": "Free: loadNgo blends two cabinet IRs and fixes their phase",
+   "url": "https://bedroomproducersblog.com/2026/12/14/feddsp-loadngo/"
+  },
+  {
+   "cat": "plugins",
+   "date": "2026-12-14",
+   "free": true,
+   "signal": 1,
+   "source": "Rekkerd",
+   "take": "13x Audio's vocal delay detects the end of each sung phrase and feeds just the final word into one of five echo types. That saves drawing send automation for every throw. It has a freeze function and 34 presets. Formats are VST3 and AU on Windows, macOS and Linux, with no AAX.",
+   "title": "Free: Throwback sends only the last word of a line to the echo",
+   "url": "https://rekkerd.org/free-throwback-studio-echo-for-vocals-by-13x-audio-vst3-au/"
+  },
+  {
+   "cat": "instruments",
+   "date": "2026-12-14",
+   "free": true,
+   "signal": 1,
+   "source": "Synth Anatomy",
+   "take": "Supercritical's six-voice analogue poly gains a Delta Wave engine that modulates the phase between its oscillators instead of their tuning. The maker describes early-FM and hard-sync-like tones. The update also adds preset tagging and 28 new presets.",
+   "title": "Free firmware 2.0 gives the Redshift 6 a phase-based oscillator engine",
+   "url": "https://synthanatomy.com/2026/12/supercritical-redshift-6-desktop-analog-poly-synth-with-demon-core-and-mpe.html"
+  },
+  {
+   "cat": "instruments",
+   "date": "2026-12-14",
+   "signal": 1,
+   "source": "Synth Anatomy",
+   "take": "Synth Anatomy likes the 32-voice, bi-timbral engine and the eight-channel USB audio that sends each layer separately. The complaints: no velocity, menu diving, a proprietary USB driver on macOS and Windows, and a €689 price that includes a keyboard you may not want. A proprietary driver is a long-term compatibility risk.",
+   "title": "Roland Jupiter-08 review: useful USB audio, awkward driver",
+   "url": "https://synthanatomy.com/2026/12/roland-jupiter-08-review-jupiter-8-in-mini-boutique-format-but-with-drawbacks.html"
+  },
+  {
+   "cat": "instruments",
+   "date": "2026-12-14",
+   "free": true,
+   "signal": 1,
+   "source": "Synthtopia",
+   "take": "This browser editor lets you choose features, assign controls and set scales for Drizzlet, an alternative firmware for the Beads granular module. It exports an audio file that you use to update the module. The article doesn't mention flashing risk, so keep a copy of the original firmware.",
+   "title": "Free: Hygrostat builds custom firmware for Mutable Instruments Beads",
+   "url": "https://www.synthtopia.com/content/2026/12/14/drizzlet-hygrostat-lets-you-customize-beads-firmware-controls/"
+  }
+ ],
+ "key": "2026-12-15",
+ "label": "Tue 15 Dec 2026",
+ "lead": "Machine-learning voice separation has now done a stadium tour on a lead vocal, and the engineer says the clean reverb sends were the real win. In the lab, a Weizmann team rebuilds sound from laser dots on vibrating objects by working out how each object resonates. The most useful download today is Level Mirror, which matches loudness around any plugin chain and is free until 10 January. Elsewhere, YouTube's AI royalty rule is hitting some human songwriters, and a well-known free limiter is now open source.",
+ "period": "day",
+ "radar": [
+  {
+   "date": "2026-12-15",
+   "note": "Runs 15–17 December, with sessions on noise, hearing and theatre acoustics.",
+   "title": "Acoustical Society of America meeting, Baltimore",
+   "url": "https://acoustics.org/category/press-releases/191st-press-release/"
+  },
+  {
+   "date": "2026-12-18",
+   "note": "The first look at an AI music service's usage data in the label cases.",
+   "title": "Udio must hand Sony a sample of prompt and output logs",
+   "url": "https://musicbusinessworldwide.com/udio-ordered-to-hand-sony-music-a-sample-of-its-prompt-and-output-logs-by-december-18"
+  },
+  {
+   "date": "2027-01-10",
+   "note": "After this date it costs $13; keys obtained earlier keep working.",
+   "title": "Level Mirror stops being free",
+   "url": "https://www.production-expert.com/production-expert-1/level-mirror-level-matches-before-and-after-any-plugin-chain-free-until-10-january"
+  },
+  {
+   "note": "The large-format system leaves its pilot phase.",
+   "title": "L-Acoustics L1, L1D and CS1 reach qualified partners",
+   "url": "https://fohonline.com/featured/the-weeknds-world-tour-included-l-acoustics-l1-and-source-intelligence/",
+   "when": "January 2027"
+  }
+ ],
+ "range": "13–15 Dec 2026"
+}

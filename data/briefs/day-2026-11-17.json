@@ -1,318 +1,260 @@
 {
- "period": "day",
- "key": "2026-11-17",
- "label": "Tue 17 Nov 2026",
- "range": "15 Nov – 17 Nov 2026",
- "generated": "2026-11-17T15:32:13+01:00",
- "auto": true,
- "headline": "Today's sound headlines",
- "lead": "30 new stories from 16 sound and audio news sources over the last 48 hours, including Sound On Sound, Production Expert, ProSoundWeb, FOH, TPi and 11 more. This edition is assembled automatically from the outlets' own feeds: titles and summaries are theirs, sorted into sections. Open a story for the full article.",
+ "craft": {
+  "body": "A standard hearing test stops at 8 kHz, and the first signs of noise damage often show up above that or as trouble following speech in noise. Ask for extended high-frequency audiometry and a speech-in-noise test, and keep the dated results with your business records. Repeat once a year, ideally in the same clinic so the numbers are comparable.\n\nBetween tests, track your exposure the way you track your hours: note long show days, loud monitoring and cue-feed levels. If you wake up with sudden muffled hearing in one ear, see a doctor the same day, because treatment works best early.",
+  "title": "Get a hearing baseline that goes past 8 kHz"
+ },
+ "generated": "2026-11-17T07:20:00+01:00",
+ "headline": "Old converters, new contracts",
  "items": [
   {
    "cat": "gear",
-   "signal": 2,
-   "auto": true,
-   "date": "2026-11-17",
-   "title": "Drummer Dan Flint Relies On Audient To Create Original Breakbeats",
-   "take": "Expands recording setup with an ASP880 mic preamp in support of multichannel tracking and collaborative electronic music production.",
-   "source": "ProSoundWeb",
-   "url": "https://www.prosoundweb.com/drummer-dan-flint-relies-on-audient-to-create-original-breakbeats/"
-  },
-  {
-   "cat": "plugins",
-   "signal": 2,
-   "auto": true,
-   "date": "2026-11-17",
-   "title": "Freqport introduce FreqLift plug-in",
-   "take": "Freqport’s latest plug-in combines multiband upward and downward dynamics with the company’s renowned saturation processing, and can be used either alongside their FT1 hardware unit or as a standalone plug-in.",
-   "source": "Sound On Sound",
-   "url": "https://www.soundonsound.com/news/freqport-introduce-freqlift-plug"
-  },
-  {
-   "cat": "post",
-   "signal": 2,
-   "auto": true,
-   "date": "2026-11-17",
-   "title": "WaveMachine Labs ReSpace Removes And Replaces Reverb - Our Reaction",
-   "take": "WaveMachine Labs ReSpace claims to strip the recorded reverb from audio parts and replace it with one of 500 MoReVoX rooms. Find out more.",
-   "source": "Production Expert",
-   "url": "https://www.production-expert.com/production-expert-1/wavemachine-labs-respace-removes-and-replaces-reverb-on-single-tracks-and-full-mixes"
-  },
-  {
-   "cat": "plugins",
-   "signal": 2,
-   "auto": true,
-   "date": "2026-11-17",
-   "title": "Get UAD Vibe Analog Machines for $10, plus a FREE Plugin Boutique gift",
-   "take": "Universal Audio’s Vibe Analog Machines is available for $10 at Plugin Boutique, with a free gift included with the purchase. Plugin Boutique has reduced the price from $99 to $10 through November 30.",
-   "source": "Bedroom Producers Blog",
-   "url": "https://bedroomproducersblog.com/2026/11/17/uad-vibe-analog-machines/",
-   "free": true
-  },
-  {
-   "cat": "live",
-   "signal": 2,
-   "auto": true,
-   "date": "2026-11-17",
-   "title": "Colorfront’s Color Management Added to RED Camera Feeds",
-   "take": "Partnership enables advanced colour grading and SDR/HDR mapping of RAW R3D files in real time, with playout in HD, 4K, and 8K",
-   "source": "TV Technology",
-   "url": "https://www.tvtechnology.com/business/partnerships/colorfronts-color-management-added-to-red-camera-feeds"
-  },
-  {
-   "cat": "speakers",
-   "signal": 2,
-   "auto": true,
-   "date": "2026-11-17",
-   "title": "Competition: Win ADAM Audio D3V Active Monitors : Ends Dec 8th - details here..",
-   "take": "<span style=\"font-size:10pt; font-variant:normal; white...",
-   "source": "Sonicstate",
-   "url": "https://sonicstate.com/news/2026/11/17/competition-win-adam-audio-d3v-active-monitors/"
-  },
-  {
-   "cat": "live",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-11-17",
-   "title": "National Theatre hosts first SkillsLab EXE Basic Maintenance training course",
-   "take": "Building on the National Theatre’s commitment to training development, knowledge sharing and industry collaboration, the venue proudly hosted the first SkillsLab EXE Basic Maintenance Training course, welcoming a record number of attendees from both its own technical teams, freelancers and external…",
-   "source": "TPi",
-   "url": "https://www.tpimagazine.com/national-theatre-hosts-first-skillslab-exe-basic-maintenance-training-course/"
-  },
-  {
-   "cat": "gear",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-11-17",
-   "title": "Gibson Billy Gibbons Pearly Gates Les Pauls: $20k Murphy Lab & USA Standard",
-   "take": "Gibson has announced two Billy Gibbons Pearly Gates Les Pauls. A high-end $20k version and a Standard USA model",
-   "source": "Gearnews",
-   "url": "https://www.gearnews.com/gibson-billy-gibbons-pearly-gates-les-pauls/"
-  },
-  {
-   "cat": "live",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-11-17",
-   "title": "Luxury Development in Bangkok Invests in Harman Systems",
-   "take": "BANGKOK, Thailand – Harman Professional distributor Mahajak Co., Ltd. and integration company Atkrist Co., Ltd. provided JBL, Crown and other Harman Professional audio products for Dusit Central Park, a mixed-use development in central Bangkok.",
-   "source": "FOH",
-   "url": "https://fohonline.com/featured/luxury-development-in-bangkok-invests-in-harman-systems/"
-  },
-  {
-   "cat": "software",
-   "signal": 1,
-   "auto": true,
    "date": "2026-11-16",
-   "title": "Ryo Fujimoto, performing live in Tokyo, asks how to be in an age of violence",
-   "take": "The masterful artist Ryo Fujimoto works in electronics not just as a passive actor behind machines, but fully embodied in physicality, voice, and sometimes screams.",
-   "source": "CDM",
-   "url": "https://cdm.link/ryo-fujimoto-live-in-tokyo/"
-  },
-  {
-   "cat": "instruments",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-11-17",
-   "title": "Forever 89 miniFM: an FM Synthesizer that is as immediate as a Minimoog",
-   "take": "Forever 89 miniFM is a new FM Synthesizer plugin that promises to be as immediate and hands-on as a 1970 Moog Minimoog. When you think of FM synthesizers—or FM synthesis in general—terms like “operators” and [...]",
-   "source": "Synth Anatomy",
-   "url": "https://synthanatomy.com/2026/11/forever-89-minifm-an-fm-synthesizer-that-is-as-immediate-as-a-minimoog.html"
-  },
-  {
-   "cat": "plugins",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-11-17",
-   "title": "Panasonic LUMIX AU-SHX1 Announced – 6K Full-Frame Box Camera, OLPF, Blackmagic RAW Recording to SSD, ARRI LogC3 Pre-installed",
-   "take": "Panasonic has announced the LUMIX AU-SHX1, a compact box-style cinema camera that brings its LUMIX and professional AV lines together in one body.",
-   "source": "CineD",
-   "url": "https://www.cined.com/panasonic-lumix-au-shx1-announced-6k-full-frame-box-camera-olpf-blackmagic-raw-recording-to-ssd-arri-logc3-pre-installed/"
-  },
-  {
-   "cat": "gear",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-11-17",
-   "title": "“A lot of sweat has gone into the wood”: Rick Parfitt’s “unbelievably weathered” No. 1 Tele is up for auction this month",
-   "take": "Along with a load of his other guitars and amps",
-   "source": "MusicRadar",
-   "url": "https://www.musicradar.com/guitars/a-lot-of-sweat-has-gone-into-the-wood-and-the-fibres-have-swollen-and-shrunk-rick-parfitts-unbelievably-weathered-no-1-tele-is-up-for-auction-this-month"
-  },
-  {
-   "cat": "ai",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-11-17",
-   "title": "80% of people want AI music labeled, says Deezer/Ipsos survey – as 37% of Americans now see AI as a ‘valuable tool’ for musicians, down from 54% in 2025",
-   "take": "Deezer says US respondents were \"significantly more negative\" in 2026 than in 2025 on all questions about general attitudes to AI in music. Source",
-   "source": "Music Business Worldwide",
-   "url": "https://www.musicbusinessworldwide.com/80-of-people-want-ai-music-labeled-says-deezer-ipsos-survey-as-37-of-americans-now-see-ai-as-a-valuable-tool-for-musicians-down-from-54-in-2025/"
-  },
-  {
-   "cat": "plugins",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-11-17",
-   "title": "Luke Bryan & Jason Aldean Clap Back Against $1.4M Lawsuit Over Nashville Steakhouse",
-   "take": "Jason Aldean and Luke Bryan fire back against a $1.4 million lawsuit over their closed restaurant, E3 Chophouse, denying responsibility for the damages.",
-   "source": "Digital Music News",
-   "url": "https://www.digitalmusicnews.com/2026/11/16/luke-bryan-jason-aldean-steakhouse-lawsuit/"
-  },
-  {
-   "cat": "software",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-11-17",
-   "title": "discoDSP Updates OB-Xd and Retromulator With New Hardware-Inspired Features",
-   "take": "discoDSP has released OB-Xd 4, a major update modeled against a real Oberheim OB-X8, and Retromulator 2.4, which adds Nord Lead 2 and MiniD recreations, plus support for multi-core instrument racks.… Read More discoDSP Updates OB-Xd and Retromulator With New Hardware-Inspired Features",
-   "source": "Synthtopia",
-   "url": "https://www.synthtopia.com/content/2026/11/16/discodsp-updates-ob-xd-and-retromulator-with-new-hardware-inspired-features/"
-  },
-  {
-   "cat": "live",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-11-17",
-   "title": "Dusit Central Park In Bangkok Integrates A Range Of Networked HARMAN Components",
-   "take": "New AV installation spanning a five-star hotel, luxury residences, retail areas, offices and a rooftop park utilizes technologies from JBL Professional, Crown, BSS Audio, Soundcraft and AMX.",
-   "source": "ProSoundWeb",
-   "url": "https://www.prosoundweb.com/dusit-central-park-in-bangkok-integrates-a-range-of-networked-harman-components/"
-  },
-  {
-   "cat": "plugins",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-11-17",
-   "title": "The Experts’ Favourite New Plugins And Gear: November 2026",
-   "take": "Following October 2026’s roundup of brand new gear and plugins, we decided to expand on some of our top choices as well as throw in a few new ones.",
+   "deep": "The MK I was a $4,000–8,000 converter, depending on configuration, and many studios and post rooms still have one in the rack. Apogee's own drivers stop at Sonoma, so owners have had to keep an old Mac running or replace the unit. Apogee backed the project and supplied its legacy source code, but it did not write or ship the software.\n\nApogee calls it independently developed beta software with limited testing across MK I configurations, and its support desk will not help with installation or troubleshooting. Questions go to the project instead. Raffel reports round-trip latency in Logic Pro as low as 1.3 ms at 192 kHz with a 32-sample buffer. That is his own figure, and the article does not say which macOS versions after Sonoma have been tested.\n\nThis is a good outcome for working rooms: a solid converter stays in service instead of becoming e-waste. Treat it as beta, though. Test it on a spare system with your actual I/O cards, clocking and session sizes before you use it on a paid session.",
+   "free": true,
+   "signal": 3,
    "source": "Production Expert",
-   "url": "https://www.production-expert.com/production-expert-1/the-experts-favourite-new-plugins-and-gear-november-2026"
+   "take": "Independent developer Daniel Raffel has written new USB and Thunderbolt drivers and a replacement control app for Apogee's 2010 Symphony I/O MK I. They are free, open source, native on Apple Silicon, and signed and notarised by Apple. Apogee's official support stopped at macOS 14 Sonoma.",
+   "title": "Free open-source drivers bring the Apogee Symphony I/O MK I back to current Macs",
+   "todo": "If you own an MK I, image your current boot drive, then test the driver on a spare Mac or partition with your real I/O cards and clock setup before moving a working room to it.",
+   "url": "https://www.production-expert.com/production-expert-1/apogee-symphony-i/o-mk-i-revived-for-modern-macs-by-free-open-source-drivers"
   },
   {
-   "cat": "plugins",
-   "signal": 1,
-   "auto": true,
+   "cat": "industry",
    "date": "2026-11-16",
-   "title": "Eventide to launch SplitEQ 2",
-   "take": "The latest version of Eventide's innovate SplitEQ plug-in builds on the capabilities of the original with new dynamics-based controls and even more detailed control over how a source sits in the mix.",
-   "source": "Sound On Sound",
-   "url": "https://www.soundonsound.com/news/eventide-launch-spliteq-2"
-  },
-  {
-   "cat": "plugins",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-11-17",
-   "title": "HoRNet TrackUtility is FREE again until November 19",
-   "take": "HoRNet is offering TrackUtility, its gain, stereo, and metering utility plugin for macOS and Windows, for free again until November 19, 2026, with the code TRACKFREE. We covered the previous TrackUtility giveaway in March, so this is another chance to grab it if you missed that offer.",
-   "source": "Bedroom Producers Blog",
-   "url": "https://bedroomproducersblog.com/2026/11/17/hornet-trackutility-free-again/",
-   "free": true
-  },
-  {
-   "cat": "live",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-11-17",
-   "title": "NAB Promotes Broadcast Positioning System Amid Tech Outages",
-   "take": "“America needs a backup plan. Luckily, broadcasters have one”",
-   "source": "TV Technology",
-   "url": "https://www.tvtechnology.com/platform/broadcast/nab-promotes-bps-amid-recent-tech-failures"
-  },
-  {
-   "cat": "instruments",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-11-17",
-   "title": "MiniFM from Forever 89 : 3-OP FM with Harmonic Interpolation Synthesis Engine",
-   "take": "Forever 89 have returned with a new 3-OP FM Synth, wh...",
-   "source": "Sonicstate",
-   "url": "https://sonicstate.com/news/2026/11/17/minifm-from-forever-89/"
-  },
-  {
-   "cat": "gear",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-11-17",
-   "title": "Martin D-28 Robbie Robertson: A €26,999 Reimagining of Robbie’s 1951 Classic",
-   "take": "The D-28 Robbie Robertson honors 50 years of The Last Waltz, The Band's legendary farewell concert from 1976.",
-   "source": "Gearnews",
-   "url": "https://www.gearnews.com/martin-d-28-robbie-robertson-guitar/"
+   "deep": "The agreement keeps the AI protections first agreed in 2025. A digital replica or synthetic voice built from an actor's recordings can only be used with separate, express consent, and that use must be paid appropriately. The BFFS, which has more than 4,300 members, says Netflix intends to keep commissioning a comparable volume of German dubbing.\n\nThis is the shape European voice contracts are taking: consent for cloning is given separately from the session booking, and the cloned voice is paid for, not bundled into the original fee. It follows a German voice-actor dispute with Netflix earlier this year.\n\nFor Italian dubbing and ADR studios, and for engineers who record voice talent, it matters in practice. Session paperwork increasingly needs a clear line saying whether recordings may be used to train or build a synthetic voice. If your session paperwork says nothing about it, the studio, not only the actor, may face questions later.",
+   "signal": 3,
+   "source": "BFFS",
+   "take": "The German actors' union BFFS and Netflix have signed a new joint pay agreement for German-language dubbing, in force from 1 January 2027. Follow-on payments for successful productions rise substantially (no figures given). Netflix will also pay employer contributions to the Pensionskasse Rundfunk, which the BFFS says no other streamer does for dubbing.",
+   "title": "Netflix and German dubbing actors agree higher follow-on pay and keep AI voice consent rules",
+   "todo": "Check whether your voice and ADR session paperwork states, in a separate clause, whether recordings may be used to build a synthetic voice, and who must give consent.",
+   "url": "https://www.bffs.de/pressemitteilung-bffs-und-netflix-einigen-sich-in-neuer-vereinbarung-auf-verbesserte-folgeverguetungen-fuer-schauspielerinnen-im-deutschen-synchronbereich/"
   },
   {
    "cat": "hearing",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-11-17",
-   "title": "Professional Orchestras Using Sensaphonics Products",
-   "take": "CHICAGO – Professional orchestras are using Sensaphonics products as part of a broader movement toward helping musicians guard against hearing loss.",
-   "source": "FOH",
-   "url": "https://fohonline.com/newsroom/news/professional-orchestras-using-sensaphonics-products/"
+   "date": "2026-11-16",
+   "deep": "A standard clinical audiogram covers roughly 250 Hz to 8 kHz. Noise damage often appears first above that, and a normal audiogram can hide problems with hearing in noise. So the guide recommends a full assessment: otoscopy, tympanometry, pure-tone audiometry extended to 20 kHz, and a speech-in-noise test. Stephen Wheatley suggests an otoacoustic emission (OAE) baseline too, although the article notes OAE monitoring is still under research.\n\nOn exposure, the guidance is to stay below 80 dB averaged over an eight-hour day; Lund puts the risk of serious hearing loss at that level at about 1%. At around 100 dB, the level of headphones on the London Underground, safe time drops to about 8 minutes. Sudden muffled hearing in one ear should be treated as urgent.\n\nFor freelancers the point is a dated baseline. Without one you cannot tell whether a long run of shows or mixes has changed anything, and you have no evidence if a dispute about workplace exposure ever comes up.",
+   "signal": 3,
+   "source": "Production Expert",
+   "take": "Production Expert's guide says to ask for extended high-frequency audiometry up to 20 kHz, because standard tests (and Apple's hearing test) stop at 8 kHz. Thomas Lund calls speech-in-noise testing the best early warning and recommends seeing an audiologist at least once a year.",
+   "title": "How to get a hearing test that is actually useful to an audio engineer",
+   "todo": "Book an audiologist appointment and ask by name for extended high-frequency audiometry and a speech-in-noise test, then keep the results with the date.",
+   "url": "https://www.production-expert.com/production-expert-1/how-to-get-a-professional-hearing-assessment-a-practical-guide-for-audio-engineers"
   },
   {
-   "cat": "live",
-   "signal": 1,
-   "auto": true,
+   "breakthrough": true,
+   "cat": "science",
    "date": "2026-11-16",
-   "title": "ET50 names Europalco CEO Pedro Magalhães among the 50 most influential people in event technology",
-   "take": "Pedro Magalhães, founder and CEO of Europalco, has been named to Event Tech Live’s inaugural ET50, a global list of the 50 most influential people in event technology.",
-   "source": "TPi",
-   "url": "https://www.tpimagazine.com/et50-names-europalco-ceo-pedro-magalhaes-among-the-50-most-influential-people-in-event-technology/"
+   "deep": "The sounds sat in two non-overlapping frequency bands. People who heard the same sounds without having to learn the categories showed no shift, so the change came from learning the task, not from exposure. Fast and slow learners ended up equally accurate but with different brain responses. The university's release does not give a sample size or effect sizes, so read it as a careful lab result, not a general rule.\n\nIt fits what engineers notice in practice. Listening training changes where your attention goes in the spectrum, and that weighting can persist. Two people can hear the same mix and weight the bands differently because of what they have learned to listen for.\n\nFor critical listening it supports deliberate, varied ear training. It is also a reason to check your judgement against meters and other listeners when moving between very different jobs, such as from dialogue to music mastering, where the useful bands differ.",
+   "signal": 2,
+   "source": "UT News (University of Texas at Austin)",
+   "take": "A PLOS Biology study from UT Austin, Stony Brook, the University of London and UCL had listeners learn to sort unfamiliar 'alien' chirps by identity and size while fMRI tracked their brains. Only one of two frequency bands carried the useful information. After learning, the brain responded more to that band, and the bias stayed after the band stopped being relevant.",
+   "title": "Learning which frequency band matters makes the brain favour it, even when it no longer helps",
+   "url": "https://news.utexas.edu/2026/11/16/how-the-brain-learns-to-hear-what-matters-without-even-trying"
+  },
+  {
+   "cat": "industry",
+   "date": "2026-11-16",
+   "deep": "Equity says these are the first collective AI protections for UK film and TV performers and that they match SAG-AFTRA's. The full clauses are behind the member login, so the exact rules on scanning, voice replicas and re-use are not public yet. Streaming use fees rise by three percentage points, and TV use periods drop from 15 to 10 years. An earlier indicative ballot showed overwhelming support for industrial action and for refusing on-set scans.\n\nFor sound crews the relevant part is voice. ADR, wild lines and loop-group recordings are the material a voice replica would be built from. Once the deal is in force, UK productions will need documented consent before using performances that way, and post supervisors will be asked how recordings are stored and passed on.",
+   "signal": 2,
+   "source": "Voice Over Herald",
+   "take": "Equity is recommending a yes vote on its new agreement with producers' body Pact; voting runs until noon UK time on 30 November. If accepted, it runs from January 2027 to the end of 2029, with what Equity calls comprehensive protections over performers' digital likeness. Minimum fees on films budgeted over £50m rise 24.1% over three years.",
+   "title": "UK Equity members vote on a Pact deal with AI protections for film and TV performers",
+   "todo": "On UK co-productions from 2027, ask the production which consent forms cover ADR and loop-group recordings before you deliver them to anyone outside the edit.",
+   "url": "https://voiceoverherald.com/equity-pact-ai-protections-ballot-voiceover-artists"
   },
   {
    "cat": "plugins",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-11-17",
-   "title": "Panasonic LUMIX SHX1 Review and Mini-Documentary – One Box Camera to Rule Them All?",
-   "take": "Before Panasonic announced the new LUMIX AU-SHX1, I got my hands on it to take it for a spin. This 6K full-frame camera is an important step forward for Panasonic, as it brings a very important product to the table that can finally fill a missing niche.",
-   "source": "CineD",
-   "url": "https://www.cined.com/panasonic-lumix-shx1-review-and-mini-documentary-one-box-camera-to-rule-them-all/"
+   "date": "2026-11-16",
+   "deep": "Pro Tools has had few ARA tools for audio-to-MIDI, so this fills a gap; ARA 2 also works in Cubase, Nuendo, Studio One and REAPER. The free version has no length limit or watermark and allows commercial use, but exports only one MIDI file at a time. Pro is $129 at launch, then $149, with a 14-day trial.\n\nUseful jobs include pulling a bass line or kick pattern to trigger samples, getting chords out of a demo for a session player, or making a guide MIDI part for a composer. Check the results by ear: polyphonic and full-mix transcription is still the weakest part of tools like this.",
+   "free": true,
+   "signal": 2,
+   "source": "Production Expert",
+   "take": "TONIQ turns chords (with velocity), vocals (including vibrato), drums (split by kit piece) and full mixes into MIDI, and can split a mix into stems that also export as audio. Processing is local. It runs as AAX, AU, VST3 and standalone on macOS 12 or later, and AAX, VST3 and standalone on Windows 10/11.",
+   "title": "INSEKTIQ TONIQ converts audio to MIDI inside Pro Tools through ARA 2",
+   "url": "https://www.production-expert.com/production-expert-1/insektiq-toniq-converts-audio-to-midi-inside-pro-tools-using-ara-2"
   },
   {
-   "cat": "gear",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-11-17",
-   "title": "“I looked at Taylor and said, ‘Oh my gosh, can I do this?’”: Hayley Williams on the hit song that reinvented Paramore’s sound",
-   "take": "The lyrics were written about her relationship with New Found Glory guitarist Chad Gilbert",
-   "source": "MusicRadar",
-   "url": "https://www.musicradar.com/artists/i-was-writing-the-lyrics-and-melody-for-the-chorus-and-i-looked-at-taylor-and-said-oh-my-gosh-can-i-do-this-it-sounds-really-poppy-hayley-williams-on-the-hit-song-that-reinvented-paramores-sound"
-  },
-  {
-   "cat": "ai",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-11-17",
-   "title": "Elvis Presley rightsholders amend Suno lawsuit, adding more than 100 allegedly infringing AI tracks",
-   "take": "The amended filing now leads with copyright infringement and alleges that Suno has created infringing output for all 859 songs in the suit. Source",
-   "source": "Music Business Worldwide",
-   "url": "https://www.musicbusinessworldwide.com/elvis-presley-rightsholders-amend-suno-lawsuit-adding-more-than-100-allegedly-infringing-ai-tracks/"
+   "cat": "plugins",
+   "date": "2026-11-16",
+   "deep": "A free loudness meter with AAX is the useful part for most engineers. It means a second meter on every Pro Tools system, including on a laptop for checking deliveries away from the main room.\n\nBefore relying on any new meter for delivery, check it against your reference. Play the EBU's R128 compliance test files through it and confirm the integrated and true-peak readings match what the test set specifies. Platform target presets are a convenience; your delivery spec decides the numbers.",
+   "free": true,
+   "signal": 2,
+   "source": "Sound On Sound",
+   "take": "New developer Berry Effects has released a reverb (Sweet-R), a stereo delay with side-chain ducking (Candi-D), a compressor with VCA, FET, Opto, Vari-Mu and Diode modes plus look-ahead and oversampling (Compote), and a blending convolution reverb (Juic-C), at $39 each. Ripeness, a meter showing integrated and short-term LUFS, true peak and platform targets, is free. All are VST3, AU and AAX for Windows 10+ and macOS 10.15+.",
+   "title": "Berry Effects launches five plugins, including Ripeness, a free LUFS and true-peak meter",
+   "todo": "Run the EBU loudness test set through Ripeness and your main meter and compare the readings before trusting it on a delivery.",
+   "url": "https://www.soundonsound.com/news/new-plug-suite-berry-effects"
   },
   {
    "cat": "ai",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-11-17",
-   "title": "Elvis Presley Enterprises and Authentic Brands Group Amend Their Suno Copyright and NIL Suit, Adding ‘A Multitude’ of Allegedly Infringing Outputs",
-   "take": "Just one week after filing a copyright infringement and NIL suit against Suno, Elvis Presley Enterprises has fired off an amended action – complete with an expanded list of allegedly infringing outputs.",
+   "date": "2026-11-16",
+   "deep": "Third-party subpoenas to Nvidia, the MLC, Suno investors, Apple and DistroKid are still active. A separate 17 November report says Suno wants Apple to testify about alleged anti-AI terms in its label deals, and Apple is opposing; a hearing is set for 1 December. The labels also want DistroKid to disclose how many AI tracks it has distributed and what they earned.\n\nThe timing matters more than the procedure. As long as these cases run, the rules for licensing music to train AI stay unsettled, and so do the terms that will reach session players and engineers through label and distributor contracts.",
+   "signal": 2,
    "source": "Digital Music News",
+   "take": "In 'UMG v. Suno II', Suno asked in late October to pause the case until fair use is decided in the first case, a delay the labels say could run into 2028. UMG and Sony's roughly 20-page reply proposes a partial stay: pause work-by-work ownership discovery over 60,000+ recordings, but continue targeted discovery on Suno v6, ongoing training and Suno's finances.",
+   "title": "Majors fight Suno's request to freeze the second label lawsuit; Apple hearing set for 1 December",
+   "url": "https://www.digitalmusicnews.com/2026/11/16/universal-music-suno-lawsuit-ii-discovery-dispute/"
+  },
+  {
+   "cat": "live",
+   "date": "2026-11-16",
+   "deep": "In Y Plas the old horn-loaded subs are replaced by WS218X dual-18 front-loaded subs, which can run in cardioid or broadside to reduce leakage. BlacklineX X12 boxes cover the under-balcony area. The stated aims in the main hall were more headroom, coverage under the large balcony and fewer reflections from the rear wall. No capacities, SPL figures or measurements are given.\n\nIt is a common, sensible pattern: move a good rig down to the smaller room rather than selling it, and use amplifier snapshots so a venue that changes use several times a week does not need a retune each time. Cardioid subs help in a building with neighbours and other rooms.",
+   "signal": 2,
+   "source": "ProSoundWeb",
+   "take": "The Great Hall's Martin Audio WPS arrays are replaced by bi-amped Wavefront Precision Compact (WPC), six boxes a side, with FlexPoint FP15 out-fills; the eight existing SX218 subs stay in broadside. The WPS moves to the Y Plas club on iKON amps with snapshots for club, live and student events. Contractor SWG Events modelled both rooms in DISPLAY3.",
+   "title": "Cardiff Students' Union upgrades two venues to Martin Audio and reuses the old rig downstairs",
+   "url": "https://www.prosoundweb.com/cardiff-students-union-in-the-uk-upgrades-dual-venues-with-martin-audio/"
+  },
+  {
+   "cat": "ai",
+   "date": "2026-11-16",
+   "signal": 1,
+   "source": "Digital Music News",
+   "take": "Elvis Presley Enterprises, Authentic Brands and Raleigh Music filed an amended complaint about a week after their 6 November suit. It adds at least 42 more alleged infringing outputs of songs already in the case and cites 76 outputs tied to Elvis songs not in the suit. The likeness claims rest on Tennessee's ELVIS Act and publicity rights, aimed at soundalike vocals.",
+   "title": "Elvis rights holders amend their Suno lawsuit with dozens more alleged soundalike outputs",
    "url": "https://www.digitalmusicnews.com/2026/11/16/elvis-presley-enterprises-amended-suno-lawsuit/"
   },
   {
-   "cat": "instruments",
+   "cat": "plugins",
+   "date": "2026-11-15",
+   "free": true,
    "signal": 1,
-   "auto": true,
+   "source": "Bedroom Producers Blog",
+   "take": "Part of the pay-what-you-want Relic 0.4.7 bundle. It has 2:1, 4:1 and 10:1 ratios, six attack times from 0.1 to 30 ms, release from 0.1 to 1.2 s plus auto, a side-chain high-pass up to 300 Hz, external side-chain, mix control, and 2x, 4x or 8x oversampling with a separate setting for offline renders. VST3 and CLAP on Windows, macOS and Linux, plus AU on macOS; no AAX.",
+   "title": "Free: RiverFlux RF-BUS, a stereo bus compressor that also runs on Linux",
+   "url": "https://bedroomproducersblog.com/2026/11/15/riverflux-audio-rf-bus-free/"
+  },
+  {
+   "cat": "plugins",
+   "date": "2026-11-16",
+   "free": true,
+   "signal": 1,
+   "source": "Bedroom Producers Blog",
+   "take": "OptoRED, normally $79, is free with the code optobf26; no end date is confirmed. It comes in VST3, AU and AAX for Windows 10+ and macOS 10.13+ (Intel and Apple Silicon) and needs online activation.",
+   "title": "Tone Empire's OptoRED optical compressor is free with a code for a limited time",
+   "url": "https://bedroomproducersblog.com/2026/11/16/tone-empire-optored-black-friday/"
+  },
+  {
+   "cat": "post",
    "date": "2026-11-17",
-   "title": "Decent Sampler makes custom instrument building easier with auto-sampler, preset editor & more",
-   "take": "Decent Sampler, the popular free sampler plugin, makes it easier to build your own instruments with an auto-sampler, preset editor, and more. In recent years, Decent Sampler has become an excellent free alternative to Native [...]",
+   "signal": 1,
+   "source": "FCP Cafe",
+   "take": "The transcription and assist tool now plays all switched-on sound angles in a multicam clip, and clips sent back to Final Cut keep their source volume and switched-off channels. Quiet recordings are raised in the player only, without touching files or exports. Non-English speech now uses a model set to that language.",
+   "title": "Doza 1.1.16 plays every active sound angle of a Final Cut multicam clip",
+   "url": "https://fcp.cafe/news/20261117/"
+  },
+  {
+   "cat": "live",
+   "date": "2026-11-16",
+   "signal": 1,
+   "source": "ProSoundWeb",
+   "take": "The hexagonal Sir Jack Lyons Concert Hall now has two active three-way KV2 ESR106 boxes for left and right, an EX26 centre fill, and two EX1.8 subs on carts used only when needed, driven by an ESR2600D amplifier. The brief ruled out large boxes or flown line arrays to keep the room's look; the university chose KV2 after a demo in the hall.",
+   "title": "KV2 point-source system for a reverberant 350-seat hall at the University of York",
+   "url": "https://www.prosoundweb.com/kv2-audio-leads-sonic-upgrade-at-sir-jack-lyons-concert-hall-at-the-university-of-york-in-england/"
+  },
+  {
+   "cat": "live",
+   "date": "2026-11-16",
+   "signal": 1,
+   "source": "Mix",
+   "take": "The London club is selling the six-stack system installed in 2010 and retired in 2025. Each stack has two W8C Wavefront tops, two 18-inch bass bins and two passive 21-inch subs, sold with XTA amplifiers, singly or as a set, through a private sale. The article does not say what replaced it.",
+   "title": "Ministry of Sound puts its retired Martin Audio club rig up for sale",
+   "url": "https://www.mixonline.com/live-sound/live-gear/londons-legendary-ministry-of-sound-puts-p-a-up-for-sale"
+  },
+  {
+   "cat": "hearing",
+   "date": "2026-11-16",
+   "signal": 1,
+   "source": "Hearing Health & Technology Matters",
+   "take": "Montpellier-based Cilcare signed two exclusive licences with Sanofi, which is also a minority shareholder. CIL005 targets inflammation in the cochlea and CIL006 targets oxidative stress, first for an unnamed rare hearing disorder. Both are preclinical, with no trial timeline or financial terms disclosed.",
+   "title": "Cilcare licenses two early hearing-loss drug candidates from Sanofi",
+   "url": "https://hearinghealthmatters.org/hearing-news-watch/2026/cilcare-sanofi-agreements/"
+  },
+  {
+   "cat": "plugins",
+   "date": "2026-11-16",
+   "signal": 1,
+   "source": "Sound On Sound",
+   "take": "The 3D physical-modelling synth adds new resonating objects including strings, bars, plates, membranes, tubes and bells, a blowable mouthpiece, a new modulator, more than 1,000 presets and lower CPU use. External AI assistants can now control it to build patches; the developer says the synth itself has no AI. Free update; new licences are £68 (normally £135) until 4 December, for Windows, macOS and Linux.",
+   "title": "Anukari 1.1 adds strings, plates, membranes and tubes to its physics-based synth",
+   "url": "https://www.soundonsound.com/news/anukari-11-now-available"
+  },
+  {
+   "cat": "instruments",
+   "date": "2026-11-15",
+   "signal": 1,
    "source": "Synth Anatomy",
-   "url": "https://synthanatomy.com/2026/11/decent-sampler-makes-custom-instrument-building-easier-with-auto-sampler-preset-editor-more.html"
+   "take": "Haloplane has seven electromagnetic fields played with the pickup coils of KOMA's Chromaplane, each holding up to 4 seconds recorded from the built-in mic or a line input. Over USB it can receive seven tracks from a computer and send all seven fields to a DAW as separate outputs. €550 from KOMA, with first units shipping from Berlin in early 2027.",
+   "title": "KOMA Haloplane, an electromagnetic micro-loop sampler, opens for pre-order",
+   "url": "https://synthanatomy.com/2026/11/koma-elektronik-haloplane-an-electromagnetic-micro-loop-sampler-with-passpartout-duo.html"
+  },
+  {
+   "cat": "plugins",
+   "date": "2026-11-16",
+   "free": true,
+   "signal": 1,
+   "source": "Bedroom Producers Blog",
+   "take": "The rhythmic filter now has Flow, Gated, Binary, Draw and Snake sequencing, separate left and right patterns, and Density, Drive, Crush, Comb and Lo-Fi engines before or after the filter. VST3, AU, AAX and standalone for Windows 10+ and macOS 10.14+; free in exchange for an email address.",
+   "title": "Free: Audiomodern Filterstep 2 adds five sequencing modes and five effect engines",
+   "url": "https://bedroomproducersblog.com/2026/11/16/audiomodern-filterstep-2/"
+  },
+  {
+   "cat": "industry",
+   "date": "2026-11-15",
+   "signal": 1,
+   "source": "Digital Music News",
+   "take": "The singer says her North American tour will lose around $16,000 because she uses a live band instead of backing tracks and pays a sound engineer, a lighting engineer and other crew; she has already let one crew member go. She plans to cover the loss with subscription content and says her 2024 tour also lost money.",
+   "title": "Kate Nash expects to lose about $16,000 on a tour that pays a live band and crew",
+   "url": "https://www.digitalmusicnews.com/2026/11/15/kate-nash-onlyfans-to-support-tour/"
+  },
+  {
+   "cat": "post",
+   "date": "2026-11-15",
+   "signal": 1,
+   "source": "Cinema Audio Society",
+   "take": "The Cinema Audio Society and MPSE education day at Loyola Marymount University covered preparing an edit for the mix, final mixing, production basics for post crews and post basics for production crews, rig building, and remixing legacy mono, stereo and 5.1 soundtracks for immersive formats. Labs included Fairlight, field-recording software and exoskeletons for boom operators. Tickets were $25, or $10 for students.",
+   "title": "CAS and MPSE run 'Sounding Board v6.0' on the handover from production sound to post",
+   "url": "https://cinemaaudiosociety.org/cas-mpse-present-the-sounding-board-v6-0/"
+  },
+  {
+   "cat": "ai",
+   "date": "2026-11-15",
+   "signal": 1,
+   "source": "KVR Audio",
+   "take": "Initial Audio's tool now transcribes audio to MIDI locally with velocity, for loops of up to 16 bars, and runs as a VST3/AU plugin that syncs to the host and outputs MIDI. A 'Re-Imagine' function generates variations from a transcription. Free with a monthly generation limit; the download is about 300 MB smaller.",
+   "title": "Difro Melody AI 2.5 adds local audio-to-MIDI and runs as a plugin",
+   "url": "https://www.kvraudio.com/news/initial-audio-updates-difro-melody-ai-to-v2-5-with-audio-to-midi-and-vst3-au-plugin-69842"
   }
  ],
- "craft": {
-  "body": "Most freelance money problems start in documents signed in a hurry: deal memos, letters of direction, split sheets, assignment forms. Before you sign, look for three things: who pays you and from what, whether you keep the right to check the numbers (audit or inspection rights), and any 'release' or 'waiver' wording that settles claims you don't yet know about.\n\nIf a form is called 'standard' and 'unchangeable', ask for the alternative anyway. As the Sony case shows, one may already exist. Keep a dated copy of every version you were sent and the one you signed, and save your royalty statements so a mismatch can be spotted years later.",
-  "title": "Read the paperwork that pays you"
- }
+ "key": "2026-11-17",
+ "label": "Tue 17 Nov 2026",
+ "lead": "A quiet weekend for launches, but a useful one. A free, Apple-notarised driver brings Apogee's first Symphony I/O back to current Macs, and Netflix has signed a German dubbing deal that pays voice actors more and keeps a consent rule for AI voice clones. In the UK, Equity members are voting on a film and TV deal with AI protections that would cover ADR and voice work. Production Expert published a clear guide to getting a proper hearing test, and there are several worthwhile free plugins, including a LUFS and true-peak meter with AAX.",
+ "period": "day",
+ "radar": [
+  {
+   "date": "2026-11-18",
+   "note": "More than 45 talks and demos on Atmos music, immersive sports broadcast, MPEG-H, theatre and cinema, run by Audio Pro.",
+   "title": "Immersive Forum 2026, Heilbronn (17–18 Nov)",
+   "url": "https://tonmeister.org/de/termine/liste/2026-11-17-immersive-forum-2026/"
+  },
+  {
+   "date": "2026-11-19",
+   "note": "A session on wideband multichannel audio systems at Japan's broadcast show, which runs 18–20 November.",
+   "title": "Inter BEE WMAS keynote, Makuhari",
+   "url": "https://en.pronews.com/events/20261113141616674.html"
+  },
+  {
+   "date": "2026-11-30",
+   "note": "UK performers vote on the deal with AI likeness protections; noon UK time.",
+   "title": "Equity–Pact ballot closes",
+   "url": "https://voiceoverherald.com/equity-pact-ai-protections-ballot-voiceover-artists"
+  },
+  {
+   "date": "2026-12-01",
+   "note": "Court to consider Suno's push to make Apple testify about AI terms in its label deals.",
+   "title": "Hearing on Apple's testimony in the Suno case",
+   "url": "https://barrettmedia.com/2026/11/17/ai-lawsuits-bring-payola-questions-to-streaming/"
+  }
+ ],
+ "range": "15–17 Nov 2026"
 }

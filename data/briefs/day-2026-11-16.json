@@ -1,321 +1,258 @@
 {
- "period": "day",
- "key": "2026-11-16",
- "label": "Mon 16 Nov 2026",
- "range": "13 Nov – 16 Nov 2026",
- "generated": "2026-11-16T14:43:48+01:00",
- "auto": true,
- "headline": "Today's sound headlines",
- "lead": "30 new stories from 16 sound and audio news sources over the last 72 hours, including Sound On Sound, Production Expert, ProSoundWeb, FOH, TPi and 11 more. This edition is assembled automatically from the outlets' own feeds: titles and summaries are theirs, sorted into sections. Open a story for the full article.",
+ "craft": {
+  "body": "Pelù's injury came from one mistake while changing headphones, not from years of loud gigs. Anything that ends in someone's ears, whether cue mixes, talkback, IEMs or a headphone check at the edit station, can deliver well over 120 dB SPL if a feedback loop, an oscillator or a plugin reset hits it.\n\nPut a brickwall limiter last on every such path and set its ceiling while listening at a known level, not by number alone. Mute or pull down cue sends before you repatch, hot-plug or switch phantom power, and tell performers to take the phones off when you do. Write the procedure into your session template so it survives late nights and assistants.",
+  "title": "Treat every ear feed as a hazard"
+ },
+ "generated": "2026-11-16T07:20:00+01:00",
+ "headline": "Limit every feed to ears",
  "items": [
   {
-   "cat": "software",
-   "signal": 2,
-   "auto": true,
-   "date": "2026-11-16",
-   "title": "Apogee Symphony I/O MK I Revived For Modern Macs By Free Open-Source Drivers",
-   "take": "Independent developer Daniel Raffel has released free, open-source drivers and a replacement control app for Apogee’s original Symphony I/O, after Apogee gave him access to its legacy source code. Apogee’s support for the 2010 interface ended with macOS 14 Sonoma.",
-   "source": "Production Expert",
-   "url": "https://www.production-expert.com/production-expert-1/apogee-symphony-i/o-mk-i-revived-for-modern-macs-by-free-open-source-drivers",
-   "free": true
-  },
-  {
-   "cat": "gear",
-   "signal": 2,
-   "auto": true,
-   "date": "2026-11-16",
-   "title": "Anukari 1.1 now available",
-   "take": "Anukari 1.1 adds resonating strings, bars, plates, membranes, tubes and bells to the existing masses, springs and mallets models, and introduces a new mouthpiece that lets players blow into their creations like a wind instrument.",
-   "source": "Sound On Sound",
-   "url": "https://www.soundonsound.com/news/anukari-11-now-available"
-  },
-  {
-   "cat": "science",
-   "signal": 2,
-   "auto": true,
-   "date": "2026-11-16",
-   "title": "Physicists defy expectations by controlling the magnetic heart of a single atom",
-   "take": "Scientists have unexpectedly discovered how to control the magnetic spin inside a single atom's nucleus using radio waves, overturning previous assumptions about atomic behavior.",
-   "source": "ScienceDaily (acoustics)",
-   "url": "https://www.sciencedaily.com/releases/2026/11/261114202232.htm"
-  },
-  {
-   "cat": "science",
-   "signal": 2,
-   "auto": true,
-   "date": "2026-11-15",
-   "title": "A simple supplement could help your immune system fight cancer and viral infections",
-   "take": "A surprising discovery from Rockefeller University suggests that a common amino acid could play a powerful role in protecting against cancer and viral infections.",
-   "source": "ScienceDaily (hearing)",
-   "url": "https://www.sciencedaily.com/releases/2026/11/261113232000.htm"
-  },
-  {
-   "cat": "live",
-   "signal": 2,
-   "auto": true,
-   "date": "2026-11-13",
-   "title": "JH Audio Introduces New Universal Plus IEM Customization Program",
-   "take": "The personalization program offers custom artwork, color and cable options while retaining the original acoustic designs and performance.",
-   "source": "ProSoundWeb",
-   "url": "https://www.prosoundweb.com/jh-audio-introduces-new-universal-plus-iem-customization-program/"
-  },
-  {
-   "cat": "live",
-   "signal": 2,
-   "auto": true,
-   "date": "2026-11-16",
-   "title": "NBC Celebrates Centennial",
-   "take": "Network was launched Nov. 15, 1926",
-   "source": "TV Technology",
-   "url": "https://www.tvtechnology.com/business/people/nbc-celebrates-centennial"
-  },
-  {
-   "cat": "plugins",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-11-16",
-   "title": "In Session Audio offers Dyad: Solo Kalimba FREE for Kontakt Player",
-   "take": "In Session Audio is offering Dyad: Solo Kalimba, a kalimba sample library for the free Kontakt Player, as a free download through November 25. We’ve previously covered their Fruit Shake giveaways, which focused on sequenced shaker performances.",
-   "source": "Bedroom Producers Blog",
-   "url": "https://bedroomproducersblog.com/2026/11/16/dyal-solo-kalimba/",
-   "free": true
-  },
-  {
-   "cat": "instruments",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-11-16",
-   "title": "E-MU Xtreme Lead-1 Synthesizer Module : Retro review from Alamo Music Sound Lab",
-   "take": "I'm a huge sucker for the rack mounted E-MU units, and always have been. The Mo' Phatt, Proetus 2000, Planet Phatt, O...",
-   "source": "Sonicstate",
-   "url": "https://sonicstate.com/news/2026/11/16/e-mu-xtreme-lead-1-synthesizer-module/"
-  },
-  {
-   "cat": "live",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-11-16",
-   "title": "HOF announces a new dimension of pre rig truss",
-   "take": "On December 1, 2026, HOF will unveil a new Pre Rig Truss that expands its proven MLT portfolio with a whole new range of possibilities.",
-   "source": "TPi",
-   "url": "https://www.tpimagazine.com/hof-announces-a-new-dimension-of-pre-rig-truss/"
-  },
-  {
-   "cat": "gear",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-11-16",
-   "title": "A Complete Gig-Ready Guitar Rig Under €1,000: Guitar, Amp, and Everything Else You Need to Plug and Play",
-   "take": "Looking to step it up and play shows regularly? Then you might need a gig-ready guitar rig. Check out these suggestions for under 1,000 euros.",
-   "source": "Gearnews",
-   "url": "https://www.gearnews.com/gig-ready-guitar-rig-under-1000-guitar/"
-  },
-  {
-   "cat": "games",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-11-15",
-   "title": "Plunge Audio Unity Stage Premium IEMs",
-   "take": "Plunge Audio unveils a new premium edition of its Canadian-made, Unity Stage universal-fit IEMs bringing a refined new look to the company’s most trusted performance in-ear monitors",
-   "source": "FOH",
-   "url": "https://fohonline.com/blogs/new-gear/plunge-audio-unity-stage-premium-iems/"
-  },
-  {
-   "cat": "gear",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-11-16",
-   "title": "Bad Company drummer Simon Kirke on the making of the band’s biggest hit song",
-   "take": "“I think we did it in two takes. It was it was such a jazz to play”",
-   "source": "MusicRadar",
-   "url": "https://www.musicradar.com/artists/paul-had-this-riff-mick-had-this-little-country-verse-and-neither-idea-was-going-anywhere-so-i-said-hang-on-why-dont-you-combine-them-bad-company-drummer-simon-kirke-on-the-making-of-the-bands-biggest-hit-song"
+   "cat": "hearing",
+   "date": "2026-11-14",
+   "deep": "The meta-analysis numbers are not new, but the Pelù case is the one engineers should study. It was not years of loud gigs. It was one event in a studio, caused by a routing or patching mistake while headphones were on someone's head. That is exactly the failure mode of cue systems, talkback, IEM mixes and headphone amps: a feedback loop, an unmuted oscillator, a plugin that resets to 0 dBFS, a hot-plugged phantom thump.\n\nModern headphone amps can drive low-impedance headphones well past 120 dB SPL, and nothing in a typical cue path stops that. Broadcast and live IEM rigs often have brickwall limiters on every mix; studio cue systems often do not. The article also notes no significant difference between classical and pop-rock musicians, which undercuts the idea that only loud genres are at risk.\n\nLegally, as the engineer running the session you are the person controlling the level. A limiter on every feed that goes to someone's ears costs nothing and could save a career.",
+   "signal": 3,
+   "source": "Adnkronos",
+   "take": "Following Roger Taylor's retirement from Duran Duran, Adnkronos gathered Italian cases. Piero Pelù fainted in October 2022 after a technical error while changing headphones in a recording session sent an acoustic shock into his ears; the damage to his auditory nerve was permanent and his summer 2023 tour was postponed. Caparezza has had tinnitus and hearing loss since 2015. The piece cites a 2026 meta-analysis in Otolaryngology–Head and Neck Surgery: 67 studies, over 28,000 musicians, 42.6% with tinnitus against 13.2% of controls, and 25.7% with hearing loss.",
+   "title": "Pelù's headphone acoustic shock and a 42.6% tinnitus rate: Italian musicians go on record",
+   "todo": "Put a brickwall limiter (ceiling around −6 dBFS, aligned to a safe SPL) as the last insert on every cue, talkback and IEM send, and mute cue feeds before repatching.",
+   "url": "https://www.adnkronos.com/spettacoli/roger-taylor-duran-duran-acufene-caparezza-piero-pelu_5a0eZ2UeRVHonZuBmG8SOW"
   },
   {
    "cat": "industry",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-11-16",
-   "title": "What Makes an Arena Artist In 2026?",
-   "take": "Not long ago, selling out Madison Square Garden meant chart hits and a household name. Now artists like Slayyyter, FKA twigs, and Cleo Sol are filling arenas on the strength of something else. So what does it actually take to be an arena artist today?",
-   "source": "Digital Music News",
-   "url": "https://www.digitalmusicnews.com/2026/11/16/what-makes-an-arena-artist-in-2026/"
+   "date": "2026-11-15",
+   "deep": "Article 50(2) puts the duty on providers: tools that generate synthetic audio, images, video or text must mark their output in a machine-readable way, for example a watermark or metadata, so detectors can identify it. For engineers that covers AI voice cloners, ADR and dubbing tools, music generators and generative SFX tools. Commentators also expect signatories of the Commission's code of practice to support interoperable detection by 2 February 2027.\n\nThe practical consequence is downstream. If a tool marks its output and your chain strips the marks (re-encoding, heavy processing, format conversion), you may end up delivering unmarked synthetic content to a client who expects to disclose it. Separately, the deployer rule means that an AI-cloned voice that could pass as a real person must be disclosed to the audience, with lighter treatment for evidently artistic or fictional works.\n\nLimits: ItaliaOggi's article is mostly paywalled and gives no audio-specific detail; check the final Omnibus text and your tool vendors' compliance statements.",
+   "signal": 3,
+   "source": "ItaliaOggi",
+   "take": "ItaliaOggi reports that from 2 December the AI Act's duty to mark AI-generated content so it can be detected applies in full. Under the AI Omnibus timetable described by compliance commentators, Article 50(2) already applied from 2 August to new generative systems; providers of systems on the market before then got a transition window that ends on 2 December. Deepfake disclosure by users (Article 50(4)) has applied since August.",
+   "title": "EU AI Act: legacy generative tools must mark synthetic audio from 2 December",
+   "todo": "Ask each AI voice or SFX vendor you use, in writing, how their output is marked from 2 December and whether your delivery formats keep the mark.",
+   "url": "https://www.italiaoggi.it/diritto-e-fisco/diritto-e-impresa/ia-stretta-sui-contenuti-falsi-obblighi-e-sanzioni-per-i-fornitori-np4zhlra"
   },
   {
-   "cat": "post",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-11-16",
-   "title": "New York Closes In on California as Top US Production State – California Answers With $1 Billion Tax Credit Plan",
-   "take": "New York is now within reach of California as the biggest film and TV production hub in the United States. According to ProdPro’s quarterly snapshot for Q3 2026, production spend in New York rose 87% year over year to $1.61 billion, while California kept first place with $1.76 billion, up 17%.",
-   "source": "CineD",
-   "url": "https://www.cined.com/new-york-closes-in-on-california-as-top-us-production-state-california-answers-with-1-billion-tax-credit-plan/"
+   "cat": "ai",
+   "date": "2026-11-15",
+   "deep": "There are two cases. The first, filed in June 2024, covers 560 recordings. When the labels tried to add more than 60,000 works, the judge sent them to a separate suit, filed in September, which Suno has answered by claiming fair use. Pre-trial judgment motions in the first case are due on 22 June 2027.\n\nThe new filing matters because models change fast. If discovery waits, the record of what v5 and v6 were trained on may no longer exist in a usable form, which is why the labels want a preservation order at minimum. For engineers whose work sits in catalogues, the outcome decides whether training on commercial masters without a licence is lawful in the US, which in turn shapes the licence terms the majors are writing with Suno, Udio and others.\n\nNothing has been decided yet; this is a procedural fight about timing and evidence.",
+   "signal": 3,
+   "source": "AllHipHop",
+   "take": "In a 13 November filing in Massachusetts federal court, Universal and Sony asked that discovery into Suno's newer models, v6 included, go ahead rather than wait while questions about ownership are settled. Suno had moved on 30 October to put the labels' second case on hold. As a fallback, the labels want a preservation order covering training data and engineering records. NVentures, Nvidia's venture arm, has produced more than 28,000 pages.",
+   "title": "UMG and Sony ask the court to open Suno's newer models, including v6, to discovery",
+   "url": "https://allhiphop.com/news/exclusive-suno-faces-demand-to-open-new-ai-models-to-copyright-discovery"
   },
   {
    "cat": "plugins",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-11-16",
-   "title": "Lifeforms Voltage Lab V: Pittsburgh Modular’s West-Coast semi-modular synth as a plugin (iPadOS)",
-   "take": "Lifeforms Voltage Lab V is an emulation of Pittsburgh Modular’s West Coast semi-modular Synthesizer from 2019, available as an iPadOS AUv3 plugin. Pittsburgh Modular recently released the Microvolt 3901 plugin—an emulation of their Microvolt 3900 [...]",
-   "source": "Synth Anatomy",
-   "url": "https://synthanatomy.com/2026/11/lifeforms-voltage-lab-v-pittsburgh-modulars-west-coast-semi-modular-synth-as-a-plugin-ipados.html"
-  },
-  {
-   "cat": "software",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-11-16",
-   "title": "Deluge 1.3 ‘Derbyshire’ Firmware Hands-On Demo",
-   "take": "The Deluge Community Firmware 1.3 “Derbyshire” update adds expanded modulation, new effects, a substantially enhanced arpeggiator, pattern saving and improved MIDI/CV control.… Read More Deluge 1.3 ‘Derbyshire’ Firmware Hands-On Demo",
+   "date": "2026-11-14",
+   "deep": "Most spatial reverbs either run one convolution per bus or use algorithmic rooms to stay light on the CPU. Moving hundreds of convolutions onto the GPU lets each source get its own position-dependent response, closer to how a real room treats a dialogue line versus an effect at the back. The internal Ambisonic stage means one placement can be decoded to several deliverables without rebuilding the mix.\n\nThe limits are practical. GPU audio depends on drivers and on the DAW's buffer handling, and AAX on GPU is still new territory for many Pro Tools rigs. At $799 it competes with established immersive reverbs, so test latency, stability and recall on your own system with the trial first.",
+   "signal": 2,
    "source": "Synthtopia",
-   "url": "https://www.synthtopia.com/content/2026/11/15/deluge-1-3-derbyshire-firmware-hands-on-demo/"
-  },
-  {
-   "cat": "software",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-11-16",
-   "title": "INSEKTIQ TONIQ Converts Audio To MIDI Inside Pro Tools Using ARA 2",
-   "take": "INSEKTIQ has announced TONIQ, an audio-to-MIDI plugin that works directly on clips in the Pro Tools timeline through ARA 2. It converts chords, vocals, drums and full mixes to MIDI on the computer, and the free version has no length limit or watermark.",
-   "source": "Production Expert",
-   "url": "https://www.production-expert.com/production-expert-1/insektiq-toniq-converts-audio-to-midi-inside-pro-tools-using-ara-2"
-  },
-  {
-   "cat": "plugins",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-11-16",
-   "title": "New plug-in suite from Berry Effects",
-   "take": "Berry Effects have introduced their first five plug-ins, and between them they cover reverb, delay and compression, as well as providing a handy free metering tool.",
-   "source": "Sound On Sound",
-   "url": "https://www.soundonsound.com/news/new-plug-suite-berry-effects"
+   "take": "MNTRA, GPU Audio and Outer Echo's Living Sky is now available at $799 in VST3, AU and AAX for macOS and Windows. One instance takes up to 64 independent sources, runs its convolution on the GPU, and outputs stereo, binaural, quad, surround, Atmos-compatible layouts or fifth-order Ambisonics. A 30-day trial is limited to four sources and stereo or binaural output.",
+   "title": "Living Sky ships: a GPU convolution reverb that places 64 sources in a room",
+   "todo": "Run the trial on a dialogue-heavy Atmos scene and check plugin latency and session recall before committing.",
+   "url": "https://www.synthtopia.com/content/2026/11/14/living-sky-combines-convolution-reverb-3d-positioning-modulation-for-immersive-audio/"
   },
   {
    "cat": "live",
-   "signal": 1,
-   "auto": true,
    "date": "2026-11-13",
-   "title": "Evangelical Chinese Church (ECC) In Washington Upgrades With NEXO",
-   "take": "New system designed to improve consistency, simplify operation and accommodate different congregations headed by GEO M10 line arrays and more.",
-   "source": "ProSoundWeb",
-   "url": "https://www.prosoundweb.com/evangelical-chinese-church-ecc-in-washington-upgrades-with-nexo/"
+   "deep": "Two techniques are worth noting. SSL's V6.2 lets console aux buses switch into Klang mode, so the immersive IEM mixes are driven from the desk's own aux workflow rather than a separate control layer. That reduces the risk of a second system falling out of step with the console.\n\nParabolic reflectors give strong gain and directivity at mid and high frequencies but little at low frequencies, because the dish must be large relative to the wavelength. For a choir of thousands that is fine: you want intelligibility and section balance, not low end, and you get far more gain before feedback than with spaced condensers.",
+   "signal": 2,
+   "source": "LSi Online",
+   "take": "For the 6K United! arena shows in Germany, monitor engineer Christian Gubalke ran up to 16 independent Klang immersive in-ear mixes from an SSL Live L550 Plus on V6.2, with a Klang:konductor connected over two MADI cards. More than 6,000 young performers sang with a 19-piece band. The choir was captured with Austrian Audio CC8 condensers fitted with custom parabolic reflectors instead of individual mics.",
+   "title": "6,000 children, 16 Klang mixes and parabolic choir mics on an SSL Live console",
+   "url": "https://www.lsionline.com/news/klang-and-ssl-live-on-track-for-6k-united-across-germany/"
   },
   {
-   "cat": "plugins",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-11-16",
-   "title": "Soundtrap adds VST instrument support and partners with Arturia",
-   "take": "Soundtrap has added VST instrument support to its cloud-based music production platform, with Arturia’s Pigments synth and Efx MOTIONS joining the launch. The update lets producers bring virtual instruments into their Soundtrap projects alongside third-party effects.",
-   "source": "Bedroom Producers Blog",
-   "url": "https://bedroomproducersblog.com/2026/11/16/soundtrap-arturia-partnership/"
+   "cat": "ai",
+   "date": "2026-11-13",
+   "deep": "The numbers show the scale of cloned-voice uploads, fake leaks and impersonating artist profiles that platforms now handle. For engineers, the consent model matters most: label deals increasingly require that an artist opts in before a voice model exists, and that the use is tracked.\n\nIf you record vocals or dialogue, expect contracts to start asking who may train on the stems and to require the session files to stay under control. It is worth having your own position ready before a client asks.",
+   "signal": 2,
+   "source": "HITS Daily Double",
+   "take": "UMG's chief digital officer Michael Nash told HITS the company sent about 75,000 takedown notices for deepfakes in recent weeks, covering tracks with nearly 500 million plays. He named the licensed AI agreements UMG has with Hook, Klay, Udio, Spotify and ElevenLabs, called for a US federal right of publicity, and set 'consent, compensation and control' as the baseline.",
+   "title": "UMG says it sent 75,000 deepfake takedowns covering nearly 500 million plays",
+   "todo": "Add a line to your recording terms stating that stems and isolated vocals may not be used to train voice models without the performer's written consent.",
+   "url": "https://www.hitsdailydouble.com/news/Technology/ai-and-likeness-umg-michael-nash-2026-11-12"
   },
   {
    "cat": "live",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-11-16",
-   "title": "Follow-Me announces Swiss distribution partnership with menzi ebz",
-   "take": "Follow-Me has appointed menzi ebz, a Swiss company based in Horgen that specialises in professional lighting, lighting control systems, rigging and event technology, as its exclusive distributor in Switzerland and Liechtenstein.",
-   "source": "TPi",
-   "url": "https://www.tpimagazine.com/follow-me-announces-swiss-distribution-partnership-with-menzi-ebz/"
+   "date": "2026-11-13",
+   "signal": 2,
+   "source": "LSi Online",
+   "take": "The British Airways ARC at Olympia London, run by AEG Presents, opened in June with 2× L2 and 1× L2D per side, eight KS21 subs in cardioid, four per side, five KS28 under the stage front, A10i out-fills and centre, eight X8 front fills and two X12 for the VIP bar. It runs on Milan-AVB with a DirectOut Prodigy, nine LA7.16i and two LA12X for the mains and three LA12X for monitors. Solotech integrated it, with Soundvision modelling by L-Acoustics.",
+   "title": "A 3,800-capacity London venue on L-Acoustics L2 over Milan-AVB, with the full box list",
+   "url": "https://www.lsionline.com/news/londons-british-airways-arc-opens-with-l-acoustics/"
+  },
+  {
+   "cat": "live",
+   "date": "2026-11-13",
+   "signal": 2,
+   "source": "LSi Online",
+   "take": "On Raye's 2026 shows, FOH engineer Matthias Simmons used a Quantum 326, while monitor engineer Joe Standen moved between a Quantum 7, Q338 and Q225 depending on show size, and an SD10 for Ronnie Scott's. Two SD Racks are shared over an Optocore loop, with a mini rack and a D Rack for outboard. Solotech supplied the kit.",
+   "title": "Raye's monitor engineer scales one DiGiCo Quantum show file from clubs to arenas",
+   "url": "https://www.lsionline.com/news/engineers-choose-digico-quantum-for-rayes-summer-of-shows/"
   },
   {
    "cat": "plugins",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-11-16",
-   "title": "Four Oscillator Plugins For KORG's NTS-1 mkII : Sinevibes releases Dense, Groove, Node and Odds",
-   "take": "Sinevibes has announced that four of its most advanced oscillator plugins are now available for...",
+   "date": "2026-11-15",
+   "free": true,
+   "signal": 2,
    "source": "Sonicstate",
-   "url": "https://sonicstate.com/news/2026/11/16/-four-oscillator-plugins-for-korg-nts-1-mkii-/"
+   "take": "Mix engineer and producer Yoad Nevo has released his first plugin under his own name: a free impulse-response reverb built from classic hardware and some experimental sources, voiced for short, controlled tails that sit in a mix. It comes as 64-bit VST3, AU and AAX for macOS and Windows; the download needs an email sign-up.",
+   "title": "Free: Yoad Nevo's Ready2Mix Studio Reverb, an IR reverb with AAX",
+   "url": "https://sonicstate.com/news/2026/11/15/ready2mix-studio-reverb-free-ir-plugin-by-yoad-nevo/"
   },
   {
-   "cat": "plugins",
+   "cat": "games",
+   "date": "2026-11-13",
+   "signal": 2,
+   "source": "Digital Music News",
+   "take": "Lee Mendelson Film Productions has settled its suit against GameMill over 'Snoopy & The Great Mystery Club'. GameMill licensed the characters but not the music, and commissioned an original score that the plaintiff said copied Vince Guaraldi compositions verbatim or nearly so, backed by a musicologist's report. The case was dismissed; terms were not disclosed.",
+   "title": "Peanuts music owner settles over a game score that allegedly copied Guaraldi",
+   "todo": "When a game or ad brief says 'make it sound like' a known score, get the reference cleared or ask for a written brief that avoids it.",
+   "url": "https://www.digitalmusicnews.com/2026/11/13/lee-mendelson-film-productions/"
+  },
+  {
+   "breakthrough": true,
+   "cat": "science",
+   "date": "2026-11-14",
+   "deep": "Most visual speech recognition decodes one word after another, so an early mistake drags the rest of the sentence with it. A diffusion model refines the whole sentence in parallel, which suits lip reading because some mouth shapes are unambiguous and others (p, b, m) look the same.\n\nFor post, the long-term interest is recovering or checking dialogue where the audio is masked by wind, traffic or crowd, and generating accurate transcripts for ADR cue sheets. A one-in-five word error rate is still far from usable alone, but combined with a noisy audio track it could help. The team plans a smaller model that runs offline on wearables.",
    "signal": 1,
-   "auto": true,
-   "date": "2026-11-16",
-   "title": "Xfer Records Shrub: Serum for Free?!",
-   "take": "Xfer Records Shrub is a free version of Serum that runs in your DAW as a VST and also the M-Wave FM-1. But is this really Serum? Like really?",
-   "source": "Gearnews",
-   "url": "https://www.gearnews.com/xfer-records-shrub-serum-synth/",
-   "free": true
+   "source": "EurekAlert / KAIST",
+   "take": "Yong Man Ro's group at KAIST built a lip-reading system on a diffusion language model. It fixes the clearly visible words first and then fills in ambiguous ones using context from both sides, rather than writing left to right. It reached a 19.4% word error rate on the LRS3 benchmark (433 hours of video), the best among methods trained only on LRS3, and won an Outstanding Paper Award at EMNLP 2026.",
+   "title": "KAIST lip-reading model reaches 19.4% word error rate on LRS3",
+   "url": "https://www.eurekalert.org/news-releases/1151777"
+  },
+  {
+   "cat": "instruments",
+   "date": "2026-11-14",
+   "signal": 1,
+   "source": "Synth Anatomy",
+   "take": "Fred's Lab and Sourcebox's Octane has eight TRS MIDI inputs and eight outputs, runs on one USB-C port and uses a Rust firmware on an RP2354 chip, with schematics published. A web editor handles routing, merging, filtering, transposing, remapping and splits. Kickstarter prices start at €99 as a kit and €149 assembled; shipping is planned for February 2027.",
+   "title": "Fred's Lab Octane: an open-source 8-in, 8-out TRS MIDI router, Kickstarter ends 17 Nov",
+   "url": "https://synthanatomy.com/2026/11/freds-lab-octane-an-8-in-8-out-trs-midi-interface-with-open-source-hardware-and-firmware.html"
+  },
+  {
+   "cat": "instruments",
+   "date": "2026-11-15",
+   "signal": 1,
+   "source": "Synth Anatomy",
+   "take": "Bastl's 2HP 1999 module connects to the Neo Trinity hub from behind and adds TRS MIDI in and out plus USB-C that works as device or host, supplying up to 5 V at 0.75 A. The MIDI input is optically isolated to avoid USB ground-loop noise. It needs NT 2.0 firmware and costs €147.60.",
+   "title": "Bastl 1999 adds an optically isolated USB-host MIDI port to the Neo Trinity",
+   "url": "https://synthanatomy.com/2026/11/bastl-instruments-1999-the-neo-trinity-mod-hub-gets-an-expansion-to-the-midi-world.html"
   },
   {
    "cat": "gear",
+   "date": "2026-11-14",
    "signal": 1,
-   "auto": true,
-   "date": "2026-11-16",
-   "title": "“Beneath the beautiful '80s graphics lies a musical engine which Cherry has re-engineered, giving it life way beyond the original”: Cherry Audio Ensoniq ESQ-1 review",
-   "take": "Cherry Audio’s reincarnation embraces a hybrid classic from the mid-to-late '80s. What’s more, this is no Mirage!",
-   "source": "MusicRadar",
-   "url": "https://www.musicradar.com/music-tech/synths/cherry-audio-ensoniq-esq-1-review"
+   "source": "Sound On Sound",
+   "take": "ADDAC006 (€120) clamps near a guitar's neck and drives the strings with a rotating magnetic field from a 7,000 RPM brushless motor. ADDAC007 (€200) clamps onto a headstock up to 20 mm thick and turns the instrument body into a resonator fed by a line- or modular-level signal; a wider 007W fits surfaces up to 45 mm. Both are available now.",
+   "title": "ADDAC's clamp-on exciters turn instruments, and other objects, into resonators",
+   "todo": "For sound design, try feeding a 007-style exciter into metal sheets, furniture or props and recording the result with a contact mic and a room mic.",
+   "url": "https://www.soundonsound.com/news/rotary-exciter-resonator-clamps-addac-system"
   },
   {
-   "cat": "post",
+   "cat": "plugins",
+   "date": "2026-11-13",
+   "free": true,
    "signal": 1,
-   "auto": true,
-   "date": "2026-11-16",
-   "title": "Memory Costs Hit Canon, FUJIFILM, Nikon and Sony – Canon Plans Price Increases From 2027",
-   "take": "Canon says it will offset higher component costs “through price increases from next year onward,” after memory prices reduced its third-quarter profit by ¥19.8 billion.",
-   "source": "CineD",
-   "url": "https://www.cined.com/memory-costs-hit-canon-fujifilm-nikon-and-sony-canon-plans-price-increases-from-2027/"
+   "source": "Rekkerd",
+   "take": "Rekkerd's weekly round-up lists two useful free tools. TapeLeader SyncHead (Windows) plays several mix versions in sync, aligns them, matches their loudness and can share blind-test links. Toastersfx Mono150 (AU/VST3, Apple Silicon) sums everything below a fixed 150 Hz crossover to mono with a 48 dB/octave slope and no latency.",
+   "title": "Free: SyncHead plays mix versions in sync with loudness matching; Mono150 monos the low end",
+   "url": "https://rekkerd.org/2026-46-round-up-eqs-delays-saturators-sample-managers-ai-stem-cleanup-more-incl-free/"
+  },
+  {
+   "cat": "plugins",
+   "date": "2026-11-15",
+   "free": true,
+   "signal": 1,
+   "source": "Gearnews",
+   "take": "purpl combines a chorus (Haze) and a shimmer reverb (Bloom) that can be used alone or blended, with the reverb fed back into the chorus, adjustable frequency ranges and a three-way shimmer character switch. It is free in VST3, CLAP and AU for macOS, Windows and Linux.",
+   "title": "Free: tinyant purpl blends chorus and shimmer reverb, with CLAP and Linux builds",
+   "url": "https://www.gearnews.com/purpl-plenitude-sublime-free-plugins/"
+  },
+  {
+   "cat": "plugins",
+   "date": "2026-11-13",
+   "signal": 1,
+   "source": "KVR Audio",
+   "take": "apulSoft's algorithmic reverb updates its tail faster when settings change, improves its high- and low-cut filters and envelope performance, speeds up DSP on x64 and lowers the Linux requirement to glibc 2.27. It runs as VST2, VST3, AU and AAX on Windows, Mac and Linux; the update is free to owners.",
+   "title": "apVerb 1.2.6 is lighter on the CPU and adds better cut filters",
+   "url": "https://www.kvraudio.com/news/apulsoft-updates-apverb-to-v1-2-6-69796"
+  },
+  {
+   "cat": "plugins",
+   "date": "2026-11-13",
+   "signal": 1,
+   "source": "Rekkerd",
+   "take": "Gooey Audio's de-esser has a wide detection band, a deep compression range and a filter that can cut with a bell or shelve the top. It costs $4.99 in VST3, AU and AAX for Windows and macOS, cheap enough to test on dialogue and voice-over.",
+   "title": "Gooey Audio De-Esser: $4.99 with AAX",
+   "url": "https://rekkerd.org/gooey-audio-releases-de-esser-effect-plugin/"
+  },
+  {
+   "cat": "instruments",
+   "date": "2026-11-15",
+   "free": true,
+   "signal": 1,
+   "source": "MATRIXSYNTH",
+   "take": "Steve Duda's Xfer Records has released Shrub, beta firmware that runs a reduced Serum engine on the budget M-Vave FM-1 synth, with a browser editor and a VST3 for macOS, Windows and Linux. It is free; M-Vave does not support it, and the original firmware can be restored.",
+   "title": "Free: Xfer's Shrub puts a cut-down Serum on M-Vave's FM-1 hardware",
+   "url": "https://www.matrixsynth.com/2026/11/shrub-xfer-records-serum-port-for-m.html"
   },
   {
    "cat": "live",
+   "date": "2026-11-13",
    "signal": 1,
-   "auto": true,
-   "date": "2026-11-16",
-   "title": "Kate Nash Reveals Losing $16,000 on Her Current Tour, With Plans to Help Cover the Cost on OnlyFans",
-   "take": "Kate Nash says she expects to lose around $16k on her current tour and plans to help make up the difference by posting content to OnlyFans. Kate Nash revealed last week that she expects to lose approximately $16,000 on her current tour and intends to make up as much of the difference as she can […]",
-   "source": "Digital Music News",
-   "url": "https://www.digitalmusicnews.com/2026/11/15/kate-nash-onlyfans-to-support-tour/"
+   "source": "LSi Online",
+   "take": "For the Ehrlich Brothers' 40,000-plus show at Frankfurt's Deutsche Bank Park, broadcast by RTL, the crowd was captured with an Audio-Technica AT4050ST in M/S under the roof, a BP4025 in X/Y in the stands and many ES925 goosenecks around the central stage, each on its own track. The engineers were David Heuer and Hansjörg Wenzel.",
+   "title": "How a stadium magic show was miked for crowd ambience on TV",
+   "url": "https://www.lsionline.com/news/audio-technica-microphones-capture-the-ehrlich-brothers-magic/"
   },
   {
-   "cat": "instruments",
+   "cat": "industry",
+   "date": "2026-11-13",
    "signal": 1,
-   "auto": true,
-   "date": "2026-11-16",
-   "title": "Steve Duda’s Free Shrub Brings Serum Wavetable Synthesizer To The M-VAVE FM-1",
-   "take": "Xfer Records developer Steve Duda has released Shrub, a free, stripped-down version of Serum designed for the M-VAVE FM-1.",
-   "source": "Synthtopia",
-   "url": "https://www.synthtopia.com/content/2026/11/15/steve-dudas-free-shrub-brings-serum-wavetable-synthesizer-to-the-m-vave-fm-1/",
-   "free": true
-  },
-  {
-   "cat": "instruments",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-11-15",
-   "title": "The Signal Supply Gigantic: a former NI employee reimagines the OG Massive synth",
-   "take": "The Signal Supply Gigantic, by a former NI employee, reimagines the OG Massive synth with a new modern UI, features, and more. At the end of October, Native Instruments released the Massive XL Synthesizer, while [...]",
-   "source": "Synth Anatomy",
-   "url": "https://synthanatomy.com/2026/11/the-signal-supply-gigantic-a-former-ni-employee-reinvents-the-og-massive-synth.html"
-  },
-  {
-   "cat": "hearing",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-11-16",
-   "title": "How To Get A Professional Hearing Assessment: A Practical Guide for Audio Engineers",
-   "take": "In our article on tinnitus, we discussed the importance of audio professionals getting regular hearing tests. In this article, we look in much greater detail at what we need from a hearing test as audio professionals and how to find and ask for the right kind of tests and care.",
    "source": "Production Expert",
-   "url": "https://www.production-expert.com/production-expert-1/how-to-get-a-professional-hearing-assessment-a-practical-guide-for-audio-engineers"
+   "take": "Production Expert launched a calculator that adds up DAW, plugin and cloud subscriptions, using US list prices updated on 9 November. Examples: Pro Tools Ultimate at $599 a year or $1,499 perpetual, Pro Tools Artist at $99 a year, Logic Pro at $199.99 one-off, Complete Access at $199.99 a year and Waves Ultimate at $249.99 a year.",
+   "title": "Production Expert's tracker totals what your studio subscriptions cost",
+   "todo": "Before Black Friday renewals, list your subscriptions and divide the yearly total by billable days to see what each day must carry.",
+   "url": "https://www.production-expert.com/production-expert-1/what-does-your-studio-software-really-cost"
   },
   {
-   "cat": "software",
+   "cat": "ai",
+   "date": "2026-11-14",
    "signal": 1,
-   "auto": true,
-   "date": "2026-11-16",
-   "title": "Audiomodern updates FREE Filterstep 2 with new effects and sequencing modes",
-   "take": "Audiomodern has released Filterstep 2, a free rhythmic filter plugin for macOS and Windows with expanded sequencing options and five additional effect engines. We covered the original Filterstep back in 2020.",
-   "source": "Bedroom Producers Blog",
-   "url": "https://bedroomproducersblog.com/2026/11/16/audiomodern-filterstep-2/",
-   "free": true
+   "source": "Reuters via Yahoo",
+   "take": "The Sonic Intelligence Academy, which makes AI music charts and identification tools, held the first US AI Music Awards on 13 November in Los Angeles. Xania Monet, an AI avatar created by Telisha Jones, who says she writes the lyrics, won artist, song and album of the year. Reuters noted musicians' worries that AI takes work from producers, singers and engineers.",
+   "title": "First US 'AI Music Awards' sort entries by what creators disclose",
+   "url": "https://www.yahoo.com/entertainment/music/articles/awards-show-celebrates-ai-music-090450426.html"
   }
  ],
- "craft": {
-  "body": "This week's lawsuits are about material that was copied and used for training without anyone agreeing to it. Meanwhile, services like TYGER and the AI scoring startups run on exactly what engineers deliver: clean, labelled stems. Once a stem package leaves your hands, you lose control of where it ends up unless the paperwork says so.\n\nAdd two short lines to your quote or delivery note. First, what the delivery may be used for (the named project and its formats). Second, whether it may be used to train or fine-tune AI models, and that this needs separate written consent. It takes a minute, it isn't confrontational, and it gives you something to point to if a stem turns up somewhere it shouldn't.",
-  "title": "Say in writing where your files may go"
- }
+ "key": "2026-11-16",
+ "label": "Mon 16 Nov 2026",
+ "lead": "It was a quiet weekend for product news, so the most useful stories are about risk. Piero Pelù's permanent hearing damage from a single headphone accident in a studio is a reminder that cue and talkback feeds need limiters. From 2 December the EU AI Act requires AI tools already on the market to mark synthetic audio, and the labels are pushing to open Suno's newest models to discovery. Elsewhere, Living Sky brings GPU convolution to 64-source immersive reverb, and a German arena show ran 16 Klang in-ear mixes for a choir of 6,000.",
+ "period": "day",
+ "radar": [
+  {
+   "date": "2026-11-17",
+   "note": "Last day for the €99 kit and €149 assembled prices on the open-source 8×8 MIDI router.",
+   "title": "Fred's Lab Octane Kickstarter closes",
+   "url": "https://synthanatomy.com/2026/11/freds-lab-octane-an-8-in-8-out-trs-midi-interface-with-open-source-hardware-and-firmware.html"
+  },
+  {
+   "date": "2026-11-18",
+   "note": "18–20 November; Audio-Technica shows its D50 digital wireless, quoted at up to 17 channels per 6 MHz in Japan's whitespace band.",
+   "title": "Inter BEE 2026, Makuhari Messe",
+   "url": "https://www.zaikei.co.jp/releases/3706475/"
+  },
+  {
+   "date": "2026-12-02",
+   "note": "Providers of AI tools on the market before August must mark synthetic output so it can be detected.",
+   "title": "AI Act marking deadline for existing generative tools",
+   "url": "https://www.italiaoggi.it/diritto-e-fisco/diritto-e-impresa/ia-stretta-sui-contenuti-falsi-obblighi-e-sanzioni-per-i-fornitori-np4zhlra"
+  },
+  {
+   "date": "2027-02-02",
+   "note": "2–5 February; 21 audio demo rooms in Hall 8.0.",
+   "title": "ISE 2027, Barcelona",
+   "url": "https://fohonline.com/featured/ise-2027-hear-the-future-of-connected-audio/"
+  }
+ ],
+ "range": "13–16 Nov 2026"
 }

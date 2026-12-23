@@ -1,170 +1,165 @@
 {
+ "generated": "2026-12-04T07:00:00+01:00",
  "key": "2026-12-04",
  "label": "Fri 4 Dec 2026",
- "generated": "2026-12-04T07:00:19+01:00",
- "auto": true,
  "lesson": {
-  "body": "A first-order filter rolls off at 6 dB per octave, which is the same as 20 dB per decade. Each extra order adds another 6 dB per octave, so a second-order filter falls at 12 dB per octave and a fourth-order at 24 dB per octave. The quoted cutoff of a Butterworth high-pass or low-pass is its −3 dB point, and the slope only settles to its full rate about an octave beyond it. A second-order Butterworth high-pass at 100 Hz is about −3 dB at 100 Hz and about −12 dB at 50 Hz. A second-order filter with Q above 0.707 starts to bump up just before the cutoff, which is why some high-pass filters have a 'resonance' control.\n\nFor bells, Q = centre frequency ÷ bandwidth, with bandwidth measured between the −3 dB points. In octaves, a 1-octave band is Q ≈ 1.41, a 2-octave band is Q ≈ 0.67 and a 1/3-octave band is Q ≈ 4.32. Higher Q means a narrower band. Manufacturers do not all measure bandwidth the same way on boost and cut, so the same Q number can sound different between two EQs.\n\nOrdinary analogue-style EQs are minimum-phase: changing the level also shifts the phase near the band. A first-order high-pass has 45° of phase shift at its cutoff, a second-order Butterworth 90°, and a fourth-order 180°. Steeper filters also add more group delay around the cutoff, which can soften the attack of a kick or bass if you set a steep high-pass close to the fundamental. Linear-phase EQs avoid phase shift but add latency and can cause pre-ringing before transients.\n\nIn practice: on dialogue, a 12 or 18 dB per octave high-pass around 80–100 Hz removes rumble without thinning most voices; on a mix bus, a gentle 6 dB per octave or a shelf is safer. For crossovers and sub splits, Linkwitz-Riley filters are used because each side is −6 dB at the crossover and the two outputs sum flat. For corrective cuts, use a narrow Q to remove a resonance without taking the surrounding tone; for tonal shaping, use a wide Q and small gain changes.",
-  "inPractice": "On a dialogue track, sweep a high-pass from 40 Hz upwards at 12 dB per octave and then at 24 dB per octave, and note where each one starts to thin the voice. Then solo a narrow bell at Q 8 with a big boost, find a resonance, and cut it by only 3–4 dB.",
+  "body": "Next to a rigid wall, sound pressure is at its maximum and air particle velocity is zero, because the air cannot move into the wall. Velocity reaches its first peak a quarter wavelength away from the wall. A porous absorber only works when air is moving through it, so a thin panel stuck on a wall sits where low-frequency air movement is almost zero. As a rule of thumb, absorption becomes high when the total depth of the treatment approaches a quarter wavelength, and falls away steadily below that.\n\nThe numbers follow from λ = c / f with c ≈ 343 m/s. At 1 kHz the wavelength is 34 cm, so a quarter wave is about 8.6 cm: a 10 cm panel handles it well. At 500 Hz a quarter wave is about 17 cm. At 100 Hz it is about 86 cm, which is why no reasonable thickness of porous material on a flat wall is a full-strength 100 Hz absorber. Spacing a panel off the wall with an air gap is the cheap way to push its useful range down, because it moves the material out into faster-moving air. A 10 cm panel on a 10 cm gap behaves much more like a 20 cm absorber than a 10 cm one at low frequencies, although not quite as well as solid material all the way through.\n\nMaterial matters too. Flow resistivity describes how hard it is to push air through the material. If it is too low, sound passes through with little loss; if it is too high, the surface starts to reflect. Thick bass traps work best with moderate flow resistivity, while dense thin boards absorb mid and high frequencies well. The cover must be acoustically transparent: plastic wrap or a sealed paint film reflects high frequencies.\n\nAbsorption is quoted as a coefficient α from 0 to 1 per frequency band. NRC is the average of α at 250, 500, 1000 and 2000 Hz, so it tells you nothing about bass. In practice: thick porous traps in corners (where the diagonal gives a deep air space), panels with air gaps at first-reflection points, and pressure-based membrane or Helmholtz absorbers when you need to target a specific low mode.",
+  "inPractice": "Measure your room with REW before and after moving one 10 cm panel from flat on the wall to a 10 cm gap. Compare the decay (waterfall or RT60) between 200 and 500 Hz to see the gap's effect.",
   "keyPoints": [
-   "Each filter order adds 6 dB per octave (20 dB per decade).",
-   "A Butterworth cutoff is the −3 dB point; full slope arrives about an octave later.",
-   "Q = centre frequency ÷ bandwidth; 1 octave ≈ Q 1.41, 1/3 octave ≈ Q 4.32.",
-   "Minimum-phase filters shift phase: 45° at cutoff for first order, 90° for second, 180° for fourth.",
-   "Linkwitz-Riley crossovers are −6 dB per side at the crossover and sum flat.",
-   "Narrow Q for surgical cuts, wide Q and small gain for tone."
+   "Porous absorbers need moving air; velocity is zero at the wall.",
+   "Quarter wavelength = 343 / (4 × f) metres: 86 cm at 100 Hz, 17 cm at 500 Hz.",
+   "An air gap behind a panel extends its low-frequency range cheaply.",
+   "NRC averages 250 Hz to 2 kHz and says nothing about bass.",
+   "Thin foam absorbs highs and leaves the low end untouched.",
+   "Facing fabric must let air through, or the highs reflect."
   ],
-  "level": "core",
-  "mistake": "Many people think the cutoff frequency is where a filter 'stops' the sound. At the cutoff a Butterworth filter has only taken off 3 dB; meaningful attenuation starts an octave or more beyond it.",
-  "sayIt": "The slope says how fast the filter fades out the frequencies you don't want, and the Q says how wide a slice of the spectrum a boost or cut touches.",
-  "summary": "Every EQ band is a filter defined by its type, frequency, gain and either slope (for high- and low-pass filters) or Q (for bells and some shelves). Slope comes from filter order: each order adds 6 dB per octave. Q describes how narrow a band is: centre frequency divided by bandwidth.",
+  "level": "deeper",
+  "mistake": "Covering a room in 25–50 mm foam squares sold as 'bass traps' mostly removes the top end, leaving a dull room with the same boomy low end. Bass control needs depth, corners or pressure-based absorbers.",
+  "sayIt": "A thin panel only soaks up the high end; to control bass you need depth, either thick material or panels spaced off the wall, because bass waves are metres long.",
+  "summary": "Porous absorbers such as mineral wool, fibreglass and open-cell foam turn sound energy into heat through friction as air moves through their fibres or pores. They work where air particle velocity is high, which is why their depth, and their distance from the wall, decides how low they reach.",
   "terms": [
    {
-    "def": "The number of reactive stages or poles in a filter; each adds 6 dB per octave of slope.",
-    "term": "Filter order"
+    "def": "How fast air molecules move back and forth in a sound wave; zero at a rigid boundary, peaking a quarter wavelength from it.",
+    "term": "Particle velocity"
    },
    {
-    "def": "Quality factor: centre frequency divided by the −3 dB bandwidth. Higher Q means a narrower band.",
-    "term": "Q"
+    "def": "The fraction of incident sound energy a surface absorbs in a given frequency band, from 0 to 1.",
+    "term": "Absorption coefficient (α)"
    },
    {
-    "def": "A filter design with the flattest possible passband and a −3 dB cutoff point.",
-    "term": "Butterworth"
+    "def": "Noise Reduction Coefficient: the average of α at 250, 500, 1000 and 2000 Hz, rounded to the nearest 0.05.",
+    "term": "NRC"
    },
    {
-    "def": "Two cascaded Butterworth filters, −6 dB at the crossover, whose low and high outputs sum flat.",
-    "term": "Linkwitz-Riley"
+    "def": "How strongly a porous material resists air flowing through it, per unit thickness; too low passes sound, too high reflects it.",
+    "term": "Flow resistivity"
    },
    {
-    "def": "How much a filter delays different frequencies; it rises near the cutoff of steep minimum-phase filters.",
-    "term": "Group delay"
-   },
-   {
-    "def": "A filter that boosts or cuts everything above or below a frequency by a set amount.",
-    "term": "Shelving filter"
+    "def": "Space left between an absorber and the wall behind it to place the material in higher-velocity air and extend low-frequency absorption.",
+    "term": "Air gap"
    }
   ],
-  "title": "Filter slopes and Q: what an EQ band really does",
-  "topic": "Processing"
+  "title": "Porous absorbers: depth, air gaps and the quarter-wavelength rule",
+  "topic": "Studio acoustics and monitoring"
  },
  "quiz": {
   "questions": [
    {
-    "level": "advanced",
-    "topic": "Acoustics",
-    "q": "A noise barrier makes sound travel 0.343 m further over its top than the direct path. Using N = 2δ/λ, Maekawa's approximation A ≈ 10·log10(3 + 20N) dB and c = 343 m/s, roughly how much attenuation does it give at 1 kHz?",
-    "options": [
-     "About 5 dB",
-     "About 10 dB",
-     "About 16 dB",
-     "About 26 dB"
-    ],
-    "answer": 2,
-    "explain": "At 1 kHz λ = 0.343 m, so N = 2 × 0.343 / 0.343 = 2 and A ≈ 10·log10(43) ≈ 16 dB. At 100 Hz, N = 0.2 and the same barrier gives only about 8.5 dB, which is why bass gets over walls."
-   },
-   {
-    "level": "advanced",
-    "topic": "Delay & time",
-    "q": "A song runs at 120 BPM. What delay time gives a dotted-eighth-note echo?",
-    "options": [
-     "250 ms",
-     "333 ms",
-     "375 ms",
-     "500 ms"
-    ],
-    "answer": 2,
-    "explain": "A quarter note at 120 BPM is 60,000 ÷ 120 = 500 ms, so an eighth is 250 ms and a dotted eighth is 1.5 × 250 = 375 ms. 333 ms would be a quarter-note triplet."
-   },
-   {
-    "level": "advanced",
-    "topic": "Synthesis",
-    "q": "A pulse wave has a 25% duty cycle. Which harmonics are missing from its spectrum?",
-    "options": [
-     "All the even harmonics",
-     "Every 4th harmonic (4, 8, 12…)",
-     "Every 3rd harmonic (3, 6, 9…)",
-     "None; all harmonics are present at equal level"
-    ],
     "answer": 1,
-    "explain": "A pulse wave's nth harmonic is proportional to sin(nπd)/n, which is zero when n·d is a whole number. With d = 0.25 that happens at n = 4, 8, 12. Only a 50% pulse (a square) loses all even harmonics."
+    "explain": "A quarter wavelength of 0.2 m means λ = 0.8 m, so f = 343 / 0.8 ≈ 429 Hz. The trap is to use the full wavelength (1,715 Hz) or a half wavelength (858 Hz) instead of a quarter.",
+    "level": "advanced",
+    "options": [
+     "About 215 Hz",
+     "About 429 Hz",
+     "About 858 Hz",
+     "About 1,715 Hz"
+    ],
+    "q": "Taking c = 343 m/s, at what frequency does a total treatment depth of 200 mm (100 mm panel plus 100 mm air gap) equal a quarter wavelength?",
+    "topic": "Acoustics"
    },
    {
-    "level": "intermediate",
-    "topic": "Synthesis",
-    "q": "A 24 dB/octave low-pass filter is set to 1 kHz with no resonance. Roughly how much is a 4 kHz component attenuated?",
-    "options": [
-     "About 12 dB",
-     "About 24 dB",
-     "About 48 dB",
-     "About 96 dB"
-    ],
     "answer": 2,
-    "explain": "4 kHz is two octaves above 1 kHz, and well above cutoff the slope is about 24 dB per octave, so roughly 48 dB. Near the cutoff the real curve is gentler, so this is an asymptotic estimate."
+    "explain": "The panels add 12 × 0.90 = 10.8 m² but remove the wall's own 12 × 0.02 = 0.24 m², so the net gain is 12 × (0.90 − 0.02) ≈ 10.6 m². Forgetting the absorption of the surface you cover gives 10.8.",
+    "level": "advanced",
+    "options": [
+     "About 10.8 m² sabins",
+     "About 0.88 m² sabins",
+     "About 10.6 m² sabins",
+     "Exactly 12 m² sabins"
+    ],
+    "q": "You cover 12 m² of bare plaster wall (α = 0.02 at 500 Hz) with panels rated α = 0.90 at 500 Hz. By how much does the room's total absorption at 500 Hz increase?",
+    "topic": "Acoustics"
    },
    {
-    "level": "intermediate",
-    "topic": "Psychoacoustics",
-    "q": "The same sound comes from two speakers at equal level, with the right one delayed by 10 ms. Where does a listener on the centre line hear it?",
-    "options": [
-     "Mostly at the left speaker",
-     "Mostly at the right speaker",
-     "Exactly in the middle",
-     "As two separate echoes"
-    ],
     "answer": 0,
-    "explain": "This is the precedence (Haas) effect: for delays of a few milliseconds up to roughly 30–40 ms, the ear localises to the first arrival and fuses the two. Longer delays start to be heard as a distinct echo."
+    "explain": "1 m adds a delay of 1/343 ≈ 2.92 ms. The first notch is where that delay is half a period: f = 1 / (2 × 0.00292) ≈ 171 Hz. 343 Hz is where the delay equals a full period, which is a peak, not a notch.",
+    "level": "advanced",
+    "options": [
+     "About 171 Hz",
+     "About 343 Hz",
+     "About 86 Hz",
+     "About 686 Hz"
+    ],
+    "q": "Two mics pick up the same source, one with a 1 m longer path (c = 343 m/s). Summed at equal level, where is the first comb-filter notch?",
+    "topic": "Phase & polarity"
    },
    {
-    "level": "intermediate",
-    "topic": "Digital audio",
-    "q": "What does noise-shaped dither do compared with flat TPDF dither?",
-    "options": [
-     "It removes the noise entirely",
-     "It moves noise toward frequencies where hearing is less sensitive",
-     "It lowers the total noise power below the undithered level",
-     "It only works on 24-bit files"
-    ],
-    "answer": 1,
-    "explain": "Noise shaping redistributes the noise spectrum, mostly toward high frequencies, so it sounds quieter. Its total noise power is actually higher than flat dither; the benefit is perceptual."
-   },
-   {
-    "level": "basic",
-    "topic": "Digital audio",
-    "q": "What sample rate is the usual standard for film and TV production audio?",
-    "options": [
-     "32 kHz",
-     "44.1 kHz",
-     "88.2 kHz",
-     "48 kHz"
-    ],
     "answer": 3,
-    "explain": "Picture work standardised on 48 kHz (or multiples such as 96 kHz). 44.1 kHz comes from CD audio and causes sync and conversion issues if it slips into a video project."
+    "explain": "Porous absorbers work on particle velocity, which is zero at a rigid wall and rises toward a quarter wavelength away. The gap places the material where low-frequency air movement is larger. The material itself is unchanged, and it is not a resonator.",
+    "level": "intermediate",
+    "options": [
+     "The air gap acts as a tuned Helmholtz resonator",
+     "It reduces the panel's flow resistivity",
+     "It lets the panel vibrate like a membrane",
+     "It moves the material away from the zero-velocity zone at the wall, into air that is moving faster"
+    ],
+    "q": "Why does spacing a porous panel 10 cm off the wall improve its low-frequency absorption?",
+    "topic": "Acoustics"
    },
    {
-    "level": "basic",
-    "topic": "Phase & polarity",
-    "q": "What does pressing a channel's polarity (Ø) button do to the signal?",
+    "answer": 1,
+    "explain": "NRC averages the absorption coefficients at 250, 500, 1000 and 2000 Hz. It says nothing about 125 Hz and below, and nothing about isolation, which is a separate property.",
+    "level": "intermediate",
     "options": [
-     "Inverts the waveform without delaying it",
-     "Delays it by half a cycle at every frequency",
-     "Swaps the left and right channels",
-     "Shifts the phase by 90°"
+     "It absorbs 95% of energy at every frequency",
+     "Its average absorption at 250, 500, 1000 and 2000 Hz is about 0.95",
+     "It absorbs 95% of energy at 125 Hz",
+     "It reduces sound transmission through the wall by 95%"
     ],
-    "answer": 0,
-    "explain": "A polarity flip multiplies the signal by −1 at every frequency at once. It is not a time delay; a delay of half a cycle only matches the inversion at one frequency."
+    "q": "A datasheet gives a panel an NRC of 0.95. What does that tell you?",
+    "topic": "Acoustics"
    },
    {
-    "level": "basic",
-    "topic": "Acoustics",
-    "q": "What causes speaker-boundary interference (SBIR)?",
+    "answer": 2,
+    "explain": "256 / 48,000 = 0.00533 s, or 5.33 ms. Round-trip latency is longer, because input and output buffers plus converter and safety delays add up.",
+    "level": "intermediate",
     "options": [
-     "Reflections from nearby walls, floor or desk combining with the direct sound",
-     "Electrical interference between speaker cables",
-     "Two speakers wired in opposite polarity",
-     "Clipping in the monitor's amplifier"
+     "About 2.67 ms",
+     "About 4.8 ms",
+     "About 5.33 ms",
+     "About 10.67 ms"
     ],
+    "q": "At 48 kHz, how long is a 256-sample buffer?",
+    "topic": "Digital audio"
+   },
+   {
+    "answer": 3,
+    "explain": "25 mm is a quarter wavelength only at about 3.4 kHz, so thin foam works mainly in the upper mids and highs. Below a few hundred hertz it does very little.",
+    "level": "basic",
+    "options": [
+     "Sub-bass below 60 Hz",
+     "Low frequencies around 100 Hz",
+     "Evenly across the whole spectrum",
+     "Upper mids and highs"
+    ],
+    "q": "A wall is covered with 25 mm acoustic foam. Which part of the spectrum does it mostly absorb?",
+    "topic": "Acoustics"
+   },
+   {
     "answer": 0,
-    "explain": "SBIR is an acoustic effect: a reflection from a nearby boundary arrives late and adds to or cancels the direct sound depending on frequency. It is not caused by wiring or electronics."
+    "explain": "A figure-8 has its nulls at 90° and 270°. A cardioid's null is at the rear (180°), and an omni has no null.",
+    "level": "basic",
+    "options": [
+     "Figure-8",
+     "Cardioid",
+     "Omni",
+     "Supercardioid"
+    ],
+    "q": "Which polar pattern has its deepest rejection at the sides (90°)?",
+    "topic": "Microphone technique"
+   },
+   {
+    "answer": 1,
+    "explain": "The inverse square law gives 20·log10(2) ≈ 6 dB per doubling of distance for a point source. A 3 dB drop applies to an idealised line source, which loses energy more slowly.",
+    "level": "basic",
+    "options": [
+     "3 dB",
+     "6 dB",
+     "10 dB",
+     "12 dB"
+    ],
+    "q": "In a free field, roughly how much does the SPL from a point source fall each time you double your distance from it?",
+    "topic": "Acoustics"
    }
   ]
  }

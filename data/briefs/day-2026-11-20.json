@@ -1,320 +1,273 @@
 {
- "period": "day",
- "key": "2026-11-20",
- "label": "Fri 20 Nov 2026",
- "range": "18 Nov – 20 Nov 2026",
- "generated": "2026-11-20T15:05:43+01:00",
- "auto": true,
- "headline": "Today's sound headlines",
- "lead": "30 new stories from 17 sound and audio news sources over the last 48 hours, including Sound On Sound, Production Expert, ProSoundWeb, FOH, TPi and 12 more. This edition is assembled automatically from the outlets' own feeds: titles and summaries are theirs, sorted into sections. Open a story for the full article.",
+ "craft": {
+  "body": "A session file is only a recipe; it needs every plugin and instrument to still work on the day you reopen it. LABS is a clear warning, but the same applies to subscription plugins, discontinued instruments and anything tied to an online licence. When a job is delivered, print every virtual instrument and any irreplaceable effect to audio, keep the MIDI and the dry tracks beside them, and write the plugin and preset name in the track comments.\n\nKeep that printed version as the archive master. Then a recut years later starts from audio you control, not from a plugin a company has switched off.",
+  "title": "Archive the sound, not just the session"
+ },
+ "generated": "2026-11-20T07:20:00+01:00",
+ "headline": "Print it before it disappears",
  "items": [
   {
-   "cat": "live",
-   "signal": 2,
-   "auto": true,
-   "date": "2026-11-20",
-   "title": "Candlebox Takes dBTechnologies On The “Can’t Quit You Tour”",
-   "take": "Seattle rock band's 32-date run that kicked off in September supported by six VIO W12T monitor wedges joined by a pair of VIO X315 loudspeakers as side fills.",
-   "source": "ProSoundWeb",
-   "url": "https://www.prosoundweb.com/candlebox-takes-dbtechnologies-on-the-cant-quit-you-tour/"
-  },
-  {
    "cat": "software",
-   "signal": 2,
-   "auto": true,
-   "date": "2026-11-20",
-   "title": "How To Get The Best From Pro Tools Pre And Post Roll For Music",
-   "take": "Handing engineers powerful command over Pro Tools’ transport behaviour for recording, the workstation’s Pre and Post roll functions have much to offer. Here we highlight all of the ways to harness Pre and Post roll for better punch-ins and more.",
-   "source": "Production Expert",
-   "url": "https://www.production-expert.com/production-expert-1/how-to-get-the-best-from-pro-tools-pre-and-post-roll-for-music"
-  },
-  {
-   "cat": "gear",
-   "signal": 2,
-   "auto": true,
-   "date": "2026-11-20",
-   "title": "Lemur Audio release Dorothée",
-   "take": "Dorothée draws its inspiration from a sought-after valve EQ unit from the 1990s, and expands on the original design with an additional midrange band, high- and low-pass filters and Mid-Side operation.",
-   "source": "Sound On Sound",
-   "url": "https://www.soundonsound.com/news/lemur-audio-release-dorothee"
-  },
-  {
-   "cat": "plugins",
-   "signal": 2,
-   "auto": true,
-   "date": "2026-11-20",
-   "title": "RiverFlux Audio adds RF-201 FREE tape echo and spring reverb to Relic",
-   "take": "RiverFlux Audio has released RF-201, a free tape echo with spring reverb, as part of the Relic 0.4.8 update for macOS, Windows, and Linux. The collection is now up to eighteen free plugins, just days after the RF-BUS compressor joined the bundle.",
+   "date": "2026-11-19",
+   "deep": "LABS was the free instrument almost everyone installed: soft piano, strings, choirs and textures that ended up in temp scores, demos, library cues and finished mixes. Because it was free and always there, few people printed it. Now the plugin is frozen. It will keep loading until a macOS, Windows or DAW change breaks it, and then any session that relies on it opens with silent tracks.\n\nThe official route is Splice INSTRUMENT, which carries the LABS packs, but instances are not swapped automatically. You have to replace them by hand, and presets and tweaks may not map one to one.\n\nFor film and library work, where a cue may be reopened years later for a recut or a new delivery, the safe move is to print LABS parts to audio now while the plugin still loads. The same lesson applies to any free or subscription instrument whose maker can switch it off.",
+   "signal": 3,
    "source": "Bedroom Producers Blog",
-   "url": "https://bedroomproducersblog.com/2026/11/20/riverflux-audio-rf-201/",
-   "free": true
-  },
-  {
-   "cat": "live",
-   "signal": 2,
-   "auto": true,
-   "date": "2026-11-20",
-   "title": "NBC Adds New Stats Feature for Premier League",
-   "take": "Starting on Saturday, “Peacock Performance View” will be available for one match each week for the remainder of the season.",
-   "source": "TV Technology",
-   "url": "https://www.tvtechnology.com/production/sports-production/nbc-adds-new-stats-feature-for-premier-league"
-  },
-  {
-   "cat": "instruments",
-   "signal": 2,
-   "auto": true,
-   "date": "2026-11-20",
-   "title": "7 Minutes, 7 Turntables, 7 Weeks Prep : Outrageous display of turntablism from JFB",
-   "take": "This years DMC World Finals 2026 crowned 4 Champions, in the fol...",
-   "source": "Sonicstate",
-   "url": "https://sonicstate.com/news/2026/11/20/7-minutes-7-turntables-7-weeks-prep/"
-  },
-  {
-   "cat": "software",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-11-20",
-   "title": "Hip-Hop Sampling: 3 Tools That Make Beat Creation More Fun",
-   "take": "As an art form, Hip-Hop Sampling goes back decades and has evolved from performance-based turntable techniques to precise DAW workflows.",
-   "source": "Gearnews",
-   "url": "https://www.gearnews.com/hip-hop-sampling-synth-studio/"
-  },
-  {
-   "cat": "gear",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-11-20",
-   "title": "Blackmagic Ambisonic Microphone First Look at Inter BEE 2026",
-   "take": "At Inter BEE 2026 in Japan, Blackmagic Design was showing its upcoming Blackmagic Ambisonic Microphone, a new professional microphone that captures true spatial audio for immersive video production.",
-   "source": "Newsshooter (audio)",
-   "url": "https://www.newsshooter.com/2026/11/19/blackmagic-ambisonic-microphone-first-look-at-inter-bee-2026/"
-  },
-  {
-   "cat": "live",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-11-19",
-   "title": "KV2 Audio Names AV MATTR GmbH Partner in Austria",
-   "take": "VIENNA / SALZBURG, Austria – AV MATTR GmbH has become an authorized KV2 Audio Dealer and Integration Partner in Austria. Pictured here, during a factory tour at KV2 Audio, are (from left): George Krampera, Andrew Austin-Brown, Simon Kopfberger, Tim Niedermeier and Johannes Haidin.",
-   "source": "FOH",
-   "url": "https://fohonline.com/newsroom/on-the-move/kv2-audio-names-av-mattr-gmbh-partner-in-austria/"
-  },
-  {
-   "cat": "software",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-11-19",
-   "title": "Korg’s phase8 acoustic synthesizer adds companion app, updated firmware",
-   "take": "Korg's phase8 remains an acoustic, resonating fascination, just at a time when everything seems lost in a sea of software.",
-   "source": "CDM",
-   "url": "https://cdm.link/korgs-phase8-update-companion/"
-  },
-  {
-   "cat": "ai",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-11-19",
-   "title": "MDHearing Launches AI-Powered MD Coach App in Partnership with Tuned",
-   "take": "MDHearing has partnered with hearing-care technology company Tuned to launch MD Coach, an AI-powered companion app designed to improve OTC hearing aid onboarding and reduce early device adoption drop-off. The platform provides access to licensed professionals when human intervention is needed.",
-   "source": "Hearing Review",
-   "url": "https://hearingreview.com/hearing-products/hearing-aids/apps/mdhearing-launches-ai-powered-md-coach-app-in-partnership-with-tuned"
-  },
-  {
-   "cat": "live",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-11-19",
-   "title": "Backup Tech announces collaboration with British Association for Performing Arts Medicine",
-   "take": "Backup Tech has announced its latest collaboration with BAPAM, the British Association for Performing Arts Medicine, which provides clinical assessments and advice for work-related health problems.",
-   "source": "TPi",
-   "url": "https://www.tpimagazine.com/backup-tech-announces-collaboration-with-british-association-for-performing-arts-medicine/"
-  },
-  {
-   "cat": "ai",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-11-20",
-   "title": "Peter Gabriel makes his stance on AI clear",
-   "take": "Peter Gabriel reaffirms his AI-aligned vision of the future",
-   "source": "MusicRadar",
-   "url": "https://www.musicradar.com/artists/singers-songwriters/if-you-cant-defeat-it-you-have-to-join-it-peter-gabriel-makes-his-stance-on-ai-clear"
-  },
-  {
-   "cat": "plugins",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-11-20",
-   "title": "Phase Fiasco Kazu: a sequenceable multi-FX plugin from the Tape Fiasco 2 creator – now for iPadOS",
-   "take": "Phase Fiasco Kazu is a new, powerful, sequenceable multi-FX plugin for macOS, Linux, Windows, and now for iPadOS, from the creator of the Tape Fiasco 2 plugin. Update: out now for iPadOS on the App [...]",
-   "source": "Synth Anatomy",
-   "url": "https://synthanatomy.com/2026/11/phase-fiasco-kazu-a-sequenceable-multi-fx-plugin-from-the-tape-fiasco-2-creator.html"
-  },
-  {
-   "cat": "industry",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-11-20",
-   "title": "Ex-Hipgnosis exec Alexander Bonavia launches Rendezvous Sound via JVs with Create-backed broke and Enhanced",
-   "take": "Create Music Group owns broke and acquired a 50% stake in Enhanced in December 2024. Source",
-   "source": "Music Business Worldwide",
-   "url": "https://www.musicbusinessworldwide.com/ex-hipgnosis-exec-alexander-bonavia-launches-rendezvous-sound-via-jvs-with-create-backed-broke-and-enhanced/"
-  },
-  {
-   "cat": "software",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-11-20",
-   "title": "Camera Firmware Hacks Explained – How Card Loaders, Service Mode and Patched Firmware Work, and What Can Go Wrong",
-   "take": "Before you install a community mod on your camera, the method matters more than the feature list. This explainer, the last part of our camera firmware hacks series, looks at the three ways current mods get into a camera, why every one of them is tied to one firmware version, how recovery works, and…",
-   "source": "CineD",
-   "url": "https://www.cined.com/how-camera-firmware-hacks-work-risks-recovery-explained/"
-  },
-  {
-   "cat": "instruments",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-11-19",
-   "title": "KeySolutions Sounds Releases Voyages, a Traveler Soundbank Supporting the Bob Moog Foundation",
-   "take": "KeySolutions Sounds has released Voyages, a collection of 215 presets for its Traveler synthesizer created by eight sound designers.",
-   "source": "Synthtopia",
-   "url": "https://www.synthtopia.com/content/2026/11/19/keysolutions-sounds-releases-voyages-a-traveler-soundbank-supporting-the-bob-moog-foundation/"
-  },
-  {
-   "cat": "live",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-11-20",
-   "title": "AV MATTR Named KV2 Audio Dealer & Integration Partner In Austria",
-   "take": "The audiovisual integration company will incorporate the manufacturer's components into its portfolio and expand its demonstration and technical support capabilities.",
-   "source": "ProSoundWeb",
-   "url": "https://www.prosoundweb.com/av-mattr-named-kv2-audio-dealer-integration-partner-in-austria/"
-  },
-  {
-   "cat": "speakers",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-11-19",
-   "title": "IK Multimedia unveil the iLoud Micro Monitor 2",
-   "take": "A decade on from the launch of its predecessor, the iLoud Micro Monitor 2 has appeared, and promises to outperform the original while retaining its portable design.",
-   "source": "Sound On Sound",
-   "url": "https://www.soundonsound.com/news/ik-multimedia-unveil-iloud-micro-monitor-2"
-  },
-  {
-   "cat": "software",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-11-19",
-   "title": "Exploring fMusic Extension Organisation For Pro Tools",
-   "take": "Bringing a new way to organise sessions automatically, the fMusic Extension brings existing Forte functions directly into Pro Tools. Here we look at how its virtual assistance can let engineers prep imports, reorganise existing sessions, and oversee deliverables.",
-   "source": "Production Expert",
-   "url": "https://www.production-expert.com/production-expert-1/exploring-fmusic-extension-organisation-for-pro-tools"
-  },
-  {
-   "cat": "ai",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-11-20",
-   "title": "World’s First Hybrid Film Production Platform Debuts",
-   "take": "Platform lets filmmakers combine live-action performances with AI-generated environments, shots, and visual effects",
-   "source": "TV Technology",
-   "url": "https://www.tvtechnology.com/production/scripted-production/worlds-first-hybrid-film-production-platform-debuts"
-  },
-  {
-   "cat": "instruments",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-11-20",
-   "title": "Preset Library For The Crumar Mojo 61 : PatchVault releases Mojo 61 Companion App",
-   "take": "PatchVault has released the Mojo 61 Companion App for the digital drawbar organ.&nb...",
-   "source": "Sonicstate",
-   "url": "https://sonicstate.com/news/2026/11/20/preset-library-for-the-crumar-mojo-61/"
-  },
-  {
-   "cat": "live",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-11-19",
-   "title": "Waves Better U Brings Hands-on LV1 Classic Training to Worley Studios in Nashville",
-   "take": "NASHVILLE – On Oct. 30, Waves brought its Better U educational event to Worley Studios in Nashville, welcoming approximately 35 participants for hands-on LV1 Classic training, live mixing demonstrations and conversations with touring engineers Jeff Sandstrom and Lloyd Williams.",
-   "source": "FOH",
-   "url": "https://fohonline.com/featured/waves-better-u-brings-hands-on-lv1-classic-training-to-worley-studios-in-nashville/"
-  },
-  {
-   "cat": "gear",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-11-19",
-   "title": "The Top 5 Best-Rated Standalone DJ Controllers: All Hands on Decks",
-   "take": "In the market for a new controller but can’t make up your mind? Check out these best-rated standalone DJ controllers.",
-   "source": "Gearnews",
-   "url": "https://www.gearnews.com/the-top-5-best-rated-standalone-dj-controllers-dj/"
-  },
-  {
-   "cat": "live",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-11-19",
-   "title": "ETC goes bigger at JTSE 2026 with its GIGA Blackbox",
-   "take": "ETC is set to return to JTSE in Paris on 25–26 November 2026, with an expanded presence and exciting new product launches and previews. Beyond the show floor, this year ETC will present its biggest-ever off-site demonstration space: the GIGA Blackbox.",
-   "source": "TPi",
-   "url": "https://www.tpimagazine.com/etc-goes-bigger-at-jtse-2026-with-its-giga-blackbox/"
-  },
-  {
-   "cat": "plugins",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-11-19",
-   "title": "13x Audio releases LOFT, a FREE vintage reverb with drawable envelopes",
-   "take": "13x Audio has released LOFT, a free vintage reverb plugin for macOS, Windows, and Linux that lets you draw how the tail moves over time. We’ve previously covered the developer’s Aurora dynamic EQ and Colony multi-effect.",
-   "source": "Bedroom Producers Blog",
-   "url": "https://bedroomproducersblog.com/2026/11/19/13x-audio-loft/",
-   "free": true
-  },
-  {
-   "cat": "ai",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-11-18",
-   "title": "Auracast and AI: Natural Partners",
-   "take": "Hearing aid manufacturers are embracing Auracast as the new standard, with many new AI hearing devices being released as Auracast-compatible or ready for future firmware updates.",
-   "source": "Hearing Review",
-   "url": "https://hearingreview.com/hearing-products/hearing-aids/auracast-and-ai-natural-partners"
-  },
-  {
-   "cat": "instruments",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-11-20",
-   "title": "SampleRadar: 475 free drum 'n' bass essentials samples",
-   "take": "Loops, one-shots, FX and airhorns ideally suited for use in D'n'B productions",
-   "source": "MusicRadar",
-   "url": "https://www.musicradar.com/music-tech/sampleradar-475-free-drum-n-bass-essentials-samples",
-   "free": true
+   "take": "Spitfire Audio switched off LABS and LABS+ on 31 October. Packs can no longer be installed, repaired or redownloaded from LABS, and LABS+ premium content is gone from the app. Existing installs still run for now, but Spitfire says they could stop at any time after an OS or DAW update and it will not troubleshoot them. All content now lives in Splice INSTRUMENT.",
+   "title": "Spitfire has shut down LABS; old sessions that use it are now at risk",
+   "todo": "Search your session archive for LABS instances, print each part to audio with the MIDI kept alongside, and note the patch name in the track comments.",
+   "url": "https://bedroomproducersblog.com/2026/11/19/spitfire-audio-labs-farewell/"
   },
   {
    "cat": "post",
-   "signal": 1,
-   "auto": true,
+   "date": "2026-11-19",
+   "deep": "Most mixers already check on a phone, but the usual way is to bounce, send the file to yourself and play it back, which breaks the flow and makes quick A/B impossible. MARS makes the phone just another output you can switch to from the monitor controller or the DAW's output routing, so you can hear a change on the phone as you make it.\n\nThat matters most for dialogue. A large share of streaming and social viewing happens on phone speakers, which roll off below a few hundred hertz and compress hard. Intelligibility, music-to-dialogue balance and low-end effects that vanish are exactly what you want to catch before delivery.\n\nLimits: it is a reference, not a calibrated monitor. Phone models differ a lot, and the article does not report latency figures, so use it for balance checks rather than sync-critical work. On Android it can also play from an interface connected to the phone without a Mac.",
+   "free": true,
+   "signal": 3,
+   "source": "Mix",
+   "take": "Marco Agusto Comba, a film and TV re-recording mixer based in Rome, has released MARS (Mobile Audio Reference Speaker) with a macOS companion, MARS Connect. Connect adds an audio output on the Mac and sends it over USB to an iPhone, iPad or Android phone as 48 kHz stereo, whatever the session rate. The phone app has a meter with peak hold, mute and level control. It is free, works offline and collects no data.",
+   "title": "A Rome re-recording mixer's free app sends your DAW output to a phone speaker",
+   "todo": "Install MARS on the phone you actually watch content on and add a phone check to your dialogue QC before print.",
+   "url": "https://www.mixonline.com/technology/news-products/re-recording-mixer-develops-phone-playback-app"
+  },
+  {
+   "breakthrough": true,
+   "cat": "hearing",
    "date": "2026-11-20",
-   "title": "NANLITE vela Series Launched – Compact 150W and 300W all-in-one Spotlights",
-   "take": "NANLITE has announced its new vela series consisting of compact all-in-one LED spotlights in two sizes. The vela 150 and vela 300 each come in a bi-color (b) and a full-color (c) version, and all four lights have a Bowens mount and a built-in power supply.",
-   "source": "CineD",
-   "url": "https://www.cined.com/nanlite-vela-series-launched-compact-150w-and-300w-all-in-one-spotlights/"
+   "deep": "Hearing conservation usually asks one question: has the audiogram moved? This study looks at people whose audiograms have not moved and still finds a difference. The exposed group's frontal networks were more strongly coupled at rest, the effect grew with exposure duration (correlations around 0.6), and connectivity tracked anxiety scores.\n\nThe limits are real. It is a cross-sectional study from one company, so it cannot show that noise causes the change, and the authors suggest the extra connectivity may be the brain compensating rather than damage. fNIRS only sees the outer cortex. Depression scores did not differ.\n\nStill, 85 dB(A) over a working day is a very ordinary level for engineers: a long tracking session, a busy monitor world, a loud post room during a temp mix. The result adds to the evidence (alongside hidden hearing loss research) that a clean audiogram is not the whole picture, and that dose control matters even when your hearing test comes back fine.",
+   "signal": 3,
+   "source": "Frontiers in Neurology",
+   "take": "A study published today in Frontiers in Neurology measured prefrontal brain connectivity with 44-channel fNIRS in 494 people who all had normal hearing thresholds (25 dB HL or better). The 276 noise-exposed workers, bus and passenger-transport drivers averaging 85 dB(A), showed higher prefrontal connectivity than 218 controls (bilateral 0.364 vs 0.308), and it rose with years of exposure. Anxiety scores were also significantly higher in the exposed group.",
+   "title": "Noise exposure around 85 dB(A) linked to brain changes and anxiety in people with normal audiograms",
+   "todo": "Log your real daily dose on one loud day next week with a dosimeter or phone app set to A-weighting, and compare it with the 85 dB(A) 8-hour figure.",
+   "url": "https://www.frontiersin.org/journals/neurology/articles/10.3389/fneur.2026.2030719/full"
+  },
+  {
+   "cat": "plugins",
+   "date": "2026-11-19",
+   "deep": "Real-time levellers have to guess: they only know what has already passed, so they either react late or need lookahead and latency. With ARA 2 the plugin sees the whole clip up front, so it can plan gain moves for an interview or a narration track before playback, much like clip-gain riding done by hand.\n\nThe Leveler also fixes low-latency modes that dropped below target on dynamic material. The gain-reset bug is worth noting on its own: if you reopened Apple Silicon sessions and found levels changed, this was a likely cause.\n\nARA 2 support depends on the host. Check that your DAW supports ARA for the plugin format you use before relying on it for delivery work.",
+   "signal": 2,
+   "source": "KVR Audio",
+   "take": "APU Software has moved nine plugins to version 6.1. Loudness Leveler and Dynamics Optimizer now support ARA 2, so they can analyse a whole clip instead of reacting in real time, and Loudness Sync gains a quiet reference mode. A series-wide fix stops input and output gain resetting to 0 dB when a project is reopened on Apple Silicon. Most plugins cost $40; the Loudness Meter and Spectrum Analyzer are free.",
+   "title": "APU Loudness Series 6.1 brings ARA 2 to its Leveler and Optimizer",
+   "todo": "If you use APU plugins on Apple Silicon, reopen an older session after updating and check that trims are where you left them.",
+   "url": "https://www.kvraudio.com/news/apu-software-releases-loudness-series-6-1-with-ara-2-support-for-leveler-and-optimizer-69971"
+  },
+  {
+   "cat": "live",
+   "date": "2026-11-18",
+   "deep": "Auracast is Bluetooth LE Audio broadcast: one transmitter, any number of listeners, no pairing. It is being sold to venues as the replacement for induction loops and FM or infrared assistive listening, because people's own hearing aids and phones can receive it.\n\nUsing it for a performer's monitor mix is new. It shows that the same infrastructure can carry several independent streams, here an audience programme and a private cue. The article gives no latency figures, which is the obvious question for any monitor use: Bluetooth LE Audio adds more delay than a conventional IEM link, which is fine for spoken comedy but not for tight music timing.\n\nFor front-of-house engineers the practical point is that venues will increasingly ask for a dedicated Auracast feed from the desk, and it should be a mix built for intelligibility rather than a copy of the main L/R.",
+   "signal": 2,
+   "source": "LSi Online",
+   "take": "Drew Michael's show 'Love Me' runs on a Listen Technologies/Ampetronic Auri Auracast system. Audience members can use receivers and headphones or stream directly to Auracast-capable hearing aids and cochlear implants. Michael himself wears Auracast hearing aids and gets a separate broadcast as his monitor feed. Sound design is by Daniel Kluger.",
+   "title": "An Off-Broadway comedian uses Auracast hearing aids as his in-ear monitors",
+   "url": "https://www.lsionline.com/news/auracast-auri-plays-key-role-in-drew-michaels-love-me/"
+  },
+  {
+   "cat": "speakers",
+   "date": "2026-11-19",
+   "deep": "Room correction usually lives in a plugin on the master bus, which you forget to bypass when printing, or in a separate DSP box. Storing the correction in the speaker means any source, including a laptop's USB-C output with no interface, is corrected the same way.\n\nThe linear-phase crossover is unusual at this price; it keeps the phase relationship between woofer and tweeter flat through the crossover region, at the cost of some latency. The USB-C input also makes the pair a self-contained edit-suite or travel reference.\n\nLimits: a 3-inch woofer cannot reproduce the bottom octave, and room correction cannot fix nulls from boundary interference. European pricing is reported differently by different outlets, so check locally.",
+   "signal": 2,
+   "source": "audioXpress",
+   "take": "IK Multimedia has redesigned its small monitor with a 3-inch woofer, 0.75-inch silk dome on a waveguide, and 50 W RMS of Class-D power per pair. audioXpress reports 49 Hz–28 kHz ±2 dB and a sixth-order linear-phase crossover at 2.75 kHz. ARC X correction is measured with the supplied MEMS mic and then runs on the speakers' own DSP; inputs are USB-C, RCA and Bluetooth. US price $349.99 a pair with the mic, $299.99 without; shipping in December.",
+   "title": "IK's iLoud Micro Monitor 2 stores room correction inside the speakers",
+   "url": "https://audioxpress.com/news/ik-multimedia-unveils-iloud-micro-monitor-2-completely-reengineered-with-arc-x-room-correction"
+  },
+  {
+   "cat": "post",
+   "date": "2026-11-19",
+   "deep": "Two changes reach the sound department. First, Italian transcription and subtitles inside the editor mean more local productions will arrive with caption files made in the cut. Second, detachable connected clips stop music and effects drifting when the editor ripples the timeline, a common cause of sync problems in turnovers.\n\nTranscripts can still only be searched, not viewed or edited as text. Apple Creator Studio costs $12.99 a month or $129 a year; the one-time purchase remains.",
+   "signal": 2,
+   "source": "ProVideo Coalition",
+   "take": "After an App Store outage delayed it, Final Cut Pro 13 is out. Transcription for captions, subtitles and transcript search now covers Cantonese, Mandarin, French, German, Italian, Japanese, Korean, Portuguese and Spanish, with regional variants. Connected clips such as music and effects can be permanently detached with Option-` so they stay put in time. It also fixes A/V output devices reconnecting after sleep.",
+   "title": "Final Cut Pro 13 ships with transcription in nine more languages and lockable connected clips",
+   "todo": "Ask editors on FCP projects whether music and SFX are locked before turnover, and request the caption file with the AAF or XML.",
+   "url": "https://www.provideocoalition.com/final-cut-pro-13-a-deep-dive/"
+  },
+  {
+   "cat": "live",
+   "date": "2026-11-19",
+   "deep": "The insert trick gives the sound of real outboard without making it a single point of failure. If a unit or its patch dies mid-show, one button moves processing to matched plug-ins already in the chain, so the vocal does not go dry.\n\nThe double patch solves a familiar problem: the EQ, compression and gain that suit singing are wrong for talking between songs, which needs more level and tighter feedback control. Splitting them into two channels lets each be tuned for its job, with feedback suppression only where it is needed.\n\nBoth ideas scale down to a club desk with two inputs and a spare plug-in slot.",
+   "signal": 2,
+   "source": "Mix",
+   "take": "On Hilary Duff's arena tour, FOH engineer John Bruce Affleck uses a Yamaha Rivage PM3 with analogue outboard on Insert A and UAD plug-in versions of the same units on Insert B, switched by a macro if hardware fails. The lead vocal is double-patched into a singing channel and a talking channel, with Alpha Labs De-Feedback on the talking one. Her vocal mic is an Austrian Audio OC707; band in-ears are 64 Audio on Wisycom packs.",
+   "title": "Hilary Duff's tour runs analogue and plug-in inserts side by side, with a failover macro",
+   "todo": "On your next show, give the lead vocal a separate talk channel with its own EQ and more aggressive feedback control.",
+   "url": "https://www.mixonline.com/live-sound/tours/mixing-hilary-duffs-arena-packing-world-tour-part-2"
+  },
+  {
+   "cat": "live",
+   "date": "2026-11-19",
+   "deep": "Heritage halls rarely allow new rigging points or visible boxes, and their owners want both a discreet house system for speech and a bigger one for concerts. Here integrator AVEO solved it by sharing one amplifier rack between the two, which keeps cost and rack space down and means the venue only maintains one set of electronics.\n\nThe 350 kg limit is the real design constraint; it explains the light Kiva II choice for the mobile arrays. The box list is a useful reference for anyone specifying similar rooms in Italian theatres and Kursaals.",
+   "signal": 2,
+   "source": "ProSoundWeb",
+   "take": "The listed 1907 Friedrich-von-Thiersch-Saal (1,350 seats) has a permanent system of 8 A10i in two arrays with 2 KS21i and hidden fills, and a mobile rig of 24 Kiva II, 6 SB15m, 8 KS21 and 8 X12 wedges. Five LA7.16i amplifiers drive both. Rigging was limited to 350 kg across two 250 kg points.",
+   "title": "Kurhaus Wiesbaden runs a fixed and a touring-style L-Acoustics system from one amp pool",
+   "url": "https://www.prosoundweb.com/kurhaus-wiesbaden-in-germany-equipped-with-dual-systems-utilizing-l-acoustics/"
+  },
+  {
+   "cat": "live",
+   "date": "2026-11-19",
+   "deep": "The interesting part is the mix. A fully IP facility still keeps phone hybrids and 2-wire links, and the intercom core is the place where all those worlds meet. That is the reality of most 2110 migrations: the plant is new, but the edges are not.\n\nPanel quantities and port counts are not given, so treat it as a design pattern rather than a spec to copy.",
+   "signal": 2,
+   "source": "TV Technology",
+   "take": "Australia's Seven Network has moved to a custom SMPTE ST 2110 facility at Melbourne Quarter Tower. Intercom runs on several RTS ODIN cores, which handle 2-wire, 4-wire, Dante, AES67, RVON, OMNEO and ST 2110, with KP-5032 and other panels and two Gen2 Trunkmasters meshed with the network's wider talkback. Analogue hybrids came over from the old Docklands site.",
+   "title": "Seven Network's new Melbourne HQ: RTS ODIN talkback inside an ST 2110 plant",
+   "url": "https://www.tvtechnology.com/infrastructure/ip-networking/australias-seven-selects-rts-comms-for-new-headquarters"
+  },
+  {
+   "cat": "tech",
+   "date": "2026-11-18",
+   "deep": "NDI is common in corporate, streaming, church and remote productions, and audio has often been its weak point: drift between devices and no clean way to keep ISO audio. Native multichannel recording plus timecode means sound can be pulled from an NDI show and conformed later, instead of relying on a separate recorder.\n\nClock-drift fixes are the bit to test: if you have had audio slowly sliding against picture on long NDI recordings, check whether 6.4 solves it before the next job.",
+   "signal": 2,
+   "source": "TV Technology",
+   "take": "NDI 6.4 can record any NDI stream to a single MKV file that keeps multiple audio channels alongside the video, and the file can be played while it is still being written. The release also adds synthesised timecode, clock-drift fixes, a Wi-Fi receiver jitter buffer, HEVC 4:4:4 and a headless NDI Bridge service for Linux.",
+   "title": "NDI 6.4 records streams to multichannel MKV and adds clock-drift fixes",
+   "url": "https://www.tvtechnology.com/infrastructure/ip-networking/ndi-releases-latest-version-with-recording-playback-apis"
+  },
+  {
+   "cat": "industry",
+   "date": "2026-11-19",
+   "deep": "The case turns on the gap between credit and ownership. Kalisky has the credit; what he says he never had is a written deal on the master, which is where streaming income flows. He only registered the recording with the US Copyright Office in June 2026.\n\nFor engineers and producers who send files, stems or beds that end up in someone else's master, the lesson is plain: a credit is not a split. Ownership and points need to be agreed in writing, ideally before the file leaves your machine, and registration helps if you ever have to enforce it.",
+   "signal": 2,
+   "source": "Music Business Worldwide",
+   "take": "Producer Niv Kalisky says JackBoys' 'What To Do?' (2019) is built on his recording 'Moazin99bpm', which he emailed to the producers' representative in 2019. He is credited as producer and songwriter but says he gets no master royalties. He is asking a New York federal court to declare him owner of 50% of the master, plus damages. The track has more than 270 million Spotify streams.",
+   "title": "Producer sues Travis Scott and Sony claiming half the master of a track built on his emailed recording",
+   "todo": "When you send original recorded material to another producer, attach a short email stating ownership and the terms you expect.",
+   "url": "https://www.musicbusinessworldwide.com/producer-sues-travis-scott-don-toliver-and-sony-music-claiming-he-owns-half-the-master-of-jackboys-track-what-to-do/"
+  },
+  {
+   "cat": "plugins",
+   "date": "2026-11-19",
+   "signal": 1,
+   "source": "KVR Audio",
+   "take": "The plugin chainer's AAX and AU versions now tell the host when latency changes between realtime and offline rendering, which could misalign audio on offline bounces. Macro controls gain per-parameter response curves, and there are fixes for Pro Tools, Digital Performer, Studio One and UAD Audio Units. Free update; $99 new.",
+   "title": "Blue Cat's PatchWork 2.79 reports latency correctly when bouncing offline",
+   "url": "https://www.kvraudio.com/news/blue-cat-audio-releases-blue-cats-patchwork-2-79-69978"
+  },
+  {
+   "cat": "plugins",
+   "date": "2026-11-19",
+   "signal": 1,
+   "source": "KVR Audio",
+   "take": "HOFA's neural-modelled saturator sits between two 9-band EQs (BiasEQ) so you can choose which frequencies drive the saturation. Version 1.5 adds a Mastering category with four tube models, plus mic-pre, tape and compressor models. €129, or €89 for a limited time, with two licences per purchase; free update for owners.",
+   "title": "HOFA Colour Saturator 1.5 adds 13 models, including four mastering tubes",
+   "url": "https://www.kvraudio.com/news/hofa-plugins-updates-colour-saturator-to-v1-5-with-13-new-models-and-a-mastering-category-69956"
+  },
+  {
+   "cat": "plugins",
+   "date": "2026-11-19",
+   "free": true,
+   "signal": 1,
+   "source": "Rekkerd",
+   "take": "The plugin simulates the valve, transformers and power supply in real time rather than using impulse responses. Input trim drives the transformers, and the drive control changes tone without changing output level, which keeps A/B comparisons fair. VST3, AU and AAX on Windows and macOS; free with a Rocksolid account.",
+   "title": "Free: Rocksolid Audio Vintage Pre models a 1950s valve preamp as circuits",
+   "url": "https://rekkerd.org/free-vintage-pre-1950s-style-valve-preamp-by-rocksolid-audio/"
+  },
+  {
+   "cat": "plugins",
+   "date": "2026-11-19",
+   "free": true,
+   "signal": 1,
+   "source": "Bedroom Producers Blog",
+   "take": "LOFT has three engines inspired by budget digital rack reverbs, and you can pick one of five tail shapes or draw a 16-step envelope in seconds or bars. A bank of 72 tuned resonators can filter the tail to a scale. VST3 and AU, including a Linux build the developer has not yet tested in a Linux DAW; no registration.",
+   "title": "Free: 13x Audio LOFT reverb lets you draw the shape of the tail",
+   "url": "https://bedroomproducersblog.com/2026/11/19/13x-audio-loft/"
   },
   {
    "cat": "software",
+   "date": "2026-11-19",
    "signal": 1,
-   "auto": true,
-   "date": "2026-11-20",
-   "title": "AudioKit Pro Super 909 Drums for iOS/macOS: a free TR-909 emulation for everyone",
-   "take": "AudioKit Pro Super 909 Drums is a new free, hybrid-synthesis TR-909 emulation for iOS and macOS and probably the best you can get. Last August, Matthew Fecher from AudioKit Pro released the excellent Super 606 [...]",
+   "source": "Rekkerd",
+   "take": "The two plugins run an ARA host in the background so Live 12 clips can be edited in ARA editors. Version 1.2 sends the original recording to Melodyne even when the clip is warped, follows Live's warp markers, and changes nothing until you press Apply. ALIGN €39, EDIT €49, bundle €69.",
+   "title": "null.audio ALIGN and EDIT 1.2 open warped Ableton clips in Melodyne without consolidating",
+   "url": "https://rekkerd.org/null-audio-updates-align-and-edit-for-ableton-live-to-v1-2/"
+  },
+  {
+   "cat": "live",
+   "date": "2026-11-18",
+   "signal": 1,
+   "source": "ProSoundWeb",
+   "take": "For the ACCESS event in Arlington, Texas, Thunder Productions hung 72 VTX V25-II-CS, 72 VTX A12 and 24 VTX A8 with 48 VTX S28 subs, on Crown amplifiers, around a centre stage. Signal ran over digital AES with an analogue backup path, and coverage was modelled in JBL Venue Synthesis.",
+   "title": "216 JBL VTX boxes cover a stage in the round at AT&T Stadium",
+   "url": "https://www.prosoundweb.com/thunder-productions-deploys-jbl-professional-for-360-degree-at-access-in-texas/"
+  },
+  {
+   "cat": "tech",
+   "date": "2026-11-19",
+   "signal": 1,
+   "source": "audioXpress",
+   "take": "In a vendor-written article, Total Sonics describes staggered exponential sine sweeps that play on every channel at once, so impulse responses for up to 16 channels come from a single capture. Cloud analysis applies gating, quarter-octave smoothing and multi-position averaging, then writes EQ and delay into the product's DSP. The first target is an 11.1.4 soundbar; no before-and-after data is given.",
+   "title": "THAT Corp's Total Cal measures up to 16 speaker channels in one sweep",
+   "url": "https://audioxpress.com/news/automated-speaker-calibration-improving-speed-and-simplicity-of-multichannel-in-room-calibration-techniques"
+  },
+  {
+   "cat": "tech",
+   "date": "2026-11-18",
+   "signal": 1,
+   "source": "audioXpress",
+   "take": "POLYN has released a digital twin of its NeuroComm processing for headset makers. It claims voice activity detection, keyword spotting and speech extraction that now works at -3 dB SNR with a second ambient mic, using under 200 µW. The figures are the company's own; the chip has no ship date yet. Demo at PMRExpo in Cologne, 24–26 November.",
+   "title": "POLYN's analog neuromorphic chip extracts speech at -3 dB SNR for radio headsets",
+   "url": "https://audioxpress.com/news/polyn-delivers-neurocomm-digital-twin-for-two-way-radio-headset-development"
+  },
+  {
+   "cat": "hearing",
+   "date": "2026-11-18",
+   "signal": 1,
+   "source": "HearingTracker",
+   "take": "A free firmware update lowers latency in the hearing aid's All Voices mode by about 15%. Lab tests on a KEMAR manikin predict 4.6% better speech quality and 9.1% better music quality; these are model scores, not wearer ratings. Processing delay in hearing aids causes the same comb filtering and own-voice colouration engineers know from IEM latency.",
+   "title": "Fortell cuts its AI hearing aid's processing delay from 9.1 to 7.7 ms",
+   "url": "https://www.hearingtracker.com/news/fortell-ai-2-5-update-targets-more-natural-sound-without-new-hearing-aids"
+  },
+  {
+   "cat": "instruments",
+   "date": "2026-11-18",
+   "signal": 1,
    "source": "Synth Anatomy",
-   "url": "https://synthanatomy.com/2026/11/audiokit-pro-super-909-drums-for-ios-macos-a-free-tr-909-emulation-for-ios-and-macos.html",
-   "free": true
+   "take": "Four pressure pods go under an instrument and feed a central box that outputs velocity, aftertouch, CCs, notes, CV and triggers over USB and DIN MIDI and four CV outs. Stereo audio can pass through so pressure drives a filter, tremolo or pan. Sold as a kit; retail €500 excluding VAT, shipping from January 2027.",
+   "title": "soundmachines DYNAMO adds velocity and aftertouch to any keyboard by sensing pressure underneath",
+   "url": "https://synthanatomy.com/2026/11/soundmachines-dynamo-add-dynamic-control-to-any-hardware-instrument-without-mods.html"
+  },
+  {
+   "cat": "ai",
+   "date": "2026-11-18",
+   "signal": 1,
+   "source": "CMU",
+   "take": "In a survey of 9,000 people, 80% wanted AI and AI-assisted music labelled, 67% said fully AI tracks should earn less per stream, and 73% called training without permission unethical. If labelling extends to AI-assisted work, it could reach mixes that used AI separation or repair tools.",
+   "title": "Deezer survey: 80% want AI-assisted music labelled, not just fully generated tracks",
+   "url": "https://completemusicupdate.com/vast-majority-of-consumers-want-ai-music-labelled-deezer-survey-reveals-as-soundcloud-and-spotify-update-ai-policies-and-tools/"
+  },
+  {
+   "cat": "ai",
+   "date": "2026-11-19",
+   "signal": 1,
+   "source": "Digital Music News",
+   "take": "Ex-Menlo Ventures principal C.C. Gong has moved to quash a UMG and Sony subpoena in the Suno case. The labels want evidence that investors expected AI music to replace human recordings, which bears on market harm in a fair-use defence. Her side offered a one-hour deposition; the labels want four.",
+   "title": "Former Suno investor fights the labels' subpoena over her 'moved my listening to Suno' tweet",
+   "url": "https://www.digitalmusicnews.com/2026/11/19/suno-subpoena-menlo-gong-quash-motion/"
   }
  ],
- "craft": {
-  "body": "Integrated loudness tells you the whole programme hits -23 LUFS, but not whether viewers can follow the words. A quiet, dynamic film can pass the target while dialogue sits far below the explosions, and that is the mix that comes back with complaints or gets squashed by a broadcaster's processor.\n\nOn your next mix, measure dialogue loudness on its own alongside the full programme and note the gap. Agree a target range with the client before the final, keep the loudest effects in proportion to the words rather than to the meter, and listen once at a low living-room level. It is quicker than a remix after QC.",
-  "title": "Meter the dialogue, not just the mix"
- }
+ "key": "2026-11-20",
+ "label": "Fri 20 Nov 2026",
+ "lead": "Spitfire has switched off LABS, so any session that still runs it as a live instrument is one OS update away from silent tracks. A Rome re-recording mixer released a free app that turns any phone into a switchable reference speaker, and a new study links everyday 85 dB(A) work exposure to measurable brain changes in people whose audiograms are still normal. Elsewhere: ARA 2 arrives in APU's loudness tools, a heritage hall in Wiesbaden shares one amp rack between two PAs, and a producer's lawsuit shows why a credit is not a share of the master.",
+ "period": "day",
+ "radar": [
+  {
+   "date": "2026-11-24",
+   "note": "Professional radio and comms show where POLYN demos its low-power speech extraction for headsets.",
+   "title": "PMRExpo, Cologne (24–26 Nov)",
+   "url": "https://audioxpress.com/news/polyn-delivers-neurocomm-digital-twin-for-two-way-radio-headset-development"
+  },
+  {
+   "date": "2026-12-02",
+   "note": "Generative tools already on the market must mark AI-generated audio from this date.",
+   "title": "EU AI Act marking rules for synthetic audio",
+   "url": "https://www.italiaoggi.it/diritto-e-fisco/diritto-e-impresa/ia-stretta-sui-contenuti-falsi-obblighi-e-sanzioni-per-i-fornitori-np4zhlra"
+  },
+  {
+   "note": "IK says the redesigned monitors with built-in ARC X correction ship next month.",
+   "title": "iLoud Micro Monitor 2 ships",
+   "when": "December"
+  }
+ ],
+ "range": "18–20 Nov 2026"
 }

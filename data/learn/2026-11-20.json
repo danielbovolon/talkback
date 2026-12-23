@@ -1,165 +1,169 @@
 {
+ "generated": "2026-11-20T07:20:00+01:00",
  "key": "2026-11-20",
  "label": "Fri 20 Nov 2026",
- "generated": "2026-11-20T15:05:43+01:00",
- "auto": true,
  "lesson": {
-  "title": "Backups, naming and session handover",
-  "topic": "Professional practice",
-  "level": "core",
-  "summary": "Good practice means keeping several independent copies of your work, naming files so anyone can find and sort them, and handing over sessions with enough documentation that someone else can open and finish them. The 3-2-1 rule is the usual baseline for backups.",
-  "body": "The 3-2-1 rule says: keep three copies of your data, on two different types of storage, with one copy off site. A drive failure, a theft, a fire or a ransomware attack should never destroy every copy. A RAID mirror is not a backup: it protects against one disk failing, but a deletion or corruption is mirrored instantly. The same is true of simple cloud sync. If you delete a folder, the sync service deletes it everywhere. You need versioning or a separate backup that keeps older states.\n\nA copy is only useful if it is correct. On location and in post, verify copies with checksums such as MD5 or xxHash. The software reads the source and the copy and compares the hashes. Matching hashes show the files are bit-identical; a matching file size does not. Film crews often use offload tools that write a media hash list (MHL) so the next person can check the files again. Test restores from time to time. A backup you have never restored is a hope, not a plan.\n\nNaming should sort correctly and survive any operating system. Use dates as YYYY-MM-DD (ISO 8601), so alphabetical order is also chronological. Avoid spaces and special characters such as / \\ : * ? \" < > |, and do not rely on upper versus lower case to tell files apart. Use a clear structure: project, episode or reel, content, version. Write 'v03', not 'final_final2'. On set, name scenes and takes consistently and fill in the metadata, because it travels with the Broadcast WAV files to the editor.\n\nA handover should let someone else open the session without calling you. Include a short document with sample rate, bit depth, frame rate, start timecode, track layout and the software version. List the plugins and print or commit any processed tracks, because the recipient may not own the same plugins. Deliver stems and mixes as agreed, with a sound report or cue sheet where needed. Agree in writing what will be delivered, in which formats, and how long you will keep the archive. Ownership of session files and raw recordings depends on the contract, so make it explicit.",
+  "body": "Simple FM uses two sine oscillators: y(t) = A·sin(2π·fc·t + I·sin(2π·fm·t)), where fc is the carrier frequency, fm the modulator frequency and I the modulation index. The index is the peak frequency deviation divided by the modulator frequency: I = Δf / fm. When fm is slow (a few hertz) you hear vibrato. Once fm is in the audio range, the deviation is too fast to hear as pitch movement and becomes timbre: new partials appear at fc ± n·fm for n = 1, 2, 3 and so on.\n\nThe strength of each sideband pair follows Bessel functions of the first kind, Jn(I). At I = 0 only the carrier exists. As I rises, energy spreads into more distant sidebands, so the sound gets brighter, and individual components rise and fall rather than growing steadily; the carrier itself disappears at I ≈ 2.405. A practical estimate of the bandwidth is Carson's rule: B ≈ 2(Δf + fm) = 2·fm·(I + 1). Sidebands that would fall below 0 Hz fold back as positive frequencies with inverted phase, and sidebands above Nyquist alias in a digital synth, which is why high index on a high note can sound harsh.\n\nThe carrier-to-modulator ratio decides harmonicity. With an integer ratio such as 1:1, all sidebands land on harmonics of the fundamental, giving a sawtooth-like series as the index rises. A 1:2 ratio puts sidebands at f, 3f, 5f…, so only odd harmonics appear, close to a square or clarinet-like tone. Non-integer ratios such as 1:1.414 give inharmonic partials: bells, metal and struck objects.\n\nJohn Chowning published the method at Stanford in 1973 and Yamaha licensed it; the DX7 (1983) used six sine 'operators' arranged in 32 algorithms. Like most digital 'FM' it actually uses phase modulation, which gives the same spectra for sine modulators and keeps pitch stable. The key sound-design move is putting an envelope on the modulator's output level: index follows the envelope, so brightness changes over time, as in brass swells or a plucked attack that darkens. A feedback loop on one operator gives a sawtooth-like tone from a single oscillator.",
+  "inPractice": "On any two-operator FM synth, set a 1:1 ratio and sweep the modulator level slowly while watching an analyser; then repeat at 1:2 and at 1:1.41 and note which partials appear. Finally, put a fast-decay envelope on the modulator level for a plucked sound.",
   "keyPoints": [
-   "3-2-1: three copies, two media types, one off site.",
-   "RAID and sync are not backups: they copy mistakes too.",
-   "Verify copies with checksums, and test restores.",
-   "Dates as YYYY-MM-DD; no spaces or special characters; versions as v01, v02.",
-   "Handover notes: rates, timecode, plugins, printed tracks, deliverables list."
+   "Sidebands appear at fc ± n·fm.",
+   "Modulation index I = Δf / fm sets brightness; Bessel functions set each sideband's level.",
+   "Carson's rule: bandwidth ≈ 2(Δf + fm).",
+   "Integer ratios give harmonic tones; 1:2 gives odd harmonics only; irrational ratios give bells.",
+   "An envelope on the modulator level shapes brightness over time.",
+   "High index on high notes can alias in digital synths."
   ],
-  "sayIt": "Your project is stored in three places, one of them off site, and every handover comes with notes so anyone can open it.",
-  "inPractice": "At the end of your next session, copy the project to two other destinations, one off site, and verify one copy with checksums. Then write a one-page handover note listing sample rate, frame rate, start timecode, plugins and printed stems.",
-  "mistake": "Treating a RAID array or a synced cloud folder as a backup. Both copy deletions and corruption immediately; a real backup keeps independent, versioned copies.",
+  "level": "deeper",
+  "mistake": "Many people think raising the modulation index just makes every harmonic louder. In fact energy moves between partials following Bessel functions, so some partials, even the carrier, can drop out at particular index values.",
+  "sayIt": "FM makes one oscillator wobble another's pitch so fast that the wobble turns into tone colour: the ratio picks the notes in the sound and the amount picks how bright it is.",
+  "summary": "In frequency modulation (FM) synthesis one oscillator, the modulator, varies the frequency of another, the carrier, at an audio rate. This creates sidebands at the carrier frequency plus and minus whole multiples of the modulator frequency. The ratio between carrier and modulator sets which frequencies appear, and the modulation index sets how strong they are.",
   "terms": [
    {
-    "term": "3-2-1 rule",
-    "def": "Three copies of data, on two different types of storage, with one copy off site."
+    "def": "The oscillator you hear; its frequency is the centre of the sideband pattern.",
+    "term": "Carrier"
    },
    {
-    "term": "Checksum (hash)",
-    "def": "A short value calculated from a file's content; matching values show two copies are identical."
+    "def": "The oscillator that varies the carrier's frequency or phase; its frequency sets sideband spacing.",
+    "term": "Modulator"
    },
    {
-    "term": "ISO 8601 date",
-    "def": "Date written as YYYY-MM-DD, which sorts correctly as text."
+    "def": "Peak frequency deviation divided by modulator frequency; sets how much energy reaches the sidebands.",
+    "term": "Modulation index"
    },
    {
-    "term": "Media hash list (MHL)",
-    "def": "A file recording checksums of offloaded media so later copies can be verified."
+    "def": "A partial created by modulation, at the carrier frequency plus or minus a whole multiple of the modulator frequency.",
+    "term": "Sideband"
    },
    {
-    "term": "Stem",
-    "def": "A submix of related elements (e.g. dialogue, music, effects) delivered as its own file."
+    "def": "Yamaha's term for a sine oscillator with its own envelope, usable as carrier or modulator.",
+    "term": "Operator"
+   },
+   {
+    "def": "Estimate of FM bandwidth: twice the sum of peak deviation and modulator frequency.",
+    "term": "Carson's rule"
    }
-  ]
+  ],
+  "title": "FM synthesis: ratios, index and sidebands",
+  "topic": "Sound design and synthesis"
  },
  "quiz": {
   "questions": [
    {
-    "level": "advanced",
-    "topic": "Professional practice",
-    "q": "After copying a day's recordings to two drives, which check best confirms that each copy is identical to the card?",
-    "options": [
-     "Comparing the total folder size",
-     "Comparing checksums (e.g. MD5 or xxHash) of source and copies",
-     "Checking that the file count matches",
-     "Opening one file and listening to the start"
-    ],
     "answer": 1,
-    "explain": "Only a hash comparison shows every bit is the same. Size and file count can match while data inside is corrupted."
-   },
-   {
+    "explain": "Peak deviation Δf = I × fm = 3 × 200 = 600 Hz. Carson's rule gives B ≈ 2(Δf + fm) = 2(600 + 200) = 1600 Hz. The trap is forgetting to add fm or using I alone.",
     "level": "advanced",
-    "topic": "Professional practice",
-    "q": "You accidentally delete a project folder from a folder that syncs to a cloud service with no version history. What is the most likely result?",
     "options": [
-     "The deletion syncs and the cloud copy is removed too",
-     "The cloud keeps the folder because sync only uploads",
-     "The cloud copy becomes read-only",
-     "The deleted folder is restored automatically at the next sync"
+     "1.2 kHz",
+     "1.6 kHz",
+     "800 Hz",
+     "2.4 kHz"
     ],
-    "answer": 0,
-    "explain": "Sync mirrors changes, including deletions. That is why sync without versioning is not a backup."
+    "q": "A 1 kHz carrier is frequency-modulated by a 200 Hz sine with a modulation index of 3. Using Carson's rule, what is the approximate bandwidth of the result?",
+    "topic": "Synthesis"
    },
    {
+    "answer": 2,
+    "explain": "0.686 m / 343 m/s = 2 ms. The first notch falls where the delay equals half a period: f = 1 / (2 × 0.002) = 250 Hz, with further notches at 750 Hz, 1.25 kHz and so on. 500 Hz is the first frequency that sums back in phase.",
     "level": "advanced",
-    "topic": "Digital audio",
-    "q": "A 30 kHz tone reaches a 48 kHz converter with no anti-aliasing filter. At what frequency does it appear in the recording?",
+    "options": [
+     "125 Hz",
+     "500 Hz",
+     "250 Hz",
+     "1 kHz"
+    ],
+    "q": "Two mics pick up the same source at equal level, but one is 68.6 cm farther away (speed of sound 343 m/s). When summed, where is the first comb-filter notch?",
+    "topic": "Phase & polarity"
+   },
+   {
+    "answer": 0,
+    "explain": "Components above Nyquist (24 kHz) fold back: the alias is at fs − f = 48 − 30 = 18 kHz. That is why converters filter steeply below Nyquist before sampling.",
+    "level": "advanced",
     "options": [
      "18 kHz",
-     "30 kHz",
-     "6 kHz",
-     "24 kHz"
+     "12 kHz",
+     "24 kHz",
+     "6 kHz"
     ],
+    "q": "A 30 kHz tone reaches a 48 kHz converter with no anti-aliasing filter. At what frequency does it appear in the recording?",
+    "topic": "Digital audio"
+   },
+   {
+    "answer": 3,
+    "explain": "With fm = 2fc, sidebands fall at fc ± 2n·fc: f, 3f, 5f… (negative ones fold back onto the same odd values). 1:1 gives all harmonics, and 1:1.414 is inharmonic.",
+    "level": "intermediate",
+    "options": [
+     "1:1",
+     "2:1",
+     "1:1.414",
+     "1:2"
+    ],
+    "q": "In two-operator FM with sine waves, which carrier-to-modulator ratio produces only odd harmonics?",
+    "topic": "Synthesis"
+   },
+   {
+    "answer": 1,
+    "explain": "The first axial mode is where half a wavelength fits between the walls: f = c / 2L = 343 / 10 = 34.3 Hz. Its multiples (68.6 Hz, 102.9 Hz…) are the higher axial modes.",
+    "level": "intermediate",
+    "options": [
+     "68.6 Hz",
+     "34.3 Hz",
+     "17.2 Hz",
+     "343 Hz"
+    ],
+    "q": "Two parallel walls are 5 m apart. What is the frequency of the first axial room mode between them (c = 343 m/s)?",
+    "topic": "Acoustics"
+   },
+   {
     "answer": 0,
-    "explain": "Aliases land at |f − n·fs|. The nearest multiple of 48 kHz is 48 kHz itself, so 48 − 30 = 18 kHz. It cannot stay at 30 kHz because nothing above Nyquist (24 kHz) can be represented."
+    "explain": "Uncorrelated sources add in power, so doubling the power gives +3 dB. +6 dB only happens when identical, in-phase signals add in amplitude.",
+    "level": "intermediate",
+    "options": [
+     "83 dB SPL",
+     "86 dB SPL",
+     "81.5 dB SPL",
+     "80 dB SPL"
+    ],
+    "q": "Two uncorrelated noise sources, each measuring 80 dB SPL alone, run together. What level do you expect?",
+    "topic": "Decibels"
    },
    {
-    "level": "intermediate",
-    "topic": "Professional practice",
-    "q": "Why should you print or commit plugin-processed tracks before handing over a session?",
-    "options": [
-     "It makes the session open faster on the same machine",
-     "The recipient may not have the same plugins or versions, so the sound could change",
-     "Plugins are not allowed in delivered sessions",
-     "Printing tracks improves their sample rate"
-    ],
-    "answer": 1,
-    "explain": "Missing or different plugin versions change or bypass the processing. A printed track keeps the sound you approved."
-   },
-   {
-    "level": "intermediate",
-    "topic": "Balanced lines",
-    "q": "What actually makes a balanced connection reject interference?",
-    "options": [
-     "The cold wire carries an inverted copy of the signal",
-     "Both conductors have equal impedance to ground, so noise induces equally on both and the differential input cancels it",
-     "The shield carries the audio, protecting it",
-     "Balanced lines run at a higher voltage, so noise is relatively smaller"
-    ],
-    "answer": 1,
-    "explain": "Common-mode rejection depends on equal impedances from each conductor to ground. Noise picked up equally on both wires is cancelled by the differential input. Many balanced outputs do send an inverted signal on pin 3, but it's the impedance balance, not that mirror signal, that rejects the noise."
-   },
-   {
-    "level": "intermediate",
-    "topic": "Digital audio",
-    "q": "Why do many saturation and clipper plugins offer oversampling?",
-    "options": [
-     "To lower their latency",
-     "To increase the bit depth of the output",
-     "So harmonics created above Nyquist do not fold back as inharmonic aliases",
-     "To widen the stereo image"
-    ],
     "answer": 2,
-    "explain": "Saturation creates new harmonics, and those above fs/2 alias back into the audible band. Running the process at a higher internal rate keeps them above the audio band until they are filtered out. It usually adds latency rather than removing it."
+    "explain": "A higher index pushes energy into more and farther sidebands, so the spectrum widens and brightens. Pitch is set by the carrier frequency and ratio, not by the index.",
+    "level": "basic",
+    "options": [
+     "The pitch rises by an octave",
+     "The sound gets quieter overall",
+     "More sidebands appear and the tone gets brighter",
+     "The attack becomes slower"
+    ],
+    "q": "In FM synthesis, what usually happens when you raise the modulator's output level (the modulation index)?",
+    "topic": "Synthesis"
    },
    {
-    "level": "basic",
-    "topic": "Professional practice",
-    "q": "Which item belongs in a session handover note?",
-    "options": [
-     "The client's personal phone contacts",
-     "Your hourly rate",
-     "A list of unused takes deleted from the session",
-     "Sample rate, frame rate and start timecode"
-    ],
-    "answer": 3,
-    "explain": "The recipient needs the technical settings to open, sync and continue the session correctly."
-   },
-   {
-    "level": "basic",
-    "topic": "Connectors",
-    "q": "In a standard balanced XLR (AES/IEC wiring), what are pins 1, 2 and 3?",
-    "options": [
-     "1 hot, 2 cold, 3 ground",
-     "1 ground/shield, 2 hot, 3 cold",
-     "1 cold, 2 ground, 3 hot",
-     "1 ground, 2 cold, 3 hot"
-    ],
     "answer": 1,
-    "explain": "Pin 1 is shield or ground, pin 2 is hot (+) and pin 3 is cold (−). This is the AES14/IEC standard, and the 'pin 2 hot' convention is now universal."
+    "explain": "Phantom power sits equally on both signal conductors (pins 2 and 3), with pin 1 as the return. Because it is the same on both, a balanced input ignores it as common-mode voltage.",
+    "level": "basic",
+    "options": [
+     "On pin 1 only",
+     "On pins 2 and 3 equally, relative to pin 1",
+     "On pin 2 only",
+     "On the tip and sleeve"
+    ],
+    "q": "How is 48 V phantom power carried on an XLR cable?",
+    "topic": "Connectors"
    },
    {
-    "level": "basic",
-    "topic": "Microphone technique",
-    "q": "A singer moves from 30 cm to 5 cm away from a cardioid microphone. What changes most in the tone?",
-    "options": [
-     "High frequencies rise",
-     "The mic becomes omnidirectional",
-     "Nothing, cardioids are immune to distance",
-     "Low frequencies rise (proximity effect)"
-    ],
     "answer": 3,
-    "explain": "Directional (pressure-gradient) mics boost bass as the source gets close. Pure pressure omnis show little or no proximity effect, which is why they are often chosen for close vocals that move."
+    "explain": "Proximity effect comes from pressure-gradient operation, so directional mics (cardioid, figure-8) boost bass up close. Pure pressure omnis, including boundary and measurement mics, show almost none.",
+    "level": "basic",
+    "options": [
+     "A pressure omni",
+     "A boundary microphone",
+     "A measurement microphone",
+     "A cardioid or figure-8 microphone"
+    ],
+    "q": "Which microphone shows the strongest proximity effect (bass boost when close to the source)?",
+    "topic": "Microphone technique"
    }
   ]
  }

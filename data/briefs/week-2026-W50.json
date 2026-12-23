@@ -1,0 +1,318 @@
+{
+ "craft": {
+  "body": "This week, royalties, copyright registration and award eligibility all started to depend on one question: which parts of a record did people make, and which did a tool make? Labels, distributors and SIAE will ask, and memory fades fast.\n\nAt the end of each job, add a short text file to the project folder: who performed, edited and mixed, which AI or assistive tools touched the audio (separation, repair, tuning, mastering assistants), on which tracks, and where the samples came from. Keep raw takes and the session next to the bounce. Two minutes now turns a future dispute into a quick email.",
+  "title": "Keep a provenance note with every delivery"
+ },
+ "generated": "2026-12-14T07:25:00+01:00",
+ "headline": "Proving who made the record",
+ "items": [
+  {
+   "cat": "ai",
+   "date": "2026-12-10",
+   "deep": "UK copyright now has no clear route against a model trained in a country with looser rules. Getty can try the Supreme Court, and the music industry is expected to lobby for a law that makes any model sold in the UK follow UK rules wherever it was trained.\n\nThe gap is memorisation. The Munich court found Suno's model had memorised songs, and the judge said different facts could lead to a different result. A UK music case with evidence that a model reproduces recordings would test exactly that.\n\nFor engineers in Europe, rights in recordings, stems and libraries are enforced country by country. Contract terms banning AI training wherever it happens protect you more than hoping a court will catch a model trained elsewhere.",
+   "signal": 3,
+   "source": "CMU",
+   "take": "The Court of Appeal upheld Stability AI's win against Getty Images. Under UK rules on importing and dealing, an infringing copy must contain a copy of the work, and the court added it must be a tangible article. Getty had accepted that Stable Diffusion does not contain its images, so the question of a model that memorises works was left open. The BPI had intervened, warning the ruling lets firms train offshore and sell in the UK.",
+   "title": "UK Court of Appeal: a model trained abroad is not an infringing copy",
+   "todo": "If you license stems, libraries or session audio, add a clause banning AI training wherever it takes place.",
+   "url": "https://completemusicupdate.com/ai-companies-can-circumvent-uk-copyright-rules-by-offshoring-training-says-court-of-appeal-judgement-in-stability-vs-getty-battle/"
+  },
+  {
+   "cat": "ai",
+   "date": "2026-12-09",
+   "deep": "Within one week, the biggest label, the biggest AI music generator and two major platforms all said the same thing: fully synthetic tracks should earn less or nothing. None of them has defined where 'fully AI' ends.\n\nMost records now touch some AI tool: stem separation, tuning, a mastering assistant, a cleaned-up dialogue line. If money depends on the line between assisted and generated, that line will be drawn by label policy, distributor metadata and detection software such as Tidal's Ircam Amplify, not by engineers.\n\nThe practical consequence is evidence. Session files, raw takes, dated track sheets and a short note of which tools touched which tracks become what a label or distributor asks for when a release is flagged.",
+   "signal": 3,
+   "source": "Music Business Worldwide",
+   "take": "UMG's Lucian Grainge said the pro-rata model treats AI filler the same as the biggest songs and that UMG's deals with streaming services have to change, with more paid for human music and less for fully AI tracks. Two days earlier Suno's CEO said the company agrees with YouTube's decision to stop subscription payouts on fully AI music and plans optional 'Liner Notes' and a human-authored badge. Tidal began deleting fully AI tracks on 9 December.",
+   "title": "Grainge says streaming deals must pay human music more, as Suno backs YouTube's AI cut-off",
+   "todo": "Add a short 'who did what, with which tools' note to every project archive you deliver.",
+   "url": "https://www.musicbusinessworldwide.com/sir-lucian-grainges-message-for-dsps-premium-music-is-worth-more-than-325-million-other-pieces-of-stuff/"
+  },
+  {
+   "cat": "live",
+   "date": "2026-12-10",
+   "deep": "Stem separation has been an offline job until now, even as Pro Tools, Bitwig and others built it in this autumn. At 11 ms it sits within the latency of a digital console's processing, so it can live in an OB chain: crowd and PA bleed pulled down under a presenter, captioning fed a clean voice, or separate stems for personalised MPEG-H mixes.\n\nThe latency figure is the vendor's, and there are no published tests on shouting, overlapping voices or music under speech. It is also one more model in the dialogue path that can fail on air.\n\nIf you mix sport or events, ask where it sits in the chain and insist on a bypass path and a measured, compensated delay.",
+   "signal": 3,
+   "source": "Sports Video Group",
+   "take": "Telos Alliance is the first partner to put AudioShake Dialogue RT into its MXL real-time library, running on its Linux-based DMF platform on-premises, in the cloud or hybrid. It splits a live feed into dialogue and background streams with a stated 11 ms end-to-end latency, and DMF handles SDI, AES, MADI, Dante, ST 2110 and MPEG-H. No price or release date.",
+   "title": "AudioShake's real-time dialogue separation goes into a broadcast chain at 11 ms",
+   "todo": "On OB jobs, ask whether any AI separation is in the chain and request a bypass and a measured latency figure before the show.",
+   "url": "https://www.sportsvideo.org/2026/12/10/telos-alliance-integrates-audioshake-dialogue-rt-source-separation-into-mxl-library/"
+  },
+  {
+   "cat": "post",
+   "date": "2026-12-12",
+   "deep": "Normally the picture AAF carries only the mix track or a few channels, and the isos are rebuilt with a paid conform tool or by hand. AAFmonger links straight to the files from the set, so the recorder's metadata stays intact and nothing is copied. It also labels clips as dialogue, production effects or quiet, and can export an AAF with mono WAVs and handles for older Pro Tools versions.\n\nIt is new, free and written by one person, so test it on a finished reel first. It only works if the original files are on a mounted drive and their names and timecode haven't changed since the shoot. Premiere AAFs can lose track mapping; XML or OTIO is preferred.",
+   "free": true,
+   "signal": 3,
+   "source": "Production Expert",
+   "take": "Dialogue editor Branko Neskov CAS released a free macOS 13+ app that reads AAF, Premiere/FCP7 XML or OpenTimelineIO, matches each clip to the production recordings by file name, timecode, roll or scene/take, and builds a Pro Tools 2025.06+ session linked to the originals, with each channel on its own named track. Unmatched embedded audio lands on marked fallback tracks. No sign-up is needed.",
+   "title": "AAFmonger: a free app that builds a Pro Tools dialogue session from the original polyWAVs",
+   "todo": "Run it on a reel you already conformed and compare clip placement and track layout against your delivered session.",
+   "url": "https://www.production-expert.com/production-expert-1/aafmonger-aaf-to-pro-tools-session-free-tool-from-loudness-films"
+  },
+  {
+   "cat": "post",
+   "date": "2026-12-10",
+   "deep": "Loudness delivery is moving from one programme number to how dialogue sits inside it. R128 Supplement 4's LDR targets cinematic content where quiet dialogue and loud action make one integrated figure misleading. Metering stems together shows whether dialogue, music and effects each land where a spec wants while the mix is checked, and the written report is what QC houses increasingly ask for.\n\nMany Italian broadcasters still deliver to plain R128 at −23 LUFS, and LDR is guidance, not yet a pass/fail figure everywhere. Read the spec you were actually given.",
+   "signal": 2,
+   "source": "Production Expert",
+   "take": "VisLM 3 adds a Stems Mode that meters several stems and the full mix in one instance, integrated dialogue loudness and dialogue LRA, and the loudness-to-dialogue ratio (LDR) from EBU R128 Supplement 4. It also supports ATSC A/85:2026-07, exports PDF or text QC reports and CSV history, and rises from 7.1.4 to 9.1.6. Upgrade prices are shown in NUGEN accounts.",
+   "title": "NUGEN VisLM 3 meters stems and dialogue loudness up to 9.1.6",
+   "url": "https://www.production-expert.com/production-expert-1/nugen-vislm-3-stems-mode-ldr-and-qc-reports-explained"
+  },
+  {
+   "cat": "plugins",
+   "date": "2026-12-10",
+   "deep": "All processing is local, so it can be used on material under NDA, and repairs appear as lanes under the waveform instead of in a render-and-check loop. Bandwidth extension is the risky part: it generates content that was not recorded. Used lightly it can match a dull lav to a boom; pushed hard it sounds synthetic next to clean production audio.",
+   "signal": 2,
+   "source": "KVR Audio",
+   "take": "VoiceAssist 2.0 runs as an ARA extension (the Advanced edition also standalone), with the Clean noise and room module about 2.7 times faster, new Recover Highs and Recover Lows bandwidth modules, and breaths, sibilance and pops handled in one module edited on the timeline. Basic €49, Standard €149, Advanced €299; version 1 owners get 50% off the upgrade until 24 December.",
+   "title": "NoiseWorks VoiceAssist 2.0: faster local dialogue cleanup with bandwidth recovery",
+   "url": "https://www.kvraudio.com/news/noiseworks-releases-voiceassist-2-0-70501"
+  },
+  {
+   "cat": "software",
+   "date": "2026-12-08",
+   "deep": "Bitwig was one of the last big DAWs without ARA, and it now joins Pro Tools, Logic, Studio One and FL Studio with built-in separation. Quality between them is close; the gain is privacy and cost, since client audio never leaves the machine. Keep paid sessions on 6.1 until release.",
+   "signal": 2,
+   "source": "KVR Audio",
+   "take": "The public beta, open to users with an active Upgrade Plan, applies ARA 2 plugins as a clip type in the Arranger and sandboxes them. A built-in separator based on zplane technology splits audio into up to six stems locally, with no credits or subscription, and can extract chosen stems plus a submix of the rest. Full release is due in early 2027.",
+   "title": "Bitwig 6.2 beta adds ARA 2 and offline six-stem separation",
+   "url": "https://www.kvraudio.com/news/bitwig-studio-6-2-enters-public-beta-with-event-modulators-stem-separation-and-ara-2-70440"
+  },
+  {
+   "cat": "gear",
+   "date": "2026-12-10",
+   "deep": "Encryption closes an open door on public sets, but the lock-out means updating one lav pack can leave the rest uncontrollable if adapters are shared. TASCAM's advice is to update every product and app together and to redo Bluetooth pairing on both ends if a link fails. Do it at the bench, never on the day.",
+   "signal": 2,
+   "source": "TASCAM",
+   "take": "New firmware encrypts traffic between TASCAM recorders and their apps, adds a passcode on first connection and lets you clear pairing data, across Portacapture X6/X8, DR-10L Pro, FR-AV2, FR-AV4 and MP-800U plus three control apps. Once an AK-BT Bluetooth adapter has been used with an updated unit, it no longer works with units on older firmware.",
+   "title": "TASCAM encrypts recorder control, and updated adapters lock out old firmware",
+   "todo": "Update every TASCAM unit, app and adapter in one session, then test pairing and remote record on each pack.",
+   "url": "https://tascam.com/us/learn/detail/96524"
+  },
+  {
+   "breakthrough": true,
+   "cat": "hearing",
+   "date": "2026-12-11",
+   "deep": "OTOF deafness leaves hair cells in place but stops them signalling to the nerve. Earlier trials used 30–240 µL of other vectors; this one gets large threshold gains with a much smaller dose, which usually means less inflammation and lower cost.\n\nThe limits are clear: eight patients, no control group, 26 weeks, wide variation between patients, and treated ears still around moderate-to-severe loss. Speech testing was done in only three. Noise-induced loss, which destroys hair cells and synapses, is a different problem; protection is still the only treatment for that.",
+   "signal": 2,
+   "source": "The Hearing Review",
+   "take": "A single-arm trial in Shanghai, published in Nature Medicine, injected 10 µL of an inner-hair-cell-targeted vector into one ear of 8 people aged 1 to 28 with DFNB9 deafness. After 26 weeks, click ABR thresholds improved from 94.4 to 41.3 dB nHL and pure-tone average from 91.9 to 58.4 dB HL. All 49 adverse events were mild or moderate.",
+   "title": "Second OTOF gene therapy lowers thresholds by 33–53 dB in eight patients",
+   "url": "https://hearingreview.com/inside-hearing/research/next-generation-aav-vector-delivers-hearing-gains-in-dfnb9-gene-therapy-trial"
+  },
+  {
+   "cat": "industry",
+   "date": "2026-12-11",
+   "deep": "The central claim is about process: a track released before a signed licence. Engineers are rarely defendants, but sessions are evidence. A sample log and written client confirmation that clearance is done before masters leave the studio protect your credit if a release is challenged.",
+   "signal": 2,
+   "source": "Digital Music News",
+   "take": "Wouter De Backer's California complaint says 'Anxiety', built on 'Somebody That I Used to Know', was released in March 2025 while sample terms were still being negotiated, two days after his team was first contacted. It sets out the offers on both sides, including his 80% royalty proposal against a 50% counter. These are allegations, not findings.",
+   "title": "Gotye sues Doechii and Universal for at least $10 million over an uncleared sample",
+   "todo": "Add written sample-clearance confirmation to your delivery checklist.",
+   "url": "https://www.digitalmusicnews.com/2026/12/11/gotye-doechii-anxiety-lawsuit/"
+  },
+  {
+   "cat": "ai",
+   "date": "2026-12-10",
+   "deep": "This puts the first concrete price on opting in, and it is low, since real value depends on revenue LANDR has not disclosed. It fits library music, sound packs and field recordings you own outright. Check existing library and distribution contracts for conflicts before joining, and note that it is unclear what happens to models already trained if you leave.",
+   "signal": 2,
+   "source": "Music Business Worldwide",
+   "take": "LANDR's Fair Trade AI Access is now open to artists on any distributor. It pays a $10 recoupable advance per eligible track and shares 25% of LANDR's net AI licensing revenue by contribution, with ElevenLabs as the named licensee. Artists must own 100% of both recording and composition, which rules out most client work.",
+   "title": "LANDR offers $10 a track to artists who opt their masters into AI training",
+   "url": "https://www.musicbusinessworldwide.com/landr-opens-fair-trade-ai-licensing-program-to-artists-on-any-distributor-offering-10-per-track-advances/"
+  },
+  {
+   "cat": "industry",
+   "date": "2026-12-09",
+   "deep": "This is the clearest recent statement from Italy's main collecting society. SIAE has not set a test for how much human input a registration needs, so composers and producers using AI tools should keep project files, drafts and dated notes showing their own contribution.",
+   "signal": 2,
+   "source": "AGI",
+   "take": "At a University of Salerno debate, SIAE director general Matteo Fedeli said fully AI-generated works should not be protected, mixed human and AI works fall into shades of grey, and training on protected works without permission is wrong. SIAE surveyed its 126,000 authors and found widespread fear. FIMI's Enzo Mazza called for the AI Act to be applied for transparency and fair pay.",
+   "title": "SIAE: fully AI-generated works should get no copyright",
+   "url": "https://www.agi.it/spettacolo/news/2026-12-09/mogol-intelligenza-artificiale-musica-40363409/"
+  },
+  {
+   "breakthrough": true,
+   "cat": "science",
+   "date": "2026-12-09",
+   "deep": "In ordinary gases like air only compression shocks form: the louder part of a wave catches up with the front and steepens it, which is the N-wave of a sonic boom. In some dense vapours of large molecules near a critical point, theory says expansion fronts steepen instead, and this is the first time it has been shown.\n\nThere is no direct audio use; the named applications are heat-to-power systems and heat pumps. But a textbook rule of nonlinear acoustics, that real shocks always compress, now has a confirmed exception, and the same modelling tools are used for shocks in high-level horns and ducts.",
+   "signal": 2,
+   "source": "ScienceAlert",
+   "take": "A Delft team led by Piero Colonna reports in Nature the first lab observation of a rarefaction shock wave, a shock that lowers pressure, predicted in the 1940s. They used siloxane D6 vapour at up to about 370 °C and 9.3 bar in a 3 m shock tube; the wave reached about Mach 1.2.",
+   "title": "Delft physicists make the first 'inverted sonic boom' in the lab",
+   "url": "https://www.sciencealert.com/after-more-than-80-years-physicists-have-finally-created-a-bizarre-inverted-sonic-boom"
+  },
+  {
+   "cat": "live",
+   "date": "2026-12-07",
+   "signal": 1,
+   "source": "Mix",
+   "take": "Clair Global's rig hangs 14 K1 over four K2 per side for the mains, 12 K1 over four K2 for side and rear hangs, two K2 delay hangs, and 18 KS28 as six cardioid end-stacks of three, with 69 LA12X over Milan-AVB. Left and right alternate across every hang and fill, so outer seats keep a stereo image.",
+   "title": "Rush tour: a K1/K2 system built for stereo in every seat",
+   "url": "https://www.mixonline.com/the-wire/l-acoustics-k-series-puts-rush-back-on-the-road-with-a-true-stereo-image-in-every-seat"
+  },
+  {
+   "cat": "live",
+   "date": "2026-12-09",
+   "signal": 1,
+   "source": "ProSoundWeb",
+   "take": "Monitor engineer Victor Jacobs ran 16 bidirectional SEK packs and two antennas on one Spectera base station, feeding 15 stereo mixes plus mono stage mixes; one pack carried a guest harp's line signal back. No frequencies or dropout data were given.",
+   "title": "Karnivool tours 15 stereo IEM mixes on one Spectera system",
+   "url": "https://www.prosoundweb.com/karnivool-streamlines-touring-monitor-rig-with-sennheiser/"
+  },
+  {
+   "cat": "live",
+   "date": "2026-12-08",
+   "signal": 1,
+   "source": "ProSoundWeb",
+   "take": "A redundant Artist matrix linked 36 venues and nearly 500 channels. Multicast ST 2110-30 crossed a unicast-only WAN through a tunnel, and remote sites ran on PTPv2 syntonized clocking with no GNSS grandmaster. Riedel reports under 3 ms locally and no failures over 40 days.",
+   "title": "Riedel carried Asian Games intercom over ST 2110-30 without GPS timing",
+   "url": "https://www.prosoundweb.com/riedel-powers-all-ip-intercom-commentary-for-20th-asian-games-aichi-nagoya-in-japan/"
+  },
+  {
+   "cat": "live",
+   "date": "2026-12-11",
+   "signal": 1,
+   "source": "LSi Online",
+   "take": "RF coordinator James Stoffo made Axient Digital PSM the primary IEM system because back-to-back DTV stations covered the PSM 1000's whole G10 range; the PSMs ran in Narrow Band Digital mode. No channel counts were given.",
+   "title": "Latin Grammys moved IEMs to Axient Digital PSM to dodge DTV",
+   "url": "https://www.lsionline.com/news/shure-axient-digital-psm-powers-iem-at-latin-grammy-awards/"
+  },
+  {
+   "cat": "post",
+   "date": "2026-12-08",
+   "signal": 1,
+   "source": "Production Expert",
+   "take": "Kraxton Labs' app reorganises AAFs clip by clip into category tracks using names and recorder metadata, and falls back to a local 527-class audio model that shows its reasoning. It never moves clips in time. $299 until 31 December, then $399; macOS and Windows.",
+   "title": "Session Architect sorts picture AAFs into DX, MX, FX, BG and Foley",
+   "url": "https://www.production-expert.com/production-expert-1/kraxton-labs-session-architect-organises-music-multitracks-and-post-aafs-into-mix-ready-sessions-1"
+  },
+  {
+   "cat": "plugins",
+   "date": "2026-12-11",
+   "signal": 1,
+   "source": "Production Expert",
+   "take": "Re-recording mixer Andrew Kantos CAS made an AudioSuite plugin with Dialogue, Music, FX and Ambience engines, Lock to Length in samples, timecode or feet+frames, and 12 conform presets such as 25→24, up to 9.1.6. Apple silicon, macOS 15+, $499 founder price until 31 January.",
+   "title": "The Big Rip: neural time-stretch and pitch for film conforms",
+   "url": "https://www.production-expert.com/production-expert-1/big-rip-audio-launches-the-big-rip-a-neural-time-and-pitch-audiosuite-plugin-for-pro-tools"
+  },
+  {
+   "cat": "post",
+   "date": "2026-12-09",
+   "free": true,
+   "signal": 1,
+   "source": "Production Expert",
+   "take": "Sound editor Roy Noy's web tool converts CMX 3600 and Avid EDLs to and from Pro Tools .ptx, with no account. Files go to Google Cloud in London and are deleted after conversion, so check NDAs before uploading.",
+   "title": "Free: EDL2PTX converts EDLs to Pro Tools sessions in a browser",
+   "url": "https://www.production-expert.com/production-expert-1/edl2ptx-free-edl-to-pro-tools-converter"
+  },
+  {
+   "cat": "speakers",
+   "date": "2026-12-07",
+   "signal": 1,
+   "source": "Mixdown",
+   "take": "The CENTURY 55A and 65A are bi-amped two-ways with carbon-fibre woofers, quoted at 46 Hz–20 kHz and 44 Hz–22 kHz (−3 dB) and 104/106 dB max SPL. The FIR crossover aims at consistent off-axis response, IIR filtering keeps latency down. US sale from 3 December; no price or latency figure.",
+   "title": "Electro-Voice's first studio monitors use a hybrid FIR/IIR crossover",
+   "url": "https://mixdownmag.com.au/news/electro-voice-launches-century-nearfield-monitors-ahead-of-its-100th-anniversary/"
+  },
+  {
+   "cat": "speakers",
+   "date": "2026-12-10",
+   "signal": 1,
+   "source": "ecoustics",
+   "take": "Warwick Acoustics' system in the Range Rover SV uses 21 thin-film electrostatic panels with 55 radiators plus five conventional bass drivers. Warwick claims its transducers are up to 90% lighter and more efficient than conventional speakers and need no rare-earth magnets; no independent figures.",
+   "title": "Electrostatic panels go into series production in a car",
+   "url": "https://ecoustics.com/news/warwick-acoustics-range-rover-electrostatic-audio"
+  },
+  {
+   "breakthrough": true,
+   "cat": "science",
+   "date": "2026-12-10",
+   "deep": "Most metamaterial designs handle either airborne sound or structural vibration; this one does both in one thin panel. The catch is bandwidth: resonant designs work around a tuned frequency, and no usable bandwidth is reported. The relevance is thin covers for a known tonal source, such as a projector whine or a fan, not broadband studio isolation, which still needs mass, decoupling and air gaps.",
+   "signal": 1,
+   "source": "Acoustical Society of America",
+   "take": "Georgia Tech and University of Vermont researchers slotted a thin plate into small resonator discs joined by pillars to a backing plate. Simulations showed up to 69 dB less structure-borne vibration; a 3D-printed, five-times-scaled model blocked about 46 dB near 410 Hz. It is an ASA lay paper, not yet peer reviewed.",
+   "title": "Thin metamaterial panel blocks both vibration and airborne sound",
+   "url": "https://acoustics.org/small-built-in-resonators-help-thin-panels-block-both-noise-and-vibration/"
+  },
+  {
+   "cat": "hearing",
+   "date": "2026-12-07",
+   "signal": 1,
+   "source": "Production Expert",
+   "take": "Mike Thornton sets out the arithmetic: an 80 dB average over 8 hours, halving the safe time for every 3 dB more, and calibrating small rooms below about 79 dB SPL. His example day reaches a 213% dose unmanaged and 81% managed. Standard hearing tests stop at 8 kHz, where early damage may not yet show.",
+   "title": "Your daily dose matters more than your loudest moment",
+   "url": "https://www.production-expert.com/production-expert-1/looking-after-your-hearing-why-your-daily-exposure-matters-more-than-peak-volume"
+  },
+  {
+   "cat": "industry",
+   "date": "2026-12-10",
+   "signal": 1,
+   "source": "ProSoundWeb",
+   "take": "Levels run from toolset fundamentals to in-person deployment and GEN-1 line array operator training, with the first GEN-1 session on 12–14 January in Berkeley. A standalone Milan technician course supporting Avnu certification is planned for 2027.",
+   "title": "Meyer Sound launches a three-tier system technician certification",
+   "url": "https://www.prosoundweb.com/meyer-sound-expands-technical-education-program/"
+  },
+  {
+   "cat": "ai",
+   "date": "2026-12-11",
+   "signal": 1,
+   "source": "EU Perspectives",
+   "take": "Henna Virkkunen told MEPs the Commission has sent requests for information to several AI providers under its AI Act powers, and is assessing whether the rules are sufficient. Proposals discussed include shifting the burden of proof to AI firms and a consent requirement for training.",
+   "title": "EU Commission asks AI providers for proof of copyright compliance",
+   "url": "https://euperspectives.eu/2026/12/eu-ai-copyright-protection-artists-fair-pay/"
+  },
+  {
+   "cat": "games",
+   "date": "2026-12-10",
+   "signal": 1,
+   "source": "KeenGamer",
+   "take": "Grand Theft Auto VI beat Ace Combat 8, Control Resonant, Resident Evil Requiem and Star Wars: Galactic Racer for Best Audio Design, and also won Best Score and Music and Game of the Year.",
+   "title": "GTA VI wins Best Audio Design at The Game Awards",
+   "url": "https://www.keengamer.com/articles/news/the-game-awards-2026-winners-nominees-full-list/"
+  },
+  {
+   "cat": "instruments",
+   "date": "2026-12-09",
+   "signal": 1,
+   "source": "Synth Anatomy",
+   "take": "From 14 December Elektron's web-shop prices rise by up to about 14% depending on currency, blamed on component costs, especially memory pushed up by AI data centres. Other makers of sample-heavy hardware may follow.",
+   "title": "Elektron raises prices up to about 14%, citing memory costs",
+   "url": "https://synthanatomy.com/2026/12/elektron-will-raise-prices-starting-december-14-due-to-rising-component-costs.html"
+  }
+ ],
+ "key": "2026-W50",
+ "label": "Week 50 · 2026",
+ "lead": "The week's thread was authorship. Universal's Lucian Grainge said streaming deals must change to pay human music more, Suno backed YouTube's AI demonetisation and promised a 'human-authored' badge, Tidal began deleting fully AI tracks, and SIAE said fully AI works should get no copyright. In London, the Court of Appeal ruled that a model trained abroad is not an infringing copy in the UK. For working engineers the tools moved too: AudioShake's dialogue separation went live in a broadcast chain at 11 ms, a free app now conforms picture AAFs to the original polyWAVs, and NUGEN, Bitwig and NoiseWorks shipped serious post and editing updates. In hearing science, a second OTOF gene therapy restored 33–53 dB of hearing in eight patients.",
+ "period": "week",
+ "radar": [
+  {
+   "date": "2026-12-15",
+   "note": "Runs 15–17 December; more lay papers and press releases expected.",
+   "title": "Acoustical Society of America meeting, Baltimore",
+   "url": "https://acoustics.org/asa-invites-media-to-acoustics-meeting-in-baltimore-dec-15-17/"
+  },
+  {
+   "date": "2026-12-18",
+   "note": "The first look inside an AI music service's usage data in this litigation.",
+   "title": "Udio's deadline to hand Sony prompt and output logs",
+   "url": "https://musicbusinessworldwide.com/udio-ordered-to-hand-sony-music-a-sample-of-its-prompt-and-output-logs-by-december-18"
+  },
+  {
+   "date": "2026-12-24",
+   "note": "Version 1 owners get 50% off until 24 December.",
+   "title": "VoiceAssist 2.0 half-price upgrade ends",
+   "url": "https://www.kvraudio.com/news/noiseworks-releases-voiceassist-2-0-70501"
+  },
+  {
+   "date": "2027-01-12",
+   "note": "12–14 January in Berkeley, the first date of the new certification path.",
+   "title": "First Meyer GEN-1 operator training",
+   "url": "https://www.prosoundweb.com/meyer-sound-expands-technical-education-program/"
+  }
+ ],
+ "range": "7–13 Dec 2026"
+}

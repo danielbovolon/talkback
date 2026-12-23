@@ -1,319 +1,258 @@
 {
- "period": "day",
- "key": "2026-12-03",
- "label": "Thu 3 Dec 2026",
- "range": "1 Dec – 3 Dec 2026",
- "generated": "2026-12-03T06:07:57+01:00",
- "auto": true,
- "headline": "Today's sound headlines",
- "lead": "30 new stories from 17 sound and audio news sources over the last 48 hours, including Sound On Sound, Production Expert, ProSoundWeb, FOH, TV Technology and 12 more. This edition is assembled automatically from the outlets' own feeds: titles and summaries are theirs, sorted into sections. Open a story for the full article.",
+ "craft": {
+  "body": "Free tools like OD Examer make it easy to check what a plugin actually does to a signal. Feed a sine sweep through your favourite saturator at your session rate and look for aliasing: tones that fall as the input rises are folding back from above Nyquist. Then compare an EQ's phase response with its 'analogue' claims, and check a compressor's real attack and release times against the knob labels.\n\nYou don't need to mix by graph. But knowing which tools alias at 48 kHz, and which need oversampling, saves you from harsh dialogue and brittle cymbals that no amount of EQ will fix later.",
+  "title": "Measure a plugin before you trust it"
+ },
+ "generated": "2026-12-03T07:20:00+01:00",
+ "headline": "Mix moves now live inside the file",
  "items": [
   {
-   "cat": "gear",
-   "signal": 2,
-   "auto": true,
+   "cat": "post",
    "date": "2026-12-02",
-   "title": "Sennheiser Captures The Action On Netflix’s “The Mosquito Bowl”",
-   "take": "Production sound mixer Dane Cody deploys a custom Decca Tree array built around three MKH 8020 omni microphones in support of World War II drama.",
-   "source": "ProSoundWeb",
-   "url": "https://www.prosoundweb.com/sennheiser-captures-the-action-on-netflixs-the-mosquito-bowl/"
-  },
-  {
-   "cat": "gear",
-   "signal": 2,
-   "auto": true,
-   "date": "2026-12-02",
-   "title": "Q Up Arts MusicSketch 4.0 now available",
-   "take": "MusicSketch 4.0 introduces a new StrumBuilder function that helps to create realistic guitar parts along with multiple virtual instruments created from the company’s extensive pro sample library catalogue.",
-   "source": "Sound On Sound",
-   "url": "https://www.soundonsound.com/news/q-arts-musicsketch-40-now-available"
-  },
-  {
-   "cat": "software",
-   "signal": 2,
-   "auto": true,
-   "date": "2026-12-02",
-   "title": "Assigning A Track To More Than One Output In Pro Tools",
-   "take": "You don't need a send to feed one track to two places in Pro Tools. With a simple modifier key shortcut, a track can be routed to any number of outputs or buses simultaneously. In this article we look at how this works plus when you might opt to use a send instead.",
-   "source": "Production Expert",
-   "url": "https://www.production-expert.com/production-expert-1/assigning-a-track-to-more-than-one-output-in-pro-tools"
-  },
-  {
-   "cat": "software",
-   "signal": 2,
-   "auto": true,
-   "date": "2026-12-03",
-   "title": "Sound Devices 8-Series v12.00 Firmware Update",
-   "take": "Sound Devices has released firmware v12.00 for it 8-Series mixer/recorders. The latest firmware introduces Mix Automation with Wave Agent X v1.01 and support for Viviana Cloud VC2, now available, plus new file handling and routing options for the 833, 888, and Scorpio.",
-   "source": "Newsshooter (audio)",
+   "deep": "Until now, a production mix track was final the moment it was printed. If you rode a boom late or forgot to unmute a lav, the only fix was for the dialogue editor to rebuild that moment from the isos. With v12 the recorder keeps a record of your moves alongside the audio, so you can fix one bad move after wrap and send post a corrected mix without touching the isos.\n\nThis is not a full DAW-style automation system. The edit happens in Wave Agent X, not on the recorder, and the reports so far don't say how the data is stored in the WAV or whether other tools can read it. Treat it as a Sound Devices workflow until other software supports it.\n\nThe smaller items help too. Named Dante and USB outputs reduce patching mistakes when an 888 feeds a camera or a DAW. The fix for the 'Problem with SD1/SD2 during record' warning matters on long days with many multi-file takes.",
+   "free": true,
+   "signal": 3,
+   "source": "Newsshooter",
+   "take": "Firmware v12.00 for the 833, 888 and Scorpio adds Mix Automation: with it switched on in the Rec/Play menu, every fader and pan move is stored in the recorded file. Wave Agent X v1.01 can play the moves back, edit single moves and export a revised production mix. The update also adds cloud upload through Viviana Cloud VC2, background copy to a USB stick, custom Dante and USB output names, and USB timecode jam to an Astral Mini Plus. The firmware and Wave Agent X are free.",
+   "title": "Sound Devices 8-Series v12 records mix automation inside the WAV",
+   "todo": "Before a shoot, test v12 on a spare card: record a take with a few moves, edit one in Wave Agent X and check the exported mix lines up with the isos in your editor.",
    "url": "https://www.newsshooter.com/2026/12/02/sound-devices-8-series-v12-00-firmware-update/"
   },
   {
-   "cat": "instruments",
-   "signal": 2,
-   "auto": true,
-   "date": "2026-12-03",
-   "title": "Scaler Liquify – A Dynamic Musical Processor : Five processing stages in one tool",
-   "take": "Scaler Music has announces the release of Scaler Liquify , which they describe as a ...",
-   "source": "Sonicstate",
-   "url": "https://sonicstate.com/news/2026/12/03/scaler-liquify-–-a-dynamic-musical-processor/"
-  },
-  {
+   "breakthrough": true,
    "cat": "hearing",
-   "signal": 2,
-   "auto": true,
-   "date": "2026-12-03",
-   "title": "Registration Opens for AAA 2027 Annual Convention in St. Louis",
-   "take": "Registration is now open for AAA 2027, the American Academy of Audiology's annual convention, scheduled for April 7–10 in St. Louis.",
+   "date": "2026-12-01",
+   "deep": "The standard model, from von Békésy's Nobel-winning work, is a place code: each frequency peaks at its own spot along the basilar membrane, high at the base and low at the apex. This study suggests that at the low-frequency apex the picture is different, with broad, near-simultaneous motion across distant regions. The improved denoising is what made those tiny apical movements measurable.\n\nThe limits matter. These are guinea pigs, not humans, and the write-ups don't give sample size, the frequencies tested or the vibration amplitudes. It doesn't overturn place coding at mid and high frequencies.\n\nFor engineers, the relevance is indirect but real. Our ideas about low-frequency masking, pitch in the bass and why low mids smear together come from the place model. Cochlear-implant processing also assigns low frequencies to apical electrodes on that basis. If the apex filters differently, future masking models and implant coding strategies may change, and so could advice on mixing for listeners with implants.",
+   "signal": 3,
    "source": "Hearing Review",
-   "url": "https://hearingreview.com/inside-hearing/events/registration-opens-for-aaa-2027-annual-convention-in-st-louis"
-  },
-  {
-   "cat": "live",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-12-02",
-   "title": "The Audio Calendar",
-   "take": "FOH Editor George Petersen reflects on the year just passed and looks forward to what's ahead in 2027.",
-   "source": "FOH",
-   "url": "https://fohonline.com/archives/december-2026/the-audio-calendar/"
-  },
-  {
-   "cat": "live",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-12-02",
-   "title": "Sony Unveils Three New 4K Pro BRAVIA Displays",
-   "take": "Lineup includes a 115-inch RGB LED model and two 98-inch Mini LED displays",
-   "source": "TV Technology",
-   "url": "https://www.tvtechnology.com/production/sony-unveils-three-new-4k-pro-bravia-displays"
-  },
-  {
-   "cat": "plugins",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-12-02",
-   "title": "Analog Modeling Plugins: Hardware Sound with Software Flexibility",
-   "take": "Analog modeling plugins are easily the most popular type of audio plugins you will find today, with recreated circuit behavior and classic interfaces.",
-   "source": "Gearnews",
-   "url": "https://www.gearnews.com/analog-modeling-plugins-studio/"
-  },
-  {
-   "cat": "games",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-12-02",
-   "title": "Arcade Dreams documents 100 years of machines and culture; streaming now",
-   "take": "From the earliest, fascinating mechanical delights of the early 1900s to the legends of pinball and video game cabinets to the latest technology and culture, Arcade Dreams is the ambitious history of the world gaming needs right now.",
-   "source": "CDM",
-   "url": "https://cdm.link/arcade-dreams-documentary/"
-  },
-  {
-   "cat": "plugins",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-12-02",
-   "title": "Godlike Loops releases Loft Piano, a FREE upright piano plugin for macOS and Windows",
-   "take": "Developer Godlike Loops has released Loft Piano, a free upright piano plugin for macOS and Windows. We’ve been on a good run with free pianos over the last couple of months. In October, The Crow Hill Company gave us 100 Year Old Piano as part of the free Vaults series.",
-   "source": "Bedroom Producers Blog",
-   "url": "https://bedroomproducersblog.com/2026/12/02/godlike-loops-loft-piano/",
-   "free": true
-  },
-  {
-   "cat": "plugins",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-12-03",
-   "title": "Sinevibes Malfunction v3: a filter plugin that circuit bends your sounds",
-   "take": "Sinevibes Malfunction v3 is a new experimental filter plugin for macOS, Linux, and Windows that sonically circuit-bends your sounds. Many electronic musicians enjoy circuit bending old digital keyboards, children’s toys, and other electronic devices. This [...]",
-   "source": "Synth Anatomy",
-   "url": "https://synthanatomy.com/2026/12/sinevibes-malfunction-v3-a-filter-plugin-that-circuit-bends-your-sounds.html"
+   "take": "An OHSU-led team with Linköping, Michigan and the University of Washington measured vibration at the apex of guinea-pig cochleae using optical coherence tomography with new denoising. Low-frequency sound moved several widely separated sites almost at once, often in sync, instead of peaking at one place. The paper is in Science Advances and extends the group's 2022 work.",
+   "title": "The cochlea's low end may not use a simple place map",
+   "url": "https://hearingreview.com/inside-hearing/research/study-challenges-long-standing-model-of-how-the-inner-ear-processes-low-frequency-sound"
   },
   {
    "cat": "industry",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-12-03",
-   "title": "Johnny Gill Files Copyright Termination and Infringement Suit Against Universal Music, Accusing the Major of ‘False’ Ownership Claims",
-   "take": "Push has come to shove in an ugly copyright termination dispute between Universal Music Group (UMG) and New Edition member Johnny Gill, who’s officially filed an in-depth lawsuit against the major label.",
-   "source": "Digital Music News",
-   "url": "https://www.digitalmusicnews.com/2026/12/02/johnny-gill-universal-music-lawsuit/"
+   "date": "2026-12-02",
+   "deep": "Earlier this autumn we covered the ballot. The result makes these terms binding for UK film and TV made under Pact agreements from 2027. The deal also limits selling performers' data for AI training, cuts the use period from 15 to 10 years, and raises streaming use fees by 3 percentage points.\n\nOne open question matters for sound: Voice Over Herald reports that Equity has not confirmed whether the replica clauses cover a performer's voice on its own. Voice artists under these agreements could vote, but the exact scope for voice-only cloning is still unclear.\n\nFor post sound the practical effect is on ADR, loop group and dialogue repair. If you use an AI voice tool to fix or extend a line from a performer on a Pact production, the production will need that performer's consent for this production, and the use will be paid. Dialogue editors should not assume a general release in the actor's contract covers it.",
+   "signal": 3,
+   "source": "Voice Over Herald",
+   "take": "Equity's featured artists voted 98% in favour on a 66% turnout, and stunt performers 88% on 70%. The agreement covers productions budgeted from 1 January 2027 for three years. Digital replicas need consent for each production, blanket consent is not allowed, performers are paid both for making and for using a replica, and they get 48 hours' notice before a scan.",
+   "title": "UK performers ratify the Equity–Pact deal with AI replica consent",
+   "todo": "On UK jobs from 2027, ask production in writing whether AI voice consent exists for each cast member before using any voice-cloning or regeneration tool on dialogue.",
+   "url": "https://www.voiceoverherald.com/equity-pact-deal-accepted-98-percent-ai-protections-voiceover/"
   },
   {
-   "cat": "instruments",
-   "signal": 1,
-   "auto": true,
+   "cat": "post",
    "date": "2026-12-02",
-   "title": "Sequential Take 5 Review: An Underrated Analog Polysynth?",
-   "take": "NTCK revisits Sequential’s Take 5, explaining why creating original sounds won them over after the factory presets failed to impress. The video explores the synth’s oscillators, filter, effects, sequencing and modulation.… Read More Sequential Take 5 Review: An Underrated Analog Polysynth?",
-   "source": "Synthtopia",
-   "url": "https://www.synthtopia.com/content/2026/12/02/sequential-take-5-review-an-underrated-analog-polysynth/"
-  },
-  {
-   "cat": "industry",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-12-02",
-   "title": "Stephanie Moses moves from The O2 to AEG Presents as Senior Director of Communications",
-   "take": "She will lead communications and PR strategy across AEG Presents' UK and Europe business, based in the company's London office. Source",
-   "source": "Music Business Worldwide",
-   "url": "https://www.musicbusinessworldwide.com/stephanie-moses-moves-from-the-o2-to-aeg-presents-as-senior-director-of-communications/"
-  },
-  {
-   "cat": "gear",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-12-02",
-   "title": "“Tank-proof build quality”: RME Babyface Pro FS review",
-   "take": "Fast converters and flexible routing in a reassuringly solid interface",
-   "source": "MusicRadar",
-   "url": "https://www.musicradar.com/music-tech/audio-interfaces/rme-babyface-pro-fs-review"
-  },
-  {
-   "cat": "speakers",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-12-02",
-   "title": "FEELWORLD P7XL Released – 7-Inch 10-Bit Monitor with 1500 Nits and a Built-In 31.82Wh Battery",
-   "take": "FEELWORLD has released the P7XL, a 7-inch on-camera monitor with a built-in 4300mAh / 31.82Wh battery, so there is no NP-F battery hanging off the back. The 1920×1080 touchscreen uses a native 10-bit IPS panel with 1500 nits, 97% DCI-P3 coverage and an anti-glare, anti-fingerprint coating.",
+   "deep": "Most post tools stop at 3rd-order ambisonics (16 channels). Native 6th and 7th order in a mainstream editor means very high-order recordings can be edited and rendered without a specialist tool, though few delivery formats use orders that high.\n\nThe point release also fixes everyday issues: iPhone spatial audio importing as four mono tracks, Auto Sync Audio with paired mono L/R files, clip EQ conflicts, ripple-delete of silence when transitions overlap, ASIO problems on Windows, and a hang when trimming clips that use Voice Isolation.",
+   "signal": 2,
    "source": "CineD",
-   "url": "https://www.cined.com/feelworld-p7xl-released-7-inch-10-bit-1500-nit-monitor-built-in-battery/"
+   "take": "Resolve Studio now supports the Blackmagic Ambisonic Microphone, which uses 108 MEMS capsules, encodes 7th-order ambisonics internally and sends 64 channels over one USB-C cable. Studio adds 6th-order (49 channels) and 7th-order (64 channels) ambisonics and reads higher-order files in CAF. Both free and Studio versions now handle up to 2,048 audio bus channels.",
+   "title": "Resolve 21.2.1 adds 7th-order ambisonics and 2,048 audio buses",
+   "url": "https://www.cined.com/davinci-resolve-21-2-1-released-ambisonic-microphone-support-2048-audio-buses-panasonic-v-log-rw2/"
+  },
+  {
+   "cat": "ai",
+   "date": "2026-12-02",
+   "deep": "This is the first time what users typed and what the model produced will be examined as evidence in one of the major-label AI cases. Sony is the last major still suing Udio, after UMG settled in October 2025 and Warner in November 2025.\n\nIf prompts like 'in the style of' a named artist line up with outputs close to protected recordings, it strengthens infringement arguments about outputs, not only about training. For anyone using generative music or sound tools on client work, keep a record of prompts and treat outputs that resemble a known recording as a clearance problem.",
+   "signal": 2,
+   "source": "Music Business Worldwide",
+   "take": "Judge Jeannette A. Vargas in the Southern District of New York ordered Udio to produce a sample of its user prompts and outputs by 18 December, replacing an earlier 20 November deadline. A neutral statistician hired by both sides designs the sample. Sony's suits cover 333 recordings and, in a second case, 30,117; Udio argues training is fair use.",
+   "title": "Udio must give Sony a sample of prompt and output logs by 18 December",
+   "url": "https://musicbusinessworldwide.com/udio-ordered-to-hand-sony-music-a-sample-of-its-prompt-and-output-logs-by-december-18"
+  },
+  {
+   "cat": "industry",
+   "date": "2026-12-02",
+   "deep": "Until now, podcast producers using commercial tracks had to clear the master with each label separately, even with a song licence from the society. Here the licence is signed per series, priced on usage, and covers audio podcasts heard in Sweden on commercial platforms. Rates have not been published.\n\nIt's a model other European societies, including SIAE, could be asked to copy. Until then, if you edit or mix podcasts in Italy, music cues still need both publishing and master clearance, and the producer should hold that paperwork, not you.",
+   "signal": 2,
+   "source": "Music Business Worldwide",
+   "take": "Stim and IFPI Sweden launched a collective licence covering both song and recording rights for podcasts, with about 5 million recordings at launch. Universal and independent labels are in; Sony and Warner are not. Each episode may be at most 25% music, with no more than 60 seconds from any one recording, and jingles, themes and ad music are excluded.",
+   "title": "Sweden launches a one-stop licence for commercial music in podcasts",
+   "url": "https://www.musicbusinessworldwide.com/stim-and-ifpi-sweden-launch-worlds-first-collective-license-for-music-in-podcasts-with-universal-music-on-board/"
   },
   {
    "cat": "live",
-   "signal": 1,
-   "auto": true,
+   "date": "2026-12-01",
+   "deep": "The reported result is under 3 dB of SPL variation from the barricade to 160 m, and under 6 dB to 180 m, with one delay line. The system used 304 enclosures, 113 LA12X amplifiers and six P1 processors on redundant Milan-AVB, with an analogue fallback loop and Luminex switching.\n\nThe interesting choice is the straight cardioid sub line with no arc delay: it trades a wider sub pattern for even coverage along a very wide front. Compare that with arc-delayed sub lines when you design for wide, shallow audiences.",
+   "signal": 2,
+   "source": "L-Acoustics",
+   "take": "An L-Acoustics release, posted around 1 December, details the Primavera Sound system at Parc del Fòrum. Each of two main stages used 16 K1 over 4 K2 per side, and the subs were 99 KS28 in 33 stacks of three across almost 70 m, using the KS28_C cardioid preset with no electronic arc delay. A single delay position 88 m behind FOH used two towers of 16 K2.",
+   "title": "Primavera Sound: 182 m of audience from one L-Acoustics delay line",
+   "url": "https://www.l-acoustics.com/press-releases/primavera-sound-covers-182-metres-of-audience-at-parc-del-forum-with-an-l-acoustics-k-series-concert-sound-system/"
+  },
+  {
+   "cat": "plugins",
    "date": "2026-12-02",
-   "title": "Historic Admiral Hotel In Denmark Upgrades With Genelec",
-   "take": "Renovation project at the Copenhagen venue includes a new distributed system incorporating more than 50 Smart IP networked loudspeakers.",
-   "source": "ProSoundWeb",
-   "url": "https://www.prosoundweb.com/historic-admiral-hotel-in-denmark-upgrades-with-genelec/"
+   "deep": "Plugin analysers usually cost money or need a separate measurement setup. Having aliasing and attack/release plots in a free plugin makes it easy to check whether a 'modelled' compressor or saturator aliases at your session rate, or whether two EQs really match.\n\nMeasurement doesn't replace listening, but it does stop you trusting marketing claims about oversampling or analogue behaviour without evidence.",
+   "free": true,
+   "signal": 2,
+   "source": "Bedroom Producers Blog",
+   "take": "Ohlhorst Digital's OD Examer measures frequency and phase response, harmonic distortion and aliasing, dynamics behaviour including attack and release, and shows a scope and live spectrum. It can overlay two plugins on one graph and measure outboard gear through an interface. It runs as VST2, VST3 and AU on Windows, macOS and Linux; the free licence needs a newsletter signup.",
+   "title": "Free: OD Examer measures plugins and outboard for aliasing and distortion",
+   "todo": "Run your three most-used saturators through OD Examer at 48 kHz with and without oversampling and note which ones fold harmonics back below 20 kHz.",
+   "url": "https://bedroomproducersblog.com/2026/12/02/od-examer/"
   },
   {
    "cat": "software",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-12-02",
-   "title": "Tarn Audio reveal Wavefile & Overview",
-   "take": "Wavefile and Overview are Mac-only apps that have been designed for producers, mixers and mastering engineers who want to audition, measure and carry out fixes to audio files without opening up a DAW session,",
-   "source": "Sound On Sound",
-   "url": "https://www.soundonsound.com/news/tarn-audio-reveal-wavefile-overview"
+   "date": "2026-12-01",
+   "deep": "Tracking into a full mix session usually means raising the buffer and living with latency in the headphones, or bouncing and simplifying. Running only the monitored chain on a separate small buffer keeps the performer's cue tight without changing the session.\n\nIn Pro Tools sends aren't supported yet and only five Avid plugins carry their settings across, so test it before relying on it in a paid session.",
+   "signal": 2,
+   "source": "rekkerd.org",
+   "take": "null.audio's LOWTENCY loads the plugins on the record-armed track, with their settings, and runs them on its own low buffer, while the DAW records the dry take. It hosts VST3, AU and CLAP on Mac and Windows, alongside Live, Logic, Cubase, Studio One, REAPER, Bitwig, FL Studio and Pro Tools. It costs €49 until 12 December, then €69.",
+   "title": "LOWTENCY runs the armed track's plugins on a small separate buffer",
+   "url": "https://rekkerd.org/null-audio-releases-lowtency-low-latency-monitoring-software/"
   },
   {
    "cat": "industry",
-   "signal": 1,
-   "auto": true,
    "date": "2026-12-02",
-   "title": "AES Comes to Nashville",
-   "take": "For 2026, the annual AES convention came to Nashville for the first time. FOH columnist John McJunkin was one of close to 3,000 attending the event, which included educational sessions and a big boost in exhibitor participation.",
-   "source": "FOH",
-   "url": "https://fohonline.com/articles/show-report/aes-comes-to-nashville/"
+   "deep": "In the US, recordings made as 'work for hire' can't be reclaimed after 35 years, so labels routinely write that phrase into contracts. Courts have rarely ruled directly on whether sound recordings by featured artists qualify. A clear ruling here would affect many termination claims.\n\nFor freelancers, it's a reminder to read work-for-hire wording in US contracts carefully: it decides who owns the recording and whether rights can ever come back.",
+   "signal": 2,
+   "source": "Digital Music News",
+   "take": "Gill filed in California federal court on 1 December to confirm his 2018 termination notice under section 203 of the US Copyright Act, which aims to take back rights in his 1990 album from September 2025. Universal says the recordings were work made for hire under a 1986 contract. Gill asks for a declaration that they were not, plus damages.",
+   "title": "Johnny Gill sues Universal to reclaim his 1990 masters",
+   "url": "https://www.digitalmusicnews.com/2026/12/02/johnny-gill-universal-music-lawsuit/"
   },
   {
-   "cat": "instruments",
-   "signal": 1,
-   "auto": true,
+   "cat": "live",
    "date": "2026-12-02",
-   "title": "Podcast: SonicTALK 919 - RAM Shortage and Data : Live disasters and more",
-   "take": "Live Stream of our weekly music technology show. SonicTALK Covers the latest news and releases in synthesizers, softw...",
-   "source": "Sonicstate",
-   "url": "https://sonicstate.com/news/2026/12/02/podcast-sonictalk-919-ram-shortage-and-data/"
-  },
-  {
-   "cat": "gear",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-12-02",
-   "title": "Synergy for ASYX and A6, Plus Something for the Weeknd – Sounds and Presets",
-   "take": "This week we've got sounds for rejuvenated analogue classics with sounds for ASYX and A6, plus digital classics by Roland and more!",
-   "source": "Gearnews",
-   "url": "https://www.gearnews.com/synergy-for-asyx-a6-sounds-presets/"
-  },
-  {
-   "cat": "science",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-12-02",
-   "title": "Spanish University Master Class Offers Hands-On Use of LiveU EcoSystem",
-   "take": "Program at Madrid’s Complutense University will feature portable field units and LiveU Studio",
-   "source": "TV Technology",
-   "url": "https://www.tvtechnology.com/production/spanish-university-master-class-offers-hands-on-use-of-liveu-ecosystem"
-  },
-  {
-   "cat": "plugins",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-12-02",
-   "title": "OD Examer is a FREE plugin and hardware analyzer for Windows, macOS, and Linux",
-   "take": "OD Examer lets you see what your audio plugins are doing and compare two of them in the same graph. It’s from Ohlhorst Digital and is a free standalone analysis app for Windows, macOS, and Linux, available via newsletter signup.",
-   "source": "Bedroom Producers Blog",
-   "url": "https://bedroomproducersblog.com/2026/12/02/od-examer/",
-   "free": true
+   "deep": "The design aim was a 'control line' between audience and acting areas, so energy reaches the seats without spilling onto performers. Each side also pairs two CCL-SUBs with an AL60, with four B22 ground subs and E8 front-fills at the stage front.\n\nIt is a useful reference for thrust and in-the-round shows, where low trim and seats on stage force small point sources and careful sub placement instead of long arrays.",
+   "signal": 2,
+   "source": "LSi Online",
+   "take": "Sound designer Matt Peploe and associate Ewan Munro used ArrayCalc to design for the Troubadour Wembley Park Theatre, where part of the audience sits in banks on the stage. Mains are two hangs of 15 XSL per side with XSL-SUBs. Two CCL hangs about 6 m up cover the front rows, and U-Series point sources cover the on-stage seats because trim height ruled out arrays.",
+   "title": "High School Musical: d&b covers audience seated on the stage",
+   "url": "https://www.lsionline.com/news/db-meets-stage-sound-challenge-for-high-school-musical/"
   },
   {
    "cat": "hearing",
-   "signal": 1,
-   "auto": true,
    "date": "2026-12-02",
-   "title": "Caption Technology Showcase 2026",
-   "take": "These FCC-certified caption technology solutions can open up a whole new world of communication for audiology patients who struggle to understand phone and video calls.",
-   "source": "Hearing Review",
-   "url": "https://hearingreview.com/hearing-products/amplification/amplified-caption-phones/caption-technology-showcase-2026"
+   "deep": "Sudden sensorineural hearing loss is usually treated with steroids, and many patients don't recover fully. A drug that works after steroids fail would fill a real gap.\n\nFor now this is a safety result and a company claim, nothing more. A larger Phase 2b with US FDA input comes next. If you ever notice sudden hearing loss in one ear, the advice stands: see a doctor the same day, because early steroid treatment matters.",
+   "signal": 2,
+   "source": "Hearing Health & Technology Matters",
+   "take": "Neuracle Science's NS101 is an IV antibody against the protein FAM19A5, meant to restore nerve connections rather than regrow hair cells. In a placebo-controlled trial of about 100 patients at 14 Korean sites, whose sudden hearing loss had not recovered after steroids, it was well tolerated with no serious drug-related events. The company claims an early efficacy signal but released no hearing data.",
+   "title": "Antibody drug for sudden hearing loss passes an early safety trial",
+   "url": "https://hearinghealthmatters.org/hearing-news-watch/2026/neuracle-science-hearing-loss-trial-usa/"
   },
   {
-   "cat": "industry",
+   "cat": "live",
+   "date": "2026-12-01",
    "signal": 1,
-   "auto": true,
-   "date": "2026-12-03",
-   "title": "Exclusive: Amazon Music Moves to Subpoena the MLC, Seeking ‘The Total Amount It Paid’ to Convicted Streaming Fraudster Michael Smith",
-   "take": "Is the Phonorecords V proceeding about to shed additional light on Michael Smith’s multimillion-dollar streaming fraud scheme? Possibly, as Amazon Music is now looking to subpoena related documents and information from the Mechanical Licensing Collective (MLC).",
-   "source": "Digital Music News",
-   "url": "https://www.digitalmusicnews.com/2026/12/02/phono-v-mlc-streaming-fraud-information/"
+   "source": "SVG",
+   "take": "AIMS, VSF and the EBU will run IPMX testing and certification at EBU headquarters from 18 to 22 January 2027. Earlier events led to more than 80 certified products in 2026. The new test plan adds USB 2.0 transport for KVM, while security and HEVC/AVC profiles are still in development.",
+   "title": "AIMS sets its next IPMX certification event for January in Geneva",
+   "url": "https://www.sportsvideo.org/2026/12/01/aims-announces-winter-2027-ipmx-product-testing-and-certification-event/"
+  },
+  {
+   "cat": "hearing",
+   "date": "2026-12-01",
+   "signal": 1,
+   "source": "Hearing Health & Technology Matters",
+   "take": "A study of 4,745 US adults aged 65 and over in the Journal of the American Geriatrics Society found moderate or worse hearing loss went with about twice the odds of repeated falls, and 64% higher odds of fear of falling. Hearing-aid use showed no significant link. The design is cross-sectional, so it can't show cause.",
+   "title": "Hearing loss linked to repeated falls in older adults",
+   "url": "https://hearinghealthmatters.org/hearing-news-watch/2026/hearing-loss-fall-risk-connection/"
+  },
+  {
+   "cat": "ai",
+   "date": "2026-12-02",
+   "signal": 1,
+   "source": "CMU",
+   "take": "IP lawyer Hayleigh Bosher of Brunel University launched a petition for a UK personality right against unauthorised digital replicas. The UK currently has only the narrow passing-off remedy. At 10,000 signatures the government must respond; at 100,000 it can be debated in Parliament.",
+   "title": "UK petition seeks a legal personality right over voice and likeness",
+   "url": "https://completemusicupdate.com/intellectual-property-expert-hayleigh-bosher-launches-uk-petition-calling-for-personality-rights-after-widespread-concern-over-digital-replicas/"
   },
   {
    "cat": "plugins",
-   "signal": 1,
-   "auto": true,
    "date": "2026-12-02",
-   "title": "Roostbox Is A Free iOS Groovebox That Plays Like A Retro Arcade Game",
-   "take": "Roostbox is a free iPhone and iPad groovebox that turns touch gestures into looping performances. It includes two kits, Euclidean and Turing sequencers, motion recording, effects and a free AUv3 plugin.… Read More Roostbox Is A Free iOS Groovebox That Plays Like A Retro Arcade Game",
-   "source": "Synthtopia",
-   "url": "https://www.synthtopia.com/content/2026/12/02/roostbox-is-a-free-ios-groovebox-that-plays-like-a-retro-arcade-game/",
-   "free": true
+   "signal": 1,
+   "source": "rekkerd.org",
+   "take": "An algorithmic recreation of an early-90s reverb unit, running internally at 40 kHz and 18-bit, with ten algorithms, 100 factory presets under their original names and an optional analogue mode with a −94 dBFS noise floor. VST3, AU and standalone; no AAX. $12 until 31 December, then $39.",
+   "title": "LACIMA DPS-R7 recreates a 1991 digital reverb for $12",
+   "url": "https://rekkerd.org/lacima-dsp-releases-lacima-dps-r7-digital-reverb-effect-plugin/"
+  },
+  {
+   "cat": "plugins",
+   "date": "2026-12-02",
+   "signal": 1,
+   "source": "rekkerd.org",
+   "take": "A paid beta built from the front end of Megaverb: transistor circuitry, emphasis filtering and 1980s-style converters, with new tone controls. VST, VST3, AU and AAX on Mac and Windows. The $29 presale includes beta access and the final release; the full price isn't stated.",
+   "title": "Goodhertz Mega Pre: Megaverb's lo-fi front end as a preamp plugin",
+   "url": "https://rekkerd.org/goodhertz-mega-pre-lofi-preamp-effect-plugin/"
+  },
+  {
+   "cat": "plugins",
+   "date": "2026-12-02",
+   "free": true,
+   "signal": 1,
+   "source": "Bedroom Producers Blog",
+   "take": "2B Played Music's SlimVerb 2, normally €59.99, is free with the code SLIM2FREE; no end date is given. It has Original and Enhanced engines, Bloom and Motion controls and 30 presets, in VST3, AAX and AU. You must give a name, billing address and email.",
+   "title": "Free for now: SlimVerb 2 stereo reverb with AAX",
+   "url": "https://bedroomproducersblog.com/2026/12/02/slimverb-2-free/"
   },
   {
    "cat": "instruments",
-   "signal": 1,
-   "auto": true,
    "date": "2026-12-02",
-   "title": "Xfer Records Shrub: little Serum for FM-1 now has a drum synth, supports 16 voices, USB host, and more",
-   "take": "Xfer Records Shrub is a stripped-down version of Serum v1 for the M-VAVE FM-1: recent firmware updates added support a drum synth, up to 16 voices, USB host, and more. Firmware 1.56: it now also [...]",
+   "free": true,
+   "signal": 1,
    "source": "Synth Anatomy",
+   "take": "Steve Duda's beta firmware gives the cheap FM-1 two wavetable oscillators plus a sub, a multimode filter, Serum 1 patch support and, in version 1.49, up to 16 voices and USB host. It is a beta and the developer warns that installing it can brick the unit.",
+   "title": "Xfer's free Shrub firmware turns a budget M-VAVE FM-1 into a wavetable synth",
    "url": "https://synthanatomy.com/2026/12/xfer-records-shrub-serum-for-m-vave-fm-1-before-gta-6.html"
   },
   {
-   "cat": "gear",
-   "signal": 1,
-   "auto": true,
+   "cat": "instruments",
    "date": "2026-12-02",
-   "title": "Who’s the biggest artist in the world? Bad Bunny? Taylor Swift? Drake? It depends on who you ask…",
-   "take": "Answer differs depending on the platform",
-   "source": "MusicRadar",
-   "url": "https://www.musicradar.com/music-industry/streaming-sharing/spotify-wrapped-vs-apple-vs-amazon-whos-the-biggest-artist-in-the-world-bad-bunny-taylor-swift-drake-it-depends-on-who-you-ask"
+   "signal": 1,
+   "source": "Matrixsynth",
+   "take": "Ghost In Translation's Proximity has four outputs, is fully DC-coupled and only 25 mm deep. Four outputs let a modular system feed a quad or 4.0 monitoring setup directly, useful for installation and immersive sound design. Price not reported.",
+   "title": "Proximity: a quadraphonic Eurorack mixer with 59 inputs in 14 HP",
+   "url": "https://www.matrixsynth.com/2026/12/proximity-eurorack-quadraphonic-mixer.html"
+  },
+  {
+   "cat": "ai",
+   "date": "2026-12-02",
+   "signal": 1,
+   "source": "Variety via Yahoo",
+   "take": "Suno added more than 40 public-domain carols for users to cover, rewrite or mash up, and calls it a first step towards paying opted-in artists each time fans rework their songs. Suno has deals with Warner, BMG and Believe, while UMG and Sony are suing it.",
+   "title": "Suno adds 40 public-domain Christmas songs for users to remix",
+   "url": "https://www.yahoo.com/entertainment/music/new-albums/articles/suno-tries-tie-christmas-ai-150000141.html"
   },
   {
    "cat": "industry",
-   "signal": 1,
-   "auto": true,
    "date": "2026-12-02",
-   "title": "Warner Chappell Music hires Kobalt’s Kenny McGoff as EVP, Head of International A&R",
-   "take": "The role will focus on WCM's international A&R strategy across the EMEA and APAC regions. Source",
-   "source": "Music Business Worldwide",
-   "url": "https://www.musicbusinessworldwide.com/warner-chappell-music-hires-kobalts-kenny-mcgoff-as-evp-head-of-international-ar/"
+   "signal": 1,
+   "source": "TV Technology",
+   "take": "Joyce Bente moves from Riedel Americas to run ARRI Americas, and Pino Barile takes over Riedel Americas, both from 1 January 2027. It follows Thomas Riedel's purchase of ARRI in spring 2026, so intercom customers in the Americas will deal with a new team.",
+   "title": "Riedel and ARRI reshuffle their Americas leadership",
+   "url": "https://www.tvtechnology.com/business/people/riedel-arri-announce-new-leadership-for-americas"
   }
  ],
- "craft": {
-  "body": "Two stories this week come back to one question: who owns and who has cleared the audio you touch. That covers a Suno cue a director drops into the cut, a stem you separate from a master, and a board recording you make at a gig.\n\nAdd two short lines to your standard quote: the client confirms all supplied material is cleared, and the quote states who owns any recordings you make on the job. It takes five minutes once and protects you on every job after.",
-  "title": "Put the rights question in writing"
- }
+ "key": "2026-12-03",
+ "label": "Thu 3 Dec 2026",
+ "lead": "Sound Devices' v12 firmware for the 833, 888 and Scorpio stores every fader and pan move inside the WAV, so a production mix can be corrected after wrap instead of re-recorded. A guinea-pig study suggests the low end of the cochlea may not work as the textbook place map says, which bears on how we think about bass masking and implant coding. UK performers ratified the Equity–Pact deal, so from 2027 AI voice replicas on UK productions need consent for each production. Elsewhere it was a quiet week for studio hardware: Resolve 21.2.1 adds 7th-order ambisonics, Sweden launches a one-stop music licence for podcasts, and a court set an 18 December deadline for Udio's prompt and output logs.",
+ "period": "day",
+ "radar": [
+  {
+   "date": "2026-12-12",
+   "note": "null.audio's low-latency monitoring app goes from €49 to €69.",
+   "title": "LOWTENCY intro price ends",
+   "url": "https://rekkerd.org/null-audio-releases-lowtency-low-latency-monitoring-software/"
+  },
+  {
+   "date": "2026-12-15",
+   "note": "Runs 15–17 December; expect a batch of acoustics and hearing research press releases.",
+   "title": "Acoustical Society of America meeting, Baltimore"
+  },
+  {
+   "date": "2026-12-18",
+   "note": "The court-ordered sample of prompts and outputs is due in the Southern District of New York.",
+   "title": "Udio log sample due to Sony",
+   "url": "https://musicbusinessworldwide.com/udio-ordered-to-hand-sony-music-a-sample-of-its-prompt-and-output-logs-by-december-18"
+  },
+  {
+   "date": "2027-01-18",
+   "note": "AIMS, VSF and the EBU test ST 2110/NMOS-based pro AV kit from 18 to 22 January.",
+   "title": "IPMX certification event, Geneva",
+   "url": "https://www.sportsvideo.org/2026/12/01/aims-announces-winter-2027-ipmx-product-testing-and-certification-event/"
+  }
+ ],
+ "range": "1–3 Dec 2026"
 }

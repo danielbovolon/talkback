@@ -1,319 +1,272 @@
 {
- "period": "day",
- "key": "2026-12-02",
- "label": "Wed 2 Dec 2026",
- "range": "30 Nov – 2 Dec 2026",
- "generated": "2026-12-02T00:57:07+01:00",
- "auto": true,
- "headline": "Today's sound headlines",
- "lead": "30 new stories from 16 sound and audio news sources over the last 48 hours, including Sound On Sound, Production Expert, ProSoundWeb, FOH, TV Technology and 11 more. This edition is assembled automatically from the outlets' own feeds: titles and summaries are theirs, sorted into sections. Open a story for the full article.",
+ "craft": {
+  "body": "The MIT study is a reminder that listeners carry a detailed model of how real objects sound. An impact can be loud, layered and expensive and still read as wrong, because its resonance and decay belong to no object that could exist.\n\nBefore you reach for layers and pitch shifts, record the honest version: the actual prop, dropped on the actual surface, at a sensible distance. Use it as a reference track while you design. If the designed version loses the sense of weight or contact that the plain recording had, pull back the processing until it returns. Clients rarely ask for this, but they always hear the difference.",
+  "title": "Record the real thing before you fake it"
+ },
+ "generated": "2026-12-02T07:40:00+01:00",
+ "headline": "Ears know physics, Berlin wants AI to pay",
  "items": [
   {
-   "cat": "live",
-   "signal": 2,
-   "auto": true,
-   "date": "2026-12-01",
-   "title": "Alcons Audio Delivers At BLCKSHFT Showcase 001 In Austria",
-   "take": "ProPerformance supplies system utilizing GR20 point-source loudspeakers in support of drum-and-bass performance by artist Enei (Critical Music) staged on a wind turbine nacelle.",
-   "source": "ProSoundWeb",
-   "url": "https://www.prosoundweb.com/alcons-audio-delivers-at-blckshft-showcase-001-in-austria/"
-  },
-  {
-   "cat": "plugins",
-   "signal": 2,
-   "auto": true,
-   "date": "2026-12-01",
-   "title": "Is McDSP APB Worth It? Every Analogue Plugin Explained",
-   "take": "McDSP might be known for their decades in perfecting their plugin prowess, however APB is something entirely different. Offering multiple channels of true recallable analogue processing in one box, here we run through the available flavours and discover what you get for the ultimate in analogue…",
-   "source": "Production Expert",
-   "url": "https://www.production-expert.com/production-expert-1/is-mcdsp-apb-worth-it-every-analogue-plugin-explained"
-  },
-  {
-   "cat": "instruments",
-   "signal": 2,
-   "auto": true,
-   "date": "2026-12-01",
-   "title": "Waves introduce Rogue Modules",
-   "take": "Rogue Modules includes six processors inspired by rare, unusual and overlooked analogue gear, and includes the Rogue Rack, a modular environment that allows users to create custom processing chains.",
-   "source": "Sound On Sound",
-   "url": "https://www.soundonsound.com/news/waves-introduce-rogue-modules"
-  },
-  {
-   "cat": "live",
-   "signal": 2,
-   "auto": true,
-   "date": "2026-12-01",
-   "title": "Let the sun shine: touring the wonders of Sól in the free Supermassive reverb",
-   "take": "Valhalla DSP's free Supermassive reverb/delay is the gift that keeps on giving. This year's edition just added a lush new Sól mode; it's inspired by 80s digital halls, but stretches those to their limits and non-repeating and organic.",
-   "source": "CDM",
-   "url": "https://cdm.link/free-supermassive-6/",
-   "free": true
-  },
-  {
-   "cat": "live",
-   "signal": 2,
-   "auto": true,
-   "date": "2026-12-01",
-   "title": "Geronimo Creek Adopts Pliant’s MicroCom XR Wireless Intercom",
-   "take": "Lighting and grip company needed a lightweight, reliable, plug-and-play solution",
-   "source": "TV Technology",
-   "url": "https://www.tvtechnology.com/production/remote-production/geronimo-creek-adopts-pliants-microcom-xr-wireless-intercom"
-  },
-  {
+   "breakthrough": true,
    "cat": "science",
-   "signal": 2,
-   "auto": true,
-   "date": "2026-12-01",
-   "title": "Study Challenges Long-Standing Model of How the Inner Ear Processes Low-Frequency Sound",
-   "take": "The findings suggest that future cochlear implant design and stimulation strategies may need to be reevaluated to better mimic natural hearing mechanisms.",
-   "source": "Hearing Review",
-   "url": "https://hearingreview.com/inside-hearing/research/study-challenges-long-standing-model-of-how-the-inner-ear-processes-low-frequency-sound"
-  },
-  {
-   "cat": "live",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-12-01",
-   "title": "Riley Green Rides with Cohesion on 2026 North American Tour",
-   "take": "NORTH AMERICA – Country star Riley Green’s 2026 Cowboy as It Gets tour across North America included a Cohesion audio system. FOH engineer Seth Hewson credited the Clair Global-supplied system for consistent performance across a variety of venues.",
-   "source": "FOH",
-   "url": "https://fohonline.com/newsroom/news/riley-green-rides-with-cohesion-on-2026-north-american-tour/"
-  },
-  {
-   "cat": "industry",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-12-01",
-   "title": "SUPERBOOTH 27: Ticket Presales Are Live Now!",
-   "take": "Superbooth 27 is back at the FEZ Berlin from May 6-8, 2027. All the news, rumours, announcements and videos about the synth festival in one place.",
-   "source": "Gearnews",
-   "url": "https://www.gearnews.com/superbooth-rolling-report-news-synthesizer/"
-  },
-  {
-   "cat": "instruments",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-12-01",
-   "title": "Algoriddim Unveils TrackSense For djay Pro 6 : Music intelligence that understands every song",
-   "take": "Algoriddim has introduced TrackSense , a music intelligence system that po...",
-   "source": "Sonicstate",
-   "url": "https://sonicstate.com/news/2026/12/01/algoriddim-unveils-tracksense-for-djay-pro-6/"
-  },
-  {
-   "cat": "plugins",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-12-01",
-   "title": "Sinnah 2.0 brings VST3 and native Apple Silicon support to NUSofting’s FREE synth",
-   "take": "A resonant delay network takes the place of a conventional resonant filter in Sinnah, NUSofting’s free hybrid synthesizer. Version 2.0 brings VST3 support for Windows and native AU and VST3 versions for Apple Silicon and Intel Macs.",
-   "source": "Bedroom Producers Blog",
-   "url": "https://bedroomproducersblog.com/2026/12/01/sinnah-2-0/",
-   "free": true
+   "date": "2026-11-30",
+   "deep": "Earlier work showed people can hear material and size in a sound. What is new here is evidence that the brain uses learned knowledge of how real objects ring to separate several physical causes at once: the weight of what fell and the thing it hit, or whether an object is damped by a hand. The large impulse-response set lets the team control exactly which statistics a sound follows. No participant numbers or accuracy figures are given in MIT's summary.\n\nFor Foley and sound design the message is concrete. An impact sells weight and contact only if its resonances and decay sit inside the range of real objects. Heavy pitch shifting, mismatched layers or synthetic tails that no physical object could produce can make a hit read as 'wrong' even when it is loud and punchy.\n\nThe method is also a recipe: driving objects with a contact transducer and recording their impulse responses is a practical way to build your own impact and resonance library.",
+   "signal": 3,
+   "source": "MIT News",
+   "take": "Josh McDermott's lab at MIT measured the impulse responses of more than 400 everyday objects, exciting each one with a contact speaker and recording the result, then synthesised impact sounds from that data. Listeners could usually tell which of two dropped balls was heavier, even when they landed on different surfaces, and whether a struck object was resting on a table or held in someone's hands. When the synthetic sounds were drawn from statistics unlike the real world, performance on both tasks dropped sharply. The paper is in PNAS; MIT's summary came out on 30 November.",
+   "title": "MIT: listeners read weight from impact sounds, but only if the physics is right",
+   "todo": "Before signing off a designed impact, A/B it against a plain recording of a similar object on a similar surface and check that weight and contact still read.",
+   "url": "https://news.mit.edu/2026/sound-intuition-how-we-infer-objects-create-sounds-1130"
   },
   {
    "cat": "ai",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-12-02",
-   "title": "German Government Wants AI Platforms to Pay Rights Owners for Every Output",
-   "take": "Germany wants AI systems to pay rights holders per output, as the country and 14 other EU members call on the Commission to strengthen copyright protections in the age of AI as soon as possible.",
-   "source": "Digital Music News",
-   "url": "https://www.digitalmusicnews.com/2026/12/01/german-government-ai-firms-output/"
-  },
-  {
-   "cat": "industry",
-   "signal": 1,
-   "auto": true,
    "date": "2026-12-01",
-   "title": "DistroKid inks first API partnership with [untitled], the ‘work-in-progress’ music app used by Hayley Williams and PinkPantheress",
-   "take": "The integration will let [untitled] users send a finished project to DistroKid for release, with its audio, cover art, and track list carried across. Source",
+   "deep": "Today the EU framework mostly deals with the input side: text-and-data-mining exceptions with an opt-out, and transparency duties under the AI Act. A right attached to output would be a different model, closer to a private-copying levy than to a licence for training. It would also require companies offering models in the EU to show compliance with EU copyright law wherever the model was trained, and Germany wants opt-outs that are easier to make and to check.\n\nThe background is GEMA's win against Suno at the Munich Regional Court in July; MBW notes damages are not yet set and Suno is weighing an appeal. The dpa report itself names no company.\n\nThis is a proposal, not law. If something like it is adopted, SIAE and other societies would become the channel for AI income, and the choices you make now about training opt-outs in library, publishing and session contracts could decide whether you are paid.",
+   "signal": 3,
    "source": "Music Business Worldwide",
-   "url": "https://www.musicbusinessworldwide.com/distrokid-inks-partnership-with-untitled-the-work-in-progress-music-app-used-by-hayley-williams-and-pinkpantheress/"
-  },
-  {
-   "cat": "instruments",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-12-01",
-   "title": "Bob Moog Foundation Offers Three Eurorack Systems In 2026 Trifecta Raffle",
-   "take": "The Bob Moog Foundation’s 2026 Trifecta Eurorack Raffle offers three modular systems valued at more than $10,000 each, with proceeds supporting its educational, archival and museum programs.… Read More Bob Moog Foundation Offers Three Eurorack Systems In 2026 Trifecta Raffle",
-   "source": "Synthtopia",
-   "url": "https://www.synthtopia.com/content/2026/12/01/bob-moog-foundation-offers-three-eurorack-systems-in-2026-trifecta-raffle/"
-  },
-  {
-   "cat": "software",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-12-01",
-   "title": "Headwind Lab PP-1: an OP-1 inspired groovebox for iOS and macOS",
-   "take": "Headwind Lab PP-1 is a new groovebox for iOS and macOS, heavily inspired by the concept and workflow of the Teenage Engineering OP-1. Many Synthesizer plugins are modeled after legendary vintage classics from manufacturers such [...]",
-   "source": "Synth Anatomy",
-   "url": "https://synthanatomy.com/2026/12/headwind-lab-pp-1-an-op-1-inspired-groovebox-for-ios-and-macos.html"
-  },
-  {
-   "cat": "gear",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-12-01",
-   "title": "Cort Earth60MCE review: “A lot of charm and appeal, at a genuinely impressive price of $260”",
-   "take": "A new benchmark for electro-acoustic value?",
-   "source": "MusicRadar",
-   "url": "https://www.musicradar.com/guitars/acoustic-guitars/cort-earth60mce-review"
-  },
-  {
-   "cat": "software",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-12-01",
-   "title": "Sony BURANO Firmware 4.0 Coming in 2027 – X-OCN ST, Multi Camera System Control, and OpenTrackIO",
-   "take": "Sony has added firmware version 4.0 to the BURANO roadmap, and it targets the high end of production. According to Sony, the update arrives “from May 2027 or later” and brings X-OCN ST recording, control of the camera inside Sony’s Multi Camera System (MCS) through the MSU and the CNA-2, and…",
-   "source": "CineD",
-   "url": "https://www.cined.com/sony-burano-firmware-4-0-coming-2027-x-ocn-st-multi-camera-system-opentrackio/"
-  },
-  {
-   "cat": "hearing",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-12-01",
-   "title": "MadisonAV Appointed Australian Distributor For Williams AV",
-   "take": "Agreement provides local access to the manufacturer's assistive listening and communication technology portfolio, including Auracast broadcast audio, infrared and hearing loop systems, and more.",
-   "source": "ProSoundWeb",
-   "url": "https://www.prosoundweb.com/madisonav-appointed-australian-distributor-for-williams-av/"
+   "take": "According to a dpa report relayed by Music Business Worldwide, Germany's submission to the European Commission's copyright consultation proposes a new EU-wide remuneration right. AI providers would pay at the point where content that competes with human work is generated, and the money would flow through collecting societies. Only rightsholders who let their works be used for training free of charge would be paid. Germany and 13 other member states asked the Commission on 20 November for copyright rules for the AI era; a copyright package is expected in the second quarter of 2027.",
+   "title": "Germany asks the EU for a payment right on AI-generated output",
+   "todo": "Check your library, publishing and session contracts for any clause on AI training or opt-outs, and keep a record of what you agreed.",
+   "url": "https://www.musicbusinessworldwide.com/germany-calls-on-eu-to-make-ai-companies-like-suno-pay-rightsholders-for-ai-generated-music-report/"
   },
   {
    "cat": "plugins",
-   "signal": 1,
-   "auto": true,
    "date": "2026-12-01",
-   "title": "Telepathic Instruments launch Orchid V",
-   "take": "Telepathic Instruments have just released a new plug-in that recreates their innovative Orchid instrument, and allows it to be controlled from any standard MIDI controller — or even just the computer’s own keyboard.",
-   "source": "Sound On Sound",
-   "url": "https://www.soundonsound.com/news/telepathic-instruments-launch-orchid-v"
+   "deep": "Note-level polyphonic editing has been the territory of Melodyne's paid editions for years. PitchNet offers two render engines: an AI resynthesis engine for larger corrections, running on the Apple Neural Engine or GPU on Mac and on the GPU via DirectML on Windows, and a classic DSP engine that runs on the CPU only. Breaths and consonants keep their original audio, and sibilance can be reduced per note.\n\nThe announcement does not name the open-source licence, and a 1.0 release has not yet been tested on real sessions by many users. Resynthesis can sound different from the source, so judge it on exposed material before trusting it on a lead vocal.\n\nFor dialogue and music editors it is worth a test now: free AAX plus ARA in three major DAWs, and a Linux build, is unusual for a tool in this class.",
+   "free": true,
+   "signal": 3,
+   "source": "KVR Audio",
+   "take": "Session Loops has released PitchNet 1.0, a free and open-source pitch editor for vocals and polyphonic audio. It splits chords, strums and string parts into notes that can be re-pitched, re-timed, re-levelled or muted, with per-note drift, vibrato, formant and level controls, a Chord Track and MIDI in and out. It runs as standalone, VST3 and AAX on Windows; standalone, VST3, AU and AAX on macOS; and standalone and VST3 on Linux, with ARA in Logic Pro, Cubase and Studio One and a capture mode elsewhere.",
+   "title": "PitchNet 1.0: a free, open-source polyphonic pitch editor",
+   "todo": "Run PitchNet and your current tuner on the same exposed vocal and one polyphonic guitar stem, and compare artefacts with both engines.",
+   "url": "https://www.kvraudio.com/news/session-loops-releases-pitchnet-1-0-with-polyphonic-tuning-support-70298"
   },
   {
    "cat": "post",
-   "signal": 1,
-   "auto": true,
    "date": "2026-11-30",
-   "title": "How NoiseWorks Complete Bundle Rescues Vocals Or Dialogue",
-   "take": "NoiseWorks Audio has brought its four plugins together in a single one-time purchase called the Complete Bundle. It combines VoiceAssist Advanced with GainAim, TranSplit and Enshape. In this article, Paul Maunder takes a look at what this bundle has to offer.",
-   "source": "Production Expert",
-   "url": "https://www.production-expert.com/production-expert-1/how-noiseworks-complete-bundle-rescues-vocals-or-dialogue"
+   "deep": "Overdub and punch-in are unusual on a handheld field recorder, and combined with 32-bit float they make the H6essential a self-contained kit for wild lines, pickups and simple podcast or documentary sessions where no laptop is available.\n\nCineD reports punch-in works once per pass, so this is not a replacement for a DAW. Treat the mixdown as a reference, and keep the separate track files as the deliverable.",
+   "free": true,
+   "signal": 2,
+   "source": "CineD",
+   "take": "Free firmware 4.0 for the Zoom H6essential adds a multitrack mode with five tracks per project: one stereo track for the capsule and four mono tracks for inputs 1 to 4. Tracks are 32-bit float, and the mode adds overdub, punch-in and punch-out, file import and a stereo mixdown to WAV or MP3. Earlier updates added AI noise reduction, app control and SMPTE timecode through the optional TCA-1 adapter.",
+   "title": "Zoom H6essential firmware 4.0 turns the recorder into a five-track multitrack",
+   "todo": "Update a spare unit first and test punch-in and mixdown on a throwaway project before relying on it on a job.",
+   "url": "https://www.cined.com/zoom-h6essential-firmware-4-0-released-multitrack-mode-with-overdub-punch-in-and-32-bit-float-mixdown/"
   },
   {
-   "cat": "ai",
-   "signal": 1,
-   "auto": true,
+   "cat": "post",
    "date": "2026-12-01",
-   "title": "BMG Completes Live Replay Upgrade",
-   "take": "Work includes EVS XT-VIA replay, UHD/4K capabilities and AI-powered XtraMotion",
-   "source": "TV Technology",
-   "url": "https://www.tvtechnology.com/production/live-production/bmg-completes-live-replay-upgrade"
+   "deep": "Battle scenes are usually rebuilt almost entirely in post. Here the location tree gave the editorial team a wide, spaced ambience bed with real distance and reflections from the quarry walls, which drops naturally into the front three channels of a 5.1 or Atmos mix. Cody had tried M/S, spaced pair and X/Y before settling on the tree.\n\nThe team also recorded flamethrower effects at the location during pre-production with spot, plant and boom mics, and recorded off-screen dialogue and vocal efforts wild in the space to reduce ADR. The vendor source means gear choices are presented favourably, but the technique stands on its own.",
+   "signal": 2,
+   "source": "Sennheiser Newsroom",
+   "take": "Australian production mixer Dane Cody recorded the Okinawa battle scenes of Netflix's The Mosquito Bowl in a quarry in Pottsville, New South Wales. His team built a Decca tree from aluminium extrusion and a modified ammunition case, carrying three Sennheiser MKH 8020 omnis into a Zoom F6 recording 32-bit float. Supervising sound editor Wylie Stateman valued having a usable left, centre and right from the set. This is a Sennheiser case study.",
+   "title": "The Mosquito Bowl: a quarry, a home-built Decca tree and fewer ADR lines",
+   "todo": "On the next big exterior, ask post whether a spaced L/C/R ambience pass recorded on set would save them work, and budget the time for it.",
+   "url": "https://newsroom.sennheiser.com/capturing-the-chaos-and-authenticity-of-war-how-dane-cody-his-team-brought-netflixs-the-mosquito-bowl-to-life-with-sennheiser-r4sn38"
   },
   {
    "cat": "live",
-   "signal": 1,
-   "auto": true,
    "date": "2026-12-01",
-   "title": "Lawo Rental Relies on Sommer Cable for Live Productions",
-   "take": "RASTATT, Germany – For over 20 years, Lawo Rental has relied on cable and connection solutions from Sommer cable for its live productions. What began with the use of the FIBER4 system has developed into a close partnership characterized by customized solutions and personal interaction.",
+   "deep": "Ground-stacked subs couple with the floor and give a strong, even low end at the front, but they do nothing to control vertical spread, and in sheds and arenas the energy that goes up comes back as a boomy, late reflection. A flown sub column has vertical length, so it gains some directivity in that plane and can be aimed at the audience.\n\nThe trade-off is less level right in front of the stage and more rigging load. The useful point is that the crew changed the layout mid-tour based on what they heard in the rooms, rather than sticking with the original design.",
+   "signal": 2,
    "source": "FOH",
-   "url": "https://fohonline.com/newsroom/international-news/lawo-rental-relies-on-sommer-cable-for-live-productions/"
+   "take": "Clair Global's Cohesion rig for Riley Green's North American tour uses 64 CO10 boxes across the main and side hangs, with CP218 II+ subwoofers. During the tour the crew changed the subs from three flown and six on the ground per side to six flown and three on the ground. System engineer Elliott Wiley said the goal was to narrow the vertical pattern and send less energy into the rafters.",
+   "title": "Riley Green tour flies more subs to keep low end off the roof",
+   "url": "https://fohonline.com/newsroom/news/riley-green-rides-with-cohesion-on-2026-north-american-tour/"
   },
   {
+   "breakthrough": true,
    "cat": "science",
-   "signal": 1,
-   "auto": true,
    "date": "2026-12-01",
-   "title": "Guitar Journal: Ghost Frequency, $78 TONE3000 Pedal, & All Black Neural DSP",
-   "take": "Hungry Robot Ghost Frequency lo-fi pedal, TONE3000 $78 DIY Pedal, and limited All Black Neural DSP Quad Cortex and Nano Cortex",
-   "source": "Gearnews",
-   "url": "https://www.gearnews.com/guitar-journal-ghost-frequency-78-tone3000-pedal-all-black-neural-dsp/"
-  },
-  {
-   "cat": "software",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-12-01",
-   "title": "BEADSCAPE CORE brings Mutable Instruments Beads to your DAW as a FREE granular effect",
-   "take": "Mutable Instruments’ Beads granular engine has made its way into a free DAW effect with BEADSCAPE CORE from Push and Groove. The plugin adapts the Eurorack module’s open-source DSP code to process incoming audio or a built-in wave oscillator.",
-   "source": "Bedroom Producers Blog",
-   "url": "https://bedroomproducersblog.com/2026/12/01/beadscape-core-free/",
-   "free": true
-  },
-  {
-   "cat": "instruments",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-12-01",
-   "title": "Erykah Badu with Nardwuar : Talking her synth collection, songs & other stories",
-   "take": "We covered Erykah Badu in her studio...",
-   "source": "Sonicstate",
-   "url": "https://sonicstate.com/news/2026/12/01/erykah-badu-with-nardwuar/"
-  },
-  {
-   "cat": "hearing",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-12-01",
-   "title": "12-Year-Old with Progressive Hearing Loss Named CVS Home Team Heroes Grand Prize Winner",
-   "take": "Zoe, a 12-year-old soccer player with progressive hearing loss, has been named a grand prize winner of the CVS Home Team Heroes contest, earning a $25,000 grant for her club and national recognition for her advocacy.",
-   "source": "Hearing Review",
-   "url": "https://hearingreview.com/hearing-loss/patient-care/pediatric-care/12-year-old-with-progressive-hearing-loss-named-cvs-home-team-heroes-grand-prize-winner"
-  },
-  {
-   "cat": "ai",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-12-02",
-   "title": "Federal Judge Orders Udio to Produce ‘Prompt and Output Logs’ by December 18 in Sony Music Legal Battle",
-   "take": "A federal judge orders Udio to produce “prompt and output logs” from its genAI platform by December 18 in the long-running case filed by Sony Music.",
-   "source": "Digital Music News",
-   "url": "https://www.digitalmusicnews.com/2026/12/01/judge-orders-udio-produce-prompt-output-logs/"
-  },
-  {
-   "cat": "instruments",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-12-01",
-   "title": "PP-1 Turns Your iPhone Into A Teenage Engineering OP-1 Inspired Pocket Studio",
-   "take": "Headwind Lab has introduced PP-1, a pocket music-making app that combines a synthesizer, drum machine and four-track tape recorder, with an interface \"heavily inspired\" by the Teenage Engineering OP-1. … Read More PP-1 Turns Your iPhone Into A Teenage Engineering OP-1 Inspired Pocket Studio",
-   "source": "Synthtopia",
-   "url": "https://www.synthtopia.com/content/2026/12/01/pp-1-turns-your-iphone-into-a-teenage-engineering-op-1-inspired-pocket-studio/"
+   "deep": "Most generative audio tools tie the sound to the camera view, so sources move or vanish as the viewer turns. This system works like an object-based mix: dry stems placed in a space, then rendered for the listener's position, with propagation computed from the geometry. That is the same logic immersive mixers and game audio engines already use, now applied to generated content.\n\nThe abstract gives no exact metrics, the scenes are generated rather than real, and the paper is research, not a product. It matters most for game, XR and installation audio, where automatic spatialisation of large amounts of content is the bottleneck.",
+   "signal": 2,
+   "source": "Tech Xplore",
+   "take": "A research paper titled 'Audible World Models', covered by Tech Xplore, describes a training-free system that generates sound for 3D scenes from a text prompt and keeps each source at its physical position. It builds a panoramic 3D proxy of the scene, splits it into semantic layers, generates dry audio for each source, attaches each one to the geometry and renders listener-dependent audio with geometric acoustic propagation. The authors tested it on 80 generated scenes and report large gains in spatial consistency over methods conditioned on text, video or panoramas.",
+   "title": "Audio 'world models' keep generated sounds fixed in a 3D scene",
+   "url": "https://techxplore.com/news/2026-12-audio-world-anchors-sources-3d.html"
   },
   {
    "cat": "industry",
-   "signal": 1,
-   "auto": true,
+   "date": "2026-11-30",
+   "deep": "Independent artists and labels are a large part of the client base for freelance studio and mixing engineers in Italy. If their streaming income is thin, recording budgets shrink with it, which is why a fight over payout models is also a fight over session rates.\n\nNothing has changed yet. What AudioCoop is asking for is transparency about streaming data and a fairer split; the outcome depends on European legislation that has not been drafted.",
+   "signal": 2,
+   "source": "Ravenna Notizie",
+   "take": "After a Corriere della Sera investigation by Milena Gabanelli into streaming payouts, AudioCoop, which coordinates small Italian independent labels, said Spotify's model favours major acts and that it has raised the issue since 2020 with the culture ministry, AGCM and AGCOM. From January 2027 it plans to restart a European Parliament initiative with MEP Nicola Zingaretti on data transparency and fair pay, with an event in Rome in early 2027. FIMI and the independent body PMI have also set out their positions.",
+   "title": "Italy's streaming pay row: AudioCoop takes it back to Brussels",
+   "url": "https://www.ravennanotizie.it/2026/11/30/spotify-e-compensi-agli-artisti-indipendenti-audiocoop-rilancia-la-battaglia-per-unequa-remunerazione/631050"
+  },
+  {
+   "cat": "industry",
    "date": "2026-12-01",
-   "title": "Nicky Jam’s new label Fenix Music Group names David Daza as President",
-   "take": "The label, which launched in November, will work with Virgin Music Group for music distribution and has signed Dominican singer, songwriter, and producer Don Luciano as its first artist. Source",
+   "deep": "The ban was first announced in November 2025; what is new is the faster timetable and the enforcement detail. For crews the effect is indirect but real: money that went to touts can instead go to promoters and artists, and some of that ends up in production budgets.\n\nThe UK is one of Europe's biggest touring markets, and its rules tend to be cited in EU and Italian debates on secondary ticketing. Italy already restricts resale, so the UK approach is more relevant as a model for enforcement on platforms.",
+   "signal": 2,
    "source": "Music Business Worldwide",
-   "url": "https://www.musicbusinessworldwide.com/nicky-jams-new-label-fenix-music-group-names-david-daza-as-president/"
+   "take": "The UK government will bring a bill to Parliament within weeks that caps resale at the original price plus unavoidable fees such as service charges, with a separate cap on resale platforms' own fees. Platforms, including social media, get a legal duty to monitor and enforce the rules, and the Competition and Markets Authority can fine businesses up to 10% of global turnover. Kilimanjaro Live's Stuart Galbraith says it could take effect as early as mid-2027.",
+   "title": "UK fast-tracks its ticket resale ban, with fines up to 10% of turnover",
+   "url": "https://www.musicbusinessworldwide.com/uk-government-fast-tracks-ticket-touting-ban-with-fines-of-up-to-10-of-global-turnover-for-businesses-that-break-the-rules/"
   },
   {
    "cat": "software",
-   "signal": 1,
-   "auto": true,
    "date": "2026-12-01",
-   "title": "Uwyn LinnStrument brings Roger Linn’s expressive MIDI controller to iOS and macOS",
-   "take": "Uwyn LinnStrument is a new app that brings Roger Linn’s expressive MIDI controller to iOS and macOS. Synthesizers and virtual instruments are typically played on keyboards with black and white keys. Over the past decade, [...]",
-   "source": "Synth Anatomy",
-   "url": "https://synthanatomy.com/2026/12/uwyn-linnstrument-brings-roger-linn-s-expressive-midi-controller-to-ios-and-macos.html"
+   "deep": "MetaSynth has been a Mac-only sound-design tool for a very long time, used for textures, drones and designed effects that come from drawing or importing images into a spectrum. Windows sound designers now get it without changing platform.\n\nThe WASAPI-only limit matters on pro rigs: until ASIO arrives, expect higher latency or awkward routing with multichannel interfaces. For offline sound design, where you render and import files, it matters less.",
+   "signal": 2,
+   "source": "KVR Audio",
+   "take": "U&I Software has released MetaSynth 2.0.5 for Windows 10 and 11, with the same features as the Mac version: image-based spectral synthesis and editing in rooms including Spectrum Synth, Image Synth, Filter/Effects and a Montage multitrack. It costs $299, the companion app Xx is $149, and there is a 21-day full trial. Audio runs through WASAPI only for now; ASIO support is planned.",
+   "title": "MetaSynth reaches Windows after decades on the Mac",
+   "url": "https://www.kvraudio.com/news/u-and-i-software-releases-metasynth-for-windows-70285"
+  },
+  {
+   "cat": "hearing",
+   "date": "2026-11-30",
+   "deep": "Lenire received FDA De Novo authorisation in 2023 and is one of the few device-based options for bothersome tinnitus. The figures here come from the company and its trials. A University of Minnesota study of a modified device found clinically meaningful improvement in 17 of 21 people who completed it at 12 weeks, and an access study of about 2,000 patients is being prepared for publication, which will be the stronger test.\n\nFor engineers living with tinnitus this is worth knowing about and discussing with an audiologist, not a cure. Protection remains the only reliable strategy.",
+   "signal": 2,
+   "source": "HearingTracker",
+   "take": "At its summit, Neuromod said more than 10,000 patients have been treated with Lenire, its bimodal device that pairs sound with tongue stimulation. In its TENT-A2 trial, 91% of participants who used it as directed reported relief lasting 12 months, with a mean improvement of 20.3 points on the Tinnitus Handicap Inventory. Treatment is two 30-minute sessions a day for about 12 weeks and costs roughly $3,800 to $6,000. Neuromod paid the reporter's travel.",
+   "title": "Lenire tinnitus device: 10,000 patients and larger data to come",
+   "url": "https://www.hearingtracker.com/news/lenire-summit-sets-out-next-phase-of-tinnitus-careand-practice-growth"
+  },
+  {
+   "cat": "speakers",
+   "date": "2026-12-01",
+   "signal": 1,
+   "source": "audioXpress",
+   "take": "The December issue of Voice Coil includes an article by Mike Klasco on how small-signal Thiele-Small parameters fail under heavy drive, and on amplifiers that sense voltage and current and use DSP to estimate voice-coil temperature and cone excursion to protect the driver. The issue also has large-signal tests of a FaitalPRO 15XL2400 15-inch pro woofer, including how its inductance changes with excursion.",
+   "title": "Voice Coil: where Thiele-Small parameters stop working, and smart amps take over",
+   "url": "https://audioxpress.com/news/from-speaker-camp-to-the-test-bench-voice-coil-s-december-2026-issue-is-here"
+  },
+  {
+   "cat": "plugins",
+   "date": "2026-12-01",
+   "signal": 1,
+   "source": "KVR Audio",
+   "take": "HitStrip 2 has ten modules, six of them re-orderable, including four EQ types (dynamic, transient, tonal and resonance), six dynamics models and a final stage with ten limiter, compressor and clipper models. It adds snapshot morphing, three LFOs, a sidechain matrix, level-matched auditioning and 2x or 4x oversampling. It is $89 introductory ($169 regular, $49 upgrade) in AU, VST3 and AAX for macOS 14 or later on Apple silicon and for Windows.",
+   "title": "Swivel Audio HitStrip 2: a modular strip with four kinds of dynamic EQ",
+   "url": "https://www.kvraudio.com/news/swivel-audio-releases-hitstrip-2-channel-strip-plug-in-70279"
+  },
+  {
+   "cat": "plugins",
+   "date": "2026-11-30",
+   "signal": 1,
+   "source": "Production Expert",
+   "take": "Waves has launched Rogue Modules, six processors modelled with neural networks from analogue hardware: Brutewall (preamp, EQ and limiter), Overdrive, SampTone (sampler colour), BBD (bucket-brigade delay), Dimension (chorus and width) and Pre-Focus, plus Rogue Rack to chain them. The bundle was $99.99 at the time of writing (normally $249). Ultimate and Mercury subscribers get the full set; Essential subscribers get Pre-Focus, Dimension and BBD.",
+   "title": "Waves Rogue Modules: six neural-modelled processors and a rack",
+   "url": "https://www.production-expert.com/production-expert-1/waves-rogue-modules-6-analogue-modelled-processors-and-a-rack-to-chain-them"
+  },
+  {
+   "cat": "software",
+   "date": "2026-11-30",
+   "signal": 1,
+   "source": "Sound On Sound",
+   "take": "StageBox 2 now processes live audio input through plugins, plays backing tracks, stems and clicks, shows PDF charts and lyrics, and handles MIDI clock and routing with controller feedback. A new StageBox Studio plugin (AU and VST3) brings stage setups into a DAW, and there is a free iPhone remote. It costs $99 for macOS and Windows, and is a free upgrade for existing owners.",
+   "title": "StageBox 2 adds live audio input, stems and charts to a plugin host for the stage",
+   "url": "https://www.soundonsound.com/news/stagebox-2-now-available"
+  },
+  {
+   "cat": "plugins",
+   "date": "2026-12-01",
+   "free": true,
+   "signal": 1,
+   "source": "Bedroom Producers Blog",
+   "take": "Push and Groove's Beadscape Core adapts the open-source DSP of the Beads Eurorack module into a free VST3 and AU granular effect for Windows and macOS, with grain time, size, shape and pitch, freeze, reverse and randomisation. The grain clock can run free, sync to tempo or follow transients. Download requires an email address; a $19 Pro version adds sample import and modulation.",
+   "title": "Free: Beadscape Core, a granular effect built on Mutable Instruments' Beads code",
+   "url": "https://bedroomproducersblog.com/2026/12/01/beadscape-core-free/"
+  },
+  {
+   "cat": "live",
+   "date": "2026-11-30",
+   "signal": 1,
+   "source": "LSi Online",
+   "take": "Riedel built a shared IP backbone for the Linzer Klangwolke, with DIVA+ carrying data, intercom, video and audio and a private 5G core at FOH with base stations along the river. The show used 63 Bolero beltpacks, 25 Bolero antennas and 7 SmartPanels, sent timecode and audio from FOH to the orchestra boat, and fed an onboard camera mix to the ORF outside-broadcast truck. About 100 loudspeakers were deployed.",
+   "title": "Linz Klangwolke runs comms, audio and timecode over private 5G across the Danube",
+   "url": "https://www.lsionline.com/news/riedel-diva-makes-connections-across-the-danube/"
+  },
+  {
+   "cat": "live",
+   "date": "2026-12-01",
+   "signal": 1,
+   "source": "ProSoundWeb",
+   "take": "For 'TO BE' at Nottingham's Broadway cinema, a live audio stream from a beehive was spatialised to represent about 50,000 bees using two TiMax SoundHub delay-matrix processors over the cinema's 5.1 system plus eight Martin Audio FlexPoint FP6. Sources were moved on cue through the audience, and vocals were sent into a stairwell used as a live reverb chamber and picked up by a crossed pair.",
+   "title": "TiMax moves a live beehive stream around a cinema audience",
+   "url": "https://www.prosoundweb.com/timax-puts-50000-bees-in-the-room-for-to-be-performances-in-england/"
+  },
+  {
+   "cat": "live",
+   "date": "2026-11-30",
+   "signal": 1,
+   "source": "Mix",
+   "take": "FOH engineer Johnathan Smith mixes the orchestra on a DiGiCo Quantum326 Pulse with an SD-Rack, grouping saxes, trombones, trumpets and rhythm section into buses that feed the master and a matrix. He uses a six-band multiband compressor on the master, bass and drum buses and keeps channel processing light, mostly high-pass filters. The band uses virtual soundcheck through the console.",
+   "title": "Jazz at Lincoln Center Orchestra tours on a DiGiCo Quantum326 with bus-level dynamics",
+   "url": "https://www.mixonline.com/live-sound/tours/jazz-at-lincoln-center-orchestra-hits-the-road"
+  },
+  {
+   "cat": "post",
+   "date": "2026-12-01",
+   "signal": 1,
+   "source": "Mix",
+   "take": "Lakehouse Recording Studios in Asbury Park, New Jersey, about an hour from New York and Philadelphia, has opened 'Satellite', an ADR, voiceover and audiobook room designed by John Storyk of Walters-Storyk Design Group. Named clients include NBCUniversal, Fox, Disney Studios, Paramount and Penguin Random House. No equipment list was published.",
+   "title": "Lakehouse opens a purpose-built ADR suite in Asbury Park",
+   "url": "https://www.mixonline.com/post-and-broadcast/lakehouse-recording-adds-new-adr-suite"
+  },
+  {
+   "cat": "post",
+   "date": "2026-12-01",
+   "free": true,
+   "signal": 1,
+   "source": "CineD",
+   "take": "The free Desktop Video 16.6 driver update fixes audio and video sync during playback and at the start of capture on DeckLink IP HD, IP HD Optical, IP/SDI HD and IP 100G cards, along with NMOS and network stability fixes. Rooms using these cards for picture playback or ST 2110 monitoring should update.",
+   "title": "Blackmagic Desktop Video 16.6 fixes A/V sync on DeckLink IP cards",
+   "url": "https://www.cined.com/blackmagic-desktop-video-16-6-released-nmos-network-fixes-av-sync-decklink-ip/"
+  },
+  {
+   "cat": "games",
+   "date": "2026-12-01",
+   "signal": 1,
+   "source": "Game Developer",
+   "take": "The Grand Theft Auto VI album debuted at No. 1 on the Billboard 200 with 165,000 US equivalent units in the week ending 26 November, the first game soundtrack to reach the top ten. It has 34 previously unreleased songs written for the game. It shows how much commercial weight licensed and commissioned game music now carries.",
+   "title": "GTA VI's album is the first game soundtrack to top the Billboard 200",
+   "url": "https://www.gamedeveloper.com/audio/grand-theft-auto-vi-the-album-debuts-at-number-one-on-the-billboard-top-200-the-first-video-game-soundtrack-to-ever-do-so"
+  },
+  {
+   "cat": "instruments",
+   "date": "2026-11-30",
+   "signal": 1,
+   "source": "Sound On Sound",
+   "take": "ALM/Busy Circuits' Bits Happen is an 18HP Eurorack oscillator with no CPU: an analogue VCO clocks through 512 eight-bit waveforms stored on a user-replaceable EPROM. It tracks V/oct, has linear and exponential FM, hard sync, a built-in VCA and sub-octave output. It costs £329.",
+   "title": "ALM Bits Happen: an analogue VCO clocking 8-bit wavetables from an EPROM",
+   "url": "https://www.soundonsound.com/news/bits-happen-almbusy-circuits"
   },
   {
    "cat": "gear",
-   "signal": 1,
-   "auto": true,
    "date": "2026-12-01",
-   "title": "“Welcome news that the Government has listened to the music industry”: UK government to bring forward anti-tout legislation",
-   "take": "PM to speed up plans to outlaw secondary selling for profit",
+   "signal": 1,
    "source": "MusicRadar",
-   "url": "https://www.musicradar.com/artists/shows-festivals/welcome-news-that-the-government-has-listened-industry-figures-and-ticketmaster-welcome-uks-vow-to-bring-outlaw-ticket-touting"
+   "take": "MusicRadar's review praises the Signature Plus 16's 12 mic preamps (+6 to +65 dB gain), EQ, 32 Lexicon effects and monitoring section. Its USB-C audio interface is only 4-in/4-out, so it cannot multitrack every channel, and the reviewer sees it as a live mixer rather than a recording desk. Price is £799, €898 or $899.",
+   "title": "Soundcraft Signature Plus 16 review: good live desk, limited USB",
+   "url": "https://www.musicradar.com/music-tech/mixers/soundcraft-signature-plus-16-review"
   }
  ],
- "craft": {
-  "body": "New interfaces lead with 32-bit specs, but in most rooms the noise floor lives somewhere else: ground loops, a shared mains strip, an unbalanced cable run, a laptop charger. Before upgrading, record ten seconds of silence through your current chain with gain where you actually use it, then look at a spectrum. Hum at 50 Hz and its harmonics means a grounding problem, and no converter will fix it.",
-  "title": "Find the noise before you buy the converter"
- }
+ "key": "2026-12-02",
+ "label": "Wed 2 Dec 2026",
+ "lead": "Research from MIT shows that listeners judge weight and support from impact sounds, but only when the sound follows the statistics of real objects. That is a direct lesson for Foley and synthesised effects. Germany has asked the EU for a new payment right on AI-generated output, to be collected through collecting societies, which would change how rights income works across Europe. Elsewhere it is a practical day: a free, open-source polyphonic pitch editor, a free multitrack update for Zoom's H6essential, a war film's location Decca tree, and a touring rig that moved its subs into the air to keep energy off the roof.",
+ "period": "day",
+ "radar": [
+  {
+   "date": "2026-12-03",
+   "note": "Free, 18:00 Italian time, including the campaign to restore the Tony Awards' sound design category.",
+   "title": "PAMA 'Give Sound a Voice' online forum",
+   "url": "https://www.prosoundweb.com/pama-give-sound-a-voice-online-open-forum-coming-up-this-week/"
+  },
+  {
+   "date": "2026-12-09",
+   "note": "It delegates the government to reform the indennità di discontinuità for performing-arts workers, including technicians; nothing changes until the decrees are issued.",
+   "title": "Italy: Legge 214/2026 enters into force",
+   "url": "https://www.money.it/indennita-discontinuita-spettacolo-riforma-legge-cinema-214-2026"
+  },
+  {
+   "date": "2026-12-15",
+   "note": "Runs 15–17 December; expect press releases on acoustics and hearing research.",
+   "title": "Acoustical Society of America meeting, Baltimore"
+  }
+ ],
+ "range": "30 Nov – 2 Dec 2026"
 }

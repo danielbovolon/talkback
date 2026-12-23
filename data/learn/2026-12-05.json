@@ -1,166 +1,169 @@
 {
+ "generated": "2026-12-05T07:15:00+01:00",
  "key": "2026-12-05",
  "label": "Sat 5 Dec 2026",
- "generated": "2026-12-05T15:26:18+01:00",
- "auto": true,
  "lesson": {
-  "body": "Each bit of linear PCM doubles the number of amplitude steps, which is worth about 6.02 dB. For a full-scale sine wave, the theoretical signal-to-quantisation-noise ratio is 6.02·N + 1.76 dB: about 98 dB for 16-bit and 146 dB for 24-bit. Real converters stop well short of the 24-bit figure; the best are around 120–130 dB, limited by analogue noise, so the bottom bits of a 24-bit recording hold the converter's own noise. Bit depth sets the noise floor, not the 'resolution' of loud signals: a 16-bit file peaking at −30 dBFS uses only about 11 bits' worth of range above its floor.\n\nWithout dither, quantisation error follows the signal. On quiet material such as reverb tails and fades it becomes audible distortion that is correlated with the music. Adding dither, usually TPDF (triangular) noise of about ±1 LSB, makes the error random and independent of the signal, so you hear a steady, faint hiss instead of grit. The cost is a noise floor about 4.77 dB higher than the theoretical undithered figure. Noise-shaped dither moves much of that noise to high frequencies where the ear is less sensitive, so it sounds quieter even though its total power is higher.\n\n32-bit float uses a 24-bit mantissa and an 8-bit exponent. Precision stays roughly 24-bit at any level, and the range runs to well over 1,000 dB, so a signal pushed over 0 dBFS inside a DAW is not clipped and can be brought back down later. That safety ends at any fixed-point stage: a converter, a 24-bit file or a plugin that clips internally. 32-bit float field recorders get their range from two converters at different gains blended together, not from a single converter with 32 bits of real dynamic range.\n\nIn practice: record at 24-bit (or 32-bit float where the recorder supports it), keep the session in float, and dither once, at the final reduction to a fixed bit depth, usually 16-bit for CD-style masters. Do not dither repeatedly at every bounce, and do not normalise or change gain after dithering. When delivering 24-bit, dither is technically correct but its effect sits below the converter noise.",
-  "inPractice": "Take a reverb tail, lower it by 40 dB, and bounce it to 16-bit with dither off and then on. Raise both by 40 dB and listen: the undithered version crackles and distorts as it fades, the dithered one fades into smooth hiss.",
+  "body": "Recordings are lost in a few predictable ways: a drive dies, a file is deleted or overwritten by mistake, software corrupts a file, a bag is stolen, or a fire or flood destroys everything in one room. A good backup plan answers each of these. The 3-2-1 rule does this in one line: keep three copies (the working copy plus two backups), on at least two kinds of media (for example an SSD and a spinning drive, or a drive and cloud storage), with at least one copy in another place. On location, that usually means the recorder's card, a second card or drive recorded at the same time, and an offload that leaves the set with someone else.\n\nRAID is not a backup. RAID 1 mirrors two drives so that one can fail without the system stopping, but it copies every change instantly. Delete a folder, or let a plug-in write garbage into a session file, and the mirror faithfully stores the same mistake. Sync services behave the same way unless they keep version history. A real backup is separate in time as well as in hardware: yesterday's copy still exists after today's error.\n\nA copy is only trusted once it has been verified. Offload tools read the source and the destination and compare a checksum, a short fingerprint such as MD5 (128 bits) or the much faster xxHash64. If one bit differs, the checksums differ. Keep the checksum list with the media, so anyone later can prove that what they hold matches what was recorded. Verification proves the copy matches the source; it cannot tell you whether the recording itself was good, so you still listen.\n\nFile format matters too. A standard WAV stores its size in a 32-bit field, so it cannot exceed 4 GiB, and some software stops at 2 GB. Long polyphonic takes need RF64 or BW64, or the recorder splits the file. Broadcast WAV adds a bext chunk with the time reference (in samples since midnight) and iXML with scene, take and track names, so keep that metadata intact when copying. Name folders and files consistently by date, project and roll, and never let an automatic conversion replace your original files.",
+  "inPractice": "At the end of your next session, copy the project to a second drive with a tool that verifies by checksum, then check that the off-site or cloud copy is no more than a day old. Once a month, restore one random project from backup and open it, to prove the backups actually work.",
   "keyPoints": [
-   "Each bit is worth about 6 dB; 16-bit ≈ 98 dB, 24-bit ≈ 146 dB in theory.",
-   "Real converters reach about 120–130 dB, so analogue noise fills the lowest 24-bit steps.",
-   "Dither turns correlated quantisation distortion into steady noise.",
-   "TPDF dither raises the noise floor by about 4.77 dB; noise shaping makes it sound quieter.",
-   "32-bit float has huge headroom inside the DAW, but any fixed-point stage still clips at 0 dBFS.",
-   "Dither once, at the last reduction in bit depth, and change nothing after it."
+   "3-2-1: three copies, two kinds of media, one off site.",
+   "RAID and sync mirror mistakes instantly; a backup must be separate in time.",
+   "Verify every copy with a checksum (MD5 or xxHash) and keep the list with the media.",
+   "Verification proves the copy matches the source, not that the source is good.",
+   "Standard WAV tops out at 4 GiB; long multitrack takes need RF64/BW64.",
+   "Keep original files and their BWF/iXML metadata untouched."
   ],
-  "level": "deeper",
-  "mistake": "Many people think 32-bit float recorders capture 1,500 dB of dynamic range. The file format can hold it, but the recording is still limited by the mic, the preamp and the converters, which together stay well below 150 dB.",
-  "sayIt": "Bit depth decides how quiet the background hiss can be, and dither is a tiny, controlled hiss we add at the very end so quiet fades stay smooth instead of gritty.",
-  "summary": "Bit depth sets how finely each sample's amplitude is measured, and so the level of the quantisation noise floor. Dither is a small, deliberate noise added before reducing bit depth so that the error becomes benign noise instead of distortion. 32-bit float stores samples as a mantissa and exponent, giving enormous headroom inside the computer, but it does not make a converter quieter.",
+  "level": "core",
+  "mistake": "Many people think a mirrored RAID or a cloud sync folder is a backup. It protects against one drive failing, but it copies deletions and corruption straight away, so you also need dated, independent copies.",
+  "sayIt": "We keep three copies of everything, in two different kinds of storage, and one of them always leaves the building, so no single accident can lose your recording.",
+  "summary": "A backup is an independent copy that survives the failure of the original. The 3-2-1 rule asks for three copies of the data, on two different kinds of storage, with one copy kept off site, and each copy should be checked against the source with a checksum.",
   "terms": [
    {
-    "def": "Least significant bit: the smallest amplitude step a given bit depth can represent.",
-    "term": "LSB"
+    "def": "Keep three copies of data on two kinds of media, with one copy off site.",
+    "term": "3-2-1 rule"
    },
    {
-    "def": "Triangular-probability noise of about ±1 LSB that makes quantisation error independent of the signal.",
-    "term": "TPDF dither"
+    "def": "A short value calculated from a file's bytes; if any byte changes, the checksum changes.",
+    "term": "Checksum"
    },
    {
-    "def": "Filtering the dither and requantisation noise so more of it falls where hearing is less sensitive.",
-    "term": "Noise shaping"
+    "def": "A very fast non-cryptographic hash widely used by media offload tools to verify copies.",
+    "term": "xxHash"
    },
    {
-    "def": "The part of a floating-point number that holds its significant digits; 24 bits of precision in 32-bit float.",
-    "term": "Mantissa"
+    "def": "Two drives holding identical data so the system survives one drive failing; not a backup.",
+    "term": "RAID 1"
    },
    {
-    "def": "Simply dropping the lower bits when reducing bit depth, which leaves signal-correlated distortion.",
-    "term": "Truncation"
+    "def": "WAV-based formats with 64-bit size fields, so files can exceed the 4 GiB WAV limit.",
+    "term": "RF64 / BW64"
+   },
+   {
+    "def": "A metadata chunk in Broadcast WAV files that stores scene, take, track names and notes.",
+    "term": "iXML"
    }
   ],
-  "title": "Bit depth, dither and 32-bit float",
-  "topic": "Digital audio"
+  "title": "Backups that survive: 3-2-1, verified copies and why RAID is not a backup",
+  "topic": "Professional practice"
  },
  "quiz": {
   "questions": [
    {
-    "level": "advanced",
-    "topic": "Acoustics",
-    "q": "Using dc ≈ 0.057·√(Q·V/RT60), what is the critical distance for a loudspeaker with Q = 4 in a 250 m³ room with an RT60 of 0.4 s?",
-    "options": [
-     "About 1.4 m",
-     "About 5.7 m",
-     "About 8.1 m",
-     "About 2.9 m"
-    ],
-    "answer": 3,
-    "explain": "Q·V/RT60 = 4 × 250 / 0.4 = 2500, √2500 = 50, and 0.057 × 50 ≈ 2.85 m. Forgetting the square root gives absurdly large answers."
-   },
-   {
-    "level": "advanced",
-    "topic": "Digital audio",
-    "q": "A synth generates a naive (non-band-limited) 5 kHz square wave at a 48 kHz sample rate. Where does its 7th harmonic appear?",
-    "options": [
-     "13 kHz",
-     "35 kHz",
-     "11 kHz",
-     "19 kHz"
-    ],
-    "answer": 0,
-    "explain": "The 7th harmonic is 35 kHz, above the 24 kHz Nyquist limit, so it folds back to 48 − 35 = 13 kHz, a non-harmonic tone. That is why good soft synths use band-limited oscillators or oversampling."
-   },
-   {
-    "level": "advanced",
-    "topic": "Delay & time",
-    "q": "A linear-phase EQ on a kick channel reports 2048 samples of latency in a 48 kHz session, but delay compensation is switched off. The kick is also in the overheads. What happens?",
-    "options": [
-     "The kick channel is about 2 ms late, which causes mild comb filtering in the low mids",
-     "The kick channel is about 4.3 ms late, which only shifts the stereo image",
-     "The kick channel is about 42.7 ms late, which is heard as a flam or slap against the overheads",
-     "Nothing, because linear-phase EQ adds no phase shift"
-    ],
-    "answer": 2,
-    "explain": "2048 / 48 000 = 0.0427 s, about 42.7 ms. That is long enough to hear as a separate hit, not just a tonal comb. 'Linear-phase' means equal delay at all frequencies, not zero delay."
-   },
-   {
-    "level": "intermediate",
-    "topic": "Digital audio",
-    "q": "Where does clock jitter actually degrade the audio signal?",
-    "options": [
-     "At the analogue-to-digital and digital-to-analogue conversion points",
-     "During every digital transfer between devices, even when no data errors occur",
-     "Only when files are copied between drives",
-     "Only in the DAW's mix engine"
-    ],
-    "answer": 0,
-    "explain": "Jitter changes when a sample is taken or reproduced, so it affects the analogue signal only at conversion. In a digital transfer, the numbers are the same as long as no errors occur."
-   },
-   {
-    "level": "intermediate",
-    "topic": "Synthesis",
-    "q": "Filter key tracking is set to 100%. You play the same patch one octave higher. What happens to the filter cutoff?",
-    "options": [
-     "It stays where it was",
-     "It rises by 6 dB",
-     "It halves",
-     "It doubles"
-    ],
-    "answer": 3,
-    "explain": "At 100% tracking the cutoff follows pitch exactly, and one octave is a doubling of frequency, so the cutoff doubles too. Keeping the cutoff fixed is what makes high notes sound dull on an untracked patch."
-   },
-   {
-    "level": "intermediate",
-    "topic": "Acoustics",
-    "q": "A long line array is heard from within its near field. Roughly how much does its level fall per doubling of distance?",
-    "options": [
-     "About 1 dB",
-     "About 3 dB",
-     "About 6 dB",
-     "About 12 dB"
-    ],
     "answer": 1,
-    "explain": "A line source spreads cylindrically, so intensity falls as 1/r, which is 3 dB per doubling. The 6 dB figure applies to point sources."
+    "explain": "Data rate is 48,000 × 3 bytes × 8 tracks = 1,152,000 bytes/s, and 4,294,967,296 ÷ 1,152,000 ≈ 3,728 s, about 62 minutes. About 31 minutes is the trap: that is where software that treats the size as signed (a 2 GB limit) would stop.",
+    "level": "advanced",
+    "options": [
+     "About 31 minutes",
+     "About 62 minutes",
+     "About 2 hours 4 minutes",
+     "About 8 hours 17 minutes"
+    ],
+    "q": "A recorder writes an 8-track polyphonic WAV at 48 kHz/24-bit. Roughly how long can a take run before the file reaches the 4 GiB limit of the WAV format's 32-bit size field?",
+    "topic": "File management"
    },
    {
-    "level": "basic",
-    "topic": "Dynamics",
-    "q": "What does a true-peak meter show that a sample-peak meter can miss?",
-    "options": [
-     "The average loudness of the programme",
-     "Peaks below the noise floor",
-     "Peaks in the reconstructed waveform that fall between samples",
-     "The level of the left channel only"
-    ],
     "answer": 2,
-    "explain": "A sample-peak meter reads only the sample values. The waveform rebuilt by a DAC can go higher between them, and true-peak metering oversamples to find those peaks."
+    "explain": "44,100 ÷ 48,000 = 441/480, and dividing both by 3 gives 147/160. That ratio is why 48 to 44.1 kHz conversion needs proper interpolation rather than simply dropping samples; 441/480 is the same value but not in lowest terms.",
+    "level": "advanced",
+    "options": [
+     "160/147",
+     "441/480",
+     "147/160",
+     "48/44.1"
+    ],
+    "q": "You convert a 48 kHz session to 44.1 kHz. What is the exact sample-rate ratio, as a fraction in lowest terms, that the converter must implement?",
+    "topic": "Digital audio"
    },
    {
-    "level": "basic",
-    "topic": "Acoustics",
-    "q": "What is the critical distance in a room?",
-    "options": [
-     "The distance at which direct and reverberant sound levels are equal",
-     "The distance at which the first room mode appears",
-     "The furthest distance at which speech is intelligible",
-     "The distance at which a mic starts to show proximity effect"
-    ],
     "answer": 0,
-    "explain": "Critical distance is defined by the balance of direct and reverberant energy. It is not a mode, intelligibility limit or proximity-effect boundary."
+    "explain": "Uncorrelated sources add by power: 80 + 10·log10(10) = 90 dB. 100 dB would assume coherent amplitude addition (20·log10), which only applies to identical, in-phase signals.",
+    "level": "advanced",
+    "options": [
+     "90 dB SPL",
+     "86 dB SPL",
+     "100 dB SPL",
+     "800 dB SPL"
+    ],
+    "q": "Ten identical, uncorrelated noise sources each produce 80 dB SPL at your position. What is the combined level?",
+    "topic": "Decibels"
    },
    {
-    "level": "basic",
-    "topic": "Gain staging",
-    "q": "In a fixed-point digital system, what is the highest level that can be stored?",
+    "answer": 3,
+    "explain": "RAID 1 protects against one drive failing, but every change, including an accidental delete or a corrupted file, is written to both drives at once. A backup needs separate, dated copies so yesterday's version survives today's mistake.",
+    "level": "intermediate",
     "options": [
-     "+4 dBFS",
-     "0 dBFS",
-     "+24 dBFS",
-     "−18 dBFS"
+     "It halves the usable capacity of the drives",
+     "It is slower than a single drive",
+     "Both drives must be the same brand",
+     "It copies deletions and corruption to both drives instantly"
     ],
+    "q": "Why is a RAID 1 mirror on its own not a backup?",
+    "topic": "File management"
+   },
+   {
     "answer": 1,
-    "explain": "dBFS is referenced to full scale, so 0 dBFS is the ceiling and all valid levels are zero or negative. −18 dBFS is a common alignment level, not a limit."
+    "explain": "Matching checksums prove the copy is bit-identical to the source as read. They say nothing about whether the recording itself is good, or whether the card is healthy, so you still listen and keep a second copy before formatting.",
+    "level": "intermediate",
+    "options": [
+     "The recording has no clipping or dropouts",
+     "The destination file is bit-identical to the source as it was read",
+     "The file will open in every DAW",
+     "The source card is healthy and safe to format again"
+    ],
+    "q": "After an offload, the source and destination checksums match. What does that prove?",
+    "topic": "File management"
+   },
+   {
+    "answer": 2,
+    "explain": "A quarter note at 120 BPM is 60,000 ÷ 120 = 500 ms, an eighth is 250 ms, and a dotted eighth is 1.5 × 250 = 375 ms. 333 ms would be a quarter-note triplet.",
+    "level": "intermediate",
+    "options": [
+     "250 ms",
+     "333 ms",
+     "375 ms",
+     "500 ms"
+    ],
+    "q": "At 120 BPM, what is the delay time of a dotted eighth note?",
+    "topic": "Delay"
+   },
+   {
+    "answer": 0,
+    "explain": "3-2-1 means three copies of the data (including the working copy), on at least two different kinds of storage, with at least one kept in another location so a single theft, fire or flood cannot destroy them all.",
+    "level": "basic",
+    "options": [
+     "Three copies, on two kinds of media, with one off site",
+     "Three drives, two in RAID, one spare",
+     "Three daily backups, two weekly, one monthly",
+     "Three cloud services, two local drives, one tape"
+    ],
+    "q": "What does the 3-2-1 backup rule ask for?",
+    "topic": "File management"
+   },
+   {
+    "answer": 3,
+    "explain": "Sustain is a level, not a time: after attack and decay, the envelope holds at the sustain level until the key is released. Attack, decay and release are all times.",
+    "level": "basic",
+    "options": [
+     "Attack",
+     "Decay",
+     "Release",
+     "Sustain"
+    ],
+    "q": "On an ADSR envelope, which stage sets the level that holds for as long as a key stays pressed?",
+    "topic": "Synthesis"
+   },
+   {
+    "answer": 1,
+    "explain": "Dialogue editors use room tone to fill gaps and smooth cuts between takes, so the background stays continuous. Without it, edits show up as sudden drops into silence or changes in the background.",
+    "level": "basic",
+    "options": [
+     "To calibrate the recorder's meters",
+     "To fill gaps in edited dialogue with matching background",
+     "To measure the room's RT60 for the mix",
+     "To check that timecode is running"
+    ],
+    "q": "Why does a location sound mixer record 30–60 seconds of room tone at each set-up?",
+    "topic": "Post workflow"
    }
   ]
  }

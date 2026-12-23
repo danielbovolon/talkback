@@ -1,320 +1,265 @@
 {
- "period": "day",
- "key": "2026-11-03",
- "label": "Tue 3 Nov 2026",
- "range": "1 Nov – 3 Nov 2026",
- "generated": "2026-11-03T11:59:03+01:00",
- "auto": true,
- "headline": "Today's sound headlines",
- "lead": "30 new stories from 17 sound and audio news sources over the last 48 hours, including Sound On Sound, Production Expert, ProSoundWeb, FOH, TV Technology and 12 more. This edition is assembled automatically from the outlets' own feeds: titles and summaries are theirs, sorted into sections. Open a story for the full article.",
+ "craft": {
+  "body": "KLANG making its IEM safety limiter default-on is a reminder that the worst hearing damage on a show often comes from one moment, not a long night: a hot-plugged cable, a mis-patched talkback or a feedback spike sent into sealed earpieces. Every in-ear and headphone feed you control should end in a brickwall limiter set below the level that could hurt, whether that is on a personal mixer, a console output or a talkback path.\n\nSet it by measurement, not by feel: play a full-scale tone through the chain at a safe level, read the output, and set the ceiling so a full-scale burst cannot exceed it. Write the setting into your show file and check it at line check, because a limiter nobody verified is only a hope.",
+  "title": "Put a limiter on every ear you feed"
+ },
+ "generated": "2026-11-03T07:20:00+01:00",
+ "headline": "Safer ears, faster spotting",
  "items": [
   {
-   "cat": "plugins",
-   "signal": 2,
-   "auto": true,
-   "date": "2026-11-03",
-   "title": "ARA Plugins In 2026 - What’s Available And Why You Should Care",
-   "take": "Since its beginnings in the early 2010s, ARA has since become the plugin format to be reckoned with. With an ever expanding pool of processors that can access the tech, here we roundup not only what’s out there, but also what ARA-enabled magic means for you and your timeline.",
-   "source": "Production Expert",
-   "url": "https://www.production-expert.com/production-expert-1/ara-plugins-in-2026-whats-available-and-why-you-should-care"
-  },
-  {
-   "cat": "gear",
-   "signal": 2,
-   "auto": true,
-   "date": "2026-11-03",
-   "title": "Myburgh launch the M28",
-   "take": "Said to be the ideal choice for engineers in search of a mic with a sound of its own rather than a remake of a classic design, the M28 centres around a German-made CK12 capsule, but is said to offer a distinctive sound to your usual C12-inspired designs.",
-   "source": "Sound On Sound",
-   "url": "https://www.soundonsound.com/news/myburgh-launch-m28"
-  },
-  {
    "cat": "live",
-   "signal": 2,
-   "auto": true,
    "date": "2026-11-02",
-   "title": "NEXO & Yamaha Team Up On Unique Sonic Upgrade At St. Frances Cabrini Catholic Church In Colorado",
-   "take": "Integration firm AcousTech outfits sanctuary in Littleton known for its reverberant acoustics and wraparound seating with a new system incorporating M620, P12+, M1012 and M1025 loudspeakers working with a DM7 mixing console.",
+   "deep": "Until now, reverb in a KLANG monitor rig meant sending effects returns from the console and spending desk outputs on them. Running reverb inside the KLANG processors lets each musician hear their own amount without the monitor engineer building separate effects for each mix. Saved shows open with reverb off, so nothing changes on an existing show until someone turns it up.\n\nThe safety limiter is the part with the most consequence. A dropped cable, a hot patch or a feedback spike can push a full-scale transient into a performer's ears, and in sealed IEMs nothing else softens it. Having the limiter on by default means a rig is protected even if nobody remembered to set one.\n\nThe failover closes a gap where a console engine switch left the immersive mixes behind. Without a DiGiCo desk, one Action Button in KLANG:app does the same. It is a public preview now and becomes the official release, replacing 6.0, by the end of November.",
+   "free": true,
+   "signal": 3,
    "source": "ProSoundWeb",
-   "url": "https://www.prosoundweb.com/nexo-yamaha-team-up-on-unique-sonic-upgrade-at-st-frances-cabrini-catholic-church-in-colorado/?utm_source=rss&utm_medium=rss&utm_campaign=nexo-yamaha-team-up-on-unique-sonic-upgrade-at-st-frances-cabrini-catholic-church-in-colorado"
-  },
-  {
-   "cat": "software",
-   "signal": 2,
-   "auto": true,
-   "date": "2026-11-03",
-   "title": "Mixxx could unlock free and open standalone DJing — but, like, stable",
-   "take": "Daniel Schürmann of the long-running libre/free DJ software project Mixxx has a compelling proposal for uniting efforts to develop their DJ software on embedded hardware, from emerging cheap \"open\" hardware to DIY projects.",
-   "source": "CDM",
-   "url": "https://cdm.link/mixxx-could-unlock-free-and-open-standalone-djing/",
-   "free": true
-  },
-  {
-   "cat": "software",
-   "signal": 2,
-   "auto": true,
-   "date": "2026-11-03",
-   "title": "Steven Slate Audio VSX Horizon One: A Major Update for the Flexible VSX Ecosystem",
-   "take": "The Steven Slate Audio VSX Horizon One expands the popular VSX headphone range, alongside the release of MSX for AirPods Pro and VSX 8.0.",
-   "source": "Gearnews",
-   "url": "https://www.gearnews.com/steven-slate-audio-vsx-horizon-one-studio/"
-  },
-  {
-   "cat": "live",
-   "signal": 2,
-   "auto": true,
-   "date": "2026-11-03",
-   "title": "‘Combat Audio:’ Inside Dude Perfect’s Live Mix",
-   "take": "Go behind the live mix of Dude Perfect’s Squad Games tour with FOH engineer Jeff Sandstrom. With no script, no rehearsal, and headset mics in front of the PA all night, see why Jeff calls the gig “Combat Audio” - and why he relies on Waves LV1 Classic to keep up with the action.",
-   "source": "FOH",
-   "url": "https://fohonline.com/fohtv/combat-audio-inside-dude-perfects-live-mix/"
-  },
-  {
-   "cat": "instruments",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-11-03",
-   "title": "LOVE Synthesizers Ships First Love : Revolutionary interface, portability, and integrated feature set in a compact affordable design",
-   "take": "LOVE Synthesizers has announcesd the official launch of FIRST LOVE , the company's s...",
-   "source": "Sonicstate",
-   "url": "https://sonicstate.com/news/2026/11/03/love-synthesizers-launches-first-love-synthesizer/"
+   "take": "KLANG's free OS update adds a reverb send on every channel of every personal mix, with Room, Hall, Cathedral and Plate types, each with time, return level and 4-band EQ. KLANG:kontroller gets a safety limiter that is on by default to catch full-scale bursts, plus an ambience ducker for audience mics. In a redundant DiGiCo system, a macro or the desk's engine switch moves every musician to a backup KLANG processor with their mix intact.",
+   "title": "KLANG KOS 6.1 adds a default-on IEM safety limiter, per-mix reverb and DiGiCo failover",
+   "todo": "If you mix monitors on KLANG, load the 6.1 preview on a rehearsal rig and test the limiter with a deliberate hot burst at low level before you trust it on a show.",
+   "url": "https://www.prosoundweb.com/new-klang-kos-6-1-update-adds-reverb-to-every-mix/"
   },
   {
    "cat": "post",
-   "signal": 1,
-   "auto": true,
    "date": "2026-11-02",
-   "title": "Nugen Audio Unveils VisLM 3 Loudness Metering",
-   "take": "VisLM 3 combines precise loudness measurement with detailed historical analysis",
-   "source": "TV Technology",
-   "url": "https://www.tvtechnology.com/production/nugen-audio-unveils-vislm-3-loudness-metering"
+   "deep": "Krotos built its name on performable presets, such as footsteps and whooshes played from a controller. Version 3.0 turns the same app into a conventional SFX browser as well: one search returns both playable presets and raw recordings, with a waveform and playhead for auditioning, and pitch and volume changes carry into the file that lands in the session. Krotos lists over 33,000 sounds in Studio and over 98,000 in Max, all described as real, royalty-free recordings.\n\nSending straight to the edit cursor is what makes this matter for picture work. Spotting effects is mostly search, audition, drag and nudge, and cutting the drag-and-drop step from a separate browser saves time on every cue. Resolve support helps editors working in Fairlight.\n\nThe limits: you cannot add your own libraries to the Sounds tab yet, so it does not replace Soundminer or BaseHead as a main library tool. It also includes AI ambience and image-to-preset generators, which are worth checking against your clients' AI clauses before use.",
+   "signal": 3,
+   "source": "Production Expert",
+   "take": "Krotos Studio 3.0 adds a Sounds tab that exposes its library as individual WAV files, searched together with presets across more than 300 subcategories. Pressing S places the auditioned sound at the Pro Tools edit cursor, mono tracks included, and DaVinci Resolve is now in the Send menu. It is a free update for subscribers; Studio is €9.99 a month billed yearly.",
+   "title": "Krotos Studio 3.0 searches single sounds and sends them to the Pro Tools cursor",
+   "todo": "If you subscribe, time one reel of SFX spotting with Send-to-cursor against your usual browser before deciding whether it earns a place in your workflow.",
+   "url": "https://www.production-expert.com/production-expert-1/krotos-studio-30-adds-unified-sound-search-and-send-to-pro-tools-cursor"
   },
   {
    "cat": "ai",
-   "signal": 1,
-   "auto": true,
    "date": "2026-11-02",
-   "title": "Oticon Reveal Now Available on VA Contract, Bringing Dual AI Technology to Veterans",
-   "take": "Oticon’s Reveal hearing aid, powered by a Dual AI system that simultaneously processes speech and contextual sounds, is now available on the Department of Veterans Affairs contract.",
-   "source": "Hearing Review",
-   "url": "https://hearingreview.com/hearing-products/hearing-aids/oticon-reveal-now-available-on-va-contract-bringing-dual-ai-technology-to-veterans"
-  },
-  {
-   "cat": "plugins",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-11-02",
-   "title": "BangZilla releases Wave Theory, a MIDI plugin that turns waveforms into melodies",
-   "take": "BangZilla has released Wave Theory, a MIDI sequencer that turns the shape of a waveform into melodies for your software and hardware instruments. Created with UK instrument makers Boxed Ear, Wave Theory costs $59 / €49 / £49.",
-   "source": "Bedroom Producers Blog",
-   "url": "https://bedroomproducersblog.com/2026/11/02/bangzilla-wave-theory/"
-  },
-  {
-   "cat": "live",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-11-02",
-   "title": "DROIDS: How a Lucasfilm team invented the DAW – go behind Matteo Milani’s new book (and get it for free!)",
-   "take": "Matteo Milani takes you behind his new book + shares stories behind synthesized arrows for Indiana Jones, washing-machine-sized hard disks - and how Hollywood reacted to seeing sound for the first time:",
-   "source": "A Sound Effect",
-   "url": "https://www.asoundeffect.com/droids-book/",
-   "free": true
-  },
-  {
-   "cat": "live",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-11-03",
-   "title": "“If I can’t hear it in my head, I can’t play it”: Brian May on his thoughtful, noodle-free guitar style",
-   "take": "Plus he puts the record straight on future Queen touring",
-   "source": "MusicRadar",
-   "url": "https://www.musicradar.com/artists/guitarists/the-guitar-is-a-voice-and-if-you-dont-know-what-youre-gonna-say-its-pointless-opening-your-mouth-brian-may-on-his-thoughtful-noodle-free-guitar-style",
-   "free": true
-  },
-  {
-   "cat": "post",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-11-03",
-   "title": "OFFBIT M1 Announced – E-Paper Display for Lens Charts, Crew Lists and Notes, Three-Week Battery",
-   "take": "Barcelona-based startup OFFBIT has announced the M1, a small e-paper display for the camera department that replaces the paper lens chart on the camera body. It also holds the crew list, notes and a gallery of custom images, and everything is set up in a free iOS app.",
-   "source": "CineD",
-   "url": "https://www.cined.com/offbit-m1-announced-e-paper-display-for-lens-charts-crew-lists-and-notes-three-week-battery/"
-  },
-  {
-   "cat": "industry",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-11-03",
-   "title": "Timbaland Sues Former Managers Alleging $15 Million Fraud Scheme",
-   "take": "Timbaland files a $15 million lawsuit against his former managers, alleging fraud, breach of fiduciary duty, and civil theft, among other claims.",
+   "deep": "Most AI music litigation so far has come from rights holders suing AI companies, such as the label cases against Suno and Udio. This is different: a shareholder argues that the board failed the company by allowing training on unlicensed recordings, and asks for restitution and governance reforms. The complaint also alleges Google took works from YouTube without consent, weakening Content ID. These are allegations; Google had not responded when the story ran.\n\nWhy it matters to engineers: recordings you made or mixed may sit in these training sets, and pressure from inside the companies tends to push them toward licensing deals faster than outside lawsuits alone. Licensing deals bring metadata and attribution demands, which is where accurate credits for engineers and performers start to carry money.\n\nIt also signals that AI training risk is now a board-level issue at the largest platform for music video, which may change what YouTube allows and how it treats uploaded audio.",
+   "signal": 3,
    "source": "Digital Music News",
-   "url": "https://www.digitalmusicnews.com/2026/11/02/timbaland-lawsuit-former-managers/"
+   "take": "Alphabet investor Phil Rosen has filed a stockholder derivative complaint, of nearly 80 pages, in an Illinois federal court against Alphabet's directors and officers, including CFO Anat Ashkenazi. It alleges Google trained Lyria, Lyria 2, Lyria 3, Mulan and MusicLM on millions of recordings, compositions and lyrics without permission, and that this exposes the company to large copyright liability. Claims include breach of fiduciary duty, unjust enrichment and Exchange Act violations.",
+   "title": "Alphabet shareholder sues the board over AI music training on recordings",
+   "todo": "Keep your credits and session metadata complete on every release you work on; any future AI licensing payout will start from that data.",
+   "url": "https://www.digitalmusicnews.com/2026/11/02/alphabet-shareholder-lawsuit-ai-training/"
   },
   {
-   "cat": "instruments",
-   "signal": 1,
-   "auto": true,
+   "cat": "gear",
    "date": "2026-11-02",
-   "title": "MONAD turns the Maschine MK3 MIDI controller into an 8-part sampling groovebox",
-   "take": "MONAD is a personal project by Shift Sync that turns the Maschine MK3 MIDI controller into an 8-part sampling groovebox with multiple engines. Over the past few weeks, many music tech products have been turned [...]",
-   "source": "Synth Anatomy",
-   "url": "https://synthanatomy.com/2026/11/monad-turns-the-maschine-mk3-midi-controller-into-an-8-part-sampling-groovebox.html"
+   "deep": "Body-pack recorders are the safety net under radio mics: a lav recorded on the actor keeps going when RF drops out. The PR-2ii's main improvements for set work are weather sealing to IP54, a working range of −20 to 60 °C, and timecode in several forms: wireless sync with Deity's TC-1, TC-SL1, THEOS and PR-4, LTC out on the 3.5 mm jack and timecode over USB-C. Deity quotes drift of one frame per 48 hours.\n\nThe quoted specs include dynamic range of at least 124 dB, EIN of −117 dBV, a 75 or 150 Hz low-cut and a soft limiter, plus Bluetooth app control with a stated range over 40 m. These come from a third-party write-up, not Deity's own release, so check the manufacturer sheet before buying.\n\nAt this price you can put one on every principal as backup, which changes how much risk you accept on difficult RF days.",
+   "signal": 2,
+   "source": "LensVid",
+   "take": "Deity's updated pocket recorder weighs 55 g without batteries and runs more than 20 hours on two AA cells. It records 32-bit float dual-ADC mono or 24-bit stereo at 48 kHz to microSD up to 1 TB, with gain presets for common lavs such as the DPA 4060 and Sennheiser MKE 2. B&H lists a kit with a lavalier at $259; Deity gives no price.",
+   "title": "Deity PR-2ii: a 55 g, 32-bit float body-pack recorder with timecode and IP54",
+   "todo": "Before relying on any pocket recorder for sync, jam it, leave it running for a full shooting day and check the drift against your master clock.",
+   "url": "https://lensvid.com/gear/deity-pr-2ii-is-a-55-g-pocket-recorder-with-32-bit-float-20-hour-battery-and-ip54-bh-lists-a-lavalier-kit-at-259/"
+  },
+  {
+   "cat": "live",
+   "date": "2026-11-02",
+   "deep": "The Royal Albert Hall is one of the hardest rooms in the world to cover: a 5,272-capacity oval with a long, uneven reverberation and a Grade I listing that limits where anything can hang. The upgrade keeps most of the 2018 positions but moves to cardioid boxes, whose pattern control at low and mid frequencies keeps more energy off the stage and walls and so reduces the reverberant build-up the room is known for.\n\nThe bigger change for visiting engineers is that Soundscape object-based processing is now part of the house rig, with redundancy. Productions that wanted immersive or source-oriented reinforcement previously had to bring extra kit. Fills and delays were also renewed, with CCL circle delays and 42S front-fills replacing older columns.\n\nIf you mix there, the house system now supports object-based panning as standard, which changes how you would plan a show for that room.",
+   "signal": 2,
+   "source": "MONDO-DR",
+   "take": "The hall's house system now has more than 140 new d&b elements: 12-deep KSL main hangs, XSL for out-fills, choir and two new central Soundscape hangs, SL-SUBs flown centrally and XSL-SUBs on the ground. Soundscape processing grows from two DS100 units to three DS110s, one for redundancy. Steve Jones of d&b designed both this and the 2018 system.",
+   "title": "Royal Albert Hall upgrades to d&b cardioid arrays and three Soundscape processors",
+   "url": "https://www.mondodr.com/db-audiotechnik-install-latest-cardioid-technology-in-royal-albert-hall-audio-upgrade/"
   },
   {
    "cat": "industry",
-   "signal": 1,
-   "auto": true,
    "date": "2026-11-02",
-   "title": "FTC and four states demand jury trial in BOTS Act lawsuit against Live Nation and Ticketmaster",
-   "take": "The US Federal Trade Commission and four states have demanded a jury trial in their lawsuit against Live Nation and its ticketing subsidiary, Ticketmaster.",
-   "source": "Music Business Worldwide",
-   "url": "https://www.musicbusinessworldwide.com/ftc-and-four-states-demand-jury-trial-in-bots-act-lawsuit-against-live-nation-and-ticketmaster/"
-  },
-  {
-   "cat": "instruments",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-11-02",
-   "title": "Behringer Teases $200 Polykeys 61 MIDI Controller With Polyphonic Aftertouch",
-   "take": "The POLYKEYS 61 will offer 61 mini keys with polyphonic aftertouch, plus a ribbon controller.… Read More Behringer Teases $200 Polykeys 61 MIDI Controller With Polyphonic Aftertouch",
-   "source": "Synthtopia",
-   "url": "https://www.synthtopia.com/content/2026/11/02/behringer-teases-200-polykeys-61-midi-controller-with-polyphonic-aftertouch/"
-  },
-  {
-   "cat": "gear",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-11-02",
-   "title": "Blox Rack from Pine DSP",
-   "take": "Pine DSP’s latest offering brings together a set of six virtual processors, houses them in a 500-series-style layout and complements them with a detailed horizontal editing panel.",
-   "source": "Sound On Sound",
-   "url": "https://www.soundonsound.com/news/blox-rack-pine-dsp"
+   "deep": "Moving the US convention to Nashville puts it in a city full of working studios and touring crews rather than in a general tech hub, and a second year at the same venue suggests the move is settled. Mix's report describes good attendance for a mid-sized show.\n\nFor European engineers the products matter more than the venue. Neumann's updated KH 310 II is the main monitor refresh in the list, and Hyperport shipping means DiGiCo users can run native plugins from Fourier hardware on live desks now rather than on promise. Detailed specs and prices for the SSL Odyssey were not in the wrap.",
+   "signal": 2,
+   "source": "Mix",
+   "take": "The first North American AES convention outside New York or California ran 30 Oct to 1 Nov at the Gaylord Opryland, and the 2027 show is set there for 28–30 October. On the floor: SSL's new flagship Odyssey console, the Harrison Flex-10 USB/ADAT interface (10 in, 12 out, 32-bit/192 kHz), Neumann's KH 310 II and KH 350 monitors and M 50 V reissue, and Fourier Audio's Hyperport now shipping.",
+   "title": "AES Show Nashville wraps; next year returns to the same venue",
+   "url": "https://www.mixonline.com/news/seen-on-the-scene-aes-nashville-2026-part-1"
   },
   {
    "cat": "plugins",
-   "signal": 1,
-   "auto": true,
    "date": "2026-11-02",
-   "title": "How Bogren A-Class Vocal Recreates Type-A Vocal Sheen",
-   "take": "Hoping to summon the elixir of noise-reduction hardware used with a twist, Bogren’s latest foray into the world of plugin effects for any instrument promises big studio sheen for voices and more. Here we strap A-Class Vocal across our tracks to see if its aeriated signature can deliver.",
-   "source": "Production Expert",
-   "url": "https://www.production-expert.com/production-expert-1/how-bogren-a-class-vocal-recreates-type-a-vocal-sheen"
+   "deep": "Free console-style EQs are common, but few come from an established developer with AAX support and a licensing model that works on a post rig. The cut-down design is deliberate: the paid ClassicQ and ClassicQex add preamp and transformer emulations, while the Lite version keeps the broad, musical curves that make this style of EQ fast to use on dialogue and music.\n\nThe 20–400 Hz high-pass reaches high enough to clean up lav rumble and room boom on dialogue before a more surgical tool. Treat the saturation as a colour choice to switch on deliberately rather than leave on.",
+   "free": true,
+   "signal": 2,
+   "source": "Bedroom Producers Blog",
+   "take": "PSP Audioware's free ClassicQlite is a three-band EQ modelled on early Neve console EQs, with low and high shelves, a sweepable mid and a 20–400 Hz high-pass, plus optional saturation. It runs as VST, VST3, AU and AAX on Windows 10/11 and macOS 10.14 or later, Intel and Apple Silicon. It needs free PSP and iLok accounts, without a dongle, and allows three activations.",
+   "title": "Free: PSP ClassicQlite, a three-band British console EQ with AAX",
+   "url": "https://bedroomproducersblog.com/2026/11/02/psp-audioware-releases-classicqlite-a-free-british-style-eq-plugin/"
   },
   {
-   "cat": "software",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-11-02",
-   "title": "New KLANG KOS 6.1 Update Adds Reverb To Every Mix",
-   "take": "Latest operating system and KLANG:app update also adds a safety limiter and an ambience ducker to KLANG:kontroller.",
-   "source": "ProSoundWeb",
-   "url": "https://www.prosoundweb.com/new-klang-kos-6-1-update-adds-reverb-to-every-mix/?utm_source=rss&utm_medium=rss&utm_campaign=new-klang-kos-6-1-update-adds-reverb-to-every-mix"
-  },
-  {
-   "cat": "gear",
-   "signal": 1,
-   "auto": true,
+   "cat": "speakers",
    "date": "2026-11-03",
-   "title": "Who Said We Need All This Outboard Gear?",
-   "take": "Danny Abelson chats with Dave Natale about the nuanced benefits of outboard gear, and the risks of going overboard with it.",
-   "source": "FOH",
-   "url": "https://fohonline.com/blogs/tip-of-the-week/who-said-we-need-all-this-outboard-gear-2/"
+   "deep": "VSX is one of the most common headphone systems that simulate studio rooms and speakers, and new headphone hardware matters because the simulation is tuned to a specific transducer. The specs here come from a US retailer, Alto Music, which lists both editions as on order; Sonic State's piece gave none, so treat them as provisional.\n\nMSX is the more interesting idea for working engineers: checking how a mix might sound on monitors when all you carry is AirPods Pro. How well modelling can work through a consumer earbud with its own processing is unproven, so treat it as a rough check on the go, not a replacement for a calibrated room.",
+   "signal": 2,
+   "source": "Sonic State",
+   "take": "Steven Slate Audio launched three products: Horizon One closed-back headphones, VSX 8.0 modelling software with a new ROOM mode, and MSX, which brings its speaker modelling to Apple AirPods Pro. Retailer listings give Horizon One as a 50 mm dynamic driver, 32 Ω, at $399 with VSX Essentials or $599 with VSX Platinum. Existing VSX owners get loyalty upgrades.",
+   "title": "Steven Slate's VSX Horizon One headphones, VSX 8.0 room mode and VSX modelling on AirPods Pro",
+   "url": "https://sonicstate.com/news/2026/11/03/three-new-steven-slate-products/"
+  },
+  {
+   "cat": "craft",
+   "date": "2026-11-02",
+   "deep": "Plugin catalogues are filling with tools from developers who did not exist a year ago, some built largely with AI assistants. Many are fine, but a session that will be reopened in five years for a recall or a re-version depends on every plugin still loading. KVR's recent decision to vet new developers before featuring them points to the same concern.\n\nThe practical risks for post and mixing are sessions that will not reopen, CPU spikes that only show at full track count, and licences that die with the company. A trial on a real session, with automation and at your usual buffer size, reveals more than a demo loop.",
+   "signal": 2,
+   "source": "Production Expert",
+   "take": "With AI coding tools lowering the bar to release a plugin, Production Expert suggests five checks: the developer's track record of earlier products, how the licence protects you if they fold, how the plugin behaves at full session scale on your own material, the real changelog, and how they handle support and refunds. The advice applies to any small developer.",
+   "title": "Five checks before trusting a plugin from an unknown or 'vibe-coded' developer",
+   "todo": "Print or render stems of anything processed by a young plugin before archiving a project, so a recall never depends on that plugin loading.",
+   "url": "https://www.production-expert.com/production-expert-1/should-you-trust-vibe-coded-audio-plugins-5-checks-to-run"
+  },
+  {
+   "cat": "industry",
+   "date": "2026-11-02",
+   "deep": "Neighbouring rights pay performers, including session musicians, whenever their recordings are broadcast or played in public. The money only reaches the right people if each recording carries correct performer credits. This case puts the data on trial: both sides accuse the other of wrong or missing credits, with examples such as performers listed on tracks they did not play.\n\nNone of this is decided yet. The lesson for anyone who plays, sings or records on sessions is that credits filed at release are what payments are calculated from years later. In Italy, performer rights run through societies such as Nuovo IMAIE, and the same principle applies.",
+   "signal": 2,
+   "source": "CMU",
+   "take": "Irish performer society RAAP is in the High Court against label society PPI over deductions from the performers' half of broadcast and public-performance income since 2013, including admin fees and a 15% 'dubbing' deduction. RAAP also objects to PPI using the UK's PPL to pay Irish performers, saying its database missed acts such as The Chieftains. PPI says RAAP's own data had obvious errors. The trial is expected to run about eight weeks.",
+   "title": "Irish trial between performer and label societies turns on bad performer data",
+   "todo": "If you perform on sessions, check that your credits are registered with your performer society for each release.",
+   "url": "https://completemusicupdate.com/abbas-agnetha-didnt-really-sing-backing-vocals-for-daniel-odonnell-irish-collecting-societies-face-off-in-court-over-dodgy-data-and-disputed-deductions/"
   },
   {
    "cat": "instruments",
-   "signal": 1,
-   "auto": true,
    "date": "2026-11-03",
-   "title": "Peterson Launches StroboStomp EVH : Tune just like Eddie - sweetened tunings mirror the songs on the 1978 debut album",
-   "take": "Peterson has launched StroboStomp EVH , a new version of their stompbox tuner dedica...",
-   "source": "Sonicstate",
-   "url": "https://sonicstate.com/news/2026/11/03/peterson-launches-strobostomp-evh/"
+   "deep": "Streaming from the card removes the main limit that made the Tracker a short-sample device; long field recordings and stems can now sit alongside sequenced parts in a portable box. Publishing the source lets the community add engines and effects, following a wider trend of manufacturers opening firmware this autumn.\n\nSonic State does not name a licence, so check the GitHub repository before treating it as open source in the strict sense.",
+   "free": true,
+   "signal": 2,
+   "source": "Sonic State",
+   "take": "Polyend's Tracker Community Edition 1.0 is a free firmware with its source on GitHub, for the original Tracker, Tracker+ and Tracker Mini. Tracks can now stream long stems, loops and field recordings from microSD, and it adds chance conditions, Sample Editor plugins, dev kits for new effects and engines, tighter MIDI clock and a recovery system against bad builds.",
+   "title": "Polyend publishes Tracker firmware source as a free Community Edition",
+   "url": "https://sonicstate.com/news/2026/11/03/huge-polyend-tracker-update/"
   },
   {
-   "cat": "games",
-   "signal": 1,
-   "auto": true,
+   "cat": "plugins",
    "date": "2026-11-02",
-   "title": "CBS Stations Brings AR/VR Coverage to Midterms",
-   "take": "Group is believed to be the first to deploy AR/VR news studios at all of its stations",
-   "source": "TV Technology",
-   "url": "https://www.tvtechnology.com/production/virtual-production/cbs-stations-brings-ar-vr-coverage-to-midterms"
+   "free": true,
+   "signal": 1,
+   "source": "KVR Audio",
+   "take": "Big Man Labs' free limiter for Windows, macOS and Linux gets faster release in its Loud, Clean and Smooth modes, a more accurate LUFS meter, and a Gain Match that now works with the window closed and no longer writes automation. Changing lookahead no longer clicks.",
+   "title": "Big Max Zero 1.3, a free limiter, gets a more accurate LUFS meter",
+   "url": "https://www.kvraudio.com/news/big-man-labs-updates-big-max-zero-to-v1-3-0-69570"
+  },
+  {
+   "cat": "industry",
+   "date": "2026-11-02",
+   "free": true,
+   "signal": 1,
+   "source": "A Sound Effect",
+   "take": "'DROIDS' tells the story of SoundDroid, the digital audio workstation a Lucasfilm team led by Andy Moorer built in the early 1980s, shown at SMPTE in 1985 but never sold. It is free as PDF and ePub in English, Italian and Spanish under a Creative Commons licence, with a foreword by Gary Rydstrom and chapters by members of the original team.",
+   "title": "Free book: Italian sound designer Matteo Milani on how Lucasfilm invented the DAW",
+   "url": "https://www.asoundeffect.com/droids-book/"
+  },
+  {
+   "cat": "plugins",
+   "date": "2026-11-01",
+   "signal": 1,
+   "source": "KVR Audio",
+   "take": "Sirax combines glue, smoothing, dynamics, a 10-band EQ, stereo, colour, clipper, limiter and a 'PumpUp' stage; the first seven can be reordered. The limiter has true-peak safeguards, and there is correlation metering and reference matching. It costs $49 at launch ($99 regular) in VST3, AU, AAX, LV2 and CLAP across Windows, macOS and Linux.",
+   "title": "Aurora DSP Sirax: a nine-stage mastering chain that also runs on Linux",
+   "url": "https://www.kvraudio.com/news/aurora-dsp-releases-sirax-mastering-suite-vst3-au-aax-lv2-and-clap-69555"
+  },
+  {
+   "cat": "plugins",
+   "date": "2026-10-31",
+   "free": true,
+   "signal": 1,
+   "source": "Synth Anatomy",
+   "take": "Airwindows Consolidated, Chris Johnson's library of more than 500 effects gathered into one plugin, is now on iOS as a standalone app and AUv3 plugin. It is MIT-licensed and free on the App Store, which makes it a full processing toolkit for an iPad-based field or location rig.",
+   "title": "Free and open source: 500+ Airwindows effects on iPhone and iPad",
+   "url": "https://synthanatomy.com/2026/10/airwindows-consolidated-by-sveinbjorn-palsson-brings-500-audio-effects-to-ios-as-a-free-app.html"
   },
   {
    "cat": "hearing",
+   "date": "2026-11-03",
    "signal": 1,
-   "auto": true,
-   "date": "2026-11-02",
-   "title": "Signia Pure C&G MaX AI Hearing Aid Platform Now Available to Veterans Through VA, DoD, and IHS",
-   "take": "Signia’s AI-powered Pure Charge&Go MaX hearing aid platform and Active Mini IX are now accessible to veterans and active-duty personnel through the VA, DoD, and Indian Health Service.",
-   "source": "Hearing Review",
-   "url": "https://hearingreview.com/hearing-products/hearing-aids/signia-pure-cg-max-ai-hearing-aid-platform-now-available-to-veterans-through-va-dod-and-ihs"
+   "source": "Hearing Health Foundation",
+   "take": "Captitles, a Prague company, describes a system that matches what stage microphones pick up to the script to advance captions automatically, with manual override. Translated lines can be voiced by a different AI voice per character, sent to headphones or Bluetooth hearing aids. Accessibility systems like this take a feed from the show mics, so theatre engineers need to plan a clean send for them.",
+   "title": "Theatre captions driven by the stage mics, with AI voices for translation",
+   "url": "https://hearinghealthfoundation.org/blogs/making-captions-an-ordinary-part-of-going-to-the-theater"
   },
   {
-   "cat": "instruments",
-   "signal": 1,
-   "auto": true,
+   "cat": "science",
    "date": "2026-11-02",
-   "title": "The Best Pocket Synths: 5 Ways to Get Creative on the Go",
-   "take": "Ever get a creative itch for synths in situations where a mobile app simply won't do? Let's check out some of the best pocket synths!",
-   "source": "Gearnews",
-   "url": "https://www.gearnews.com/best-pocket-synths/"
-  },
-  {
-   "cat": "post",
    "signal": 1,
-   "auto": true,
-   "date": "2026-11-02",
-   "title": "12 great new sound effects libraries: Cinematic explosions, barking dogs, Roman ambiences, jungles of Laos & more",
-   "take": "Explore 12 new sound effects libraries, including cinematic explosions, dogs barking across a Spanish valley, Roman ambiences, the jungles of Laos, and more.",
-   "source": "A Sound Effect",
-   "url": "https://www.asoundeffect.com/12-new-sound-effects-libraries-explosions-dog-barks/"
-  },
-  {
-   "cat": "plugins",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-11-02",
-   "title": "PSP Audioware releases ClassicQlite, a FREE British-style EQ plugin",
-   "take": "PSP Audioware has released PSP ClassicQlite, a free British-style equalizer plugin for macOS and Windows, inspired by classic console designs, including early Neve EQs.",
-   "source": "Bedroom Producers Blog",
-   "url": "https://bedroomproducersblog.com/2026/11/02/psp-audioware-releases-classicqlite-a-free-british-style-eq-plugin/",
-   "free": true
-  },
-  {
-   "cat": "software",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-11-01",
-   "title": "The techno originator, Juan Atkins, has died at 64",
-   "take": "It's a loss that's beyond words. Juan Atkins, who coined the term \"techno\" and is often called \"the originator,\" has died at 64. My deepest condolences to friends, family, and so many people I know who worked with and were inspired by this singular human being.",
-   "source": "CDM",
-   "url": "https://cdm.link/the-techno-originator-juan-atkins-has-died-at-64/"
+   "source": "Journal of the Acoustical Society of America",
+   "take": "The November JASA patent reviews cover a Samsung patent for automatic loudspeaker directivity, which the reviewer calls impractical because the gradient method works over less than two octaves, plus an LG Display flat piezo speaker and an xMEMS two-cavity micro-speaker housing for hearing aids. Two dubbing patents, from Vidubly and ByteDance, describe AI dubbing that keeps the voice's identity, emotion, timing and its level against the background.",
+   "title": "JASA patent reviews: sceptical reads on new speaker ideas and AI dubbing",
+   "url": "https://pubs.aip.org/asa/jasa/article/160/5/3639/3407857/REVIEWS-OF-ACOUSTICAL-PATENTS"
   },
   {
    "cat": "industry",
-   "signal": 1,
-   "auto": true,
    "date": "2026-11-02",
-   "title": "Never Too Soon (Or Is It?)—Mariah Carey Ramps Up the Ultra-Lucrative Christmas Machine, This Time with Gucci On Board",
-   "take": "November is here, and so is Mariah Carey’s latest “It’s Time” video, featuring a deep cut for longtime fans, alongside a Gucci tie-up for the season.",
+   "signal": 1,
    "source": "Digital Music News",
-   "url": "https://www.digitalmusicnews.com/2026/11/02/mariah-carey-christmas-gucci/"
+   "take": "One Arena, in which GEMA, SUISA, AKM, Buma-Stemra, KODA, TONO and OSA track major concerts in each other's territories and share setlists and royalty data, has taken on SOCAN as its first non-European member. Each society still licenses and pays under its own rules. SIAE is not a member, so Italian tours are outside this tracking.",
+   "title": "GEMA's live-royalty alliance adds Canada's SOCAN; Italy's SIAE is not in it",
+   "url": "https://www.digitalmusicnews.com/2026/11/02/gema-socan-one-arena-live-collective/"
   },
   {
-   "cat": "gear",
+   "cat": "ai",
+   "date": "2026-11-01",
    "signal": 1,
-   "auto": true,
+   "source": "Digital Music News",
+   "take": "In the New York Times case against OpenAI and Microsoft, a 31-page friend-of-the-court brief led by the Human Consent Foundation argues that licensing training data is workable, because creative industries already clear scattered rights at scale. CAA, the Music Artists Coalition and the National Association of Voice Actors joined it, which ties the case to voice and ADR rights.",
+   "title": "Voice actors and music groups tell the court that AI training can be licensed",
+   "url": "https://www.digitalmusicnews.com/2026/11/01/music-artists-coalition-brief-openai-microsoft/"
+  },
+  {
+   "cat": "live",
    "date": "2026-11-02",
-   "title": "“This new rack trims the often labour-intensive task of setting up an e-kit by a fair margin”: Roland TD-07KV2 review",
-   "take": "Roland borrows from its excellent 3 Series hardware to revamp the beginner to intermediate-friendly TD-07 series",
-   "source": "MusicRadar",
-   "url": "https://www.musicradar.com/drums/electronic-drums/this-new-rack-trims-the-often-labour-intensive-task-of-setting-up-an-e-kit-by-a-fair-margin-roland-td-07kv2-review"
+   "signal": 1,
+   "source": "ProSoundWeb",
+   "take": "SWG Events ran 12 WPL per side with WPC outfills, 14 SXH218 subs in a cardioid broadside and two cardioid-backed delay hangs across a 120 m arena. The design was modelled in DISPLAY 3, using its Non-Audience and Hard Avoid tools to limit spill onto the second stage and a rear area, the kind of control that now decides noise compliance at UK festivals.",
+   "title": "Big Feastival used Martin Audio's prediction software to keep two stages apart",
+   "url": "https://www.prosoundweb.com/swg-events-finds-the-right-recipe-with-martin-audio-at-the-big-feastival-in-the-uk/"
+  },
+  {
+   "cat": "software",
+   "date": "2026-11-02",
+   "signal": 1,
+   "source": "Production Expert",
+   "take": "A third-party menu-bar app, built by an RME forum member, maps Mac volume keys to any TotalMix output in 1–10 dB steps, the mute key to dim, and a shortcut to mono, with phone control via QR code. It needs TotalMix FX 2.1 or later with OSC enabled. It is not notarised by Apple and is distributed via Google Drive, so think twice before installing it on a client machine.",
+   "title": "RME Control puts TotalMix volume, dim and mono on Mac keyboard keys",
+   "url": "https://www.production-expert.com/production-expert-1/rme-control-35-puts-totalmix-fx-volume-dim-and-mono-controls-in-the-mac-menu-bar"
+  },
+  {
+   "cat": "post",
+   "date": "2026-11-02",
+   "signal": 1,
+   "source": "A Sound Effect",
+   "take": "This week's independent library round-up includes Enrico Mereu's 'Shades of ROME' (56 files, 270 minutes, $40), Nicola Dinelli's 'Southeast Asia Vol.2' (88 sounds, 434 minutes, $75 on offer), Polarsound's 'AIRSHOW' and a 700-sound dog-bark collection. Rome backgrounds recorded by a local recordist are useful for Italian productions that need authentic city beds.",
+   "title": "New SFX libraries include Rome ambiences and Southeast Asia field recordings",
+   "url": "https://www.asoundeffect.com/12-new-sound-effects-libraries-explosions-dog-barks/"
+  },
+  {
+   "cat": "instruments",
+   "date": "2026-11-01",
+   "signal": 1,
+   "source": "Synthtopia",
+   "take": "The $279 Eurorack module has a three-phase LFO and a skew LFO, both clock-syncable and tracking 1V/oct up to audio rate, plus digital sample-and-hold with track-and-hold and Turing Machine modes, analogue noise and clock ratios from 1:512 to 4:1. It is 38 mm deep with cables, so it fits shallow cases.",
+   "title": "WMD Modbox MKII packs two audio-rate LFOs and a Turing-style S&H into 8HP",
+   "url": "https://www.synthtopia.com/content/2026/11/01/wmd-modbox-mkii-offers-complex-cv-generation-in-a-compact-eurorack-module/"
   }
  ],
- "craft": {
-  "body": "This month's alliance of SFX libraries is a reminder that field recordings and designed sounds have real value, including as AI training data.\n\nKeep a simple register of your original recordings: date, place, gear, and who holds rights. When you deliver sounds to a client, say in writing whether they get a licence for this production only or full ownership. It is the same discipline the big libraries use, scaled to one person.",
-  "title": "Treat your own recordings as assets"
- }
+ "key": "2026-11-03",
+ "label": "Tue 3 Nov 2026",
+ "lead": "The most useful update of the day is a free one: KLANG's KOS 6.1 puts a default-on safety limiter between a dropped cable and a performer's ears, alongside per-mix reverb and console failover. Krotos turned its preset app into an SFX browser that drops sounds at the Pro Tools cursor, and Deity's new pocket recorder makes lav backup with timecode cheap enough to fit on everyone. On the business side, an Alphabet shareholder is suing Google's own board over AI training on recordings, and an Irish court case shows how bad credit data costs performers money.",
+ "period": "day",
+ "radar": [
+  {
+   "note": "KLANG says the free preview replaces KOS 6.0 as the official release by the end of November.",
+   "title": "KLANG KOS 6.1 becomes the official release",
+   "url": "https://www.prosoundweb.com/new-klang-kos-6-1-update-adds-reverb-to-every-mix/",
+   "when": "Pending"
+  },
+  {
+   "date": "2026-11-07",
+   "note": "Runs 7–14 November with no reserves, with unsold lots back at least 10% cheaper on 15 November.",
+   "title": "VEMIA vintage-gear auction opens",
+   "url": "https://www.soundonsound.com/news/vemias-63rd-auction"
+  },
+  {
+   "date": "2027-01-27",
+   "note": "A half-day session for FOH engineers and crew in Anaheim, alongside three days of Dante training.",
+   "title": "First TEC Tracks Live Sound Summit at NAMM",
+   "url": "https://www.prosoundweb.com/inaugural-tec-tracks-live-sound-summit-coming-to-2027-namm-show/"
+  }
+ ],
+ "range": "31 Oct – 3 Nov 2026"
 }

@@ -1,0 +1,336 @@
+{
+ "craft": {
+  "body": "Steinberg's Nuendo 13 cut-off and REAPER's three-version dither bug point to the same habit. Keep a simple sheet listing each DAW, OS and key plugin version on every machine, with the vendor's support end date next to it.\n\nUpgrade between projects, never mid-mix, and keep the previous installer and a disk image so you can roll back. After any update, render a short test with dither and a null test against a known file before you trust it with a client delivery.",
+  "title": "Plan upgrades around support dates, not launches"
+ },
+ "generated": "2026-11-16T07:20:00+01:00",
+ "headline": "Converters that fold, mics that multiply",
+ "items": [
+  {
+   "breakthrough": true,
+   "cat": "science",
+   "date": "2026-11-11",
+   "deep": "Every converter since the early days of PCM has had a hard ceiling. Exceed it and the waveform is flattened, and declipping software can only guess what was lost. The Unlimited Sensing Framework changes how the signal is captured. A folding circuit maps any voltage back into the converter's range, like a counter that wraps around. Because audio changes smoothly between closely spaced samples, the jumps that wrapping creates can be detected and undone in software. That recovers the full waveform.\n\nThe figures are early. The reported 18 dB is measured against a 6-bit converter, not a 24-bit studio ADC. Public summaries do not state the sample rate, the oversampling ratio or the test conditions. Recovery generally relies on oversampling, so expect a trade against sample rate or bandwidth. Nothing here ships yet.\n\nIf the idea scales, it targets the problem field and live recordists hedge against with dual-gain preamps and 32-bit float recorders: the unexpected transient that the safety track also misses. It is worth following, not buying into.",
+   "signal": 3,
+   "source": "Xenospectrum (Imperial College London research)",
+   "take": "Researchers at Imperial College London (Ruiming Guo, Yuliang Zhu and Ayush Bhandari) describe USF-Audio in IEEE Transactions on Audio, Speech and Language Processing. A modulo stage wraps the input before the converter, so overloads fold back into range instead of clipping, and an algorithm unfolds them afterwards. A 6-bit prototype built from off-the-shelf parts gained at least 18 dB of dynamic range, about eight times the amplitude range. A listening test used 52 participants.",
+   "title": "Imperial's 'unlimited sensing' converter folds loud peaks instead of clipping them",
+   "url": "https://xenospectrum.com/usf-audio-modulo-wrapping-adc/"
+  },
+  {
+   "breakthrough": true,
+   "cat": "post",
+   "date": "2026-11-11",
+   "deep": "Most ambisonic mics engineers use are first order: four capsules, giving four channels (Sennheiser AMBEO, RØDE NT-SF1). Higher-order arrays have existed (Zylia's ZM-1 is third order with 19 capsules), but 7th order means 64 channels, (7+1)². Higher order gives much sharper spatial resolution, so sources stay pinned in place on playback instead of smearing. It also gives more freedom to steer virtual mics in post. Doing this needs many closely spaced capsules and a processor to encode them, which is why MEMS parts make sense here.\n\nBlackmagic says it records into Fairlight Live, a macOS Ambisonic Recorder app and the URSA Cine Immersive camera for Apple Immersive video. A USB-to-SMPTE 2110 converter is planned for broadcast.\n\nWhat is not yet published matters: sample rate, channel ordering and normalisation (AmbiX/ACN-SN3D or otherwise), self-noise and wind handling. MEMS capsules are usually noisier than good small-diaphragm condensers, so quiet ambiences are the real test. For VR, installation and immersive ambience work it could replace a first-order mic plus a multitrack recorder, but wait for noise and format specs before booking it on a job.",
+   "signal": 3,
+   "source": "Newsshooter",
+   "take": "Blackmagic has announced the Ambisonic Microphone: 108 MEMS capsules in an aluminium body, with an onboard processor that encodes to 7th-order ambisonics in real time. It outputs 64 channels of 32-bit audio and takes power over a single USB-C cable. It is listed at US$1,909 and due in December.",
+   "title": "Blackmagic's 108-capsule ambisonic mic records 7th order over one USB-C cable",
+   "todo": "Before planning post around it, ask Blackmagic or your dealer for the sample rate, the ambisonic channel convention and the self-noise figure.",
+   "url": "https://www.newsshooter.com/2026/11/11/blackmagic-ambisonic-microphone/"
+  },
+  {
+   "cat": "software",
+   "date": "2026-11-09",
+   "deep": "Steinberg's rule is that a version drops out of full support once two newer versions exist. The previous round, on 1 July 2025, took out Nuendo 12, SpectraLayers 9, Cubase 12 and Dorico 4. This time only Nuendo 13 and SpectraLayers 11 are named.\n\nThe practical problem is the operating system. Once support ends, nobody at Steinberg will fix a crash caused by a new macOS or Windows build, and macOS 27 is already out. Steinberg has not said whether the old versions stay in the Download Assistant or keep activating on new machines, so a dead drive could leave you unable to reinstall.\n\nFor a post room that means two clean choices before January: upgrade and test your templates and plugin set on Nuendo 15, or freeze a Nuendo 13 machine on its current OS and keep its installers and licences backed up.",
+   "signal": 3,
+   "source": "Production Expert",
+   "take": "Steinberg will end full technical support for Nuendo 13 and SpectraLayers 11 on 1 January 2027. After that date it will only help with licensing questions and startup problems on compatible systems. Nuendo 14 and SpectraLayers 12 are not affected; the current versions are Nuendo 15 (March 2026) and SpectraLayers 13 (July 2026).",
+   "title": "Nuendo 13 and SpectraLayers 11 lose full support on 1 January 2027",
+   "todo": "If any of your systems still run Nuendo 13 or SpectraLayers 11, download the installers now and decide before the holidays whether to upgrade or freeze that machine's OS.",
+   "url": "https://www.production-expert.com/production-expert-1/steinberg-ends-full-support-for-nuendo-13-and-spectralayers-11-in-january-2027"
+  },
+  {
+   "cat": "industry",
+   "date": "2026-11-13",
+   "deep": "Yamaha already owns the Yamaha console and PA lines, Nexo and Steinberg. Disguise is one of the main media-server platforms for touring video and virtual production. Both companies say the aim is joint audio, video, lighting and media products, with roadmap details promised for 2027. No product, protocol or integration plan has been announced.\n\nFor live engineers the open question is openness. Today a show can run a Yamaha or DiGiCo desk next to a Disguise server, linked over Dante, MIDI, OSC or timecode, and neither side cares about the other's brand. TechTimes notes that neither company has said whether future joint features will work with rival gear.\n\nThis is a deal announcement, not a product, so nothing changes on shows now. Watch for bundled show-control features and whether they rely on open standards such as ST 2110, AES67 and OSC.",
+   "signal": 3,
+   "source": "Disguise",
+   "take": "Yamaha Corporation will buy Disguise, the London media-server and visual-production company used on tours by Beyoncé, Taylor Swift and Bad Bunny. Disguise keeps its brand and staff and becomes a separate business line next to Yamaha's audio business. Yamaha has not disclosed the price. TechTimes, citing Kyodo, puts it at about ¥46.1bn (around $290m) and expects the deal to close in December.",
+   "title": "Yamaha agrees to buy Disguise, the tour media-server maker",
+   "todo": "If you spec shows with Disguise video, note which cues and sync links run through open protocols (timecode, OSC, Dante) so a future bundle cannot lock you into one console brand.",
+   "url": "https://www.disguise.one/en/insights/news/yamaha-corporation-acquires-disguise"
+  },
+  {
+   "breakthrough": true,
+   "cat": "speakers",
+   "date": "2026-11-11",
+   "deep": "Loudspeaker magnets lose strength as they heat. In a PA or monitor driver pushed hard for hours, the voice coil and motor warm up, the field in the gap weakens and sensitivity drops. That is one part of power compression, alongside the rising resistance of the hot voice coil. Neodymium is strong but sensitive to heat and depends on supply from China. Ferrite is cheap but heavy and also loses flux when hot.\n\nIron nitride is made from iron and nitrogen, so it avoids rare earths entirely. Niron gives a remanence coefficient of −0.04%/°C, much flatter than common magnet grades. The 120°C comparison is modelled, not measured in a running speaker, and the figures come from Niron and its partners. Production at Niron's Minnesota plant is due to scale up to 1,500 tonnes a year from late 2027.\n\nIf independent tests confirm it, drivers that hold their sensitivity when hot would make long, loud shows more consistent, especially the low end, where compression shows first. The supply-chain side may matter just as much for prices of pro drivers.",
+   "signal": 2,
+   "source": "audioXpress",
+   "take": "Niron Magnetics' iron-nitride (FeN) magnet was named a CES 2027 honoree, in the vehicle category. audioXpress reports figures from Niron's AES 2026 paper: in simulation at 120°C, gap flux fell 10.3% with ferrite and 7.1% with neodymium, but by under 1% with FeN. FaitalPRO 8\" and 10\" pro woofers (300 W AES, 91 dB sensitivity, 65 mm voice coils) already use it.",
+   "title": "Rare-earth-free iron-nitride magnets: almost no flux loss with heat, already in FaitalPRO woofers",
+   "url": "https://audioxpress.com/news/niron-magnetics-named-ces-2027-innovation-awards-honoree-for-rare-earth-free-iron-nitride-magnets"
+  },
+  {
+   "breakthrough": true,
+   "cat": "science",
+   "date": "2026-11-13",
+   "deep": "Flat-panel and distributed-mode speakers are not new; some TVs already shake the screen with a few exciters. What is new here is treating the panel as a dense actuator array. The drive for each of the 80 motors comes from a pseudo-inverse calculation, actuators that transmit poorly are dropped, and the hand-off is smoothed as a source moves across the image. The results were published in the Journal of Mechanical Science and Technology and checked with an acoustic camera. The 99.9% zone-selection figure is self-reported.\n\nThe big limit is the frequency range. Below 500 Hz, wavelengths are long enough that panel zones behave predictably. Speech intelligibility and localisation depend mostly on content above that, which this work has not shown. Claims that the modular grid can add up to woofer-like bass are also untested.\n\nFor post and immersive work, the idea is dialogue tied to the image without a centre channel. If it reaches the higher frequencies, it changes what a 'screen channel' means in a home mix.",
+   "signal": 2,
+   "source": "New Atlas",
+   "take": "The Korea Institute of Machinery and Materials built a roughly 100-inch prototype from transparent LED film on an aluminium panel, driven by 80 voice-coil actuators behind it. Software works out each actuator's drive so that only the zone around a sound source vibrates, and AI source separation decides which objects on screen are making sound. The team reports up to 35 dB between active and inactive zones, but localisation was shown only below 500 Hz.",
+   "title": "A 100-inch screen with 80 actuators puts the voice where the speaker is on screen",
+   "url": "https://newatlas.com/electronics/voice-coil-motor-tv"
+  },
+  {
+   "cat": "software",
+   "date": "2026-11-10",
+   "deep": "ARA 2 lets a plugin see a whole clip on the timeline instead of only the audio streaming through it in real time. That is how Melodyne and similar clip-level editors work inside other DAWs. Until now Live users have had to bounce audio into a standalone editor or another DAW for detailed pitch and timing work, so this removes a real bottleneck.\n\nThe mixing additions matter as much. Native Multiband and Mid-Side Racks used to need Max devices or third-party utilities. The linear-phase option means splitting a signal into bands or into mid and side does not shift phase between them, so the parts recombine cleanly when you only process one of them (see today's lesson). A native clipper also fills a common mastering and drum-bus gap.\n\nThis is a beta: Ableton has not published system requirements, and ARA behaviour with each plugin still has to be tested. Keep paid sessions on Live 12 until the release.",
+   "signal": 2,
+   "source": "Sound On Sound",
+   "take": "Ableton has put Live 13 into public beta, with the full release set for early 2027. It adds ARA 2 plugin support (Melodyne Essential comes with Suite), Multiband and Mid-Side Racks with linear-phase filter options, a Clipper and Transient Shaper in Suite, a step sequencer and Capture Automation. Push 3 gets matching features in the same beta. No Live 13 prices yet; Live 12 is 20% off and buyers get a free upgrade to the same Live 13 edition.",
+   "title": "Ableton Live 13 enters public beta with ARA 2, mid-side racks and a clipper",
+   "todo": "Install the beta on a non-production machine and test your ARA plugins and a copy of a real session before you rely on it.",
+   "url": "https://www.soundonsound.com/news/ableton-live-13-announced"
+  },
+  {
+   "breakthrough": true,
+   "cat": "hearing",
+   "date": "2026-11-10",
+   "deep": "Every cochlear implant on sale in the US today relies on an external processor with a microphone, worn on the head. A fully implanted system puts the microphone and battery under the skin, so the wearer hears while sleeping, showering or swimming and nothing is visible. Envoy says its trial is the first US pivotal trial of such a device; it has submitted two of four modules of its FDA approval application, and all 12-month visits are due by early Q2 2027.\n\nThe hard engineering problem is the microphone. An implanted transducer hears the body: chewing, swallowing and muscle movement reach it far more strongly than outside sound, so rejecting that noise is a transducer and signal-processing task as much as a medical one.\n\nThe numbers are early: the 12-month figure comes from 10 people, and the company reports its own results. Fewer than 5% of eligible adults currently get an implant at all.",
+   "signal": 2,
+   "source": "The Hearing Review",
+   "take": "Envoy Medical's Acclaim, a cochlear implant with no external parts, has 56 people in its US pivotal trial and all have passed the 6-month visit. In the first 10 participants, average word recognition (CNC test) rose from 15.2% to 53.2% after 12 months. Separately, Cochlear's totally implantable implant has closed enrolment at 56 people across 11 sites in its ELEVATE Phase 3 trial.",
+   "title": "Fully implanted cochlear implants: first 12-month results from Envoy and a closed Cochlear trial",
+   "url": "https://hearingreview.com/hearing-products/implants-bone-conduction/cochlear-implants/envoy-medical-reports-q3-2026-results-advances-acclaim-cochlear-implant-trial-toward-key-milestones"
+  },
+  {
+   "cat": "post",
+   "date": "2026-11-10",
+   "deep": "This is the first major third-party tool built on the Extensions framework that arrived in Pro Tools 2026.11. Until now spotting effects meant searching in a separate browser, dragging the file across and then fixing its channel format. Here the search, the auditioning and the placement happen in Pro Tools, and 'Find Similar' starts from a sound already in the cut.\n\nThe AI here finds sounds, it does not generate them. The library is made of real recordings collected over more than 15 years, so the rights questions around generative tools do not arise. Indexing and search still run through the Soundly desktop app, although it does not need to be open.\n\nLimits: you need a Soundly account to send sounds to the timeline, the Pro subscription price is not given in the report, and Pro Tools 2026.11 was released without macOS 27 support.",
+   "free": true,
+   "signal": 2,
+   "source": "Production Expert",
+   "take": "Soundly and Avid have released a free extension for Pro Tools 2026.11 and later that puts Soundly's sound library inside the edit window. It offers plain-English semantic search, 'Find Similar' from a clip on the timeline, placement with handles, and Cmd-send to drop several segments of one file onto selected markers. It also sums channels automatically, for example 5.1 to stereo. The free tier includes the Soundly Free library; the Pro library needs a subscription.",
+   "title": "Soundly's free Pro Tools extension brings AI search and 'Find Similar' to the timeline",
+   "todo": "On a copy of a current session, try 'Find Similar' on a few existing effects and check how the channel summing handles your multichannel ambiences.",
+   "url": "https://www.production-expert.com/production-expert-1/soundly-makes-ai-sound-design-that-professionals-should-love"
+  },
+  {
+   "cat": "gear",
+   "date": "2026-11-12",
+   "deep": "In this price range, room correction has usually meant a separate box or software on the computer (Sonarworks, IK ARC). Audient runs RoomTune on the interface's own DSP. So the correction applies to everything that comes out of the monitor outputs, whichever app is playing: a DAW, a browser review link or a client's video call. RoomTune comes free with every model. The RM1 measurement mic is bundled with the iD2+ and iD4+, or costs £39.99 on its own. At launch it corrects stereo speakers only. Headphone correction is promised as a free update later.\n\nThe limits are the usual ones. EQ correction can tame peaks from room modes, but it cannot fill nulls caused by speaker-boundary cancellation, and it does nothing about decay time. The iD4+ also has two balanced inserts and four cue mixes, which makes it a serious option as a small location or overdub rig. Audient has not published the correction filter type or latency figures. Measure before and after with REW rather than trusting the curve on screen.",
+   "signal": 2,
+   "source": "MusicRadar",
+   "take": "Audient replaced its iD desktop line with four models: iD1, iD2, iD2+ and iD4+. All of them have 75 dB of preamp gain, 32-bit conversion quoted at 128 dB dynamic range, sample rates up to 192 kHz and USB-C bus power. They also run zero-latency EQ, compression and reverb onboard, plus RoomTune monitor correction. The iD4+ (20 in, 24 out, four preamps, 16 channels of ADAT) costs £499 / €549. The iD2 starts at £229 / €249, and the iD1 follows in early 2027.",
+   "title": "Audient's new iD interfaces put room correction and DSP effects in the box",
+   "todo": "If you buy one for a mobile rig, fix the worst SBIR problems by moving the speakers first, then run RoomTune, and A/B with correction bypassed on known reference tracks.",
+   "url": "https://www.musicradar.com/music-tech/this-isnt-a-spec-refresh-its-a-completely-new-technology-platform-audient-launches-next-generation-of-id-audio-interfaces-with-onboard-dsp-and-built-in-monitor-correction"
+  },
+  {
+   "cat": "post",
+   "date": "2026-11-10",
+   "deep": "Most people will hear an Atmos or Eclipsa mix on a soundbar, not in a calibrated room, so this is useful evidence about what survives. Dialogue clarity depends heavily on whether the bar has a real centre driver. The Samsung also played Eclipsa 7.1.4 from YouTube; the Sony does not support Eclipsa.\n\nTwo monitoring caveats apply if you want to check mixes this way: Mac Core Audio over HDMI is limited to 8 channels, and Atmos MP4s cannot play their height channels over HDMI in real time. The author is a partner in a company with a commercial interest in Atmos and Eclipsa, which the article discloses.",
+   "signal": 2,
+   "source": "Production Expert",
+   "take": "Nathaniel Reichman compared Sony's Bravia Theater Quad (about $2,300) with Samsung's HW-Q990H (about $1,700), then the Samsung with a 7.1.4 room. The Samsung's physical centre speaker gave dialogue more body than Sony's virtual centre. Both rendered height convincingly, but neither separated side from rear surrounds well. Mixes that used the whole sound field translated better than front-heavy ones.",
+   "title": "How immersive mixes translate to soundbars: a mixer compares two against a 7.1.4 room",
+   "todo": "Add a soundbar check with a real centre channel to your immersive QC, and listen specifically for side versus rear separation.",
+   "url": "https://www.production-expert.com/production-expert-1/soundbar-reality-check-how-your-immersive-mix-sounds-at-home"
+  },
+  {
+   "cat": "software",
+   "date": "2026-11-13",
+   "deep": "Dither matters when you render to 16-bit or 24-bit fixed point. Without it, quiet fades and reverb tails pick up truncation distortion instead of a smooth noise floor. If dithering was broken in 7.83–7.85, any 16-bit deliverable rendered in those versions may have been truncated. The changelog does not explain how it failed, so check rather than assume.\n\nThe update is free within your licence. The .ReaperPkg format matters for anyone running many scripts and JSFX: they can be installed and removed cleanly instead of being copied by hand into resource folders.",
+   "free": true,
+   "signal": 2,
+   "source": "Cockos",
+   "take": "Cockos released REAPER 7.86. The changelog lists a fix for render dithering that had been broken since 7.83, a possible fix for VST3 crashes when plugins reconfigure I/O, and a fix for some CLAP plugins resetting mid-render. It also adds a .ReaperPkg format for installing and removing JSFX, extensions and scripts, and raises the Phase Aligner's maximum adjustment to 500 ms.",
+   "title": "REAPER 7.86 fixes render dithering, broken since 7.83",
+   "todo": "If you rendered 16-bit masters or CD files in REAPER 7.83–7.85 with dither on, update to 7.86 and re-render anything quiet or with long fades.",
+   "url": "https://www.reaper.fm/whatsnew.txt"
+  },
+  {
+   "cat": "live",
+   "date": "2026-11-12",
+   "deep": "With narrowband IEMs, 24 stereo packs would need two dozen carriers spread across several TV channels, plus an intermodulation-free frequency plan. Spectera is a wireless multichannel audio system (WMAS): one wideband carrier, shared in time between devices. Intermod planning between your own IEM transmitters goes away, and so does daily pack syncing; Taylor says not having to sync 24 packs saves real time.\n\nThis is the first detailed touring report we have seen with pack counts, link modes and antenna placement, rather than a launch claim. It does not report latency, dropouts or the RF environment on other channels in the hall, so treat it as one positive case.\n\nEuropean UHF is getting more crowded and PMSE's future in 470–694 MHz is still on the WRC-27 agenda. A full IEM rig in one TV channel matters for spectrum planning in Italian theatres and arenas.",
+   "signal": 2,
+   "source": "TPi",
+   "take": "For three nights at the Royal Albert Hall in September, Snow Patrol's monitor engineer Jamie Hickey and tech Max Taylor ran 24 Sennheiser Spectera bodypacks with 14 unique stereo mixes, plus three handhelds. The whole IEM system fitted in one 8 MHz wideband channel, fed by three antennas, one of them under the choir stalls. They used 'Live Stereo' link mode for most packs and a higher-density mode for some crew.",
+   "title": "Snow Patrol ran 24 stereo IEM packs inside one 8 MHz channel",
+   "todo": "On your next multi-mix job, ask the rental house whether a WMAS system is available and compare how many TV channels it needs with your current narrowband plan.",
+   "url": "https://www.tpimagazine.com/jamie-hickey-and-max-taylor-switch-to-spectera-for-snow-patrol/"
+  },
+  {
+   "cat": "post",
+   "date": "2026-11-13",
+   "deep": "Until now the H6essential was a field recorder: you armed inputs, recorded and dumped the files. Version 4.0 turns it into a small multitrack. It has a project structure, overdubs and punch-ins, and it can do a stereo mixdown on the device. The 32-bit float capture stays the same, so the overdubs keep the same headroom as the original pass.\n\nOn location this helps with wild lines, room tone passes and quick replacement takes. You can drop a fixed line onto its own track in place and bounce a reference mix for the director without opening a laptop. For sound design trips it means layering several takes of a prop in the field to check how they sit together.\n\nZoom's note doesn't mention timecode, so nothing here changes how the unit syncs to picture. The mixdown is a convenience, not a deliverable. Keep the original poly or mono files for the edit, and treat the device mix as a reference.",
+   "free": true,
+   "signal": 2,
+   "source": "Zoom",
+   "take": "A free update gives the H6essential a Multi-Track Recording mode. It records up to five tracks at once (the XY capsule plus inputs 1–4) as 32-bit float WAV, and stores up to 999 projects. You can overdub, punch in and out, load WAVs from the recorder or a DAW onto tracks, and mix down to 16-bit, 24-bit or 32-bit float WAV, or to MP3 at 128, 256 or 320 kbps.",
+   "title": "Zoom H6essential firmware 4.0 adds five-track overdubbing in 32-bit float",
+   "todo": "If you own one, update a spare unit first and check that existing file naming and folder structure still match what your editor's import template expects.",
+   "url": "https://zoomcorp.com/en/jp/news/h6essential_v40/"
+  },
+  {
+   "cat": "ai",
+   "date": "2026-11-12",
+   "deep": "Both figures are simply works multiplied by $150,000, the US statutory maximum for wilful infringement. So the headline numbers are a ceiling, not a likely award. What matters is the direction. Each amendment adds more catalogue, and the claims now cover a lyrics model as well as a music generator.\n\nFor a working engineer, the practical exposure is downstream. If generated material ends up in a cue, a jingle or a sound-design layer you deliver, the client's licence terms and indemnities decide who carries the risk if these cases go against the platforms. Most standard AI-tool terms push that risk onto the user. US statutory damages also depend on the work being registered on time, which is one reason the copyright office's new fees (below) matter to rights holders.",
+   "signal": 1,
+   "source": "Digital Music News",
+   "take": "Publisher Reservoir filed amended complaints on 11 November in the two suits it brought on 22 October. Against Suno, the number of works rises from 1,050 to 1,368, which means up to $205.2 million in statutory damages. Against Anthropic, it rises from 853 to 1,143 works and $171.5 million, with claims that lyrics were reproduced word for word. With the DMCA claims added, the total sought tops $445 million.",
+   "title": "Reservoir raises its claims against Suno and Anthropic to more than $445 million",
+   "todo": "Add a line to your delivery notes or contract saying which AI tools, if any, generated material in the deliverable, and get the client's written approval for their use.",
+   "url": "https://www.digitalmusicnews.com/2026/11/12/reservoir-suno-lawsuit-anthropic-amended/"
+  },
+  {
+   "cat": "industry",
+   "date": "2026-11-10",
+   "deep": "Until now the big AI-music cases have been framed as labels against AI companies over copying. This argument opens a second question: who inside the music business owns the right to say yes to training. If old contracts do not clearly assign it, artists, and in some cases producers and others with contractual rights, could have a claim to a share or a veto.\n\nNothing has been decided. This was an argument in a discovery conference, not a ruling, and the judge has not interpreted any contract. The labels say no one has shown they lack the rights. A joint report on further discovery disputes is due about a week after the hearing.\n\nFor a freelance engineer the practical point is about your own paperwork now, not old catalogues. Most work-for-hire, mixing and production agreements say nothing about machine learning. If a client contract assigns 'all rights in all media now known or later devised', that wording is what labels will rely on. If you take points or royalties, it is worth knowing whether an AI-licensing deal would count as income you share in.",
+   "signal": 1,
+   "source": "Digital Music News",
+   "take": "At a discovery conference in UMG v. Suno, Suno's lawyers argued that many Universal and Sony artist agreements, some dating to the 1980s, never anticipated AI. They said it is unclear whether the labels hold the right to license those recordings for training. The majors' counsel disputed this, and the court set further discovery steps, including disclosure of which works are already licensed to AI platforms.",
+   "title": "Suno argues old artist contracts may not give the majors AI-training rights",
+   "todo": "Check your standard mixing or production agreement for any clause on AI or machine-learning use of your work, and add one if it is silent.",
+   "url": "https://www.digitalmusicnews.com/2026/11/10/umg-v-suno-discovery-dispute/"
+  },
+  {
+   "cat": "ai",
+   "date": "2026-11-13",
+   "deep": "We covered the appeal itself yesterday. What's new is that the music industry has formally joined it. At first instance, the High Court held that a trained model is not an 'infringing copy' because it doesn't store the works. That left UK rights holders with little to argue against a model trained in a country with looser rules.\n\nThe BPI's case leans on Germany, where the Munich court accepted that models can memorise songs and reproduce them, and so contain copies. If the Court of Appeal agrees that a model can be an infringing article, importing and selling one in the UK could infringe even when the training happened elsewhere. Stability's answer is that extending liability is a job for Parliament.\n\nFor engineers and producers in Europe, this case and the GEMA cases together are setting the practical limits on whether your recordings can be used for training without a licence. Neither outcome is settled yet.",
+   "signal": 1,
+   "source": "CMU",
+   "take": "The BPI has intervened in the Court of Appeal on Getty's side. It argues that the High Court's narrow reading of secondary infringement would let AI firms train models outside the UK and then sell them in the UK freely. It points to the GEMA rulings in Munich, which found that models can hold copies of works they have memorised. A ruling is expected around the end of 2026 or early 2027.",
+   "title": "UK record labels join Getty v Stability appeal over models trained abroad",
+   "url": "https://completemusicupdate.com/getty-v-stability-ruling-could-allow-ai-companies-to-offshore-training-to-circumvent-uk-copyright-law-says-bpi/"
+  },
+  {
+   "cat": "industry",
+   "date": "2026-11-14",
+   "deep": "Game platforms keep signing music catalogues through distributors. Too Lost made a Roblox deal in July, and DistroKid ran a beta in 2024 where artists granted use for free. The selling point is exposure: a track can end up in thousands of user-made games and clips.\n\nThe correction is the useful part. The first report assumed plays would pay, and they don't. For anyone who records, produces or co-writes, a distributor opt-in like this can place your work in a sync-like use with no sync fee and no per-play royalty. If you hold a share of a master or a producer point, you may never be asked.\n\nNothing here is unusual or hidden, but it is easy to tick a box in a distributor dashboard without reading what the platform pays. The same question applies to every new 'placement' programme: who licenses it, on what terms, and what money, if any, flows back.",
+   "signal": 1,
+   "source": "Music Business Worldwide",
+   "take": "Distributor Symphonic is putting hundreds of thousands of curated songs into the Roblox Creator Store. Developers hear a 15-second preview before adding a track, and the deal also covers 'Moments' clips of up to 30 seconds. MBW first reported that artists would earn royalties on plays, then corrected this: Symphonic artists will not receive royalties from Roblox through the partnership.",
+   "title": "Symphonic's Roblox deal: songs go into games, but artists get no royalties from it",
+   "todo": "In your producer and session agreements, add a line that platform opt-ins granting free use of the master need your written approval if you hold any share.",
+   "url": "https://www.musicbusinessworldwide.com/symphonic-inks-deal-to-bring-hundreds-of-thousands-of-songs-to-roblox/"
+  },
+  {
+   "cat": "hearing",
+   "date": "2026-11-12",
+   "deep": "Drummers sit in one of the loudest spots on any stage: the kit is close to the ears, and drummers often push their IEM or wedge level up to hear themselves over it. Tinnitus has no reliable cure. For many people it settles with management, but a career that keeps the exposure going can make it worse.\n\nThe band's statement gives no detail on cause, hearing levels or treatment, so don't read too much into it. The useful point is practical. Monitor and backline engineers control a large share of a drummer's daily dose: IEM level, isolation from the kit, screens, and how long soundcheck runs.\n\nThe same applies to you. Behind a drum riser, at a monitor desk side-fill, or in a loud rehearsal room, your exposure can match the musicians'.",
+   "signal": 1,
+   "source": "Duran Duran",
+   "take": "Roger Taylor is stepping down from Duran Duran and retiring from drumming after his recently diagnosed tinnitus got steadily worse. He says he is following medical advice. The band announced the decision on its own site.",
+   "title": "Duran Duran's drummer retires because his tinnitus has worsened",
+   "todo": "Put a dosimeter or a phone SPL app on the drum riser at your next loud gig and compare the reading with the 85 dB(A) LEX,8h action value.",
+   "url": "https://duranduran.com/2026/drummer-roger-taylor-to-step-down-from-duran-duran/"
+  },
+  {
+   "cat": "post",
+   "date": "2026-11-09",
+   "deep": "Printing deliverables is mostly waiting, which is why engineers already script it with SoundFlow or macros. What StemStation adds is recovery and checking. A batch that dies at 2 a.m. normally stays dead until morning; here the app relaunches Pro Tools and carries on, and it measures each file so a muted bus or a short bounce is caught before the client finds it.\n\nIt works on copies of each session, which avoids saving accidental changes into the master session. It needs an Apple Silicon Mac on macOS 13 or later and Pro Tools 2024.10 or later.\n\nThe limits: it is new, made by one developer, and subscription-only. Test it on finished projects you can compare against existing prints before trusting it with a real delivery, and check how it names files against each client's spec.",
+   "signal": 1,
+   "source": "Production Expert",
+   "take": "StemStation, launched by Nashville mix engineer Dafydd Thomas, batch-prints stems and stereo mixes from a queue of Pro Tools sessions after a pre-flight check. StemGuard restarts Pro Tools after a freeze or crash and resumes from the stem it was printing; StemProof flags stems that are silent or end early, and a PDF report comes out at the end. It is subscription-only: $10/month (25 mixes a month), $20/month unlimited mixes, or $40/month for full stems, with a seven-day trial.",
+   "title": "StemStation prints Pro Tools stems from a queue and restarts Pro Tools if it crashes",
+   "todo": "Run the free trial on an old album or episode whose stems you already delivered, then null-test its prints against yours.",
+   "url": "https://www.production-expert.com/production-expert-1/stemstation-prints-pro-tools-stems-unattended-and-restarts-pro-tools-if-it-crashes"
+  },
+  {
+   "cat": "plugins",
+   "date": "2026-11-11",
+   "deep": "Upmixers matter when stereo library music or archive material has to sit in a 5.1 or Atmos deliverable. The risk is that the upmix no longer folds back to what the composer approved. AXIS's Downmix Lock is meant to guarantee the stereo fold-down equals the original, and the reviewer confirmed a null in Classic, Focus, Modern and Immersive modes. Extreme mode does not null.\n\nVORTEX is a fold-down checker and renderer using ITU-R BS.775 defaults, with LoRo or LtRt stereo. The reviewer measured residue around −120 dBFS against Kaizen's claimed −155 dB. It runs at zero latency by default.\n\nThe reviewer rates them competitive with Penteo and Nugen's Halo tools. The 53 ms latency is compensated by Pro Tools but rules AXIS out of live monitoring paths.",
+   "signal": 1,
+   "source": "Production Expert",
+   "take": "Production Expert tested Kaizen Audio's AXIS (€199), which upmixes stereo to formats up to 9.1.6, and VORTEX (€99), which folds 5.1–9.1.6 down to smaller formats, stereo or mono. AXIS's Downmix Lock nulled back to the source in four of five modes; it has a fixed 2,560-sample latency (53.3 ms at 48 kHz). Both include two seats with no iLok.",
+   "title": "Kaizen AXIS upmixer and VORTEX downmixer: nulling fold-downs at a lower price",
+   "todo": "If you deliver stereo cues inside 5.1 stems, run a fold-down null test on your current upmixer.",
+   "url": "https://www.production-expert.com/production-expert-1/kaizen-audio-axis-upmixer-and-vortex-downmixer-first-look"
+  },
+  {
+   "cat": "science",
+   "date": "2026-11-12",
+   "deep": "The study confirms, with standard sound-quality metrics (Zwicker loudness, sharpness, tonality, fluctuation strength), something sound designers rely on by ear. Two sounds at the same A-weighted level can be judged very differently, because dB(A) ignores spectral shape and how the sound moves over time.\n\nThis is relevant on location, where drones are now a routine noise source. A drone at a modest dB(A) reading can still ruin a take. It also matters for noise complaints and permits, which are usually written in dB(A) alone. Only the abstract is open, and it is a lab comparison with three annoyance models, not a listening panel. Treat it as support for using psychoacoustic metrics alongside dB(A), not as a new standard.",
+   "signal": 1,
+   "source": "JASA",
+   "take": "Peking University researchers compared recordings from two drone-propeller setups with sustained violin tones, all normalised to 75 dB(A) Leq. The propellers had more broadband energy and scored higher for loudness and sharpness. The violin scored higher for tonality and fluctuation strength. All three annoyance models rated the propellers as more annoying, and the authors warn against reading too much into simple metrics.",
+   "title": "JASA study: at the same dB(A), propeller noise rates as more annoying than violin tones",
+   "url": "https://pubs.aip.org/asa/jasa/article-abstract/160/5/4207/3408651/Comparative-psychoacoustic-analysis-of-drone-noise"
+  },
+  {
+   "cat": "instruments",
+   "date": "2026-11-12",
+   "deep": "Until now, standalone MPCs could only run Akai's own instruments and effects. With an SDK, developers could bring their processors to computer-free rigs used on stage, in playback systems and for sound design on the road. SSH access also makes these units easier to script and back up.\n\nHow much this matters depends on which developers port their plugins, and on what the MPC's ARM processor can actually run. Wait for a list of supported plugins before treating an MPC as a live plugin host.",
+   "signal": 1,
+   "source": "Sonic State",
+   "take": "At ADC26 Akai showed an SDK that lets developers port VST2-style plugins to standalone first- and second-generation MPCs, with auto-generated interfaces. The same OS update adds USB mouse support, unlimited audio and plugin tracks, a Linux terminal with SSH access, CPU and voice monitoring, and screen mirroring to a computer. No release date was given.",
+   "title": "Akai opens standalone MPC hardware to third-party plugins",
+   "url": "https://sonicstate.com/news/2026/11/12/adc26-akais-new-mpc-os-opens-up-all-models/"
+  },
+  {
+   "cat": "plugins",
+   "date": "2026-11-13",
+   "deep": "Auto-riders write volume automation from the level of the input. Their classic failure on dialogue is the pause: the rider sees a quiet gap, pushes it up, and room tone or a breath pumps up between lines. Editors fix that by hand or with narrow ranges. Speech detection changes the decision itself, not just the threshold, so the rider holds still when nobody is talking.\n\nThe article gives no prices or upgrade terms. KVR's product listings show WaveRider at $199, WaveRider TG at $139 and LoudnessGracious at $99. How well detection copes with whispered lines, crowd walla or dialogue over music is not reported, so test it on your own material.",
+   "signal": 1,
+   "source": "KVR Audio",
+   "take": "Quiet Art released WaveRider 5 with a Dialog Mode that uses neural speech detection, so the automatic fader stops riding gaps, breaths and noise up to speech level. It adds no latency and does not alter the noise itself. Version 5 also adds fader-taper calibration for Logic, Nuendo, Cubase, Reaper, Studio Pro and Fairlight. WaveRider TG 2.0 and a Pro Tools AudioSuite clip normaliser, LoudnessGracious 1.1, were released at the same time.",
+   "title": "WaveRider 5 tells speech from breaths and room tone before riding the level",
+   "todo": "Run the trial on a podcast or doc interview with long pauses and compare the automation with your current rider's.",
+   "url": "https://www.kvraudio.com/news/quiet-art-releases-waverider-v5-0-with-speech-detection-plus-waverider-tg-v2-0-and-loudnessgracious-v1-1-69725"
+  },
+  {
+   "cat": "plugins",
+   "date": "2026-11-14",
+   "free": true,
+   "signal": 1,
+   "source": "Production Expert",
+   "take": "Production Expert looks at Protility, a free utility plugin from Process.Audio. It combines gain and trim, a high-pass filter, a stereo sample delay, width, polarity, phase and time tools, mid/side encode and decode, and a correlation meter. It needs a free account. The article doesn't list formats or OS support.",
+   "title": "Process.Audio Protility: a free all-in-one utility with correlation metering",
+   "todo": "Try it as the first insert in your dialogue and music templates in place of two or three stock utilities, and check that sample delay is reported correctly for your DAW's delay compensation.",
+   "url": "https://www.production-expert.com/production-expert-1/is-protility-the-best-free-utility-plugin-in-2026"
+  },
+  {
+   "cat": "live",
+   "date": "2026-11-11",
+   "signal": 1,
+   "source": "FOH",
+   "take": "FOH engineer Brad Madix ran a Clair Cohesion system: 16 CO12 per side for mains and sides, 12 CO10 per side as rear hangs, six flown CP218 II+ subs per side in cardioid and three ground CP218 per side in ULF mode. He says the show typically runs about 96–97 dBA. Britannia Row supplied the European leg, which used CO10 instead of CO12 on the thrust.",
+   "title": "Florence + the Machine's arena rig, with the show level stated: about 96–97 dBA",
+   "url": "https://fohonline.com/newsroom/news/florence-the-machine-everybody-scream-tour-backed-by-cohesion/"
+  },
+  {
+   "cat": "hearing",
+   "date": "2026-11-13",
+   "deep": "The study is about patients, but the mechanism concerns anyone whose skull picks up vibration. Bone-conducted sound reaches the cochlea through the skull and skips the ear canal. An earplug can't touch it. That's why hearing protection has a ceiling: even a perfect seal can't give much more than about 40–50 dB of attenuation, because the bone path takes over.\n\nThe 140 dB(C) peak figure is the same value the EU uses as the peak exposure limit for workers. With seven cases it's a pilot, and it says nothing about hearing outcomes. What it does show is that vibration-heavy work can deliver a large dose that an earplug reading won't show.\n\nFor engineers this connects to drummers on loud kits, bone-conduction monitoring and close work near high-SPL sources. Plugs and muffs together help, but they don't add up the way their ratings suggest. Today's lesson covers why.",
+   "signal": 1,
+   "source": "Bioengineer.org / BioMedical Engineering OnLine",
+   "take": "German researchers measured bone-conducted sound during seven ear operations. In three of the seven patients it went over the recommended daily exposure threshold. Maximum levels reached 111–126 dB(A), expressed as equivalent SPL, and C-weighted peaks reached 140 dB(C) during drilling. The paper is in BioMedical Engineering OnLine; the summary doesn't say which exposure limit was used.",
+   "title": "Pilot study: drilling during ear surgery sent bone-conducted noise past daily limits",
+   "url": "https://bioengineer.org/surgical-ear-drilling-exceeded-daily-noise-exposure-limits-in-pilot-study/"
+  }
+ ],
+ "key": "2026-W46",
+ "label": "Week 46 · 2026",
+ "lead": "The week's real technology came from research and capsules rather than plugins. Imperial College showed a converter that folds overloads back into range instead of clipping, and Blackmagic announced a 108-capsule ambisonic mic that records 7th order over one USB-C cable. Rare-earth-free iron-nitride magnets and an 80-actuator screen that places voices on the picture point to where loudspeakers are heading. On the business side, Yamaha agreed to buy Disguise, Steinberg set an end date for Nuendo 13 support, and Suno's legal fights widened, with Reservoir and the majors pressing on several fronts.",
+ "period": "week",
+ "radar": [
+  {
+   "date": "2026-11-18",
+   "note": "18–20 November; Sennheiser Spectera and Audio-Technica D50 wireless on show.",
+   "title": "Inter BEE 2026, Makuhari Messe",
+   "url": "https://www.zaikei.co.jp/releases/3706475/"
+  },
+  {
+   "date": "2026-12-02",
+   "note": "Providers of AI tools already on the market must mark synthetic output so it can be detected.",
+   "title": "AI Act marking deadline for existing generative tools",
+   "url": "https://www.italiaoggi.it/diritto-e-fisco/diritto-e-impresa/ia-stretta-sui-contenuti-falsi-obblighi-e-sanzioni-per-i-fornitori-np4zhlra"
+  },
+  {
+   "date": "2027-01-01",
+   "note": "After this, Steinberg only helps with licensing and startup issues on these versions.",
+   "title": "Nuendo 13 and SpectraLayers 11 full support ends",
+   "url": "https://www.production-expert.com/production-expert-1/steinberg-ends-full-support-for-nuendo-13-and-spectralayers-11-in-january-2027"
+  },
+  {
+   "date": "2027-02-02",
+   "note": "2–5 February; 21 audio demo rooms in Hall 8.0.",
+   "title": "ISE 2027, Barcelona",
+   "url": "https://fohonline.com/featured/ise-2027-hear-the-future-of-connected-audio/"
+  }
+ ],
+ "range": "9–15 Nov 2026"
+}

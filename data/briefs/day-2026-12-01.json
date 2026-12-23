@@ -1,0 +1,239 @@
+{
+ "craft": {
+  "body": "Two discontinuations in one day are a reminder that every piece of gear has a support window, and it is usually shorter than its working life. For each item you depend on for paid work, keep a simple record: serial number, purchase date, firmware version, and where the installers, editors and manuals live.\n\nArchive firmware and control software yourself instead of trusting a download page to stay up. For anything a job cannot run without, decide in advance what the replacement or spare is, and whether a show file or session would survive the swap. Ten minutes of paperwork now beats a frantic search for a discontinued part on the morning of a load-in.",
+  "title": "Plan for the end of every box you rely on"
+ },
+ "generated": "2026-12-01T07:20:00+01:00",
+ "headline": "Discontinued, closed, bought out",
+ "items": [
+  {
+   "cat": "industry",
+   "date": "2026-11-30",
+   "deep": "The report says Willich staff had been setting up a works council, and that Behringer had earlier threatened to close the branch over it. MusicRadar places the move alongside earlier Music Tribe closures, including TC Electronic and TC Helicon in Aarhus and Lab.gruppen's Swedish factory, and quotes Uli Behringer writing on LinkedIn that the company of the future may have no employees.\n\nNothing is confirmed about what happens to X32 and Wing development, firmware or support. These desks sit in a huge share of clubs, theatres, churches, rental stock and small broadcast rooms, so the question is practical, not gossip.\n\nIf you run or spec Wing or X32 systems, the useful response is boring: archive current firmware, editors and show files, note which version each desk runs, and keep an eye on official release notes over the next months rather than forum rumours.",
+   "signal": 3,
+   "source": "MusicRadar",
+   "take": "German site Amazona reports that Behringer has closed its Willich development office, open for 37 years, and laid off most of the staff there. The team worked on mixing consoles including the X32 and Wing, personal monitoring and digital stageboxes. MusicRadar, which relayed the report, says it has asked Behringer for comment; no reply is reported.",
+   "title": "Behringer reportedly shuts its German development centre in Willich",
+   "todo": "Archive the current X32/Wing firmware, editor software and your show files somewhere you control, with version numbers noted.",
+   "url": "https://www.musicradar.com/music-tech/behringer-reportedly-shuts-down-its-german-development-centre-lays-off-employees"
+  },
+  {
+   "cat": "live",
+   "date": "2026-11-30",
+   "deep": "The useful number here is the gap: roughly 30 dB between the audience and the nearest homes, planned in prediction software before anything was flown. That is the job on most urban open-air shows now. Coverage and off-site level are two outputs of the same design, and the tools for both are the same: array vertical control, delay towers that let the mains run quieter, and cardioid subs to cut energy behind the stage.\n\nDelay towers at 95 m are a classic trade. They keep the far audience loud without driving the mains harder, which would push more energy into the neighbourhood, but they need correct timing so the image stays on the stage. The article gives sub models (SXH218 and SXC118) but not cardioid layouts for the main field, so treat it as a reference for the approach rather than a copyable rig.\n\nFor anyone pitching festival or civic events, being able to show predicted off-site levels in a planning meeting now wins work.",
+   "signal": 3,
+   "source": "ProSoundWeb",
+   "take": "Rental firm dBS Solutions covered two nights of about 100,000 visitors in a 170 × 240 m site with Martin Audio, designed in DISPLAY 3. Mains were 10 WPL per side with a centre hang, plus two delay towers of WPC at 95 m. The stated targets were the mid-to-upper 90s dBA in the audience and the mid-to-upper 60s dBA at the nearest noise-sensitive homes.",
+   "title": "Battersea Park fireworks: loud in the park, quiet at the neighbours",
+   "todo": "On your next outdoor show, model the nearest sensitive property as a listening plane in your prediction software, not just the audience area.",
+   "url": "https://www.prosoundweb.com/martin-audio-delivers-coverage-at-battersea-park-fireworks-in-london/"
+  },
+  {
+   "cat": "industry",
+   "date": "2026-11-30",
+   "deep": "The piece sets out two models. The traditional one is a sync fee: a flat payment, sometimes generous, that covers the use forever. The newer one treats games like streaming or broadcast, with ongoing royalties as players use the music, which is what the PRS–Roblox licence and the case against Valve are pushing towards.\n\nFor freelancers the same choice turns up in smaller contracts: composers and sound designers on games, library music and branded content are often offered a buyout. A buyout is not automatically bad; it is certain money now. The problem is when it is presented as standard and not as one option, or when its scope (all media, all territories, perpetuity, AI training) is wider than the fee justifies.\n\nIt also matters in Italy: performance royalties via SIAE or other societies only flow if the contract leaves them in place.",
+   "signal": 3,
+   "source": "Music Business Worldwide",
+   "take": "Music Business Worldwide looks at why gaming pays music so poorly. Martyn Ware says Rockstar offered $7,500 for each of the three writers of Heaven 17's 'Temptation' as a one-off buyout of future game royalties. UMPG says GTA VI licenses more than 250 songs from its catalogue alone, and PRS for Music has taken legal action against Valve over Steam.",
+   "title": "Game music licensing: royalties versus one-off buyouts",
+   "todo": "Before signing a game or library buyout, check whether it also waives your collecting-society share and whether it permits AI training use.",
+   "url": "https://www.musicbusinessworldwide.com/from-roblox-royalties-to-a-gta-vi-buyout-offer-inside-the-music-industrys-fight-to-fix-gamings-broken-licensing-model/"
+  },
+  {
+   "cat": "gear",
+   "date": "2026-12-01",
+   "deep": "The ASP800 was one of the standard ways to add eight good mic inputs to an interface over ADAT, especially for drum sessions and small live recording rigs. Its job is now mostly done by interfaces with more built-in preamps or by networked stageboxes, which may be why Audient did not replace it; the company only said it will keep exploring rack gear.\n\nNothing changes for working units. ADAT is a stable, simple format and the preamps do not depend on drivers. The practical effects are on purchasing and spares: new stock will run out, and after five years repair parts are not guaranteed.",
+   "signal": 2,
+   "source": "Sonic State",
+   "take": "Audient has ended production of the ASP800, launched in 2015: eight of its console mic preamps in 1U with ADAT output. Final production was in November 2026 and no replacement was named. Audient promises 3 years of technical support, repairs and spare parts for up to 5 years while stock lasts, and warranty for units bought in the last three years.",
+   "title": "Audient discontinues the ASP800 eight-channel preamp",
+   "todo": "If you depend on an ASP800, register it, note the serial and purchase date, and decide now whether you want a second unit as a spare.",
+   "url": "https://sonicstate.com/news/2026/12/01/audient-retires-asp800-preamp/"
+  },
+  {
+   "cat": "hearing",
+   "date": "2026-11-30",
+   "deep": "This makes Amplifon both the largest retailer of hearing care in many markets, Italy included, and a manufacturer. The stated synergies come largely from making more of the hearing aids it sells itself.\n\nFor engineers the relevance is practical. Amplifon branches are where many people in Italy go for hearing tests and custom moulds, including for musicians' earplugs and IEM impressions. A retailer that now sells its own devices has a commercial reason to steer customers toward them. That does not mean worse advice, but it is worth knowing when you ask for a test, a fitting or a recommendation, and it is a reason to ask for full audiogram results and device options in writing.",
+   "signal": 2,
+   "source": "Hearing Review",
+   "take": "Italian hearing-care chain Amplifon has closed its purchase of GN Hearing, the maker of ReSound hearing aids, for €1.69 billion in cash plus 56 million new shares. The combined group reports about €3.3 billion of 2025 pro-forma revenue and around 20,000 staff, and GN now holds about 17.09% of Amplifon. Amplifon expects €60–80 million of synergies by the end of 2029.",
+   "title": "Amplifon completes its takeover of GN Hearing",
+   "url": "https://hearingreview.com/inside-hearing/industry-news/amplifon-completes-acquisition-of-gn-hearing-creating-vertically-integrated-hearing-care-group"
+  },
+  {
+   "cat": "live",
+   "date": "2026-11-30",
+   "deep": "Broadcast consoles have lived in a separate world from live and install desks, with different networking (ST 2110 and AES67 rather than Dante alone) and different control habits. Calrec now treats theatres, corporate venues and houses of worship as customers, and the fanless frame suits rooms where the desk sits near an audience.\n\nThe overlap matters for freelancers. Venues that run video over IP are starting to want audio on the same infrastructure, and engineers who understand PTP clocking, SDP files and NMOS are more employable across both worlds. Without pricing it is hard to say where Type RT sits against Yamaha, DiGiCo or Allen & Heath in an install budget.",
+   "signal": 2,
+   "source": "Mixonline",
+   "take": "Calrec is pitching Type RT, its compact console, at the pro AV and installation market, with an ISE 2027 debut on stand 4P800. It comes in 6, 12 and 18-fader frames with the same processing in each, native ST 2110 as standard, Dante and MADI as options, built-in I/O and USB, and a fanless design. Prices were not given.",
+   "title": "Calrec takes its Type RT broadcast desk into installation and AV",
+   "url": "https://www.mixonline.com/the-wire/calrec-expands-into-the-pro-av-market-with-type-rt-at-ise-2027"
+  },
+  {
+   "cat": "live",
+   "date": "2026-11-30",
+   "deep": "Touring theatre is a scaling problem: the same show must sound the same in very different rooms, often with a single day to load in. The approach here is a fixed system vocabulary that only changes in quantity, plus a system engineer who travels with the show, rather than redesigning per venue.\n\nFlying the subs in a central cardioid array keeps low end off the stage and the pit, which matters for radio-mic-heavy musicals where spill into lavs is a constant fight. The article does not give console, RF or show level details, so its value is as a template for the PA side.",
+   "signal": 2,
+   "source": "ProSoundWeb",
+   "take": "Sound designer Matt Grounds and supplier Stage Sound Services built a Kara II system for the musical's tours: 12 boxes a side in the UK and up to 18 a side in bigger international houses, eight SB18 subs flown centrally in cardioid, and 5XT front and under-balcony fills. Each venue is modelled in Soundvision, and settings travel between venues through LA Network Manager.",
+   "title": "'Chicago' tours one L-Acoustics design from 900 to 3,000 seats",
+   "url": "https://www.prosoundweb.com/chicago-the-musical-on-tour-with-l-acoustics-in-uk-ireland-china/"
+  },
+  {
+   "cat": "plugins",
+   "date": "2026-11-30",
+   "deep": "Widening tools are easy to misuse, because a delay-based pseudo-stereo effect that sounds wide on speakers can comb-filter badly when the mix is summed to mono. That is why the metering matters more than the new algorithm: a correlation meter and a Delta button let you hear exactly what the processor adds and see when it pushes the side signal out of phase.\n\nThe band limits are also the right default. Keeping low frequencies untouched keeps bass mono and stable on vinyl, club systems and phone speakers.",
+   "signal": 2,
+   "source": "KVR Audio",
+   "take": "PSPaudioware's StereoEnhancer2 offers five modes across three methods: side-channel enhancement, the delay-based algorithms from the original StereoEnhancer and PseudoStereo, and a new filter-bank approach. It can limit processing to a frequency range and includes a goniometer, correlation meter and Delta monitoring. VST2, VST3, AU and AAX; $99, or $49 until 14 December.",
+   "title": "PSP StereoEnhancer2 adds a filter-bank mode and correlation metering",
+   "todo": "If you widen anything, check the result in mono and on a correlation meter before committing.",
+   "url": "https://www.kvraudio.com/news/pspaudioware-releases-psp-stereoenhancer2-70282"
+  },
+  {
+   "cat": "plugins",
+   "date": "2026-11-29",
+   "free": true,
+   "signal": 2,
+   "source": "Sound On Sound",
+   "take": "Boroz runs three stages in series: transformer-coloured compression, two saturation stages and a low-frequency shaping stage. Its mix control can invert polarity on the wet path and delay it by up to 6 ms, so you can line up parallel processing with the dry signal. Filters can sit before or after the effect, and there is an output limiter. VST3, AU and AAX.",
+   "title": "Free: fedDSP Boroz, a bus processor with wet-path delay for parallel work",
+   "url": "https://www.soundonsound.com/news/boroz-free-plug-feddsp"
+  },
+  {
+   "cat": "plugins",
+   "date": "2026-11-30",
+   "deep": "It is a sound-design tool more than a mix tool: good for mangled impacts, radio and creature textures. Before installing on a Mac on macOS 27, note that Eventide earlier advised users to hold off on macOS 27 because of known issues with Newfangled plugins, and the release notes covered so far do not say whether 2.0 fixes that.",
+   "free": true,
+   "signal": 2,
+   "source": "CDM",
+   "take": "Newfangled Audio's free distortion plugin gains six new distortion types, five noise types, a resonant reverb, two morphable filters and modulation from an LFO, envelope or sidechain. AAX, AU, VST2 and VST3. An account sign-in is needed to get it.",
+   "title": "Free: Newfangled Obliterate 2.0, with a macOS 27 warning",
+   "todo": "Test Obliterate 2.0 on a non-critical macOS 27 system before adding it to a client session template.",
+   "url": "https://cdm.link/free-obliterate-2/"
+  },
+  {
+   "cat": "post",
+   "date": "2026-11-29",
+   "signal": 2,
+   "source": "Soundworks Collection",
+   "take": "Soundworks Collection has published a video breakdown of the film's sound with the full credited team, including production mixer John Casali, re-recording mixers Onnalee Blank and Greg P. Russell, and supervising sound editors Jack Whittaker and Katy Wood. The written page lists credits only; technical detail is in the video.",
+   "title": "Spider-Man: Brand New Day sound team breakdown",
+   "url": "https://soundworkscollection.com/posts/spiderman-brand-new-day-sound-breakdown"
+  },
+  {
+   "cat": "plugins",
+   "date": "2026-11-30",
+   "free": true,
+   "signal": 1,
+   "source": "Bedroom Producers Blog",
+   "take": "The Crow Hill Company's GUM plugin aims to remake the 128 General MIDI instruments, starting with the piano bank, with new banks planned monthly. The free tier has one or two dynamic layers; Pro adds more layers, round robins and release triggers. AU, VST, VST3 and AAX. Useful for sketching and temp scores.",
+   "title": "Crow Hill GUM: a free tier of a modern General MIDI set",
+   "url": "https://bedroomproducersblog.com/2026/11/30/crow-hill-gum-free/"
+  },
+  {
+   "cat": "instruments",
+   "date": "2026-11-29",
+   "signal": 1,
+   "source": "Synthtopia",
+   "take": "A replacement CPU for the Roland TB-303 drops into the original 42-pin socket and leaves the analogue circuit untouched. It adds MIDI over DIN and USB-C, per-step probability and ratchets, longer patterns and MIDI control of the filter, with a mode that restores the original behaviour. $180, available now.",
+   "title": "SuperOS-303 adds MIDI and a modern sequencer to an original TB-303",
+   "url": "https://www.synthtopia.com/content/2026/11/29/superos-303-cpu-tb-303-upgrade/"
+  },
+  {
+   "cat": "instruments",
+   "date": "2026-11-30",
+   "signal": 1,
+   "source": "Synth Anatomy",
+   "take": "A desktop version of the ELZ_1 Play with 18 oscillator engines stackable in three layers, including Waldorf-licensed wavetables, granular and physical modelling, 49 effects and a sequencer. It has USB-C audio and 5-pin MIDI but drops the Play's looper. $499 / €539, made to order for now because of component supply.",
+   "title": "Sonicware ELZ_1 core: the multi-engine synth without keys",
+   "url": "https://synthanatomy.com/2026/11/sonicware-elz-1-core-the-elz_1-multi-engine-synth-gets-a-compact-desktop-version.html"
+  },
+  {
+   "cat": "instruments",
+   "date": "2026-11-29",
+   "signal": 1,
+   "source": "Synthtopia",
+   "take": "Behringer's official first look shows one VCO with saw, sine and pulse available at once, a resonant low-pass filter, an LFO, an ADSR and 27 touch keys, powered over USB. Behringer gave no price; one US retailer lists a $119 pre-order arriving in March 2027.",
+   "title": "Behringer CS Mini: a small analogue mono synth after Yamaha's CS series",
+   "url": "https://www.synthtopia.com/content/2026/11/29/behringer-cs-mini-synthesizer-official-first-look/"
+  },
+  {
+   "cat": "instruments",
+   "date": "2026-11-29",
+   "signal": 1,
+   "source": "Gearnews",
+   "take": "The update swaps the 6 dB/oct filter for a 12 dB/oct one from Kodamo's MASK 1, lets feedback go much further before turning to noise, and doubles internal waveform length to 1,024 samples. Kodamo warns existing patches may sound different and allows rollback to 7.1.",
+   "title": "Kodamo EssenceFM firmware 8.0 changes the filter, so old patches may change",
+   "todo": "Before updating any synth that holds client or show patches, record the important ones as audio first.",
+   "url": "https://www.gearnews.com/kodamo-essencefm-synth/"
+  },
+  {
+   "cat": "instruments",
+   "date": "2026-11-29",
+   "signal": 1,
+   "source": "Synth Anatomy",
+   "take": "The MD-7 is a seven-voice groovebox controlled by two motorised discs, with step sequencers, an SD-card drum looper and a Juno-style synth engine. USB-C carries MIDI, audio and a digital mic input. €410.95; the maker says the DSP engine and sequencer will be open-sourced.",
+   "title": "Mach Devices MD-7: a pocket groovebox with motorised haptic discs",
+   "url": "https://synthanatomy.com/2026/11/mach-devices-md-7-motorized-synthesizer-with-hackable-engine.html"
+  },
+  {
+   "cat": "plugins",
+   "date": "2026-12-01",
+   "signal": 1,
+   "source": "Gearnews",
+   "take": "Orchid V is a plugin version of the Orchid hardware with its full chord engine. Standalone, VST3 and AU on macOS and Windows; $149 including the Pistil 2.0 plugin. A release date was not stated.",
+   "title": "Orchid V brings Telepathic Instruments' chord synth to the DAW",
+   "url": "https://www.gearnews.com/telepathic-instruments-orchid-synth/"
+  },
+  {
+   "cat": "industry",
+   "date": "2026-11-30",
+   "signal": 1,
+   "source": "audioXpress",
+   "take": "ISE runs 2–5 February 2027 at Fira Gran Via in Barcelona, adding Fira Montjuïc on 3–4 February. Audio sits in Halls 7 and 8.1, with 21 demo rooms in Hall 8.0 running sessions every 45 minutes; exhibitors named include d&b, L-Acoustics, Martin Audio, NEXO, RCF and Adamson.",
+   "title": "ISE 2027 adds a second venue and 21 audio demo rooms",
+   "url": "https://audioxpress.com/news/ise-2027-expands-in-barcelona-as-audio-and-systems-integration-markets-converge"
+  },
+  {
+   "cat": "gear",
+   "date": "2026-11-30",
+   "signal": 1,
+   "source": "Mixonline",
+   "take": "DPA's N-Series digital wireless, which tunes from 470 to 870 MHz with AES256 encryption, and the 4097 CORE+ choir mic are 2027 NAMM TEC Award finalists. The ceremony is on 28 January 2027 at NAMM. A wide tuning range matters in Europe, where the free UHF space differs from country to country.",
+   "title": "DPA's N-Series digital wireless and 4097 CORE+ choir mic are TEC finalists",
+   "url": "https://www.mixonline.com/the-wire/dpa-microphones-earns-2027-namm-tec-award-noms-for-4097-core-choir-mic-and-n-series-digital-wireless"
+  }
+ ],
+ "key": "2026-12-01",
+ "label": "Tue 1 Dec 2026",
+ "lead": "A quiet holiday weekend in the US, but the stories that did land are about the life span of the tools and terms you depend on. Behringer is reported to have closed the German office that built the X32 and Wing, Audient stopped making the ASP800, and Amplifon now makes the hearing aids it sells. Music Business Worldwide shows how game publishers still prefer one-off buyouts to royalties, and a London fireworks show gives real figures for keeping a crowd loud and the neighbours quiet. No genuine research breakthrough landed in this window; the science newsrooms were largely silent.",
+ "period": "day",
+ "radar": [
+  {
+   "date": "2026-12-02",
+   "note": "Generative systems placed on the market before August 2026 must mark synthetic audio in a machine-readable way from this date.",
+   "title": "EU AI Act: marking rules reach older generative tools",
+   "url": "https://ai-ei.org/ai-act-2-december-2026-deepfake-ban-marking-deadline/"
+  },
+  {
+   "date": "2026-12-09",
+   "note": "Check any client releases that used heavy AI generation before this date.",
+   "title": "Tidal starts deleting fully AI-generated music"
+  },
+  {
+   "date": "2026-12-14",
+   "note": "$49 until 14 December, then $99.",
+   "title": "PSP StereoEnhancer2 intro price ends",
+   "url": "https://www.kvraudio.com/news/pspaudioware-releases-psp-stereoenhancer2-70282"
+  },
+  {
+   "date": "2027-02-02",
+   "note": "2–5 February at Fira Gran Via, with 21 audio demo rooms.",
+   "title": "ISE 2027, Barcelona",
+   "url": "https://audioxpress.com/news/ise-2027-expands-in-barcelona-as-audio-and-systems-integration-markets-converge"
+  }
+ ],
+ "range": "28 Nov – 1 Dec 2026"
+}

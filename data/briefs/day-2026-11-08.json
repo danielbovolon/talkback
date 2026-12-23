@@ -1,319 +1,282 @@
 {
- "period": "day",
- "key": "2026-11-08",
- "label": "Sun 8 Nov 2026",
- "range": "6 Nov – 8 Nov 2026",
- "generated": "2026-11-08T12:58:18+01:00",
- "auto": true,
- "headline": "Today's sound headlines",
- "lead": "30 new stories from 13 sound and audio news sources over the last 48 hours, including Sound On Sound, Production Expert, ProSoundWeb, TPi, TV Technology and 8 more. This edition is assembled automatically from the outlets' own feeds: titles and summaries are theirs, sorted into sections. Open a story for the full article.",
+ "craft": {
+  "body": "Stem separation and AI repair are now built into every major DAW, and distributors are preparing standard fields to declare AI use. The easiest protection is a short log per project: which separation, repair, voice or mastering tools touched the audio, which version, and on which files.\n\nKeep it as a text file in the session folder and update it when you bounce. It costs a minute a day, answers a label or distributor question in seconds, and if a client's AI-made material is ever challenged, it shows exactly what you did and didn't add.",
+  "title": "Keep a tool log for every deliverable"
+ },
+ "generated": "2026-11-08T07:02:35+01:00",
+ "headline": "Separation goes everywhere, Suno sued again",
  "items": [
   {
-   "cat": "plugins",
-   "signal": 2,
-   "auto": true,
-   "date": "2026-11-08",
-   "title": "Acon Digital release Restoration Suite 3",
-   "take": "Acon Digital’s all-in-one restoration plug-in now boasts an Analyze button that allows it to automatically identify issues and present users with a set of modules and settings tailored to their source material.",
-   "source": "Sound On Sound",
-   "url": "https://www.soundonsound.com/news/acon-digital-release-restoration-suite-3"
-  },
-  {
-   "cat": "plugins",
-   "signal": 2,
-   "auto": true,
-   "date": "2026-11-06",
-   "title": "Vienna Performer Renders MIDI With Real Players For €9.99 A Month",
-   "take": "Vienna Symphonic Library has released Vienna Performer, a subscription plugin that renders your MIDI as a performed take using players recorded at Synchron Stage. Here are the details.",
-   "source": "Production Expert",
-   "url": "https://www.production-expert.com/production-expert-1/vienna-performer-renders-midi-with-real-players-for-999-a-month"
-  },
-  {
-   "cat": "live",
-   "signal": 2,
-   "auto": true,
-   "date": "2026-11-06",
-   "title": "The Magnitude Fallacy: Why Some Things Matter – But Maybe Not As Much As We Think",
-   "take": "The fact that a certain phenomenon or scientific principle exists – in pro audio and otherwise – does not necessarily mean it's likely to be a cause of concern in a practical situation. (An audio version of this article is also available for download.)",
-   "source": "ProSoundWeb",
-   "url": "https://www.prosoundweb.com/the-magnitude-fallacy-why-some-things-matter-but-maybe-not-as-much-as-we-think/?utm_source=rss&utm_medium=rss&utm_campaign=the-magnitude-fallacy-why-some-things-matter-but-maybe-not-as-much-as-we-think"
-  },
-  {
-   "cat": "plugins",
-   "signal": 2,
-   "auto": true,
-   "date": "2026-11-08",
-   "title": "tinyant releases purpl, a FREE chorus and shimmer reverb plugin",
-   "take": "tinyant has released purpl, a free chorus and reverb plugin for Windows and Linux. It felt super refreshing to discover a free plugin from a developer I haven’t heard of before, and to find a website without the AI design and bombastic marketing messages we’re seeing everywhere nowadays.",
-   "source": "Bedroom Producers Blog",
-   "url": "https://bedroomproducersblog.com/2026/11/08/tinyant-purpl-shimmer-reverb/",
-   "free": true
-  },
-  {
-   "cat": "plugins",
-   "signal": 2,
-   "auto": true,
-   "date": "2026-11-08",
-   "title": "ZL Limiter, ClassicQlite, simpleTapeStop: Free Plugins of the Week",
-   "take": "ZL Limiter is a free limiter from the creator of ZL Equalizer, ClassicQlite is a British-style EQ, and simpleTapeStop does just what it says.",
-   "source": "Gearnews",
-   "url": "https://www.gearnews.com/zl-limiter-free-plugins/",
-   "free": true
-  },
-  {
-   "cat": "live",
-   "signal": 2,
-   "auto": true,
-   "date": "2026-11-06",
-   "title": "Pink Bows Foundation honours Madison Dubiski’s legacy",
-   "take": "Five years ago, 10 young people lost their lives at the Travis Scott Astroworld Festival tragedy in Houston, including 23-year-old Madison Dubiski, who attended the event with her younger brother, Ty. Madison never returned home.",
-   "source": "TPi",
-   "url": "https://www.tpimagazine.com/pink-bows-foundation-honours-madison-dubiskis-legacy/"
-  },
-  {
-   "cat": "live",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-11-06",
-   "title": "Democratic Senator Sends Warning to FCC Chairman Carr",
-   "take": "Sen. Blumenthal says chairman must release records by Nov. 30 pertaining to investigations into First Amendment violations",
-   "source": "TV Technology",
-   "url": "https://www.tvtechnology.com/regulatory-legal/fcc/democratic-senator-sends-warning-to-fcc-chairman-carr"
-  },
-  {
-   "cat": "instruments",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-11-08",
-   "title": "Isla Electronics VANIX: a Yamaha AN1X Synthesizer emulation is coming soon",
-   "take": "Isla Electronics VANIX is an upcoming emulation of the popular 1997 digital keyboard Synthesizer, the Yamaha AN1X. The Yamaha AN1X, a digital synthesizer released in 1997, remains popular today. As one of the early virtual [...]",
-   "source": "Synth Anatomy",
-   "url": "https://synthanatomy.com/2026/11/isla-electronics-vanix.html"
+   "cat": "post",
+   "date": "2026-11-05",
+   "deep": "RX has offered Dialogue Isolate and Music Rebalance for years, but Photon is built around a different job: taking a finished film or TV mix and getting usable D, M and E stems back without opening a DAW session or extracting audio first. Speaker separation, up to six voices from one mono track, goes beyond what most dialogue tools do today. ARA2 hosts listed are Pro Tools, Cubase, LUNA, Sequoia, Samplitude and REAPER.\n\nThe limits matter. It needs Apple Silicon with macOS 14 or later (no Intel Macs) or a Windows GPU with at least 4 GB of VRAM. No independent listening tests exist yet, and separation artefacts that are fine for a remix can be unacceptable in an M&E delivery that a distributor QCs.\n\nThe obvious uses are archive titles with no stems, M&E rebuilds when the original split is lost, and pulling a clean line out of a crowded production track for ADR reference or a temp mix.",
+   "signal": 3,
+   "source": "Newsshooter",
+   "take": "Photon is a new standalone app and ARA2 plugin from iZotope and its owner Boris FX that runs machine-learning models locally on the GPU. Its Cinema model separates a mix into dialogue, music, effects and other, reading MOV, MXF and MP4 directly and writing back without touching the picture. A Voice Separator splits up to six speakers from one track, and there are Voice Restore and location-specific denoise models. It costs $349, $259 until 7 December, or $49 as a crossgrade from RX Advanced.",
+   "title": "iZotope Photon splits finished mixes into dialogue, music and effects straight from video files",
+   "todo": "Run the trial on a reel where you still have the real stems, null Photon's dialogue output against them, and decide which jobs it is safe for before quoting M&E rebuilds with it.",
+   "url": "https://www.newsshooter.com/2026/11/05/izotope-photon-gpu-powered-audio-processing-software/"
   },
   {
    "cat": "software",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-11-07",
-   "title": "AudioThingies MicroMonsta 2 Firmware 3.0 Adds Polyphonic Aftertouch & Expanded Chord Tools",
-   "take": "AudioThingies has released firmware 3.0 for its MicroMonsta 2 synthesizer, adding polyphonic aftertouch, expanded scale and chord capabilities, a second modulation sequencer and additional modulation destinations.… Read More AudioThingies MicroMonsta 2 Firmware 3.0 Adds Polyphonic Aftertouch &…",
-   "source": "Synthtopia",
-   "url": "https://www.synthtopia.com/content/2026/11/07/audiothingies-micromonsta-2-firmware-3-0-adds-polyphonic-aftertouch-expanded-chord-tools/"
+   "date": "2026-11-05",
+   "deep": "AAX plugins process audio on a track. Extensions are different: they act on the session as a whole and stay available even with no session open, which suits library search, conform, delivery prep and batch jobs. That is why the first partners are SFX libraries (Soundly, Pro Sound Effects) and delivery tools (Forte), rather than processors. For sound editors, searching and spotting effects without leaving the timeline is the practical gain.\n\nThe Stem Separator splits into vocals, drums, bass, guitar, keys and other, so it is aimed at music, not film dialogue. Avid says it runs on the machine and does not train on user audio. Newsshooter reports it is in every tier, including the free Intro.\n\nThe warning is compatibility. New M6 MacBook Pros ship with macOS 27, and Avid still does not support it. Anyone buying a new Mac for a Pro Tools room, or letting a machine auto-update, risks running an unsupported setup mid-project.",
+   "signal": 3,
+   "source": "Newsshooter",
+   "take": "Avid's November release introduces Pro Tools Extensions, a new tool format separate from AAX that works across tracks or a whole session. Launch Extensions come from Avid (a six-stem separator that runs locally), Soundly, Pro Sound Effects, Forte and Pibox, with Splice and SoundFlow moving over. It also adds MPE and per-monitor HiDPI scaling on Windows. Supported systems are macOS 14.8, 15.7 and 26.6 and Windows 11 24H2/25H2; macOS 27 support is promised only for a future release.",
+   "title": "Pro Tools 2026.11 adds Extensions and local stem separation, but still no macOS 27",
+   "todo": "Turn off automatic macOS major updates on every Pro Tools machine until Avid lists macOS 27 as supported, and check this before buying a new Mac for a session.",
+   "url": "https://www.newsshooter.com/2026/11/05/avid-pro-tools-2026-11/"
   },
   {
-   "cat": "gear",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-11-07",
-   "title": "Sting admits that his country house is a rock star cliché – but it inspired one of his best-loved songs",
-   "take": "“What’s nice about this house is that it’s quite close to Stonehenge”",
-   "source": "MusicRadar",
-   "url": "https://www.musicradar.com/artists/theres-something-inherently-sexy-about-the-sight-something-primal-as-if-the-wind-were-making-love-to-the-barley-sting-admits-that-his-country-house-is-a-rock-star-cliche-but-it-inspired-one-of-his-best-loved-songs"
-  },
-  {
-   "cat": "industry",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-11-06",
-   "title": "What Lawsuits? Live Nation Posts ‘Record’ Q3 2026 Financials, Now Expects ‘To Welcome Nearly 180 Million Fans’ This Year",
-   "take": "What FTC and attorneys general lawsuits? Live Nation has posted an 18.9% year-over-year (YoY) revenue hike for Q3 2026, when international fan attendance surged 29.2% YoY to top 25 million.",
-   "source": "Digital Music News",
-   "url": "https://www.digitalmusicnews.com/2026/11/06/live-nation-revenue-q3-2026/"
+   "breakthrough": true,
+   "cat": "hearing",
+   "date": "2026-11-05",
+   "deep": "Electrical cochlear implants have a basic problem: current spreads through the fluid in the cochlea, so neighbouring electrodes excite overlapping groups of nerve fibres. That smearing limits how many frequency channels a user can actually tell apart, which is why speech in noise and musical pitch remain hard for implant users. Light can be focused much more tightly, so each emitter can address a narrower group of neurons.\n\nThis study is the clearest evidence so far that the idea works with multichannel LED arrays. But it is animal work. The light-sensitive protein (ChReef) closes slowly, which may limit how well it follows fast sounds; behavioural hearing was not tested; some treated ears lost nerve cells; and every patient would need gene therapy first. No clinical timeline was given.\n\nFor engineers, the relevance is long term: better implant resolution would change what music and mixes sound like to a growing group of listeners, and it is a reminder that protecting the hair cells you have is still far better than any replacement.",
+   "signal": 3,
+   "source": "idw / University Medical Center Göttingen",
+   "take": "Researchers led by Tobias Moser at University Medical Center Göttingen used gene therapy to make auditory nerve cells in gerbils respond to light, then stimulated them with implants carrying 5 to 10 tiny green LEDs. Up to 10 LEDs produced distinct responses in the auditory midbrain, even when closely spaced, at pulse energies around 150 nJ. Today's electrical implants have 12 to 24 electrodes but usually give no more than about 10 usable channels. The study appeared in EMBO Molecular Medicine.",
+   "title": "Optical cochlear implants produce sharper, more separate channels than electrical ones in gerbils",
+   "url": "https://nachrichten.idw-online.de/2026/11/05/for-better-hearing-restoration-optical-cochlear-implants-generate-more-precise-neural-activation-than-electrical-model"
   },
   {
    "cat": "ai",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-11-06",
-   "title": "Rotor Videos opens Artist Unlimited to any artist from $9.99 a month, with unlimited release visuals and a library of 17M+, non-AI-generated clips",
-   "take": "The plans give artists unlimited access to Rotor's tools for making visual assets for release campaigns, including music videos, lyric videos, Spotify Canvas, and Apple Music Album Motion. Source",
-   "source": "Music Business Worldwide",
-   "url": "https://www.musicbusinessworldwide.com/rotor-videos-opens-artist-unlimited-to-any-artist-from-9-99-a-month-with-unlimited-release-visuals-and-a-library-of-17m-non-ai-generated-clips/"
+   "date": "2026-11-07",
+   "deep": "These suits add a second line of attack to the label cases already running. Besides copyright in the recordings and songs, they rely on rights in a person's voice and identity. The ELVIS Act, passed in Tennessee in 2024, was written for exactly this: it makes it unlawful to imitate a performer's voice with AI without consent.\n\nThe same week, Suno asked a Boston court to dismiss a separate class action by Jason Isbell and other artists, arguing that artist names in prompts are just shorthand for genres and are converted to style descriptions before reaching the model (MBW, 4 November). The plaintiffs' reply is due 1 December. Taken together, the courts are being asked whether prompting 'in the style of' a named artist creates liability.\n\nNone of this is decided. But if voice-imitation claims succeed, the risk sits with anyone who delivers AI-generated vocals or stems that sound like a real artist, including the engineer or studio that mixed them.",
+   "signal": 3,
+   "source": "Billboard",
+   "take": "Owners of Elvis Presley's recordings and rights, including Authentic Brands Group, have sued Suno in federal court in California, saying it trained on the music without permission and lets users imitate Presley's voice; the complaint invokes Tennessee's ELVIS Act on voice rights. Separately, Eminem's publisher Eight Mile Style has sued over its compositions; tech press reports put it at 269 works and more than $41 million in damages. Suno had not commented when the suits were reported.",
+   "title": "Elvis Presley rights holders and Eminem's publisher file new lawsuits against Suno",
+   "todo": "If a client brings AI-generated vocals or stems to a session, ask in writing which tool made them and whether a real artist was named in the prompt, and keep that answer with the project files.",
+   "url": "https://www.billboard.com/pro/elvis-presley-ai-voice-cloning-lawsuit-suno/"
+  },
+  {
+   "cat": "software",
+   "date": "2026-11-04",
+   "deep": "The headline features are creative, but two changes matter more to working engineers. Eight Control Room cue mixes, up from four, means a band tracking live can each have their own headphone mix without workarounds. And Cubase now officially supports macOS 27, which Pro Tools still does not.\n\nThe stem separator is the same idea that now appears in Pro Tools, Logic and standalone tools: useful for remixes, sampling and fixing a stereo bounce, not a substitute for real multitracks. Licences activated on or after 7 October 2026 get the update free.",
+   "signal": 2,
+   "source": "Production Expert",
+   "take": "Steinberg released Cubase 16 in Pro, Artist and Elements editions. Pro adds six-stem separation (vocals, drums, bass, piano, guitar, other), Spectral AudioWarp, and doubles sends per channel to 16 and Control Room cue sends to 8. MIDI 2.0 and Ableton Link reach all editions. New prices are €599, €299 and €99.99; updates cost €99.99, €79.99 and €29.99, and it officially supports macOS 27, 26 and 15.",
+   "title": "Cubase 16: six-stem separation, Instrument Stacks and day-one macOS 27 support",
+   "url": "https://www.production-expert.com/production-expert-1/steinberg-cubase-16-adds-instrument-stacks-six-stem-separation-and-omnivocal-basic"
+  },
+  {
+   "cat": "software",
+   "date": "2026-11-05",
+   "deep": "Splitting a stereo drum stem into kit pieces is a practical repair tool: replacing a weak kick, taming cymbals on a live recording, or rebalancing an old mix where only stems survive. Quality on dense rock kits is still unknown, so treat it as a rescue tool rather than a clean multitrack.\n\nThe bigger signal is the business model. Apple's AI features now sit behind a subscription even for people who bought Logic outright, the same direction Avid and others have taken.",
+   "signal": 2,
+   "source": "Production Expert",
+   "take": "Logic Pro 13 is a free update for existing owners. Stem Splitter can now separate a drum stem into kick, snare, hi-hat, toms, cymbals and other percussion, and a new single browser covers loops, presets and patches with auto-tagging and similarity search. The Intelligent Assistant beta needs an Apple Creator Studio subscription ($12.99 a month), Apple Silicon and macOS 27; one-time buyers don't get it.",
+   "title": "Logic Pro 13 splits drums into kit pieces; its AI assistant needs a subscription",
+   "url": "https://www.production-expert.com/production-expert-1/logic-pro-13-splits-drum-stems-into-kit-pieces-and-rebuilds-the-browser"
+  },
+  {
+   "cat": "software",
+   "date": "2026-11-05",
+   "deep": "Apple removed FireWire from macOS Tahoe, leaving a lot of good hardware stranded: Fireface 800s, Prism Orpheus units and FireWire-equipped mixers like the Midas Venice. ASFireWire runs outside the kernel through DriverKit, so it installs like a modern driver rather than a hack. Production Expert reports it still needs Apple's discontinued Thunderbolt adapters, and PCIe FireWire cards aren't supported yet.\n\nThe developer advises against using it on a production machine. Treat it as a way to recover recordings from old units or set up a spare rig, not as a session interface.",
+   "free": true,
+   "signal": 2,
+   "source": "Production Expert",
+   "take": "ASFireWire is a free, open-source (Apache 2.0) driver by Aleksandr Shabelnikov for macOS 26 and later, which dropped FireWire support. It is built on DriverKit, signed and notarised, and doesn't need System Integrity Protection disabled. The maintainer has confirmed the Apogee Duet FW, Focusrite Saffire Pro 24 DSP, PreSonus StudioLive 16.0.2, Midas Venice F32 and Terratec Phase 88; RME Fireface 400/800 and Prism Orpheus are newly supported in 0.6.0. Only 44.1 and 48 kHz are documented.",
+   "title": "Free open-source driver brings FireWire audio interfaces back to Apple Silicon Macs",
+   "todo": "If you have a FireWire interface in storage, test it on a non-critical Mac and report results to the project; don't put it in a paying session yet.",
+   "url": "https://www.production-expert.com/production-expert-1/have-firewire-audio-interfaces-and-an-apple-silicon-mac-you-might-be-able-to-use-them"
+  },
+  {
+   "cat": "plugins",
+   "date": "2026-11-05",
+   "deep": "Acon has long been the low-cost, perpetual-licence alternative to iZotope RX for dialogue and field-recording cleanup. Version 3 adds the assisted-setup approach RX popularised, but keeps the plugin real-time, including as AudioSuite in Pro Tools, so it fits an editing workflow rather than a separate app.\n\nThe drifting-hum mode matters for location sound, where generator or lighting hum changes pitch with load. A 30-day trial without a card is available.",
+   "signal": 2,
+   "source": "Production Expert",
+   "take": "Acon Digital's Restoration Suite 3 combines DeNoise 3, DeHum 3, DeClick 3 and DeClip 3 in one plugin. An Analyse button listens to a few seconds of audio and adds and sets the modules it needs, with all settings left editable. DeNoise 3 gets a machine-learning mode that needs no noise profile, and DeHum 3 adds a mode that follows drifting hum. It is $99 or $49 to upgrade, with intro prices of $68 and $33 until 17 November, on a perpetual licence.",
+   "title": "Acon Restoration Suite 3 analyses a clip and builds the repair chain for you",
+   "url": "https://www.production-expert.com/production-expert-1/acon-restoration-suite-3-analyses-your-audio-and-builds-the-repair-chain-for-you"
+  },
+  {
+   "cat": "live",
+   "date": "2026-11-05",
+   "deep": "A Dante-equipped desk around €2,000 with an automixer is aimed squarely at corporate, conference and small theatre work, where a freelancer often supplies their own desk. The Qu-3D can join a larger Dante system as a sub-mixer or recording front end, and the 32x32 USB interface doubles as a multitrack recorder for a show.\n\nLocal analogue I/O count, screen size and ship date were not reported, so check them before planning a job around one.",
+   "signal": 2,
+   "source": "Sound On Sound",
+   "take": "Allen & Heath's smallest Qu consoles use the same core as the Qu-7: 36 inputs, 12 mixes, 4 matrices and 6 effects engines at 96 kHz, with 8+1 faders. Both have SLink, a 32x32 USB-C interface, multitrack recording to SD, a 32-channel automatic mic mixer and feedback and gain assistants. The Qu-3D adds 16x16 Dante, upgradable to 32x32. Retailers list them at about €1,798 and €2,098.",
+   "title": "Allen & Heath Qu-3 and Qu-3D put Qu-7 processing and optional Dante in a desktop mixer",
+   "url": "https://www.soundonsound.com/news/allen-heath-announce-qu-3-qu-3d"
+  },
+  {
+   "cat": "live",
+   "date": "2026-11-04",
+   "deep": "This is a concrete example of what IP audio does to broadcast staffing. Once consoles are just control surfaces reaching a processing core over a network, any operator can mix any feed, and the number of seats falls. RTÉ went from six operators to four for a tournament of 104 matches.\n\nFor freelance broadcast engineers, that means fewer bookings per event but more demand for people who understand ST 2110 routing, redundancy and network failover, not just mixing.",
+   "signal": 2,
+   "source": "TV Tech",
+   "take": "Irish broadcaster RTÉ built its World Cup commentary system around Calrec Type R consoles with two cores, main and backup, in the rack room, reached over standard IP. Commentary boxes, comms and the mixer all ran on ST 2110 through a house router, and core failover took about one second. Previous tournaments needed six booths, each with its own operator; this time four operators mixed every match from one area.",
+   "title": "RTÉ mixed all 104 World Cup matches with four operators on ST 2110",
+   "url": "https://www.tvtechnology.com/production/sports-production/rte-combines-calrec-type-r-smpte-st-2110-for-world-cup-commentary"
   },
   {
    "cat": "post",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-11-06",
-   "title": "How “You Can See Everything” Was Shot – No Lights, Three Cameras, and a Day of Getting It Wrong",
-   "take": "You Can See Everything is the film everyone is talking about right now: $64.7 million in US ticket sales after three weekends, the first non-concert documentary since Fahrenheit 9/11 to finish a weekend at No.",
-   "source": "CineD",
-   "url": "https://www.cined.com/how-you-can-see-everything-was-shot-no-lights-three-cameras-and-a-day-of-getting-it-wrong/"
+   "date": "2026-11-05",
+   "deep": "The interesting part is using the ambisonic recording to locate each speaker automatically, then placing their lavalier signals at those positions. That is normally slow manual panning work in post. If it works reliably, a field recordist with an H3-VR and a few lavs could hand over a spatial master for podcasts, documentaries or VR.\n\nIt is alpha software with manual onboarding, and B-format input isn't supported yet. The speaker-tracking claims are the company's own; there are no independent tests.",
+   "free": true,
+   "signal": 2,
+   "source": "audioXpress",
+   "take": "Nomono Labs has opened its processing engine as an API and MCP server with five services: separation, enhancement, spatialisation, analysis and delivery. It takes lavalier recordings plus first-order A-format ambisonics from mics such as the Sennheiser AMBEO and Zoom H3-VR, tracks speakers from the ambisonic recording, and outputs stereo, binaural or ADM masters in Dolby Atmos, EBU and IAMF profiles. Processing is free during evaluation; commercial pricing will be per minute.",
+   "title": "Nomono opens its ambisonic speaker tracking and spatial delivery as an API, free in alpha",
+   "url": "https://audioxpress.com/news/nomono-opens-spatial-audio-processing-to-developers-with-labs-api"
   },
   {
-   "cat": "live",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-11-06",
-   "title": "Martin Audio At The Heart Of Sonic Upgrade At Satan’s Hollow In The UK",
-   "take": "Integrator Neuron AV implements new system to support DJ nights and live performances that's headed by BlacklineQ loudspeakers working with Q218 subwoofers.",
-   "source": "ProSoundWeb",
-   "url": "https://www.prosoundweb.com/martin-audio-at-the-heart-of-sonic-upgrade-at-satans-hollow-in-the-uk/?utm_source=rss&utm_medium=rss&utm_campaign=martin-audio-at-the-heart-of-sonic-upgrade-at-satans-hollow-in-the-uk"
-  },
-  {
-   "cat": "software",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-11-06",
-   "title": "Avid introduce Pro Tools 2026.11",
-   "take": "Pro Tools 2026.11 introduces built-in stem separation, a new Extensions format that brings an assortment of third-party sound libraries and creative tools directly into the Pro Tools environment, support for MPE and more.",
-   "source": "Sound On Sound",
-   "url": "https://www.soundonsound.com/news/avid-introduce-pro-tools-202611"
-  },
-  {
-   "cat": "instruments",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-11-07",
-   "title": "5 Forgotten Synths: Lost to Time",
-   "take": "Not every synth can be a classic. There are countless that never make it into the collective unconscious. These are five of those forgotten synths.",
-   "source": "Gearnews",
-   "url": "https://www.gearnews.com/5-forgotten-synths/"
+   "breakthrough": true,
+   "cat": "tech",
+   "date": "2026-11-04",
+   "deep": "Standard Bluetooth LE Audio tops out well below what uncompressed CD-quality stereo needs (about 1.4 Mbps of audio before overhead and retransmission). Lossless Bluetooth today relies on proprietary schemes. HDT raises the raw radio rate enough to make standard lossless streams practical, while staying on the crowded 2.4 GHz band.\n\nThe rates are raw radio rates; real audio throughput will be lower, and latency is not addressed. For engineers, this is a few years out: it will eventually affect client reference listening and possibly hearables and monitoring, but it is no reason to buy or replace anything now.",
+   "signal": 2,
+   "source": "audioXpress",
+   "take": "The Bluetooth SIG has adopted High Data Throughput, an optional Core 7.0 feature with a new low-energy physical layer on 2.4 GHz. It supports radio rates of 2 to 7.5 Mbps using higher-order modulation such as 16QAM, with up to 4 Mbps mandatory. It needs new radio chips, so existing devices cannot be updated. The SIG expects the first premium-audio application in 2027, with no codec named yet.",
+   "title": "Bluetooth adds a faster radio layer, the first standard route to lossless wireless audio",
+   "url": "https://audioxpress.com/news/bluetooth-sig-adopts-high-data-throughput-setting-the-stage-for-standardized-lossless-wireless-audio"
   },
   {
    "cat": "plugins",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-11-07",
-   "title": "Krotos offers Simple Monsters and 10.5 GB Starter Library FREE until November 11",
-   "take": "Krotos is giving away Dehumaniser Simple Monsters and the Krotos Starter Sound Effects Library, a voice-processing plugin and sound effects collection normally priced at $298 combined. The Free Sound Design Kit offer ends on November 11, 2026, at 23:59 GMT.",
-   "source": "Bedroom Producers Blog",
-   "url": "https://bedroomproducersblog.com/2026/11/07/krotos-simple-monsters-free/",
-   "free": true
-  },
-  {
-   "cat": "live",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-11-06",
-   "title": "Engineers choose DiGiCo Quantum flexibility and power for RAYE",
-   "take": "RAYE is an artist with huge global appeal and a long list of awards to prove it. Matthias Simmons is her front of house engineer and Joe Standen is monitor engineer. With such a wide fan base, the tour includes a variety of venues across the world.",
-   "source": "TPi",
-   "url": "https://www.tpimagazine.com/engineers-choose-digico-quantum-flexibility-and-power-for-raye/"
-  },
-  {
-   "cat": "live",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-11-06",
-   "title": "CNN Reports Record Setting Viewership Numbers for Midterms Coverage",
-   "take": "News network also says it attracted the youngest audience in cable news during its primetime coverage",
-   "source": "TV Technology",
-   "url": "https://www.tvtechnology.com/business/cnn-reports-record-setting-viewership-numbers-for-midterms-coverage"
-  },
-  {
-   "cat": "instruments",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-11-08",
-   "title": "Rubén Terron Rodriguez’s new iOS app blends Kalimba playing with a Synthesizer",
-   "take": "Rubén Terron Rodriguez has released Kalimba: Pocket Synth, a new iOS app that blends the character of a Kalimba with a Synthesizer. At this year’s Superbooth, Bastl Instruments unveiled the Kalimba Synthesizer that became an [...]",
-   "source": "Synth Anatomy",
-   "url": "https://synthanatomy.com/2026/11/ruben-terron-rodriguez-s-new-ios-app-blends-kalimba-playing-with-a-synthesizer.html"
-  },
-  {
-   "cat": "ai",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-11-07",
-   "title": "Splice Create Combines A Full DAW With Integrated Sound Library & AI Assistance",
-   "take": "Splice has introduced Create, a new digital audio workstation that combines its extensive sample library, virtual instruments and effects with AI-assisted production tools and interactive tutorials.… Read More Splice Create Combines A Full DAW With Integrated Sound Library & AI Assistance",
-   "source": "Synthtopia",
-   "url": "https://www.synthtopia.com/content/2026/11/07/splice-create-combines-a-full-daw-with-integrated-sound-library-ai-assistance/"
-  },
-  {
-   "cat": "live",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-11-07",
-   "title": "Elton John’s guitarist Davey Johnstone on the bittersweet triumph of their 1975 Dodger Stadium show",
-   "take": "Davey Johnstone takes MusicRadar back to a pivotal moment in Elton history, when the Rock of the Westies Tour made rock history in LA",
-   "source": "MusicRadar",
-   "url": "https://www.musicradar.com/artists/davey-johnstone-on-the-bittersweet-triumph-of-elton-john-1975-dodger-stadium-show"
+   "date": "2026-11-05",
+   "signal": 2,
+   "source": "Production Expert",
+   "take": "Universal Audio's Capitol Studios plugin recreates Hollywood's Studios A and B in a reverb mode and a re-mic mode, with a mic locker including U48, C12, U67, M50 and C800G and ensemble positions such as a Decca tree. It also includes echo chambers 1, 3, 5 and 8 and console, 1176LN, LA-2A and mastering compressor processing. It runs natively without UA hardware and costs $249 or comes with UAD Spark Studio.",
+   "title": "UAD Capitol Studios models rooms A and B, four echo chambers and a Decca tree",
+   "todo": "For ADR and Foley matching, compare its re-mic mode with your usual impulse responses on a scene with an obvious room.",
+   "url": "https://www.production-expert.com/production-expert-1/uad-capitol-studios-puts-studios-a-and-b-four-echo-chambers-and-a-decca-tree-in-your-daw"
   },
   {
    "cat": "industry",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-11-06",
-   "title": "Critical Casting Decisions Finalized in Upcoming Snoop Dogg Biopic",
-   "take": "Universal Pictures unveils several new casting choices in the upcoming Snoop Dogg biopic, including Cynthia Erivo, Zachariah Rogers, and Hercy Miller. The film is due out on August 6, 2027.",
+   "date": "2026-11-05",
+   "deep": "DDEX standards decide what information travels with a release to Spotify, Apple and the rest. A machine-readable field declaring AI use means distributors will start asking whether, and how, AI touched a recording: stem separation, voice cloning, generative parts or AI mastering.\n\nThe details are not public yet, but the direction is clear. Engineers who keep notes on which tools were used on a master will be able to answer quickly; those who don't will be reconstructing it later.",
+   "signal": 2,
    "source": "Digital Music News",
-   "url": "https://www.digitalmusicnews.com/2026/11/06/snoop-dogg-biopic-casting-finalized/"
+   "take": "ElevenLabs is the first AI company to join DDEX, the body that sets the metadata standards labels and platforms use to deliver music, as a full member. DDEX's draft Generative AI Declaration standard has finished public comment and is moving to peer review, with publication expected in early 2027. What exactly it will require has not been published.",
+   "title": "ElevenLabs joins DDEX as an AI-use declaration standard heads for early 2027",
+   "url": "https://www.digitalmusicnews.com/2026/11/05/ddex-elevenlabs-first-ai-company/"
+  },
+  {
+   "cat": "post",
+   "date": "2026-11-05",
+   "free": true,
+   "signal": 1,
+   "source": "RedShark News",
+   "take": "Resolve 21.2 is a free update. Extracted audio now keeps its source timecode, and fixes include wrong audio timecode in AAF imports with interlaced media, wrong channel order for WAV files with iXML tracks, and MXF audio problems on network drives. Fairlight Live 1.1.1 adds support for the new Audio Panel 20 and 40.",
+   "title": "DaVinci Resolve 21.2 fixes AAF timecode and iXML channel-order bugs in Fairlight",
+   "todo": "If you conform picture turnovers in Fairlight, update and re-check channel order on any polywav production files imported before 21.2.",
+   "url": "https://www.redsharknews.com/davinci-resolve-21-2-whats-new"
+  },
+  {
+   "cat": "speakers",
+   "date": "2026-11-05",
+   "signal": 1,
+   "source": "audioXpress",
+   "take": "JBL's 305P, 306P and 308P MkIII use an updated waveguide, front-firing ports and room EQ with 81 combinations, and each has eight M4 points on a 75x75 mm VESA pattern for overhead mounting. Peak SPL is 109, 112 and 113 dB. A new 310S MkIII sub has a 10-inch driver and 300 W. Thomann lists them at €195, €245, €289 and €489.",
+   "title": "JBL 3 Series MkIII monitors move the port to the front and add mounting points for immersive rigs",
+   "url": "https://audioxpress.com/news/jbl-professional-redesigns-3-series-mkiii-studio-monitors-for-desktop-and-immersive-production"
   },
   {
    "cat": "live",
+   "date": "2026-11-04",
    "signal": 1,
-   "auto": true,
-   "date": "2026-11-06",
-   "title": "LEA Professional Names Sigmet Corporation As Rep In New York Metro Area",
-   "take": "With more than 80 years of combined industry experience, Sigmet team is representing the company's Network Connect and Dante Connect amplifier series.",
+   "source": "FOH",
+   "take": "Grapes 3D Audio Control is one interface for more than 15 immersive systems, including d&b Soundscape, Spat Revolution, TiMax, Astro Spatial and Adamson's FletcherMachine, and it works with the Dolby Atmos panner. Version 2.0 adds a 3D canvas, audio-reactive behaviours, OSC control of every parameter and LTC/MTC timecode. Prices start at €15.99 a month or €349 perpetual for 32 objects; existing owners upgrade free.",
+   "title": "Grapes 3D Audio Control 2.0 programmes object movement across 15+ spatial engines",
+   "url": "https://fohonline.com/blogs/new-gear/grapes-3d-audio-control-2-0-for-spatial-sound-design-available/"
+  },
+  {
+   "cat": "live",
+   "date": "2026-11-05",
+   "signal": 1,
    "source": "ProSoundWeb",
-   "url": "https://www.prosoundweb.com/lea-professional-names-sigmet-corporation-as-rep-in-new-york-metro-area/?utm_source=rss&utm_medium=rss&utm_campaign=lea-professional-names-sigmet-corporation-as-rep-in-new-york-metro-area"
+   "take": "On The Lucky Me Tour, monitor engineer Nathan Bond replaced conventional shotguns with DPA 2015 and 2017 mics at the sides and a DPA 5100 surround mic in the centre to feed audience sound to the IEMs. Twelve channels of Wisycom MTK982 transmitters with wideband receivers let the package tour internationally without swapping frequency blocks. Vocals are on Austrian Audio 707 and 505.",
+   "title": "Hilary Duff's monitor engineer uses DPA audience mics and wideband Wisycom IEMs",
+   "url": "https://www.prosoundweb.com/dpa-microphones-at-the-heart-of-hilary-duffs-the-lucky-me-tour/"
   },
   {
-   "cat": "instruments",
+   "cat": "games",
+   "date": "2026-11-05",
    "signal": 1,
-   "auto": true,
-   "date": "2026-11-07",
-   "title": "Meet NOMN, the Tokyo studio making bubble synths and unusual spatial effects",
-   "take": "NOMN is a Tokyo-based software studio whose range includes a bubble synthesizer, an evolving MIDI composer, spatial effects, and a remote listening service. NOMN develops tools rooted in the developer’s own music, research, and client work.",
-   "source": "Bedroom Producers Blog",
-   "url": "https://bedroomproducersblog.com/2026/11/07/nomn-tokyo-studio/"
+   "source": "A Sound Effect",
+   "take": "Remedy's audio team describes building CONTROL Resonant in Wwise with an acoustic grid for interior and exterior queries, its own early-reflection system and sound propagation for enemies. Ambience beds are AmbiX, with the ambisonic order matched to importance: first order for diffuse beds, third order for key abilities. Enemies get directional reverbs only.",
+   "title": "How Remedy mixes ambisonic ambiences and acoustics for CONTROL Resonant",
+   "url": "https://www.asoundeffect.com/control-resonant-game-audio/"
   },
   {
-   "cat": "instruments",
+   "cat": "craft",
+   "date": "2026-11-04",
    "signal": 1,
-   "auto": true,
+   "source": "Production Expert",
+   "take": "Mixers and supervisors including Ken Galvin and Gunnar Árnason agree: match mic distance to the production sound rather than the picture, record surfaces and movement as separate layers, and keep mics and distances the same across reels and episodes. Galvin asks for roughly 10 to 12 footstep and prop tracks plus cloth; Árnason calls 30 to 40 track sessions wasteful.",
+   "title": "What re-recording mixers want from a Foley session",
+   "url": "https://www.production-expert.com/production-expert-1/what-makes-a-foley-session-perfect-perspectives-from-industry-pros"
+  },
+  {
+   "cat": "industry",
+   "date": "2026-11-04",
+   "signal": 1,
+   "source": "Music Business Worldwide",
+   "take": "Global collections for songwriters and composers hit a record €14.06 billion in 2025, up 11.9%. Live and background income rose 7.3% to €3.62 billion, now ahead of TV and radio, which fell 3.0% to €3.32 billion. Sync fell 5.4%, while digital rose 27.9% to €6.41 billion. Figures for Italy's SIAE weren't given.",
+   "title": "CISAC: live performance royalties overtake broadcast as TV and radio income falls",
+   "url": "https://www.musicbusinessworldwide.com/5-things-to-know-about-cisacs-global-report-as-songwriter-royalty-collections-hit-record-15-9b-in-2025-with-900m-from-the-mlc-and-ai-in-focus/"
+  },
+  {
+   "cat": "industry",
    "date": "2026-11-06",
-   "title": "Modern Synth Classics: 9 Incredible Synthesizers We’ll Still Be Talking About in 30 Years",
-   "take": "These are the modern synth classics that we’ll wax nostalgic over in decades to come. Did your favorite make the list?",
-   "source": "Gearnews",
-   "url": "https://www.gearnews.com/modern-synth-classics-synth/"
+   "signal": 1,
+   "source": "Music Business Worldwide",
+   "take": "Enhanced Group plans an all-stock deal valuing DEAG at about $115 million. DEAG runs more than 6,000 events a year in Germany, the UK, Switzerland, Spain and Italy, where it owns MC² Live, and expects revenue above €400 million in 2026. Closing is expected in the first quarter of 2027, with current management staying.",
+   "title": "Enhanced Group to buy 77% of promoter DEAG, owner of Milan's MC² Live",
+   "url": "https://www.musicbusinessworldwide.com/enhanced-games-owner-to-acquire-77-of-european-promoter-deag-in-all-stock-deal-valuing-it-at-115m/"
   },
   {
-   "cat": "live",
+   "cat": "hearing",
+   "date": "2026-11-04",
    "signal": 1,
-   "auto": true,
+   "source": "HearingTracker",
+   "take": "Widex's MOMENT app is back in app stores with core functions working, and hearing care professionals can fit Widex aids again. Android location services and Find My Hearing Aids are still down, with another update due 16 November. WS Audiology says the hearing aids kept working, but hasn't said whether personal data was accessed.",
+   "title": "Widex MOMENT app restored after the WS Audiology cyberattack",
+   "url": "https://www.hearingtracker.com/news/widex-restores-moment-app-s-core-functions-after-cybersecurity-incident"
+  },
+  {
+   "cat": "gear",
    "date": "2026-11-06",
-   "title": "Sue Mudge joins EM Acoustics",
-   "take": "EM Acoustics has appointed Sue Mudge (formerly Sue Gould) as Communications Manager as she embarks on a freelance consultancy role drawing extensively on three decades of industry experience.",
-   "source": "TPi",
-   "url": "https://www.tpimagazine.com/sue-mudge-joins-em-acoustics/"
-  },
-  {
-   "cat": "software",
+   "free": true,
    "signal": 1,
-   "auto": true,
-   "date": "2026-11-06",
-   "title": "Sage Issues Mandatory Security Update for ENDECS",
-   "take": "It removes compromised eMudhra root certificates and resolves other issues",
-   "source": "TV Technology",
-   "url": "https://www.tvtechnology.com/regulatory-legal/fcc/sage-issues-mandatory-security-update-for-endecs"
-  },
-  {
-   "cat": "software",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-11-07",
-   "title": "Unfiltered Audio Sinusoidal Run Rhythm: a unique pulsating FX fueled by wave interference (desktop and now iOS)",
-   "take": "Unfiltered Audio Sinusoidal Run Rhythm adds movement to your sounds through rhythmic patterns created through mathematical wave interference Update: Sinusoidal Run Rhythm is also now available for iOS on the Apple App Store at a [...]",
-   "source": "Synth Anatomy",
-   "url": "https://synthanatomy.com/2026/11/unfiltered-audio-sinusoidal-run-rhythm-a-unique-pulsating-fx-fueled-by-wave-interference.html"
-  },
-  {
-   "cat": "ai",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-11-07",
-   "title": "Sampleson Wavefinder Uses Local AI To Search Audio Libraries By Sound",
-   "take": "Rather than relying on filenames or manually assigned tags, Wavefinder analyzes audio files and ranks them by similarity to a text description or reference recording.… Read More Sampleson Wavefinder Uses Local AI To Search Audio Libraries By Sound",
-   "source": "Synthtopia",
-   "url": "https://www.synthtopia.com/content/2026/11/07/sampleson-wavefinder-uses-local-ai-to-search-audio-libraries-by-sound/"
+   "source": "Sound On Sound",
+   "take": "A free firmware update lets the i73 Pro interface run Neural Amp Modeler A2 and TONE3000 captures of amps, pedals and outboard on its own DSP, with no CPU load or added latency. The built-in mixer can also host Heritage plugins on the DSP and VST3 plugins for monitoring.",
+   "title": "Heritage Audio i73 Pro firmware runs Neural Amp Modeler captures on the interface DSP",
+   "url": "https://www.soundonsound.com/news/heritage-audios-i73-pro-gains-nam-a2-support"
   }
  ],
- "craft": {
-  "body": "This year Atmos, MPEG-H and binaural delivery moved into ordinary DAWs. The tools will keep changing; the formats last longer. Spend a day with the actual delivery specs you are likely to meet (bed and object counts, loudness targets, binaural render modes) so that when a client asks for immersive delivery, the conversation is about creative choices rather than technical surprises.",
-  "title": "Learn the formats, not just the tools"
- }
+ "key": "2026-11-08",
+ "label": "Sun 8 Nov 2026",
+ "lead": "Stem separation is now a standard feature: Pro Tools, Cubase and Logic all added it this week, and iZotope's new Photon pulls dialogue, music and effects straight out of finished video files. Pro Tools 2026.11 also brings a new Extensions format but still doesn't support macOS 27, which ships on new Macs. On the legal side, Elvis Presley's rights holders and Eminem's publisher filed fresh suits against Suno built partly on voice rights. In research, Göttingen showed that light-based cochlear implants can deliver more distinct channels than electrical ones, at least in gerbils.",
+ "period": "day",
+ "radar": [
+  {
+   "date": "2026-11-09",
+   "note": "The Audio Developer Conference runs 9–11 November with about 75 talks on plugin and DSP development.",
+   "title": "ADC 2026, Bristol",
+   "url": "https://sonicstate.com/news/2026/10/16/adc26-returns-to-bristol-with-75-audio-developer-talks/"
+  },
+  {
+   "date": "2026-11-17",
+   "note": "$68 new or $33 upgrade until 17 November, then $99 and $49.",
+   "title": "Acon Restoration Suite 3 intro price ends",
+   "url": "https://www.production-expert.com/production-expert-1/acon-restoration-suite-3-analyses-your-audio-and-builds-the-repair-chain-for-you"
+  },
+  {
+   "date": "2026-12-01",
+   "note": "The artists' opposition is due 1 December and Suno's reply 15 December in the Boston right-of-publicity case.",
+   "title": "Isbell v Suno: plaintiffs reply to dismissal motion",
+   "url": "https://www.musicbusinessworldwide.com/suno-asks-court-to-dismiss-jason-isbells-right-of-publicity-class-action-it-claims-artist-names-are-shorthand-for-musical-genres/"
+  },
+  {
+   "date": "2026-12-07",
+   "note": "$259 instead of $349, with $49 crossgrades from RX Advanced, until 7 December.",
+   "title": "iZotope Photon launch price ends",
+   "url": "https://www.newsshooter.com/2026/11/05/izotope-photon-gpu-powered-audio-processing-software/"
+  }
+ ],
+ "range": "4–8 Nov 2026"
 }

@@ -1,166 +1,169 @@
 {
+ "generated": "2026-12-14T07:25:00+01:00",
  "key": "2026-12-14",
  "label": "Mon 14 Dec 2026",
- "generated": "2026-12-14T23:48:43+01:00",
- "auto": true,
  "lesson": {
-  "title": "Clocking, jitter and sample-rate conversion",
-  "topic": "Digital audio",
-  "level": "deeper",
-  "summary": "Every digital audio device needs a sample clock, and devices that exchange digital audio must share one clock or their sample rates will drift apart. Jitter is short-term variation in the timing of that clock; it only degrades audio at the moments of conversion. Sample-rate conversion recalculates a signal at a new rate, filtering to the new Nyquist limit.",
-  "body": "When digital devices pass audio to each other, they must run at exactly the same rate. One device is the master and every other device follows it, through word clock on 75 Ω coaxial cable, through the clock embedded in an AES3 or ADAT stream, or from a video reference such as black burst or tri-level sync. If two devices each run on their own crystal, their rates differ by a few parts per million. At 48 kHz, a 20 ppm difference adds up to 1728 samples, or 36 ms, in 30 minutes. The receiver must then drop or repeat samples, and you hear periodic clicks. Daisy-chained word clock should be terminated in 75 Ω at the last device, or reflections can make the clock unreliable.\n\nJitter is the random or periodic wobble in the timing of each clock edge. Interface jitter on a cable only matters if it causes data errors. It does not change the samples themselves. Sampling jitter at the ADC or DAC does matter, because a sample taken or played at the wrong moment has the wrong value. For a full-scale sine, the best possible signal-to-noise ratio is SNR = −20·log10(2π·f·tj), where tj is the RMS jitter. At 1 kHz with 1 ns of jitter, that is about 104 dB. At 20 kHz it falls to about 78 dB. Good converters use a phase-locked loop (PLL) to clean up an incoming clock. Independent tests have shown that an external master clock rarely improves a good converter's internal clock, and can make it slightly worse.\n\nSample-rate conversion (SRC) rebuilds the signal at a new rate. When going down, it must low-pass filter below the new Nyquist frequency to stop aliasing. 96 kHz to 48 kHz is a simple 2:1 ratio. 48 kHz to 44.1 kHz is a ratio of 147/160. Synchronous SRC works between rates locked to the same clock. Asynchronous SRC (ASRC) also tracks two independent clocks, which is how many digital inputs accept an unlocked source.\n\nIn film and TV, sample rate and speed are linked. Pull-down slows audio by 0.1% (a factor of 1000/1001) to follow picture running at 23.976 or 29.97 fps. A 60-minute 48 kHz take played at 48 000/1.001 Hz lasts 60 minutes 3.6 seconds. On location, keep recorder and camera on the same project rate and frame rate, and jam timecode. In the studio, choose one clock master and check every device reports it is locked.",
+  "body": "In its simplest form the output is y(t) = A·sin(2π·fc·t + I·sin(2π·fm·t)), where fc is the carrier, fm the modulator and I the modulation index. The index equals the peak frequency deviation divided by the modulator frequency: I = Δf / fm. The spectrum contains the carrier plus sidebands at fc ± n·fm, and the amplitude of each pair follows Bessel functions of the first kind, Jn(I). Low index means few audible sidebands and a soft tone; higher index spreads energy into more sidebands and the sound gets brighter. Carson's rule estimates the bandwidth that holds about 98% of the power: B ≈ 2(Δf + fm) = 2·fm·(I + 1).\n\nThe ratio fc:fm sets the harmonic structure. With whole-number ratios, every sideband lands on a multiple of a common fundamental, equal to the greatest common divisor of fc and fm. A 1:1 ratio gives all harmonics, close to a sawtooth. A 1:2 ratio gives only odd harmonics, a hollow, square or clarinet-like tone. Sidebands that fall below zero reflect back into the positive range with inverted phase, which is why 1:2 still produces odd harmonics. Non-integer ratios such as 1:1.414 put sidebands at unrelated frequencies, which is the classic recipe for bells, metal and gongs.\n\nJohn Chowning developed FM synthesis at Stanford, published it in 1973, and Stanford licensed it to Yamaha, whose DX7 (1983) made it famous. The DX7 actually uses phase modulation, which behaves the same for steady settings. Its oscillators are called operators, arranged in algorithms that set which ones modulate which, and one operator can feed back into itself to make sawtooth-like or noisy tones.\n\nThe expressive trick is to put an envelope on the modulator's level, so the index and therefore the brightness change over time. A fast-decaying index gives a bright attack that mellows, like a plucked or struck instrument; an index that rises with velocity makes harder playing brighter, like brass. For sound design, inharmonic ratios with a short index envelope give convincing metallic impacts, and a slowly drifting ratio produces evolving, unstable textures. Because sidebands can extend far above the carrier, high index values on high notes can alias in digital synths.",
+  "inPractice": "In any two-operator FM synth or Ableton's Operator, set the carrier to 1 and the modulator to 1, then 2, then 1.41, and listen to the change from saw-like to hollow to bell. Then put a fast decay on the modulator level and hear the attack get bright and fade to a sine.",
   "keyPoints": [
-   "One master clock; every other device locks to it.",
-   "Unlocked devices drift: 20 ppm at 48 kHz is 36 ms in 30 minutes.",
-   "Only jitter at the ADC or DAC degrades the audio.",
-   "Jitter-limited SNR = −20·log10(2π·f·tj).",
-   "Downward SRC must filter below the new Nyquist frequency.",
-   "Pull-up and pull-down change speed by 0.1% (1000/1001)."
+   "Sidebands sit at fc ± n·fm, with amplitudes set by Bessel functions Jn(I)",
+   "Modulation index I = Δf / fm; higher index means more sidebands and a brighter tone",
+   "Carson's rule: bandwidth ≈ 2(Δf + fm)",
+   "Integer ratios give harmonic spectra; fundamental = GCD of fc and fm",
+   "1:1 gives all harmonics, 1:2 odd harmonics, irrational ratios bell-like tones",
+   "An envelope on modulator level changes brightness over time"
   ],
-  "sayIt": "All the digital gear has to tick to the same clock, otherwise the audio slowly slips out of step and starts to click.",
-  "inPractice": "Before the next multi-device session, draw the clock chain on paper: name the master, then check each device's lock indicator and sample-rate display. Leave a 10-minute test recording running and listen for clicks at the end before you commit to the take.",
-  "mistake": "People often buy an external master clock expecting better sound from one converter. A good converter usually performs best on its own internal clock; an external clock exists to keep several devices in step.",
+  "level": "deeper",
+  "mistake": "Many people think FM is just very fast vibrato that adds 'harmonics' at random. The sidebands are exactly predictable: they sit at fc ± n·fm, and the ratio, not the index, decides whether they are harmonic.",
+  "sayIt": "One oscillator wobbles the pitch of another so fast that you don't hear vibrato, you hear new overtones, and how hard it wobbles sets how bright the sound is.",
+  "summary": "Frequency modulation (FM) synthesis varies the frequency of one oscillator, the carrier, with another, the modulator, at audio rate. Instead of vibrato, this creates sidebands at the carrier frequency plus and minus whole multiples of the modulator frequency. The ratio between carrier and modulator decides whether the spectrum is harmonic or inharmonic, and the modulation index decides how bright it is.",
   "terms": [
    {
-    "term": "Word clock",
-    "def": "A square-wave clock at the sample rate, sent on 75 Ω coaxial cable, used to lock digital devices together."
+    "def": "The oscillator you hear, whose frequency is being modulated.",
+    "term": "Carrier"
    },
    {
-    "term": "Jitter",
-    "def": "Short-term variation in the timing of clock edges. It degrades audio only at the point of conversion."
+    "def": "The oscillator that varies the carrier's frequency; usually not heard directly.",
+    "term": "Modulator"
    },
    {
-    "term": "PLL",
-    "def": "Phase-locked loop: a circuit that locks a local oscillator to an incoming clock and filters out much of its jitter."
+    "def": "Peak frequency deviation divided by modulator frequency; sets how many sidebands are strong.",
+    "term": "Modulation index"
    },
    {
-    "term": "ASRC",
-    "def": "Asynchronous sample-rate converter: converts between two clocks that are not locked to each other."
+    "def": "Spectral components at the carrier frequency plus and minus multiples of the modulator frequency.",
+    "term": "Sidebands"
    },
    {
-    "term": "Pull-down",
-    "def": "Slowing audio by 0.1% (1000/1001) to match picture running at 23.976 or 29.97 fps."
+    "def": "Yamaha's name for an oscillator with its own envelope in an FM synth, usable as carrier or modulator.",
+    "term": "Operator"
+   },
+   {
+    "def": "The routing in an FM synth that sets which operators modulate which and which are heard.",
+    "term": "Algorithm"
    }
-  ]
+  ],
+  "title": "FM synthesis: ratios, index and sidebands",
+  "topic": "Sound design and synthesis"
  },
  "quiz": {
   "questions": [
    {
-    "level": "advanced",
-    "topic": "Digital audio",
-    "q": "A 60-minute production take recorded at 48 kHz is pulled down by 0.1% (played at 48 000/1.001 Hz). How long does it now play?",
-    "options": [
-     "About 59 minutes 56.4 seconds",
-     "About 60 minutes 0.36 seconds",
-     "About 60 minutes 36 seconds",
-     "About 60 minutes 3.6 seconds"
-    ],
-    "answer": 3,
-    "explain": "Slowing by a factor of 1.001 stretches the duration by the same factor: 3600 s × 1.001 = 3603.6 s. Pull-down makes audio play longer, not shorter."
-   },
-   {
-    "level": "advanced",
-    "topic": "Digital audio",
-    "q": "Using SNR = −20·log10(2π·f·tj), what is the best signal-to-noise ratio for a full-scale 20 kHz sine sampled with 1 ns RMS jitter?",
-    "options": [
-     "About 104 dB",
-     "About 60 dB",
-     "About 96 dB",
-     "About 78 dB"
-    ],
-    "answer": 3,
-    "explain": "2π × 20 000 × 1×10⁻⁹ ≈ 1.26×10⁻⁴, and −20·log10 of that is about 78 dB. The 104 dB figure is the result at 1 kHz: the effect of jitter grows with frequency."
-   },
-   {
-    "level": "advanced",
-    "topic": "Microphone technique",
-    "q": "In an M/S pair, the mid is a cardioid and the side is a figure-8 with its positive lobe facing left. Both are at equal gain. A source sits exactly 90° to the left. Using L = M + S and R = M − S, what do you get?",
-    "options": [
-     "L is about 9.5 dB louder than R, and R is in opposite polarity",
-     "Only the left channel carries signal; R is silent",
-     "L and R are equal in level and polarity",
-     "R is about 9.5 dB louder than L"
-    ],
-    "answer": 0,
-    "explain": "At 90°, the cardioid gives 0.5 and the figure-8 gives 1. So L = 1.5 and R = 0.5 − 1 = −0.5. The ratio is 3, or 20·log10(3) ≈ 9.5 dB, and R is negative."
-   },
-   {
-    "level": "intermediate",
-    "topic": "Digital audio",
-    "q": "Where does clock jitter actually degrade the audio signal?",
-    "options": [
-     "At the analogue-to-digital and digital-to-analogue conversion points",
-     "During every digital transfer between devices, even when no data errors occur",
-     "Only when files are copied between drives",
-     "Only in the DAW's mix engine"
-    ],
-    "answer": 0,
-    "explain": "Jitter changes when a sample is taken or reproduced, so it affects the analogue signal only at conversion. In a digital transfer, the numbers are the same as long as no errors occur."
-   },
-   {
-    "level": "intermediate",
-    "topic": "Dynamics",
-    "q": "Why do gates offer hysteresis?",
-    "options": [
-     "To add a short delay before the gate opens",
-     "So the gate closes at a lower level than it opens, and does not chatter on signals near the threshold",
-     "To filter the sidechain signal",
-     "To limit how much the gate attenuates"
-    ],
     "answer": 1,
-    "explain": "With one threshold, a decaying note that hovers around it makes the gate open and close rapidly. Hysteresis separates the open and close points to stop this. The range control, not hysteresis, sets the attenuation."
+    "explain": "Peak deviation is I × fm = 3 × 100 = 300 Hz, and Carson's rule gives 2(Δf + fm) = 2(300 + 100) = 800 Hz. The trap is using 2·Δf alone (600 Hz) and forgetting the modulator frequency.",
+    "level": "advanced",
+    "options": [
+     "600 Hz",
+     "800 Hz",
+     "400 Hz",
+     "1,200 Hz"
+    ],
+    "q": "An FM patch has a 200 Hz carrier and a 100 Hz modulator with a modulation index of 3. Using Carson's rule, what is the approximate bandwidth of the signal?",
+    "topic": "Synthesis"
    },
    {
-    "level": "intermediate",
-    "topic": "Psychoacoustics",
-    "q": "The A-weighting curve was originally based on approximately which equal-loudness contour?",
-    "options": [
-     "The 0 phon threshold contour",
-     "The 80 phon contour",
-     "The 40 phon contour",
-     "The 100 phon contour"
-    ],
     "answer": 2,
-    "explain": "A-weighting approximates the ear's response at low levels around 40 phon. That is why it underestimates the loudness of bass at high levels."
+    "explain": "Sidebands fall at 300 ± n·200 Hz: 100, 300, 500, 700 Hz and so on, with negative ones reflecting onto the same values. All are odd multiples of 100 Hz, the greatest common divisor of 300 and 200, so the pitch is 100 Hz, not the carrier.",
+    "level": "advanced",
+    "options": [
+     "300 Hz",
+     "200 Hz",
+     "100 Hz",
+     "50 Hz"
+    ],
+    "q": "An FM voice uses a 300 Hz carrier and a 200 Hz modulator. What fundamental pitch do you hear?",
+    "topic": "Synthesis"
    },
    {
-    "level": "basic",
-    "topic": "Digital audio",
-    "q": "In a studio with several interconnected digital devices, how many should act as the clock master?",
-    "options": [
-     "One",
-     "Two, for redundancy",
-     "Every device with a word-clock output",
-     "None; each device should use its internal clock"
-    ],
     "answer": 0,
-    "explain": "One device sets the timing and every other device follows it. Two masters, or devices on internal clocks, will drift apart and cause clicks."
+    "explain": "Sabine's formula is RT60 = 0.161 × V / A = 0.161 × 200 / 40 ≈ 0.8 s. The answer of 5 s comes from forgetting the 0.161 constant and just dividing volume by absorption.",
+    "level": "advanced",
+    "options": [
+     "About 0.8 s",
+     "About 1.6 s",
+     "About 0.4 s",
+     "About 5 s"
+    ],
+    "q": "A room has a volume of 200 m³ and a total absorption of 40 m² sabins. Using Sabine's formula, what is its RT60?",
+    "topic": "Acoustics"
    },
    {
-    "level": "basic",
-    "topic": "Synthesis",
-    "q": "In FM synthesis, which control most directly makes the sound brighter?",
-    "options": [
-     "The carrier's output level",
-     "The amplitude envelope release",
-     "The modulation index (modulator level)",
-     "The polarity of the carrier"
-    ],
-    "answer": 2,
-    "explain": "Raising the index pushes energy into more sidebands, which brightens the tone."
-   },
-   {
-    "level": "basic",
-    "topic": "Dynamics",
-    "q": "How does a downward expander differ from a compressor?",
-    "options": [
-     "It turns down signals above its threshold, reducing dynamic range",
-     "It raises signals below its threshold, reducing dynamic range",
-     "It only changes the frequency balance",
-     "It turns down signals below its threshold, increasing dynamic range"
-    ],
     "answer": 3,
-    "explain": "A compressor acts above the threshold and reduces dynamic range. A downward expander acts below the threshold and makes quiet parts quieter."
+    "explain": "With an irrational ratio such as 1:√2, sidebands at fc ± n·fm do not share a common fundamental, so the spectrum is inharmonic. The whole-number ratios all produce harmonic series.",
+    "level": "intermediate",
+    "options": [
+     "1:1",
+     "1:2",
+     "2:1",
+     "1:1.414"
+    ],
+    "q": "Which carrier-to-modulator ratio is most likely to produce an inharmonic, bell-like spectrum?",
+    "topic": "Synthesis"
+   },
+   {
+    "answer": 0,
+    "explain": "The voltage at the input is 1500 / (150 + 1500) ≈ 0.91 of the source voltage, and 20·log10(0.91) ≈ −0.8 dB. That is why a load around ten times the source impedance (bridging) is used; 6 dB is lost only when the two impedances are equal.",
+    "level": "intermediate",
+    "options": [
+     "About 0.8 dB",
+     "About 6 dB",
+     "About 20 dB",
+     "None at all"
+    ],
+    "q": "A microphone with a 150 Ω output impedance feeds a preamp with a 1.5 kΩ input impedance. Roughly how much level is lost to the voltage divider?",
+    "topic": "Impedance"
+   },
+   {
+    "answer": 0,
+    "explain": "The formula is 6.02 × N + 1.76 dB, so 6.02 × 16 + 1.76 ≈ 98 dB. The common 96 dB figure is just 6 dB per bit; 144 dB is the 24-bit figure.",
+    "level": "intermediate",
+    "options": [
+     "About 98 dB",
+     "About 144 dB",
+     "About 48 dB",
+     "About 120 dB"
+    ],
+    "q": "What is the theoretical dynamic range of an ideal 16-bit converter for a full-scale sine wave?",
+    "topic": "Digital audio"
+   },
+   {
+    "answer": 1,
+    "explain": "A higher index spreads energy into more sidebands, so the tone gets brighter. Pitch and harmonic structure are set by the ratio, which hasn't changed.",
+    "level": "basic",
+    "options": [
+     "The pitch rises by an octave",
+     "More sidebands become strong and the sound gets brighter",
+     "The sound gets quieter and darker",
+     "The spectrum becomes inharmonic"
+    ],
+    "q": "In FM synthesis, what happens when you raise the modulation index while keeping the ratio the same?",
+    "topic": "Synthesis"
+   },
+   {
+    "answer": 2,
+    "explain": "Rear-facing or delayed elements cancel sound behind the array while adding in front. The result is less low end on stage and in open mics, not extra extension or width.",
+    "level": "basic",
+    "options": [
+     "To make the subs louder in front by 12 dB",
+     "To extend the low-frequency response below 20 Hz",
+     "To reduce low-frequency energy behind the array, toward the stage",
+     "To widen the horizontal coverage of the subs"
+    ],
+    "q": "What is the main purpose of a cardioid subwoofer array?",
+    "topic": "Live sound"
+   },
+   {
+    "answer": 3,
+    "explain": "Each 3 dB increase doubles the sound energy, so the allowed time halves: 8 hours becomes 4 hours. At 91 dBA it would be 2 hours.",
+    "level": "basic",
+    "options": [
+     "8 hours",
+     "6 hours",
+     "2 hours",
+     "4 hours"
+    ],
+    "q": "With a 3 dB exchange rate, 85 dBA is allowed for 8 hours. How long is allowed at 88 dBA?",
+    "topic": "Hearing protection"
    }
   ]
  }

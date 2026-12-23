@@ -1,319 +1,261 @@
 {
- "period": "day",
- "key": "2026-12-09",
- "label": "Wed 9 Dec 2026",
- "range": "7 Dec – 9 Dec 2026",
- "generated": "2026-12-09T20:01:45+01:00",
- "auto": true,
- "headline": "Today's sound headlines",
- "lead": "30 new stories from 19 sound and audio news sources over the last 48 hours, including Sound On Sound, Production Expert, ProSoundWeb, FOH, TV Technology and 14 more. This edition is assembled automatically from the outlets' own feeds: titles and summaries are theirs, sorted into sections. Open a story for the full article.",
+ "craft": {
+  "body": "A spec sheet tells you what a mic does in a lab, not on a sweaty actor under a jacket. When something like the L1 arrives, rig it next to the lav you trust, on the same person, through the same transmitter type, and record a quiet scene and a loud one.\n\nListen at matched loudness, not matched gain, or the hotter mic will sound better. Check the hiss on a whisper, how clothing rustle sounds, and how it behaves when the actor shouts. Keep the test files: they are your evidence when a producer asks why you chose, or did not choose, the new kit.",
+  "title": "Test a new mic against your old one, on talent"
+ },
+ "generated": "2026-12-09T07:40:00+01:00",
+ "headline": "MEMS lavs reach the set",
  "items": [
   {
+   "breakthrough": true,
+   "cat": "gear",
+   "date": "2026-12-07",
+   "deep": "Electret lavs have been the standard for decades, and their noise floors usually sit in the mid-20s dBA. A MEMS capsule is a silicon part made on a wafer, so units come out almost identical, and the sealed membrane resists sweat and water. Lectrosonics says the L1 still works when submerged.\n\nThe numbers need checking. audioXpress notes that neither RØDE nor Infineon has published a technical paper. Infineon's published ceiling for a single sealed-dual-membrane element is 76 dB SNR, so the 83 dB figure probably depends on a custom ASIC or a dual-element design. Independent measurements are still pending.\n\nFor production sound the gains would be real: less hiss on quiet dialogue, mics that match when you swap a lav mid-scene, and fewer failures from sweat or rain. Wait for independent noise and max-SPL tests before you replace a working lav kit, and check the connector, because only LEMO ships today.",
+   "signal": 3,
+   "source": "audioXpress",
+   "take": "The L1 uses RØDE's 4 × 5 mm Sonaura MEMS capsule, built on Infineon's sealed dual-membrane design, in a 5.4 mm body. Lectrosonics quotes an 11 dBA noise floor, 83 dB SNR, up to 135 dBA SPL in dual-sensitivity mode with the DSSM transmitter, and 0.5 dB matching between units. It ships now in black with a LEMO connector; TA5 and TA4 versions follow in early 2027. No price was given.",
+   "title": "Lectrosonics ships the L1 lav with a Sonaura MEMS capsule",
+   "todo": "Ask your Lectrosonics dealer for a demo unit and record it next to your usual lav on the same talent before you buy.",
+   "url": "https://audioxpress.com/news/lectrosonics-ships-the-l1-sub-miniature-lavalier-featuring-sonaura-mems-technology"
+  },
+  {
+   "cat": "software",
+   "date": "2026-12-08",
+   "deep": "Stem separation used to be a separate tool or an online service. Pro Tools added it in November, and now Bitwig has it too, built into the clip editor. The work stays local, so you can use it on material under NDA, and you can extract only the stems you need with an optional submix of the rest.\n\nARA 2 matters more for daily work. It lets tools like Melodyne or RX-style editors read the whole clip directly, so edits follow the clip when you move or cut it. Bitwig is offering Melodyne Essential to Studio and Producer users with an active plan. The Producer and Essentials editions limit the number of ARA clips per project, but Bitwig has not said what the limit is.\n\nIt is a beta, so do not use it on paid sessions yet. Do test separation quality on dialogue with music behind it, because that is where post engineers will want it.",
+   "signal": 3,
+   "source": "KVR Audio",
+   "take": "Bitwig Studio 6.2's public beta uses zplane technology to split a clip into up to six stems, offline and on your machine, with no credits or subscription. It also adds full ARA 2 support in the Arranger, a Mixer Stems view, export by stem, Event Modulators and Track Presets. The beta is open to users with an active Upgrade Plan, and the full release is due in early 2027.",
+   "title": "Bitwig 6.2 beta adds local stem separation and ARA 2",
+   "todo": "If you have an active Bitwig plan, run the separator on a dialogue-plus-music clip and compare it with your current tool before you rely on it.",
+   "url": "https://www.kvraudio.com/news/bitwig-studio-6-2-enters-public-beta-with-event-modulators-stem-separation-and-ara-2-70440"
+  },
+  {
    "cat": "live",
-   "signal": 2,
-   "auto": true,
-   "date": "2026-12-09",
-   "title": "BOOM Library Adds Granular Designs & Field Recordings To BOOM ONE",
-   "take": "The latest collection adds vehicle recordings, environmental beds and designed effects for film, television and game sound production.",
+   "date": "2026-12-08",
+   "deep": "Two details make this worth reading. First, ST 2110-30 audio is multicast, but the wide-area network would only carry unicast. The fix was a tunnel on the network side that carried the multicast streams across without loss. Second, there was no GPS-locked or external PTP grandmaster. The remote sites ran on PTPv2 syntonized clocking, which keeps the frequencies locked so the audio streams stay in sync.\n\nBoth problems come up whenever you take AES67 or Dante-style audio outside one building: venue IT often blocks multicast, and a GNSS antenna is not always possible. A recent Net Insight trial with RTVE shows timing delivered as a network service is becoming practical over long distances too.\n\nThe article is a vendor case study, so it gives no failure data or test details. The design choices are still the useful part.",
+   "signal": 3,
    "source": "ProSoundWeb",
-   "url": "https://www.prosoundweb.com/boom-library-adds-granular-designs-field-recordings-to-boom-one/"
-  },
-  {
-   "cat": "software",
-   "signal": 2,
-   "auto": true,
-   "date": "2026-12-09",
-   "title": "StemStation First Look: Automated Stem Prints For Pro Tools",
-   "take": "With the promise of batch stem printing for Pro Tools on macOS, StemStation lets engineers group, queue, and print stems automatically so they can spend more time doing anything but. Here we put StemStation to work on our tracks to check out its hands-free print perfection.",
-   "source": "Production Expert",
-   "url": "https://www.production-expert.com/production-expert-1/stemstation-first-look-automated-stem-prints-for-pro-tools"
-  },
-  {
-   "cat": "software",
-   "signal": 2,
-   "auto": true,
-   "date": "2026-12-09",
-   "title": "Bitwig Studio 6.2 beta arrives",
-   "take": "Bitwig Studio's new Event Modulator system makes the DAW's renowned modulation system even more powerful, and comes alongside integrated stem separation, ARA 2 support and an assortment of other user-requested improvements.",
-   "source": "Sound On Sound",
-   "url": "https://www.soundonsound.com/news/bitwig-studio-62-beta-arrives"
-  },
-  {
-   "cat": "science",
-   "signal": 2,
-   "auto": true,
-   "date": "2026-12-09",
-   "title": "A tiny chip creates new colors of light and cracks a longstanding physics problem",
-   "take": "Researchers have created a tiny chip that reliably transforms a single color of laser light into three entirely new colors. An ingenious arrangement of microscopic rings overcomes a longstanding engineering challenge without requiring active tuning or extra heating.",
-   "source": "ScienceDaily (acoustics)",
-   "url": "https://www.sciencedaily.com/releases/2026/12/261208005203.htm"
-  },
-  {
-   "cat": "instruments",
-   "signal": 2,
-   "auto": true,
-   "date": "2026-12-09",
-   "title": "Podcast: SonicTALK 920 - Keybird Piano, Push UI : NIN Archives, Tarn Audio Wavefile",
-   "take": "Live Stream of our weekly music technology show. SonicTALK Covers the latest news and releases in synthesizers, softw...",
-   "source": "Sonicstate",
-   "url": "https://sonicstate.com/news/2026/12/09/podcast-sonictalk-920-keybird-piano-push-ui/"
-  },
-  {
-   "cat": "live",
-   "signal": 2,
-   "auto": true,
-   "date": "2026-12-09",
-   "title": "MultiDyne Names Robert Szabo-Rowe CTO",
-   "take": "20-year vet brings experience in engineering, product management and business transformation",
-   "source": "TV Technology",
-   "url": "https://www.tvtechnology.com/business/people/multidyne-names-robert-szabo-rowe-cto"
-  },
-  {
-   "cat": "gear",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-12-09",
-   "title": "Forgotten Studio Effects That Deserve a Comeback",
-   "take": "We explore a selection of archaic, long-forgotten studio effects and discuss what makes them unique and how to recreate the sound affordably.",
-   "source": "Gearnews",
-   "url": "https://www.gearnews.com/forgotten-studio-effects/"
-  },
-  {
-   "cat": "hearing",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-12-09",
-   "title": "Med-El Refreshes Design Cover Collection With New Artwork and Community Input",
-   "take": "Med-El is expanding its audio processor Design Cover collection with five new artist-developed options—including a community-voted floral design—as part of a refreshed personalization strategy.",
-   "source": "Hearing Review",
-   "url": "https://hearingreview.com/hearing-products/implants-bone-conduction/cochlear-implants/med-el-refreshes-design-cover-collection-with-new-artwork-and-community-input"
-  },
-  {
-   "cat": "live",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-12-09",
-   "title": "Karnivool Tours Australia with Sennheiser Spectera",
-   "take": "SYDNEY – Across Karnivool’s recent Australian tour, monitor engineer Victor Jacobs relied on Sennheiser’s Spectera wideband wireless ecosystem to deliver 15 stereo monitoring mixes from one compact system – simplifying RF coordination, reducing touring hardware and giving the band greater space and…",
-   "source": "FOH",
-   "url": "https://fohonline.com/featured/karnivool-tours-australia-with-sennheiser-spectera/"
-  },
-  {
-   "cat": "instruments",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-12-09",
-   "title": "Sound Dust’s naive Test Drive is a FREE tape-layered instrument for Kontakt",
-   "take": "naive Test Drive lets you play through layers of worn-out tape recordings with your keyboard’s velocity, and Sound Dust offers it as a free Kontakt instrument. Unfortunately, the free Kontakt Player will only run it in demo mode, so the full version of Kontakt 6 is necessary for this one.",
-   "source": "Bedroom Producers Blog",
-   "url": "https://bedroomproducersblog.com/2026/12/09/sound-dusts-naive-test-drive/",
-   "free": true
-  },
-  {
-   "cat": "instruments",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-12-09",
-   "title": "Take a meditative trip with Pooja B’s solo debut — and listen to her on diversity",
-   "take": "There's something to be said for music for cats and cats on synthesizers. You know those moments when a cat walks in front of your computer or appears in your lap? Nur Ich Kann Mich Selbst Retten can do that for your mind.",
-   "source": "CDM",
-   "url": "https://cdm.link/pooja-b-solo-debut/"
-  },
-  {
-   "cat": "post",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-12-09",
-   "title": "Behind The Odyssey’s Epic Sound:",
-   "take": "Go behind The Odyssey's epic film sound, with Craig Henighan, Gary A. Rizzo and Willie Burton:",
-   "source": "A Sound Effect",
-   "url": "https://www.asoundeffect.com/the-odyssey-film-sound/"
-  },
-  {
-   "cat": "live",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-12-09",
-   "title": "RØDE NTH-50 Wireless adds Bluetooth, USB-C audio and built-in mics for $249",
-   "take": "RØDE's NTH-50 Wireless adds Bluetooth 5.4, USB-C digital audio and built-in Sonaura microphones to its NTH-50 on-ear headphones for $249 USD.",
-   "source": "Newsshooter (audio)",
-   "url": "https://www.newsshooter.com/2026/12/08/rode-nth-50-wireless/"
-  },
-  {
-   "cat": "gear",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-12-09",
-   "title": "Levi Seacer Jr on the musical knowledge behind Prince’s pop genius",
-   "take": "Levi Seacer Jr tells MusicRadar that Prince had a super power that allowed him to drop in all kinds of styles in a jam",
-   "source": "MusicRadar",
-   "url": "https://www.musicradar.com/artists/levi-seacer-jr-on-the-musical-knowledge-behind-prince-pop-genius"
-  },
-  {
-   "cat": "instruments",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-12-09",
-   "title": "Erica Synths Bullfrog Mix: four-channel performance mixer with built-in FXs",
-   "take": "Erica Synths Bullfrog Mix, previewed at the Chicago Electronic Music Conference, is a new 4-channel performance mixer with built-in FX. In mid-April, Erica Synths first showcased the Bullfrog Mix, a beginner-friendly performance mixer in their [...]",
-   "source": "Synth Anatomy",
-   "url": "https://synthanatomy.com/2026/12/erica-synths-bullfrog-mix-4-channel-performance-mixer-with-built-in-fxs.html"
-  },
-  {
-   "cat": "plugins",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-12-09",
-   "title": "Geco Makes Building VCV Rack 2 Plugins Visual",
-   "take": "Geco is a standalone application for creating plugins for VCV Rack 2, designed to make module development more accessible, while also speeding up routine work for experienced developers.… Read More Geco Makes Building VCV Rack 2 Plugins Visual",
-   "source": "Synthtopia",
-   "url": "https://www.synthtopia.com/content/2026/12/09/geco-makes-building-vcv-rack-2-plugins-visual/"
+   "take": "At the 20th Asian Games in Aichi-Nagoya, a redundant Riedel Artist matrix at the broadcast centre linked 36 venues and carried nearly 500 channels. It used one Artist-1024 and two Artist-128 frames, 58 CCP-1116 commentary panels and 56 StageLink adapters. Riedel reports latency under 3 ms locally and under 10 ms to Tokyo and Osaka, with no failures over more than 40 days.",
+   "title": "Riedel ran Asian Games intercom over ST 2110-30 without GPS timing",
+   "todo": "On your next remote AES67 job, ask the venue's IT team early whether their WAN carries multicast and where the PTP grandmaster will be.",
+   "url": "https://www.prosoundweb.com/riedel-powers-all-ip-intercom-commentary-for-20th-asian-games-aichi-nagoya-in-japan/"
   },
   {
    "cat": "ai",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-12-09",
-   "title": "Spotify Chops 400 Jobs Just In Time for Christmas (With Hundreds More Slated In ’27)",
-   "take": "Spotify is laying off approximately 5% of its workforce, or around 400 employees out of roughly 7,000 total staff, as part of a company-wide reorganization aimed at streamlining operations and pivoting toward artificial intelligence, according to reports emerging this morning.",
+   "date": "2026-12-08",
+   "deep": "Each platform now has its own rule. Spotify added 'AI Persona' badges in August, Deezer tags AI audio but admits some gets past detection, YouTube stopped paying on fully AI music, and Tidal is removing it. None of them has published a test for how much human work counts.\n\nFor engineers who use AI tools for separation, repair or guide vocals, the risk is that a human record gets classified wrongly. A session file with clear takes and credits is the best evidence you can offer if that happens.",
+   "signal": 2,
    "source": "Digital Music News",
-   "url": "https://www.digitalmusicnews.com/2026/12/09/spotify-chops-400-jobs-christmas/"
+   "take": "Digital Music News, citing the Guardian, reports a leaked document from an unnamed major label. It says Spotify, YouTube and others still host AI-generated artist pages without tags, some with millions of streams. One example is Moonshine Outlaws' 'Rebel Highway', with about 1.5 million Spotify streams and no AI tag. Tidal starts removing fully AI-generated tracks today.",
+   "title": "Leaked label report says streaming services still host untagged AI music",
+   "todo": "Keep session files, raw takes and a short credits note for every release you mix, so a client can answer an AI flag quickly.",
+   "url": "https://www.digitalmusicnews.com/2026/12/08/ai-music-labels-missing/"
   },
   {
    "cat": "industry",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-12-09",
-   "title": "Symphonic expands in India, hiring ex-Orchard and Saregama exec Vijay Kadam as Senior Director of Label Development and A&R",
-   "take": "Kadam to lead the company's partnerships with Indian record labels and drive its A&R and artist development in the market Source",
+   "date": "2026-12-08",
+   "deep": "Vevo was the shared pipeline the majors used to sell ads on and distribute music videos. Its work now goes in-house at each label. Expect delivery specs and contacts for music-video audio to change in 2027, so confirm the current spec with the label on each job instead of relying on an old Vevo sheet.",
+   "signal": 2,
+   "source": "Digital Music News",
+   "take": "Vevo's board will wind the company down, moving sales and video operations over in phases through the first quarter of 2027. Sony Music and Universal will each work with Vevo and YouTube on the handover, and videos stay on the artists' official YouTube channels. Vevo launched in 2009 and its videos have passed 250 billion views.",
+   "title": "Vevo is winding down, and Sony and UMG take its work in-house",
+   "url": "https://www.digitalmusicnews.com/2026/12/08/sony-umg-vevo-sale-transition/"
+  },
+  {
+   "cat": "plugins",
+   "date": "2026-12-08",
+   "deep": "The signing fix matters most. Smart App Control on Windows 11 can silently block unsigned or weakly signed plugin binaries, and the host then just shows the plugin as missing. If Melda plugins ever disappeared on a Windows 11 machine, this update is the likely fix.\n\nMResonanceKiller finds up to 16 resonances and puts a narrow filter on each. MReverbDesigner lets you draw curves for level, density, width and filtering, with tails up to 60 seconds.",
+   "free": true,
+   "signal": 2,
+   "source": "KVR Audio",
+   "take": "Version 18 is a free update. It adds CLAP across the range, native Windows on ARM builds (VST, VST3, CLAP), a new interface style, and SHA-256 signing so Windows 11 Smart App Control no longer blocks the plugins. Two new plugins, MReverbDesigner and MResonanceKiller, cost €15 each instead of €99 until 10 January 2027, and are free with the larger bundles.",
+   "title": "MeldaProduction 18 adds CLAP, Windows on ARM and a Smart App Control fix",
+   "todo": "Update through MPluginManager on any Windows 11 machine that uses Melda plugins, then rescan in your host.",
+   "url": "https://www.kvraudio.com/news/meldaproduction-releases-version-18-mreverbdesigner-mresonancekiller-clap-and-windows-on-arm-70407"
+  },
+  {
+   "cat": "industry",
+   "date": "2026-12-07",
+   "deep": "This was the first big test of whether a human sound-alike, not an AI clone, breaks a voice-likeness law. It ends with no judgement, so there is still no precedent either way.\n\nFor anyone casting or recording voice for ads, the practical risk stays the same: asking a singer or actor to sound as close as possible to a named person can bring a claim. Keep briefs and direction notes free of 'make it sound like' a real artist unless that person has agreed.",
+   "signal": 2,
    "source": "Music Business Worldwide",
-   "url": "https://www.musicbusinessworldwide.com/symphonic-expands-in-india-hiring-ex-orchard-and-saregama-exec-vijay-kadam-as-senior-director-of-label-development-and-ar/"
+   "take": "The Johnny Cash estate and Coca-Cola jointly asked for dismissal on 3 December, and a Nashville federal judge granted it with prejudice on 4 December. The suit was over a college football ad sung by a Cash tribute singer, under Tennessee's ELVIS Act, which protects a recognisable voice whether real or simulated. The filings do not say whether money changed hands.",
+   "title": "First ELVIS Act sound-alike case ends without a ruling",
+   "todo": "On ad and ADR sessions, avoid briefs that ask talent to imitate a named living or estate-managed voice without a clearance.",
+   "url": "https://www.musicbusinessworldwide.com/one-year-on-johnny-cash-estate-and-coca-cola-end-elvis-act-lawsuit-over-sound-alike-singer-in-ad/"
   },
   {
    "cat": "post",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-12-09",
-   "title": "FrameRate Video Platform Adds Transfer – 4K Hosting, Frame-Accurate Review and Free Vimeo Migrator",
-   "take": "FrameRate has added a file transfer tool to its video platform, bringing file delivery together with ad-free 4K hosting, frame-accurate client review, and password-protected Showcases. Paid plans start at $10 a month, and a free desktop app helps filmmakers move their existing Vimeo libraries.",
+   "date": "2026-12-08",
+   "deep": "Truncated overlaps are a silent way to lose audio in a conform: a recorder file that runs past the next camera roll gets clipped, and nobody notices until the edit. Putting overlaps on a separate track keeps everything. For small crews syncing dual-system sound without a dedicated assistant, that is a real safety improvement.",
+   "free": true,
+   "signal": 2,
    "source": "CineD",
-   "url": "https://www.cined.com/framerate-video-platform-adds-transfer-4k-hosting-frame-accurate-review-and-free-vimeo-migrator/",
-   "free": true
+   "take": "Build 1.9.19 of Deity's free sync app puts overlapping audio on its own track instead of cutting it off. It also adds automatic resolution detection, 6K and 8K XML export presets, and more reliable timecode reading from BWF files, Sony footage and some high-frame-rate clips. Several timecode, duration and frame-rate display errors are fixed.",
+   "title": "Deity Sidus TC Sync 1.9 stops truncating overlapping audio",
+   "todo": "Re-sync one past project with 1.9 and compare it with the old XML to check nothing was lost before.",
+   "url": "https://www.cined.com/deity-sidus-tc-sync-1-9-released-overlapping-audio-tracks-6k-and-8k-xml-presets-and-improved-timecode-reading/"
   },
   {
    "cat": "live",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-12-09",
-   "title": "Solid State Logic For FOH Engineer Kenny Kaiser On Tour With Queens of the Stone Age",
-   "take": "Kaiser worked with an L550 Plus console as well as a UMD192 audio interface and THE BUS+ compressor on the stadium tour with the Foo Fighters earlier this year.",
+   "date": "2026-12-08",
+   "deep": "ST 2110 and AES67 need every device to share a common clock. Normally each site gets that from a GPS-locked grandmaster, which needs an antenna with sky view. Carrying time over the network instead makes remote production possible from basements, stadium interiors and leased lines.\n\nThe article does not say how Zyntai relates to PTP or what accuracy is needed for audio. The ±150 ns result is far tighter than audio alignment requires, so the open question is reliability and cost, not precision.",
+   "signal": 2,
+   "source": "SVG Europe",
+   "take": "During the 2026 World Cup, RTVE and Net Insight validated time transfer between Spain and the US over RTVE's existing Nimbra network, with time error within ±150 ns. Net Insight's Zyntai is an overlay that carries time over packet networks that lack timing support along the route, which reduces the need for GNSS receivers at each site.",
+   "title": "RTVE and Net Insight held ±150 ns timing across about 8,000 km",
+   "url": "https://www.svgeurope.org/blog/news-roundup/rtve-and-net-insight-achieve-%c2%b1150-nanosecond-timing-across-8000km-with-zyntai/"
+  },
+  {
+   "cat": "live",
+   "date": "2026-12-08",
+   "deep": "The system was designed in CODA's prediction software with local noise limits built in from the start. Using delay rings instead of pushing the mains harder keeps the level at the back acceptable while reducing spill into the city. The company reports even coverage and compliance with the limits, but the article gives no measured levels at the boundary.",
+   "signal": 2,
    "source": "ProSoundWeb",
-   "url": "https://www.prosoundweb.com/solid-state-logic-for-foh-engineer-kenny-kaiser-on-tour-with-queens-of-the-stone-age/"
-  },
-  {
-   "cat": "plugins",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-12-09",
-   "title": "MeldaProduction Version 18 Adds MReverbDesigner, MResonanceKiller And CLAP Support Across Its Plugins",
-   "take": "MeldaProduction has announced Version 18 of its entire plugin range, a free update for every MeldaProduction user, including those with only the free MFreeFXBundle.",
-   "source": "Production Expert",
-   "url": "https://www.production-expert.com/production-expert-1/meldaproduction-version-18-adds-mreverbdesigner-mresonancekiller-and-clap-support-across-its-plugins"
-  },
-  {
-   "cat": "plugins",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-12-09",
-   "title": "Instant Audio release Tetrasonic",
-   "take": "Instant Audio’s latest plug-in offers a modern take on classic chorus effects, and includes four voices that each come equipped with modulation, delay offset, filters, an effects processor and pitch-shifting.",
-   "source": "Sound On Sound",
-   "url": "https://www.soundonsound.com/news/instant-audio-release-tetrasonic"
-  },
-  {
-   "cat": "science",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-12-09",
-   "title": "The universe’s ghostliest particles expose a hidden limit of quantum physics",
-   "take": "An ambitious proposal to create a laser from ghostly particles called neutrinos has collided with two fundamental barriers of physics. MIT researchers discovered that radioactive atoms recoil too violently to sustain the quantum effect needed to amplify neutrinos.",
-   "source": "ScienceDaily (acoustics)",
-   "url": "https://www.sciencedaily.com/releases/2026/12/261207182505.htm"
-  },
-  {
-   "cat": "instruments",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-12-09",
-   "title": "SonicLAB: u-he Melt - Eurorack Filter : Filter, distort and transform (video)",
-   "take": "We're looking at Melt from u-he , a hardware 14 HP Eurorack filter module with low-pass a...",
-   "source": "Sonicstate",
-   "url": "https://sonicstate.com/news/2026/12/09/soniclab-u-he-melt-eurorack-filter/"
-  },
-  {
-   "cat": "live",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-12-09",
-   "title": "In a Hardware Crisis, Monitoring Vendors Have Work To Do",
-   "take": "Going into 2027, there are two questions you should ask every monitoring vendor.",
-   "source": "TV Technology",
-   "url": "https://www.tvtechnology.com/insights/opinion/in-a-hardware-crisis-monitoring-vendors-have-work-to-do"
-  },
-  {
-   "cat": "gear",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-12-09",
-   "title": "VANIX at the Disco – Sounds and Presets",
-   "take": "Isla Electronics' VANIX is a love letter to the Yamaha AN1x and the early days of virtual analogue hardware. Thankfully, there are still plenty of sounds for it!",
-   "source": "Gearnews",
-   "url": "https://www.gearnews.com/vanix-at-the-disco-sounds-presets-synths/"
-  },
-  {
-   "cat": "plugins",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-12-09",
-   "title": "ToneGrid packs NAM captures, pedals, and VST3 hosting into a FREE guitar rig",
-   "take": "ToneGrid lets you build a guitar rig from NAM amp captures, pedals, cabinets, and rack effects, or even bring in an external VST3 amp. It’s a free guitar app for Windows, macOS, and Linux, plus plugin versions for your DAW.",
-   "source": "Bedroom Producers Blog",
-   "url": "https://bedroomproducersblog.com/2026/12/09/tonegrid-guitar-rig/",
-   "free": true
-  },
-  {
-   "cat": "post",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-12-09",
-   "title": "18 great new sound effects libraries: Cozy gardening, South Sudan, sci-fi gongs, a Ford Mustang, & more",
-   "take": "Explore 18 new sound effects libraries, including South Sudan ambiences, sci-fi gongs, a Ford Mustang, sewing machines, cozy gardening, and more.",
-   "source": "A Sound Effect",
-   "url": "https://www.asoundeffect.com/18-new-sound-effects-libraries-south-sudan-sci-fi-gongs/"
-  },
-  {
-   "cat": "live",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-12-09",
-   "title": "STAGETEC Boosts AXIO Interoperability with AES67/ST2110 and NMOS Support",
-   "take": "STAGETEC announces the release of AXIO firmware V1.1, a feature release that turns the AXIO networked audio I/O system into a workhorse for a variety of workflows, available in 8-, 16- and 32-channel versions.",
-   "source": "FOH",
-   "url": "https://fohonline.com/blogs/new-gear/stagetec-boosts-axio-interoperability-with-aes67-st2110-and-nmos-support/"
+   "take": "AVM Veranstaltungstechnik covered two city-centre stages. The Domshof area, about 80 × 35 m for roughly 10,000 people, used 28 AiRAY mains, 36 SCP subs, CiRAY outfills, APS nearfills and 20 more AiRAY as delays. The Osterdeich stage, about 60 × 25 m, ran CiRAY mains and N-RAY delays, with spill limited toward a nearby exhibition area.",
+   "title": "CODA systems kept Bremen's Unity Day stages inside city noise limits",
+   "url": "https://www.prosoundweb.com/coda-audio-for-systems-serving-many-strengths-one-country-festival-in-germany/"
   },
   {
    "cat": "hearing",
-   "signal": 1,
-   "auto": true,
    "date": "2026-12-08",
-   "title": "Starkey Names Mujo Bogaljevic Chief Operations Officer",
-   "take": "Starkey has appointed industry veteran Mujo Bogaljevic as chief operations officer to oversee the company's global manufacturing, supply chain, and engineering operations.",
-   "source": "Hearing Review",
-   "url": "https://hearingreview.com/inside-hearing/people/starkey-names-mujo-bogaljevic-chief-operations-officer"
+   "deep": "Dichotic tests play different digits to each ear at once, so they test central processing, not just how well the ear detects sound. That is why the effect survived the hearing-threshold adjustment while speech-in-noise did not.\n\nThe limits are large: 20 people, an older impaired group, a calibrated prototype rather than a consumer earbud, and no follow-up over time. It does not show the test predicts decline, or that it can tell Alzheimer's from other conditions. It does show where hearing research and earbud hardware are heading.",
+   "signal": 2,
+   "source": "Hearing Health Matters",
+   "take": "A pilot in the Journal of Alzheimer's Disease ran central auditory tests through a wired research in-ear device on 20 adults aged 51 to 77, eight of them with PET-confirmed Alzheimer's-related impairment. On the Dichotic Digits Test the impaired group averaged about 5 of 25 correct against about 17 for controls. It was the only measure still significant after adjusting for age and hearing thresholds.",
+   "title": "Earbud-delivered dichotic tests separate Alzheimer's patients in a small pilot",
+   "url": "https://hearinghealthmatters.org/hearing-news-watch/2026/hearables-cognitive-impairment-auditory/"
+  },
+  {
+   "cat": "science",
+   "date": "2026-12-09",
+   "deep": "Ambisonic receivers in a ray-tracing model mean a simulated room can be rendered straight to a spatial impulse response and auralised on headphones or a speaker array. Angle-dependent absorption makes those results closer to how real materials behave at grazing incidence.\n\nThis is specialist software with a high licence cost, so it is most relevant if you work with acoustic consultants or transducer designers. It shows that auralisation from simulation is becoming a routine output.",
+   "signal": 2,
+   "source": "audioXpress",
+   "take": "COMSOL Multiphysics 2027's Acoustics Module adds a lumped-element library for loudspeakers, microphones and artificial ears, including Thiele–Small models and vendor models from Ole Wolff and GRAS. Ray acoustics gains an ambisonics receiver and frequency- and angle-dependent boundary materials. GPU solving now covers porous absorbers, and COMSOL reports about 30% faster results on an open-plan office benchmark.",
+   "title": "COMSOL 2027 adds loudspeaker system models and ambisonic ray receivers",
+   "url": "https://audioxpress.com/news/comsol-multiphysics-version-2027-is-now-live-delivering-system-level-modeling-agentic-ai-and-a-major-acoustics-module-update"
+  },
+  {
+   "cat": "instruments",
+   "date": "2026-12-09",
+   "signal": 1,
+   "source": "Synth Anatomy",
+   "take": "Elektron says rising component costs, especially memory, force price rises in its own shop from 14 December. The article gives Tonverk going from €1,399 to about €1,639 but also says increases are up to around 14% depending on currency, so the exact figure is unclear. Retail prices may differ.",
+   "title": "Elektron raises web-shop prices from 14 December, citing memory costs",
+   "url": "https://synthanatomy.com/2026/12/elektron-will-raise-prices-starting-december-14-due-to-rising-component-costs.html"
+  },
+  {
+   "cat": "plugins",
+   "date": "2026-12-07",
+   "free": true,
+   "signal": 1,
+   "source": "Bedroom Producers Blog",
+   "take": "Session Loops' PitchNet now edits polyphonic audio, so you can move single notes inside a chord. It has an AI resynthesis engine and a classic DSP engine, runs offline, exports MIDI and supports ARA. It comes as AAX and VST3 on Windows, AU on macOS and VST3 on Linux; download 1.0.2, which fixes an octave detection bug.",
+   "title": "Free and open source: PitchNet 1.0 edits notes inside chords",
+   "url": "https://bedroomproducersblog.com/2026/12/07/pitchnet-polyphonic-pitch-correction/"
+  },
+  {
+   "cat": "plugins",
+   "date": "2026-12-08",
+   "signal": 1,
+   "source": "KVR Audio",
+   "take": "The real-time separation plugin now has separate outputs for drums, bass, vocals and other, each with a pre- or post-volume switch, in hosts that support multi-output plugins such as Pro Tools, Live, REAPER and Bitwig. zplane says the outputs add no latency or quality loss. VST3, AU and AAX on macOS and Windows.",
+   "title": "zplane Peel Stems 2.1 gives each stem its own output",
+   "url": "https://www.kvraudio.com/news/zplane-updates-peel-stems-to-v2-1-with-individual-stem-outputs-70417"
+  },
+  {
+   "cat": "live",
+   "date": "2026-12-08",
+   "signal": 1,
+   "source": "FOH",
+   "take": "Eight 8-channel Linea Research 48M amplifiers now drive 32 bi-amped wedge mixes in four racks. Each 4U pair handles eight mixes, where the old setup needed 6U for six, and each rack draws two legs of three-phase power instead of three at the same per-channel power.",
+   "title": "Soundworks of Virginia halves monitor amp racks with Linea 48M",
+   "url": "https://fohonline.com/newsroom/news/soundworks-of-virginia-using-linea-research-48m-series-at-monitors/"
+  },
+  {
+   "cat": "live",
+   "date": "2026-12-08",
+   "signal": 1,
+   "source": "FOH",
+   "take": "Kenny Kaiser mixed the band's stadium support run on an SSL L550 Plus with two ML 32.32 stage boxes and a Blacklight II concentrator, tracking to Pro Tools at FOH. He used SSL's Sourcerer to reduce drum spill into the vocal mics and sent broadcast stems from the matrix over Dante.",
+   "title": "Queens of the Stone Age FOH: SSL L550 Plus, MADI tracking and bleed control",
+   "url": "https://fohonline.com/newsroom/news/queens-of-the-stone-age-perform-across-north-america-with-ssl-support/"
+  },
+  {
+   "cat": "instruments",
+   "date": "2026-12-08",
+   "signal": 1,
+   "source": "Synth Anatomy",
+   "take": "A duophonic analogue copy of the Soviet Polivoks, made with original designer Vladimir Kuzmin, who Synth Anatomy reports died in summer 2026. It has two VCOs, a low-pass/band-pass filter, two ADSRs, six CV inputs, MIDI and USB, in a case the module can be removed from for Eurorack. Ship date not announced.",
+   "title": "Behringer's Polivoks clone opens for pre-order at €219",
+   "url": "https://synthanatomy.com/2026/12/behringer-polivoks-new-duophonic-analog-synth-in-collaboration-with-vladimir-kuzmin.html"
+  },
+  {
+   "cat": "hearing",
+   "date": "2026-12-08",
+   "signal": 1,
+   "source": "EIN Presswire (AHRF)",
+   "take": "The largest grants are $75,000 for a vestibular implant project at Johns Hopkins and $65,000 for University of Washington work on how a stress-related neuromodulator affects an early auditory brainstem centre, which could help explain why tinnitus and sound sensitivity worsen under stress. Other grants include noise-induced hearing loss research.",
+   "title": "American Hearing Research Foundation funds 11 studies with $587,126",
+   "url": "https://www.einpresswire.com/article/961135353/american-hearing-research-foundation-awards-587-126-for-11-hearing-and-balance-studies"
+  },
+  {
+   "cat": "speakers",
+   "date": "2026-12-09",
+   "signal": 1,
+   "source": "Sonic State",
+   "take": "40 mm driver, quoted 5 Hz–35 kHz, 21 dBA passive isolation and 262 g. Bluetooth 5.4 with aptX HD, plus 3.5 mm analogue and USB-C digital audio, and Sonaura MEMS mics with beamforming for calls. US$249; latency is not stated, so use it wired for any monitoring.",
+   "title": "RØDE NTH-50: closed on-ear headphones, wired or wireless",
+   "url": "https://sonicstate.com/news/2026/12/09/rde-introduces-nth-50-wireless-headphones/"
+  },
+  {
+   "cat": "industry",
+   "date": "2026-12-08",
+   "signal": 1,
+   "source": "Synthtopia",
+   "take": "The French 5U modular maker behind the MegaHertz system has taken an undisclosed equity investment from Remote Control Productions and renamed itself Quasitronic, with founder Pierre-Jean Tardiveau as CEO. The aim is international expansion and more production capacity.",
+   "title": "Hans Zimmer's Remote Control invests in SynTesla, now Quasitronic",
+   "url": "https://www.synthtopia.com/content/2026/12/08/syntesla-rebrands-as-quasitronic-remote-control-productions-investment/"
+  },
+  {
+   "cat": "post",
+   "date": "2026-12-08",
+   "signal": 1,
+   "source": "A Sound Effect",
+   "take": "A Sound Effect's monthly round-up includes whizbangsound's Combat Cloth (2,970 sounds, $50 on offer), Monte Productions' gravel rally cars and forest fly-bys (142 sounds, $25), and suburban and field ambience sets. Sample rates are not listed in the round-up, so check them before buying for picture.",
+   "title": "24 new SFX libraries, from combat cloth to rally cars",
+   "url": "https://www.asoundeffect.com/24-new-sound-effects-libraries-combat-cloth-rally-cars/"
   }
  ],
- "craft": {
-  "body": "This week's lawsuits are about material that was copied and used for training without anyone agreeing to it. Meanwhile, services like TYGER and the AI scoring startups run on exactly what engineers deliver: clean, labelled stems. Once a stem package leaves your hands, you lose control of where it ends up unless the paperwork says so.\n\nAdd two short lines to your quote or delivery note. First, what the delivery may be used for (the named project and its formats). Second, whether it may be used to train or fine-tune AI models, and that this needs separate written consent. It takes a minute, it isn't confrontational, and it gives you something to point to if a stem turns up somewhere it shouldn't.",
-  "title": "Say in writing where your files may go"
- }
+ "key": "2026-12-09",
+ "label": "Wed 9 Dec 2026",
+ "lead": "Lectrosonics has started shipping the L1, a waterproof sub-miniature lav built on a MEMS capsule with a claimed 11 dBA noise floor. If independent tests confirm that figure, it is the first serious challenge to electret lavs in production sound. Bitwig 6.2 brings local stem separation and ARA 2 into its public beta, so built-in separation is becoming a standard DAW feature. Riedel's Asian Games system is a useful example of carrying ST 2110-30 over a unicast-only WAN without GPS timing. Tidal also starts removing fully AI-generated tracks today, while a leaked label report says the big streaming services still host untagged AI music.",
+ "period": "day",
+ "radar": [
+  {
+   "date": "2026-12-10",
+   "note": "Nominees are Ace Combat 8, Control Resonant, GTA VI, Resident Evil Requiem and Star Wars: Galactic Racer.",
+   "title": "The Game Awards, including Best Audio Design",
+   "url": "https://www.gameinformer.com/2026/11/17/here-are-the-nominees-for-the-game-awards-2026"
+  },
+  {
+   "date": "2026-12-14",
+   "note": "Prices in Elektron's own shop go up; buy before then if a box is already on your list.",
+   "title": "Elektron price rise",
+   "url": "https://synthanatomy.com/2026/12/elektron-will-raise-prices-starting-december-14-due-to-rising-component-costs.html"
+  },
+  {
+   "date": "2026-12-15",
+   "note": "Runs 15–17 December; lay-language papers and press releases should follow.",
+   "title": "191st Acoustical Society of America meeting, Baltimore",
+   "url": "https://acoustics.org/asa-invites-media-to-acoustics-meeting-in-baltimore-dec-15-17/"
+  },
+  {
+   "date": "2026-12-18",
+   "note": "A deadline in the label litigation that could show how prompts naming artists are handled.",
+   "title": "Udio must hand Sony a sample of prompt and output logs"
+  }
+ ],
+ "range": "7–9 Dec 2026"
 }

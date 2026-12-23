@@ -1,0 +1,285 @@
+{
+ "period": "day",
+ "key": "2026-12-23",
+ "label": "Wed 23 Dec 2026",
+ "range": "20–23 Dec 2026",
+ "generated": "2026-12-23T07:02:34+01:00",
+ "headline": "Check your codecs before Christmas",
+ "lead": "The urgent story is security: Comrex found malware on customers' IP codecs, and a firmware fix is out for most models. In film post, a report says Lionsgate changed dialogue in \"Michael\" with AI rather than reshoots, without disclosing it. Ableton Live users get a free fix for a timing fault that can shift synced effects after a plugin with latency. In Italy, the Chamber passed a budget that raises the flat-tax cap for freelancers to €100,000 but leaves the VAT limit at €85,000; the Senate votes next.",
+ "items": [
+  {
+   "cat": "live",
+   "signal": 3,
+   "date": "2026-12-21",
+   "title": "Comrex codecs were hacked: install firmware 5.5-p6",
+   "take": "Comrex found malware on customers' IP audio codecs on 16 December. The way in was a flaw in Dropbear, an open-source SSH component. Comrex estimates that 1.2% of users connected to its Switchboard service were affected. Firmware 5.5-p6 fixes the ACCESS and BRIC-Link models; when Radio World reported on 18 December, FieldLink on firmware 2.0 had no fix yet.",
+   "source": "RedTech",
+   "url": "https://www.redtech.pro/comrex-announces-tech-alert/",
+   "deep": "These boxes carry live audio between a venue and a studio, so they often sit on public internet addresses with management ports open. The flaw, listed as CVE-2026-146431, could let an attacker extract private keys remotely. That matters because a stolen key can outlive the bug that exposed it.\n\nThe affected list covers the ACCESS rack, portable and virtual models and all three BRIC-Link generations. RedTech gives the vulnerable range as 5.5 up to 5.5-p5. Comrex says most of its installed products were not affected and that the incident is contained. The coverage does not say what the malware did on the infected units, or whether any broadcast was disturbed.\n\nThe lesson goes beyond one brand. Codecs, stageboxes, consoles and network recorders are small Linux computers with remote login, and many leave the rental shelf with default passwords and old firmware. Holiday shows, with thin crews and borrowed kit, are a bad time to discover that.",
+   "todo": "Before the next remote, open Comrex's free Disco app, check the firmware version on every codec you own or rent, update it, and change any default password."
+  },
+  {
+   "cat": "ai",
+   "signal": 3,
+   "date": "2026-12-22",
+   "title": "Report: \"Michael\" had dialogue changed with AI instead of reshoots",
+   "take": "Lionsgate used the AI company Flawless to alter dialogue in the first two acts of the Michael Jackson film after its third act was rewritten, according to a Deadline report relayed by Digital Music News. About two dozen shots were changed, reportedly with the cast's full consent. Flawless was not credited and the studio has not disclosed the work. Two former Flawless employees confirmed it.",
+   "source": "Digital Music News",
+   "url": "https://www.digitalmusicnews.com/2026/12/22/lionsgate-michael-film-used-ai/",
+   "deep": "Changing a line after the shoot normally means hiding it off camera, cutting around the mouth or reshooting. Flawless specialised in what it called visual dubbing: altering the picture so that the actor's lips fit different words. The company had earlier been used on Fall (2022) to replace swearing for a softer rating.\n\nThe report leaves out the part that matters most to sound people. It does not say whether the new lines were recorded as ADR, cut from existing takes or generated. Nothing in it supports a claim of voice cloning. It is also second-hand here: we read Digital Music News, not Deadline's original.\n\nIf picture can follow new words, a script change can land very late, on scenes the dialogue editor thought were locked. The new line then has to match the production sound around it: mic perspective, room tone, effort and movement. It also raises a supplier risk, because Deadline came across the story while looking into Flawless's sudden closure.",
+   "todo": "Ask for a clause in your next post contract that says who tells you about AI-altered dialogue or picture, and that late changes to locked reels are billed."
+  },
+  {
+   "cat": "plugins",
+   "signal": 3,
+   "date": "2026-12-22",
+   "title": "Free fix for an Ableton Live timing bug that hits synced effects",
+   "take": "Cableguys says Ableton Live has a long-standing fault: if one plugin on a track adds latency, Live sends the wrong song position to every plugin after it. It says this affects timeline-synced effects from any developer, including Live's own Auto Pan and Auto Filter. PDC AutoFix is a free Max for Live device that corrects it for six Cableguys plugins, including ShaperBox 3 and Kickstart 2. It needs Live 11 or later with Max for Live.",
+   "source": "KVR Audio",
+   "url": "https://www.kvraudio.com/news/cableguys-release-pdc-autofix-for-ableton-live-and-launches-winter-sale-70763",
+   "free": true,
+   "deep": "Plugin delay compensation keeps the audio of all tracks lined up when some plugins need time to work. Synced effects also need a second piece of information: where the song is right now. According to Cableguys, Live corrects the audio but not that position for devices further down the same chain, so a tempo-synced volume shape starts at the wrong moment.\n\nThe size of the error follows the latency. A plugin that reports 1,024 samples at 48 kHz is about 21 ms, enough to make a ducking curve miss the front of a kick. Lookahead limiters, linear-phase EQs and noise reduction are the usual sources of large delays.\n\nThe description of the fault comes from the vendor, and we found no statement from Ableton. The device only corrects Cableguys' own plugins. For everything else, the safe habit is to put synced effects before any plugin with latency, or to print the effect and check it against the grid.",
+   "todo": "In Live, put a high-latency plugin before a synced gate or tremolo, freeze and flatten the track, and compare the edges with the grid."
+  },
+  {
+   "cat": "industry",
+   "signal": 3,
+   "date": "2026-12-22",
+   "title": "Italy's flat-tax cap set to rise to €100,000, but VAT stays at €85,000",
+   "take": "Italy's Chamber of Deputies passed the 2027 budget on 22 December by 210 votes to 139. It lifts the revenue limit of the regime forfettario, the flat-tax scheme many freelancers use, from €85,000 to €100,000, for income tax only. The VAT exemption limit does not move. The Senate still has to approve the bill before the end of the year, so this is not yet law.",
+   "source": "Euronews Italia",
+   "url": "https://it.euronews.com/2026/12/22/legge-di-bilancio-2027-passa-alla-camera-dal-taglio-delle-tasse-alla-pensione-a-64-anni-tu",
+   "deep": "Until now one number has governed both sides of the scheme. The bill splits them. A freelancer earning between €85,000 and €100,000 would stay on the flat tax for income but would have to charge ordinary VAT, with the invoicing and returns that go with it. The tax site Informazione Fiscale explains the reason: the €85,000 VAT threshold is set at European level and cannot be changed without authorisation from the EU Council.\n\nThe specialist site Calcolatore Forfettario adds two details we could not confirm in the official text. Anyone passing €115,000 would leave the income side of the scheme immediately, and the ceiling on employee income would be €35,000 for 2027 only.\n\nFor a sound engineer the practical question is price. VAT is neutral for a production company that can reclaim it, but it is a real increase for private clients, associations and small festivals. If you invoiced between €85,000 and €100,000 in 2026, the change could affect your January invoices.",
+   "todo": "If your 2026 invoices are near €85,000, ask your accountant this week whether January invoices need VAT, and whether to delay any issue date."
+  },
+  {
+   "cat": "games",
+   "signal": 2,
+   "date": "2026-12-22",
+   "title": "How Star Wars: Galactic Racer keeps engines under everything else",
+   "take": "Fuse Games' audio team explains the mix of a racing game full of constant loops. Engines sit at the bottom of an HDR priority system, so every one-shot pushes them down. While race music plays, loops such as engines and wind drop by 3 dB at most, depending on priority. A multiband compressor on the music controls the ranges that masked the engines.",
+   "source": "A Sound Effect",
+   "url": "https://www.asoundeffect.com/star-wars-galactic-racer-game-audio/",
+   "deep": "HDR audio in games works like an exposure control. Each sound gets a loudness value, and louder or more important ones push the rest down in real time. Teams normally keep loops out of it, because a sustained sound holds the window in place and flattens everything else. This team broke that rule on purpose and kept the loops at the bottom.\n\nPassing vehicles carry spheres that update as they move. Entering one triggers an anticipation loop, then a short whoosh. Crash parts are classed as small, medium or large.\n\nFor field recordists: the source rig was a double M/S set of two MKH 8040s and an MKH 30, with small LOM mics and a Geofon. The designer says the 8040s hold content up to about 50 to 60 kHz, which leaves top end when a sound is slowed down, though the noise floor needs cleaning. No voice counts or asset level limits are given.",
+   "todo": "In your next dense effects pre-dub, sidechain the constant beds from the one-shots by 2 to 3 dB before you reach for more level."
+  },
+  {
+   "cat": "science",
+   "signal": 2,
+   "date": "2026-12-22",
+   "title": "Speech clean-up that learns language only during training",
+   "take": "Researchers in Taiwan and Japan describe a system that cleans noisy speech using both the audio and a video of the speaker's mouth. A language model guides it while it is being trained, but is not needed afterwards. The authors report better speech quality and fewer generative errors, such as swapped speech sounds, than leading methods.",
+   "source": "Journal of the Acoustical Society of America",
+   "url": "https://pubs.aip.org/asa/jasa/article/160/6/5010/3410955/Bridging-the-multi-modality-gaps-of-audio-visual",
+   "breakthrough": true,
+   "deep": "Generative clean-up tools rebuild speech rather than just subtracting noise, and that brings a specific danger: they can produce a clean, natural-sounding consonant that the actor never said. The new system, DLAV-SE, attacks that in two ways. It looks at the lips, and during training it is taught to line its output up with the text of what was said. It works in two stages: a denoiser makes a first estimate, then a diffusion model refines it.\n\nThe tests used Mandarin and English sets and recordings made in a car. The part of the paper we could read shows claims of improvement, but not the scores, and gives no indication of real-time use. This is research, not a plugin.\n\nFor dialogue editors the idea is worth following, because picture is almost always available in post and most repair plugins do not use it.",
+   "todo": "After any generative dialogue clean-up, play the result against the raw take and the script, listening only for changed consonants."
+  },
+  {
+   "cat": "hearing",
+   "signal": 2,
+   "date": "2026-12-21",
+   "title": "A hearing-protection filter that keeps speech and drops the machine hum",
+   "take": "University of Connecticut researchers have a US patent for a filter that blocks steady noise while letting speech and warning sounds through. It splits sound into 16 or 24 bands and uses machine learning to pick out the envelope of speech in each. An earlier stage removes slow, constant hum to save battery power. The article reports no test results.",
+   "source": "UConn Today",
+   "url": "https://today.uconn.edu/2026/12/block-the-noise-not-the-warning-with-smarter-hearing-protection",
+   "deep": "Good passive protection has a known side effect: people lift it to hear a colleague, and lose the protection. Processing speech by its envelope, the slow rise and fall of level in each band, is an old idea. What the team adds is machine learning to choose the envelopes and a simple first filter that cuts the processing load, since a work headset has to last eight hours or more.\n\nThe target is hard places such as mines and ship engine rooms, where speech can sit 9 dB below the noise. That means the noise has about eight times the power of the speech, not that it sounds eight times louder. Hard walls and impact noise blur the envelope and remain a problem.\n\nNo product, latency or measured gain in intelligibility is given, and the researcher speaks of a belief that it helps in extreme cases. If it works, the obvious audio users would be stagehands, riggers and comms operators beside a loud stage."
+  },
+  {
+   "cat": "live",
+   "signal": 2,
+   "date": "2026-12-22",
+   "title": "US tours can now ask for one two-year spectrum licence",
+   "take": "The US regulator, the FCC, has set out how tours, leagues and promoters can seek a two-year experimental licence covering a whole series of events with more than 2,500 attendees. It builds on six-month permissions given to the NFL. Typical bands include 450–470, 647–663 and 1435–1525 MHz. Each request is still judged case by case and can be refused.",
+   "source": "Radio World",
+   "url": "https://www.radioworld.com/news-and-business/business-and-law/fcc-outlines-two-year-spectrum-licenses-for-major-live-events",
+   "deep": "The gain is in paperwork: one set of technical parameters for many shows, rather than a new application each time. If dates or venues are unknown when you file, a letter at least 24 hours before operating fills the gap.\n\nThe local work stays. Users who may be affected must be notified separately for each venue, and a return to the same venue needs no new notice only if it falls within 90 days. Broadcast bands need coordination through the Society of Broadcast Engineers' network, and 1435–1525 MHz needs clearance from the aerospace coordinating council first.\n\nThe licence gives no protection. Operation is on a non-interference basis, and you must stop transmitting at once if you cause harmful interference. It applies only in the US; European tours still face separate rules in each country.",
+   "todo": "If you prepare RF for a US leg in 2027, ask the promoter now who will file, and which bands your packs actually tune to."
+  },
+  {
+   "cat": "gear",
+   "signal": 2,
+   "date": "2026-12-21",
+   "title": "A Pultec-style tube EQ that recalls its settings with the session",
+   "take": "Out of the Box Audio is taking pre-orders for a 3U stereo passive EQ based on the Pultec EQP-1, with a tube gain stage, Carnhill transformers and Cinemag inductors. The settings are controlled digitally, so an application or plugin can save them with the DAW session. It costs $5,000, or $4,000 for the first 30 units. Shipping is expected in April 2027.",
+   "source": "Sound On Sound",
+   "url": "https://www.soundonsound.com/news/out-box-audio-reveal-stereo-program-tube-equalizer",
+   "deep": "The circuit is familiar; the control is the point. Recall is the main reason analogue EQ has left many mix rooms, because a client revision three weeks later means matching knobs from a photo. Here the front panel can be stored with the project, and hundreds of presets live in the unit itself. The maker says the digital control also keeps the two channels matched, which is hard to do with ordinary pots.\n\nThe quoted noise floor is -89 dB, but the reference level is not given, so it cannot be compared with other units yet. Plugin formats are not listed either.\n\nIt is a pre-order from a small company with a delivery date four months away, and we found no independent test. Treat the lower price as a deposit on a promise.",
+   "todo": "Before paying a deposit, ask for the noise reference, the plugin formats and what happens to recall if the software is no longer updated."
+  },
+  {
+   "cat": "live",
+   "signal": 2,
+   "date": "2026-12-22",
+   "title": "Daniel Caesar tour: count the comms mixes before you pick the desk",
+   "take": "Monitor engineer Mike Rowland, also tour manager and show-caller, ran all show comms through his DiGiCo Quantum 852 in Europe, with video and lighting each in their own section of the desk. A 16-person choir, a five-piece band, guests and tech mixes went beyond what his own Quantum 326 could handle. As the show loosened up, he relied on macros that change EQ, gate and compressor thresholds.",
+   "source": "LSi",
+   "url": "https://www.lsionline.com/news/mike-rowland-makes-sense-of-complex-comms-with-digico-quantum-852/",
+   "deep": "Monitor consoles are usually sized by inputs. This story shows that outputs can run out first: talkback mix-downs, management feeds and creative comms each take a bus, on top of stereo in-ear mixes. The creative team wore in-ears and used Sound Devices talkback mics with several buttons, so one person could speak to the artist or to lighting and video.\n\nThe move away from snapshots is also useful. A snapshot recalls a planned state. A macro applies one change on top of whatever the engineer is doing now, which suits a set that shifts every night. The cost is that the engineer has to react in time.\n\nThe article comes from the manufacturer's side and gives no exact mix or channel counts.",
+   "todo": "Add a line for every comms, talkback and show-call mix to your next input list, then check the console's bus count."
+  },
+  {
+   "cat": "software",
+   "signal": 2,
+   "date": "2026-12-22",
+   "title": "SoundEdit 1.5 adds an AUv3 plugin, denoise and timecode",
+   "take": "The Mac and iOS audio editor now comes with an Audio Unit version that runs inside Logic Pro, GarageBand and other AU hosts. A new denoise tool learns a noise sample or works automatically. The ruler can show SMPTE timecode from 23.976 to 30 fps, including drop-frame, and loudness normalising now works under a true-peak ceiling. It needs macOS 14 or iOS 17; the announcement gives no price.",
+   "source": "Rekkerd",
+   "url": "https://rekkerd.org/audiofile-engineering-launches-soundedit-1-5-0-including-auv3-plugin/",
+   "todo": "If you edit field recordings on an iPad, test the denoise on a quiet ambience first and listen to what it removes."
+  },
+  {
+   "cat": "industry",
+   "signal": 2,
+   "date": "2026-12-22",
+   "title": "Italian music tax credit: applications open on 1 January",
+   "take": "Italy's culture ministry will take applications for the music tax credit from 1 January to 28 February 2027, for works released in 2026. Filing is only online through the DOS-Cultura platform, with digital signatures and a certified email address. Applications that break the rules are inadmissible. The notice, dated 16 December, refers to earlier decrees for who qualifies and does not list amounts.",
+   "source": "Ministero della Cultura",
+   "url": "https://cinema.cultura.gov.it/avvisi/avviso-tax-credit-musica-per-opere-commercializzate-nellanno-2026/",
+   "todo": "If you recorded, mixed or mastered an Italian release in 2026, check that your invoice names the work clearly, because the label may need it for its claim."
+  },
+  {
+   "cat": "post",
+   "signal": 1,
+   "date": "2026-12-22",
+   "title": "The Dune: Part Three sound team talks through the mix",
+   "take": "Tonebenders brings together supervising sound editor Richard King, production mixer Gareth John, re-recording mixers Doug Hemphill and Ron Bartlett and supervising music editor Clint Bennett. Topics include reworking the sandworms, which appear more in this film, the Stone Burner weapon, and how music and sound design changed together on the dub stage. We read the episode page, not the audio.",
+   "source": "Tonebenders",
+   "url": "https://tonebenderspodcast.com/391-dune-part-3/",
+   "free": true
+  },
+  {
+   "cat": "live",
+   "signal": 1,
+   "date": "2026-12-22",
+   "title": "Winchester Cathedral rebuilds its Dante network one section at a time",
+   "take": "Whitwam AV replaced a 2018 Cisco backbone with 21 Netgear AV Line switches, supplied by Prolight. The primary network carries control and Dante; a secondary network carries redundant audio. The racks connect in a star over existing fibre. Switches were configured before the site visit and sections were changed separately, so any fault was easy to locate.",
+   "source": "LSi",
+   "url": "https://www.lsionline.com/news/prolight-supplies-network-upgrade-for-winchester-cathedral/"
+  },
+  {
+   "cat": "live",
+   "signal": 1,
+   "date": "2026-12-22",
+   "title": "Baltimore theatre runs its main PA on Milan with analogue as backup",
+   "take": "The Lyric has a new L-Acoustics system with two L2 over one L2D per side, above cardioid stacks of four KS28 subs. The main feed is Milan-AVB with an analogue fallback. The old Kara and SB18 rig was kept as side-fill on stage. No level or coverage measurements are given.",
+   "source": "FOH",
+   "url": "https://fohonline.com/featured/the-lyric-in-baltimore-upgrades-with-l-acoustics-l2-system/"
+  },
+  {
+   "cat": "speakers",
+   "signal": 1,
+   "date": "2026-12-21",
+   "title": "Review: ADAM Sub 8 Pro puts delay, EQ and calibration in the subwoofer",
+   "take": "Amazona gives the €999 8-inch active sub 3.8 out of 5. It reaches 30 Hz at -3 dB, has 200 W RMS, AES3 and Ethernet, and offers crossovers at 70, 85, 100 and 115 Hz plus a 120 Hz LFE mode. Delay, phase and four EQ bands are set over the network, and SoundID Reference profiles load into its DSP. The reviewer finds it controlled, but advises testing it first with monitors from other brands.",
+   "source": "Amazona",
+   "url": "https://www.amazona.de/test-adam-audio-sub-8-pro-subwoofer/"
+  },
+  {
+   "cat": "plugins",
+   "signal": 1,
+   "date": "2026-12-21",
+   "title": "Sitala 3.0 adds velocity layers and slicing inside REAPER",
+   "take": "The simple drum sampler now takes up to four velocity layers per pad, each with up to four alternating takes. In REAPER you can slice an audio item straight onto the pads and play them from the track panel. It runs as VST, VST3, AU and AAX, and Linux support is back. It costs $25, or $15 as an upgrade.",
+   "source": "KVR Audio",
+   "url": "https://www.kvraudio.com/news/decomposer-releases-sitala-drum-sampler-v3-0-for-macos-windows-and-linux-70730"
+  },
+  {
+   "cat": "instruments",
+   "signal": 1,
+   "date": "2026-12-21",
+   "title": "Free update lets CLOCKstep:MULTI follow a recording or a live drummer",
+   "take": "Version 2.0 of JMK's sync box can line its clock up with a recording: you tap the tempo, trim it and nudge the downbeat. A new assist mode analyses the audio to hold timing and phase, and shows how confident it is. Follow Beat tracks a drummer from MIDI or a miked kit and steers MIDI clock and analogue sync. No figures for tracking accuracy are given.",
+   "source": "Synthtopia",
+   "url": "https://www.synthtopia.com/content/2026/12/21/clockstepmulti-2-0-adds-assisted-beat-matching-for-midi-and-eurorack/",
+   "free": true
+  },
+  {
+   "cat": "instruments",
+   "signal": 1,
+   "date": "2026-12-21",
+   "title": "Free firmware records your hand movements on Tasty Chips granular synths",
+   "take": "Firmware 1.9 for the GR-2 and GR-MEGA records knob and fader movements and turns them into modulation sources that can be triggered, synced and edited. It also completes MPE support, loads Scala tuning files and lets one MIDI key recall up to 16 parameters. For sound design, that makes a performed texture repeatable without automation in the DAW.",
+   "source": "Synthtopia",
+   "url": "https://www.synthtopia.com/content/2026/12/21/tasty-chips-gr-2-gr-mega-firmware-1-9-gesture-recording/",
+   "free": true
+  },
+  {
+   "cat": "software",
+   "signal": 1,
+   "date": "2026-12-22",
+   "title": "Free: evieve brings antialiased saturation and filters to Max",
+   "take": "Pete Dowling's library adds ready-made code for smoothing, antialiased saturation and filters modelled on Korg and Moog designs. It works in Gen, MSP and RNBO, so it can also feed Max for Live devices. It needs Max 9.2 and installs from the Package Manager, with documented examples.",
+   "source": "CDM",
+   "url": "https://cdm.link/evieve-library-for-max/",
+   "free": true
+  },
+  {
+   "cat": "plugins",
+   "signal": 1,
+   "date": "2026-12-22",
+   "title": "Free: Filtra tunes comb, filter and vowel resonances to any scale",
+   "take": "Manifest Audio's filter snaps its frequency to 75 scales or any Scala tuning, or follows MIDI notes. It has ten filter types at 12 or 24 dB per octave, and nine OSC inputs so a phone or sensor can control it. It comes as VST3, AU and CLAP for Windows, macOS and Linux. AAX is not listed.",
+   "source": "Rekkerd",
+   "url": "https://rekkerd.org/free-filtra-free-tunable-filter-plugin-by-manifest-audio-sonification-tools-updated-to-v1-2/",
+   "free": true
+  },
+  {
+   "cat": "tech",
+   "signal": 1,
+   "date": "2026-12-22",
+   "title": "ZF cancels road noise using a sensor already in the chassis",
+   "take": "A sensor in a suspension ball joint measures the wheel's vertical movement, and the car's speakers play an inverted signal between 20 and 500 Hz. ZF claims a broadband reduction of more than 5 dB. It is a clear example of cancellation that hears the noise before the listener does, and of how modest the gain is. No test conditions are given.",
+   "source": "EuropaWire",
+   "url": "https://news.europawire.eu/zf-uses-chassis-sensor-data-to-reduce-road-noise-in-vehicle-cabins/2026/12/22/20/31/04/196583/"
+  },
+  {
+   "cat": "industry",
+   "signal": 1,
+   "date": "2026-12-22",
+   "title": "Streaming fraud: 228 responses show no agreement on who should police it",
+   "take": "The US Copyright Office has published the first comments in its inquiry. Label groups want mandatory fraud checks and AI disclosure in metadata. DistroKid blames the shared-pool payout model, the streaming services oppose sharing detection details, and the Recording Academy wants appeal rights for innocent artists. Replies are due on 29 January. If you release your own music, distributor checks are the likely result to watch.",
+   "source": "Digital Music News",
+   "url": "https://www.digitalmusicnews.com/2026/12/22/usco-music-streaming-inquiry/"
+  },
+  {
+   "cat": "industry",
+   "signal": 1,
+   "date": "2026-12-22",
+   "title": "Temple University will rebuild Philadelphia's Sigma Sound at full size",
+   "take": "The famous studio's rooms will be reproduced from the original blueprints, with original acoustician George Augspurger consulting. The copy corrects things: a higher live-room ceiling, no central pillar and a control room for 20 students, with a digital console and immersive monitoring. Opening is expected in 2027, and outside musicians will be able to use it.",
+   "source": "Mix",
+   "url": "https://www.mixonline.com/audio-education/temple-university-to-rebuild-sigma-sound-studios"
+  }
+ ],
+ "radar": [
+  {
+   "date": "2026-12-28",
+   "title": "Italian Senate takes up the 2027 budget",
+   "note": "Debate and the final vote are scheduled for 28 and 29 December, possibly the 30th; the higher flat-tax cap is not law until then.",
+   "url": "https://calcolatoreforfettario.com/blog/regime-forfettario-2027"
+  },
+  {
+   "date": "2026-12-31",
+   "title": "Pre-orders close for the recallable Pultec-style EQ",
+   "note": "Out of the Box Audio stops taking reservations; units are expected to ship in April 2027.",
+   "url": "https://www.soundonsound.com/news/out-box-audio-reveal-stereo-program-tube-equalizer"
+  },
+  {
+   "date": "2027-01-01",
+   "title": "Italian music tax credit opens",
+   "note": "Applications for works released in 2026 run until 28 February on the DOS-Cultura platform.",
+   "url": "https://cinema.cultura.gov.it/avvisi/avviso-tax-credit-musica-per-opere-commercializzate-nellanno-2026/"
+  },
+  {
+   "date": "2027-01-29",
+   "title": "Replies due in the US streaming-fraud inquiry",
+   "note": "The Copyright Office closes its second round of comments.",
+   "url": "https://www.digitalmusicnews.com/2026/12/22/usco-music-streaming-inquiry/"
+  }
+ ],
+ "craft": {
+  "title": "Do a one-hour kit audit in the quiet week",
+  "body": "The Comrex incident is a reminder that much of your rig is now a networked computer. Use an hour between Christmas and New Year to list every device with an IP address: codecs, consoles, stageboxes, wireless receivers, recorders, network drives. For each one, write down the firmware version, the date you checked it, and whether it still has its default password.\n\nUpdate only what has a known fault or a fix you need, and never on the morning of a show. Save the current settings first, test the device end to end afterwards, and keep the old firmware file if the maker allows a downgrade. The list itself is worth keeping: it tells you in one minute whether the next security alert is about you."
+ }
+}

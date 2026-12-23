@@ -1,166 +1,165 @@
 {
+ "generated": "2026-11-11T07:30:00+01:00",
  "key": "2026-11-11",
  "label": "Wed 11 Nov 2026",
- "generated": "2026-11-11T13:46:15+01:00",
- "auto": true,
  "lesson": {
-  "title": "Stereo mic techniques compared",
-  "topic": "Microphones",
-  "level": "core",
-  "summary": "Stereo mic techniques create an image from level differences, time differences or both. Coincident pairs (XY, Blumlein, M/S) use level only and fold to mono cleanly. Spaced pairs (AB, Decca Tree) use time differences and give more spaciousness, at the cost of mono compatibility. Near-coincident pairs (ORTF) combine the two.",
-  "body": "Coincident pairs place two capsules as close together as possible, so sound reaches both at the same time. XY uses two cardioids angled between about 90° and 135°. Blumlein uses two figure-8s at 90°. It picks up the rear as strongly as the front, so the room becomes part of the sound. Sources in the side quadrants come out in opposite polarity in the two channels. Sources behind the pair appear mirrored, so rear-left is heard on the right. Because coincident pairs have no time differences, the mono sum has no comb filtering.\n\nM/S uses a forward-facing mid mic (often a cardioid) and a sideways figure-8. You decode it as L = M + S and R = M − S, with the positive lobe of the figure-8 facing left. Raising S widens the image; muting S leaves pure mono from the mid mic. Width can be set after the recording, which is why M/S is common on location for film and TV. An M/S shotgun fits on a single boom pole, and the mid channel alone is a usable mono track.\n\nSpaced pairs (AB) use two mics, usually omnis, from about 40 cm to a few metres apart. Time differences create the image and give a strong sense of space. Omnis also tend to have better low-frequency extension than directional mics. Summed to mono, the time differences turn into comb filtering. With 60 cm spacing, a source fully to one side arrives 1.75 ms later at the far mic, which puts the first mono notch near 286 Hz. The Decca Tree is a spaced array of three omnis. Left and right are about 2 m apart, with a centre mic forward of them. It is placed above and behind the conductor and is standard for orchestral film scoring, often with outrigger mics.\n\nNear-coincident pairs mix the two cues. ORTF uses two cardioids 17 cm apart at 110°. The largest time difference is about 0.5 ms. NOS uses 30 cm and 90°. In practice, use XY or M/S when mono compatibility matters, as in broadcast, dialogue ambiences and overheads that may fold down. Use AB or a Decca Tree for large, natural rooms. Use ORTF as a dependable all-rounder on drums, choirs and ensembles.",
+  "body": "Every analogue EQ and almost every standard digital EQ is minimum-phase. For a given magnitude curve, a minimum-phase filter has the least possible delay, and its phase response is fixed by its magnitude response: change one and the other changes too. A first-order filter shifts phase by 45° at its corner frequency; a second-order high-pass shifts by 90° at its cutoff, heading towards 180° below it. That phase change means frequencies near the filter are delayed slightly more than others. Group delay, the slope of the phase curve (τ = −dφ/dω), shows how much.\n\nA linear-phase filter is built as a symmetric FIR filter, so every frequency is delayed by the same amount: (N − 1)/2 samples for N taps. A 4,096-tap filter at 48 kHz delays everything by about 42.7 ms. Because the impulse response is symmetric, it rings before a transient as well as after it. This pre-ringing is most audible with steep or narrow moves at low frequencies on percussive material, because low frequencies need long filters. As a rough guide, a filter must last several periods of the lowest frequency it shapes.\n\nOn a single track, the phase shift of a minimum-phase EQ is rarely a problem in itself. Trouble starts when the filtered signal is summed with a correlated copy: parallel compression with EQ on one path, a multiband split, mid-side processing where only the side is filtered, or multi-mic drums where one close mic gets a steep high-pass. The phase difference between the copies turns into comb filtering or a hollow low end. A Linkwitz-Riley crossover sums flat in level, but the recombined signal is still rotated through 360° of phase around the crossover. A linear-phase split with nothing processed recombines to the original, only delayed.\n\nSo choose by job. For tracking, live work and most mixing, minimum-phase is the default: no latency and no pre-ringing. Linear-phase is worth it for parallel paths, band splits, mid-side and mastering moves where phase coherence matters more than latency, as long as the DAW compensates for the delay.",
+  "inPractice": "Duplicate a kick track, put a steep 12 dB/oct high-pass at 80 Hz on one copy and sum both: listen to the low end, then swap to a linear-phase EQ with the same curve and compare. Check the plugin's reported latency to confirm the DAW is compensating.",
   "keyPoints": [
-   "Coincident (XY, Blumlein, M/S): level differences only, clean mono sum.",
-   "Spaced (AB, Decca): time differences, spacious, comb filtering in mono.",
-   "ORTF: cardioids 17 cm apart at 110°; NOS: 30 cm at 90°.",
-   "M/S decode: L = M + S, R = M − S; width is adjustable afterwards.",
-   "Blumlein hears the rear fully and mirrors it left to right.",
-   "Decca Tree: three omnis, standard for orchestral film scoring."
+   "Minimum-phase: phase shift comes with the EQ curve, no latency, no pre-ringing.",
+   "Linear-phase: same delay at all frequencies, latency = (N − 1)/2 samples.",
+   "2nd-order high-pass: 90° phase shift at the cutoff; 1st-order: 45°.",
+   "Phase shift matters most when a filtered signal is summed with a correlated copy.",
+   "Steep low-frequency linear-phase moves can pre-ring before transients.",
+   "Linkwitz-Riley crossovers sum flat in level but rotate phase by 360°."
   ],
-  "sayIt": "We are using two mics arranged so the recording keeps where everything sits from left to right, and it will still sound right if someone plays it in mono.",
-  "inPractice": "On your next room or ambience recording, set up an M/S pair and a 60 cm AB pair side by side. Fold both to mono and compare: the M/S pair should only lose width, while the AB pair will change in tone as well.",
-  "mistake": "A common belief is that wider spacing always means a better stereo image. Too wide an AB pair leaves a 'hole in the middle', and any spacing adds comb filtering when the mix folds to mono.",
+  "level": "deeper",
+  "mistake": "Many people assume linear-phase EQ always sounds better or more 'transparent'. It only removes phase differences between frequencies; on a single track a minimum-phase EQ is usually just as clean, and a linear-phase one can add pre-ringing and latency you did not need.",
+  "sayIt": "A normal EQ slightly delays the frequencies it touches; a linear-phase EQ delays everything equally, which keeps parallel signals lined up but adds latency and can smear the attack.",
+  "summary": "A minimum-phase filter changes phase together with level, concentrating its delay around the frequencies it boosts or cuts, with no added latency. A linear-phase filter delays every frequency by exactly the same time, so it causes no phase shift between frequencies, at the cost of latency and pre-ringing.",
   "terms": [
    {
-    "term": "Coincident pair",
-    "def": "Two capsules placed at the same point, so the stereo image comes from level differences only."
+    "def": "How long each frequency is delayed by a filter; the negative slope of the phase response.",
+    "term": "Group delay"
    },
    {
-    "term": "Spaced pair (AB)",
-    "def": "Two mics, usually omnis, set apart so the stereo image comes mainly from time differences."
+    "def": "Finite impulse response filter: a weighted sum of past samples; symmetric FIRs are linear-phase.",
+    "term": "FIR filter"
    },
    {
-    "term": "ORTF",
-    "def": "A near-coincident pair of cardioids 17 cm apart, angled at 110°."
+    "def": "Ringing that appears before a transient, produced by the symmetric impulse response of a linear-phase filter.",
+    "term": "Pre-ringing"
    },
    {
-    "term": "M/S",
-    "def": "Mid-side: a forward mid mic and a sideways figure-8, decoded as L = M + S and R = M − S."
+    "def": "A filter with the least possible delay for its magnitude response; its phase is determined by its magnitude.",
+    "term": "Minimum-phase"
    },
    {
-    "term": "Decca Tree",
-    "def": "Three spaced omnis, with the centre mic forward of the left and right pair, used mainly for orchestras."
+    "def": "Flat in level but with phase changing over frequency, as in a summed Linkwitz-Riley crossover.",
+    "term": "All-pass response"
    }
-  ]
+  ],
+  "title": "Minimum-phase versus linear-phase filters",
+  "topic": "Phase, polarity and time"
  },
  "quiz": {
   "questions": [
    {
-    "level": "advanced",
-    "topic": "Microphone technique",
-    "q": "In an M/S pair, the mid is a cardioid and the side is a figure-8 with its positive lobe facing left. Both are at equal gain. A source sits exactly 90° to the left. Using L = M + S and R = M − S, what do you get?",
-    "options": [
-     "L is about 9.5 dB louder than R, and R is in opposite polarity",
-     "Only the left channel carries signal; R is silent",
-     "L and R are equal in level and polarity",
-     "R is about 9.5 dB louder than L"
-    ],
-    "answer": 0,
-    "explain": "At 90°, the cardioid gives 0.5 and the figure-8 gives 1. So L = 1.5 and R = 0.5 − 1 = −0.5. The ratio is 3, or 20·log10(3) ≈ 9.5 dB, and R is negative."
-   },
-   {
-    "level": "advanced",
-    "topic": "Microphone technique",
-    "q": "In a Blumlein pair (two figure-8s at 90°, pointing 45° left and 45° right), a source sits behind the pair at 135° to the left. Where does it appear in the stereo image?",
-    "options": [
-     "Hard right, in opposite polarity",
-     "Hard left, in normal polarity",
-     "In the centre",
-     "It is not picked up at all"
-    ],
-    "answer": 0,
-    "explain": "That source is 90° from the left mic's axis, which is its null. It is directly on the rear lobe of the right mic, which picks it up fully but with inverted polarity. Blumlein mirrors the rear: rear-left is heard on the right."
-   },
-   {
-    "level": "advanced",
-    "topic": "Acoustics",
-    "q": "A porous panel plus its air gap reaches 0.20 m from a rigid wall (c = 343 m/s). Using the quarter-wavelength rule, down to roughly what frequency does it work well?",
-    "options": [
-     "About 215 Hz",
-     "About 860 Hz",
-     "About 1.7 kHz",
-     "About 430 Hz"
-    ],
-    "answer": 3,
-    "explain": "λ/4 = 0.20 m means λ = 0.80 m, so f = 343 / 0.80 ≈ 429 Hz. Below that, absorption falls off gradually."
-   },
-   {
-    "level": "intermediate",
-    "topic": "Microphone technique",
-    "q": "Why does a coincident pair fold to mono with less tonal change than a spaced pair?",
-    "options": [
-     "Its capsules are always omnidirectional",
-     "It records the left and right channels at different levels",
-     "Its capsules are always wired in opposite polarity",
-     "Its capsules receive sound at the same time, so summing them causes no comb filtering"
-    ],
-    "answer": 3,
-    "explain": "With no time difference between the capsules, the mono sum is just a change of level at each angle. A spaced pair has time differences, which turn into comb filtering when summed."
-   },
-   {
-    "level": "intermediate",
-    "topic": "RF & wireless",
-    "q": "Why are in-ear monitor transmitters a common source of intermodulation problems?",
-    "options": [
-     "They transmit only in short bursts",
-     "They use a different modulation that cannot mix",
-     "They run continuously at relatively high power and are often installed close together",
-     "They always operate below 470 MHz"
-    ],
-    "answer": 2,
-    "explain": "Continuous, stronger carriers close together produce strong IMD. Use a combiner and keep transmit antennas apart from receive antennas."
-   },
-   {
-    "level": "intermediate",
-    "topic": "Reverb & delay",
-    "q": "You increase the high-frequency damping on a reverb. What happens to the tail?",
-    "options": [
-     "The whole tail gets shorter at all frequencies equally",
-     "The pre-delay gets longer",
-     "The high frequencies last longer than the low frequencies",
-     "The high frequencies die away faster than the low frequencies, so the tail gets darker"
-    ],
-    "answer": 3,
-    "explain": "Damping shortens the decay time at high frequencies only, as air and soft surfaces do in real rooms. The low-frequency decay is unchanged."
-   },
-   {
-    "level": "basic",
-    "topic": "Microphone technique",
-    "q": "What mainly creates the stereo image in a spaced AB pair of omnis?",
-    "options": [
-     "Differences in polar pattern between the two mics",
-     "Differences in arrival time between the two mics",
-     "Polarity inversion of one mic",
-     "The figure-8 side signal"
-    ],
     "answer": 1,
-    "explain": "Omnis pick up nearly equal levels from most directions, so the image comes mainly from the time it takes sound to reach the farther mic."
+    "explain": "Latency is (N − 1)/2 = 1,024 samples, and 1,024 / 48,000 ≈ 21.3 ms. Linear-phase filters always add delay; that is the price of delaying every frequency equally.",
+    "level": "advanced",
+    "options": [
+     "10.7 ms",
+     "21.3 ms",
+     "42.7 ms",
+     "None, because linear-phase filters have no delay"
+    ],
+    "q": "A linear-phase FIR EQ uses 2,049 taps in a 48 kHz session. How much latency does it add?",
+    "topic": "Phase & polarity"
    },
    {
-    "level": "basic",
-    "topic": "Microphones",
-    "q": "On a typical large-diaphragm mic, how does sound arriving from the side usually compare with on-axis sound?",
-    "options": [
-     "It is duller, with less high-frequency content",
-     "It is brighter, with more high-frequency content",
-     "It has more low-frequency content but identical highs",
-     "It is identical apart from level"
-    ],
-    "answer": 0,
-    "explain": "At high frequencies the diaphragm and body are large compared with the wavelength, so off-axis highs partly cancel. Off-axis sound is usually duller and less even."
-   },
-   {
-    "level": "basic",
-    "topic": "Acoustics",
-    "q": "Which type of room mode is usually the strongest?",
-    "options": [
-     "Tangential",
-     "Oblique",
-     "Axial",
-     "Diffuse"
-    ],
     "answer": 2,
-    "explain": "Axial modes bounce between just two surfaces and lose the least energy. Tangential and oblique modes involve more reflections and are weaker."
+    "explain": "A second-order high-pass moves from about 180° far below the cutoff to 0° well above it, and is at 90° at the cutoff whatever its Q. A first-order filter would give 45°.",
+    "level": "advanced",
+    "options": [
+     "0°",
+     "45°",
+     "90°",
+     "180°"
+    ],
+    "q": "A second-order (12 dB/octave) high-pass filter is set to 80 Hz. What phase shift does it introduce at exactly 80 Hz, relative to the passband?",
+    "topic": "Phase & polarity"
+   },
+   {
+    "answer": 3,
+    "explain": "0.161 × 200 / 40 = 0.805 s. Doubling the absorption would halve it; doubling the volume with the same absorption would double it.",
+    "level": "advanced",
+    "options": [
+     "0.4 s",
+     "1.6 s",
+     "3.2 s",
+     "0.8 s"
+    ],
+    "q": "Using Sabine's formula RT60 = 0.161·V/A, what is the reverb time of a 200 m³ room with 40 m² (metric sabins) of total absorption?",
+    "topic": "Acoustics"
+   },
+   {
+    "answer": 0,
+    "explain": "LR4 bands sum to a flat magnitude, but the result is an all-pass with 360° of phase rotation. Only a linear-phase split recombines to the original, delayed.",
+    "level": "intermediate",
+    "options": [
+     "Flat level, but the phase rotates through 360° around the crossover",
+     "A deep notch at the crossover frequency",
+     "A 3 dB bump at the crossover frequency",
+     "A signal identical to the input, sample for sample"
+    ],
+    "q": "You split a signal with a 4th-order Linkwitz-Riley crossover, process neither band, and sum them again. What do you get?",
+    "topic": "Phase & polarity"
+   },
+   {
+    "answer": 1,
+    "explain": "A linear-phase filter's impulse response is symmetric, so it rings before the transient as well as after. Long, steep low-frequency filters make this most audible.",
+    "level": "intermediate",
+    "options": [
+     "Aliasing above the Nyquist frequency",
+     "Pre-ringing that smears energy before each hit",
+     "A polarity inversion of the low band",
+     "A rise in the noise floor"
+    ],
+    "q": "Which artefact is most associated with a steep linear-phase EQ cut at low frequencies on drums?",
+    "topic": "EQ & filters"
+   },
+   {
+    "answer": 2,
+    "explain": "Uncorrelated sources add in power: doubling the power adds 10·log10(2) ≈ 3 dB. Only identical, in-phase (correlated) signals add 6 dB.",
+    "level": "intermediate",
+    "options": [
+     "90 dB SPL",
+     "96 dB SPL",
+     "93 dB SPL",
+     "180 dB SPL"
+    ],
+    "q": "Two uncorrelated noise sources each produce 90 dB SPL at a listening position. What is the combined level?",
+    "topic": "Acoustics"
+   },
+   {
+    "answer": 3,
+    "explain": "Analogue filters are minimum-phase: phase change comes with every change in level. Linear-phase EQ is only possible digitally, with latency.",
+    "level": "basic",
+    "options": [
+     "Linear-phase: every frequency is delayed equally",
+     "Zero-phase: it causes no phase shift at all",
+     "Random-phase: phase changes unpredictably",
+     "Minimum-phase: phase shifts around the frequencies being boosted or cut"
+    ],
+    "q": "How does a typical analogue EQ behave in terms of phase?",
+    "topic": "EQ & filters"
+   },
+   {
+    "answer": 2,
+    "explain": "The M&E carries everything except the original-language dialogue, so dubbing studios can add their own. Missing Foley or effects that were only on the dialogue tracks is a common M&E fault.",
+    "level": "basic",
+    "options": [
+     "A mono reference mix for editors",
+     "A master-and-edit reel for picture conform",
+     "A music and effects mix without dialogue, for dubbing into other languages",
+     "A dialogue-only stem for ADR"
+    ],
+    "q": "What is an M&E mix used for in film and TV?",
+    "topic": "Post workflow"
+   },
+   {
+    "answer": 0,
+    "explain": "Hearing is least sensitive to low frequencies at low levels, so bass seems to fade first. That is why balance checks should be done at a consistent reference level.",
+    "level": "basic",
+    "options": [
+     "The low bass",
+     "The 2–5 kHz region",
+     "The 1 kHz region",
+     "Nothing; tonal balance does not depend on level"
+    ],
+    "q": "According to equal-loudness contours, which part of a mix seems to drop away most when you turn the playback level down?",
+    "topic": "Psychoacoustics"
    }
   ]
  }

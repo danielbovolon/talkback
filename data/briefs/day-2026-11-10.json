@@ -1,319 +1,273 @@
 {
- "period": "day",
- "key": "2026-11-10",
- "label": "Tue 10 Nov 2026",
- "range": "8 Nov – 10 Nov 2026",
- "generated": "2026-11-10T14:31:09+01:00",
- "auto": true,
- "headline": "Today's sound headlines",
- "lead": "30 new stories from 17 sound and audio news sources over the last 48 hours, including Sound On Sound, Production Expert, ProSoundWeb, FOH, TPi and 12 more. This edition is assembled automatically from the outlets' own feeds: titles and summaries are theirs, sorted into sections. Open a story for the full article.",
+ "craft": {
+  "body": "Today's detector story shows that a file can be judged as AI without anyone looking at how it was made. The best protection for you and your client is a record: the session, the raw multitracks, dated bounces and notes on which plugins and tools touched what.\n\nArchive each delivered project with its session, its stems and a short text file listing the tools used, including any AI separation or generation. Deliver masters at full resolution and ask clients not to submit transcoded or streamed copies to platforms. If a release is ever challenged, that folder answers the question in minutes.",
+  "title": "Keep a provenance trail for every delivery"
+ },
+ "generated": "2026-11-10T07:20:00+01:00",
+ "headline": "Support deadlines and false AI flags",
  "items": [
   {
-   "cat": "post",
-   "signal": 2,
-   "auto": true,
-   "date": "2026-11-10",
-   "title": "Soundbar Reality Check: How Your Immersive Mix Sounds At Home",
-   "take": "If you’re mixing in Dolby Atmos, your work is far more likely to be heard on a living-room soundbar than on anything resembling a calibrated 7.1.4 studio.",
+   "cat": "software",
+   "date": "2026-11-09",
+   "deep": "Steinberg's rule is that a version drops out of full support once two newer versions exist. The previous round, on 1 July 2025, took out Nuendo 12, SpectraLayers 9, Cubase 12 and Dorico 4. This time only Nuendo 13 and SpectraLayers 11 are named.\n\nThe practical problem is the operating system. Once support ends, nobody at Steinberg will fix a crash caused by a new macOS or Windows build, and macOS 27 is already out. Steinberg has not said whether the old versions stay in the Download Assistant or keep activating on new machines, so a dead drive could leave you unable to reinstall.\n\nFor a post room that means two clean choices before January: upgrade and test your templates and plugin set on Nuendo 15, or freeze a Nuendo 13 machine on its current OS and keep its installers and licences backed up.",
+   "signal": 3,
    "source": "Production Expert",
-   "url": "https://www.production-expert.com/production-expert-1/soundbar-reality-check-how-your-immersive-mix-sounds-at-home"
-  },
-  {
-   "cat": "plugins",
-   "signal": 2,
-   "auto": true,
-   "date": "2026-11-10",
-   "title": "PSPaudioware release PSP ClassicQlite",
-   "take": "PSPaudioware have just launched their latest free plug-in, along with a set of updates that bring modern OS compatibility and an assortment of new features to four of their existing EQ offerings.",
-   "source": "Sound On Sound",
-   "url": "https://www.soundonsound.com/news/pspaudioware-release-psp-classicqlite"
-  },
-  {
-   "cat": "live",
-   "signal": 2,
-   "auto": true,
-   "date": "2026-11-09",
-   "title": "A Tale Of Two Load-Ins: Lessons In Organization & Efficiency On The Job Site",
-   "take": "Most of us can probably remember working a couple of gigs that were polar opposites from an organizational perspective – here are some friendly guidelines for those in charge of making logistical decisions at events.",
-   "source": "ProSoundWeb",
-   "url": "https://www.prosoundweb.com/a-tale-of-two-load-ins-lessons-in-organization-efficiency-on-the-job-site/?utm_source=rss&utm_medium=rss&utm_campaign=a-tale-of-two-load-ins-lessons-in-organization-efficiency-on-the-job-site"
-  },
-  {
-   "cat": "live",
-   "signal": 2,
-   "auto": true,
-   "date": "2026-11-10",
-   "title": "Skydance Confirms HBO-Paramount+ Bundle",
-   "take": "“By bringing these services together, we are well positioned to deliver for a broad range of audience cohorts.\"",
-   "source": "TV Technology",
-   "url": "https://www.tvtechnology.com/business/skydance-confirms-hbo-paramount-bundle"
-  },
-  {
-   "cat": "plugins",
-   "signal": 2,
-   "auto": true,
-   "date": "2026-11-10",
-   "title": "Fuse Audio Labs releases Amber Drive, a FREE British guitar amp plugin",
-   "take": "Fuse Audio Labs has released Amber Drive, a free British-style guitar amp plugin for macOS and Windows. I love Fuse Audio Labs’ software, and we’ve covered several of their freebies, including VREV-666 Spring Reverb and the VPRE-72 vintage tube preamp.",
-   "source": "Bedroom Producers Blog",
-   "url": "https://bedroomproducersblog.com/2026/11/10/fuse-audio-labs-amber-drive/",
-   "free": true
-  },
-  {
-   "cat": "gear",
-   "signal": 2,
-   "auto": true,
-   "date": "2026-11-10",
-   "title": "ADC26: Thawney Surround System : A portable surround system (video)",
-   "take": "We heard from Robin about Thawny 24 , a prototype USB audio interface and multi-channel amplifier system for sp...",
-   "source": "Sonicstate",
-   "url": "https://sonicstate.com/news/2026/11/10/adc26-thawney-surround-system/"
-  },
-  {
-   "cat": "software",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-11-10",
-   "title": "Ableton Live 13 hands-on: ARA 2, Drum Synth, new effects, more",
-   "take": "Ableton Live 13 is now in public beta. That includes a lot of what you've asked for, like multi-band Racks, overhauled preset navigation, and ARA 2 support for tools like Melodyne.",
-   "source": "CDM",
-   "url": "https://cdm.link/ableton-live-13-hands-on-whats-new/"
-  },
-  {
-   "cat": "gear",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-11-10",
-   "title": "Fender Japan F-Hole Telecaster Thinline is back: Same literal F-hole, new specs",
-   "take": "The F-Hole Telecaster Thinline models are back! Literal F-Hole, HH variants, and a very beautiful Indigo model!",
-   "source": "Gearnews",
-   "url": "https://www.gearnews.com/fender-japan-f-hole-telecaster-thinline-guitar/"
-  },
-  {
-   "cat": "live",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-11-10",
-   "title": "Meyer Sound promotes Owen Ironside to Senior Sales Director, APAC",
-   "take": "Meyer Sound has promoted Owen Ironside to Senior Sales Director, APAC, expanding his leadership responsibilities as the company continues to strengthen its presence across the Asia Pacific region.",
-   "source": "TPi",
-   "url": "https://www.tpimagazine.com/meyer-sound-promotes-owen-ironside-to-senior-sales-director-apac/"
-  },
-  {
-   "cat": "live",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-11-10",
-   "title": "LEA Pro Announces Partnership with Sigmet Corporation",
-   "take": "LEA Professional announced a partnership with Sigmet Corporation, a New Jersey-based manufacturer’s representative, to expand LEA’s presence in the New York metropolitan area.",
-   "source": "FOH",
-   "url": "https://fohonline.com/newsroom/on-the-move/lea-pro-announces-partnership-with-sigmet-corporation/"
+   "take": "Steinberg will end full technical support for Nuendo 13 and SpectraLayers 11 on 1 January 2027. After that date it will only help with licensing questions and startup problems on compatible systems. Nuendo 14 and SpectraLayers 12 are not affected; the current versions are Nuendo 15 (March 2026) and SpectraLayers 13 (July 2026).",
+   "title": "Nuendo 13 and SpectraLayers 11 lose full support on 1 January 2027",
+   "todo": "If any of your systems still run Nuendo 13 or SpectraLayers 11, download the installers now and decide before the holidays whether to upgrade or freeze that machine's OS.",
+   "url": "https://www.production-expert.com/production-expert-1/steinberg-ends-full-support-for-nuendo-13-and-spectralayers-11-in-january-2027"
   },
   {
    "cat": "ai",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-11-09",
-   "title": "Starkey’s Omega AI+ Named CES 2027 Innovation Awards Honoree",
-   "take": "Starkey's Omega AI+ hearing platform has been named a CES 2027 Innovation Awards Honoree in the Accessibility & Longevity category for its advanced AI and wellness features.",
-   "source": "Hearing Review",
-   "url": "https://hearingreview.com/hearing-products/hearing-aids/starkeys-omega-ai-named-ces-2027-innovation-awards-honoree"
-  },
-  {
-   "cat": "ai",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-11-10",
-   "title": "Instagram Edits for Mac Released – Multi-Track Timeline, LUT Import and Watermark-Free 4K Export",
-   "take": "Instagram has released Edits for Mac, a free desktop version of its video editing app. The first desktop build adds a multi-track timeline with keyframes and audio waveforms, color wheels, curves, Log conversions and LUT import, plus custom keyboard shortcuts and an MCP connection for AI agents.",
-   "source": "CineD",
-   "url": "https://www.cined.com/instagram-edits-for-mac-released-multi-track-timeline-lut-import-and-watermark-free-4k-export/",
-   "free": true
-  },
-  {
-   "cat": "software",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-11-10",
-   "title": "One of Logic Pro 13’s biggest new features can only be had on subscription: is that fair, and should you care?",
-   "take": "A DAW update that might feel unlucky for some",
-   "source": "MusicRadar",
-   "url": "https://www.musicradar.com/music-tech/one-of-logic-pro-13s-biggest-new-features-can-only-be-had-on-subscription-is-that-fair-and-should-you-care"
-  },
-  {
-   "cat": "industry",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-11-10",
-   "title": "Ye and Ty Dolla $ign sued by producers who claim ‘Vultures’ used music sent to Ty as an MP3 – without a license or payment",
-   "take": "Ye's companies Yeezy Record Label LLC and Yeezy LLC are also named as defendants, as is distributor Create Music Group. Source",
-   "source": "Music Business Worldwide",
-   "url": "https://www.musicbusinessworldwide.com/ye-and-ty-dolla-ign-sued-by-producers-who-claim-vultures-used-music-sent-to-ty-as-an-mp3-without-a-license-or-payment/"
-  },
-  {
-   "cat": "instruments",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-11-10",
-   "title": "Audio Damage Sandbender: a modern FM synth (desktop/iOS) that puts playability first",
-   "take": "Audio Damage Sandbender is a new modern 4-operator FM Synthesizer plugin for macOS, Linux, Windows, and iOS that puts playability first. Alongside additive synthesis, 2026 was also a big year for FM synthesis. A whole [...]",
-   "source": "Synth Anatomy",
-   "url": "https://synthanatomy.com/2026/11/audio-damage-sandbender-a-modern-fm-synth-plugin-desktop-ios-that-puts-playability-first.html"
-  },
-  {
-   "cat": "live",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-11-10",
-   "title": "After Santa Monica’s Ocean Way Crashes, Venice Beach Hatches a New Music Festival",
-   "take": "Venice Beach gets primed for a massive new music festival with the two-day 1905 Fest due for fall 2027, featuring five stages and a dozen-plus bars. Santa Monica’s inaugural Ocean Way Festival didn’t turn out this year, thanks to erosion of the beach caused by Hurricane Marie.",
+   "date": "2026-11-08",
+   "deep": "The Digital Music News piece collects several cases where detection scores look unstable. One 1980s recording was flagged as AI when tested from a YouTube link but scored as human from a Spotify link; SubmitHub blamed the low-quality YouTube audio. SubmitHub cites a UMG-commissioned test claiming 99.3% accuracy, while a peer-reviewed TISMIR study found a 4.7% false-alarm rate on human music for a different commercial detector.\n\nFor engineers, the point is that these classifiers judge the file, not the session. Codec damage, heavy vocal tuning and some processing chains appear to push scores around, and a false flag can block a playlist pitch or a distributor upload for a client.\n\nNo detector publishes what features it reacts to, so there is no reliable way to 'mix around' them. The useful defence is evidence: keep multitracks, session files and dated project history that show how a record was made.",
+   "signal": 3,
    "source": "Digital Music News",
-   "url": "https://www.digitalmusicnews.com/2026/11/09/venice-beach-new-music-festival-2027/"
-  },
-  {
-   "cat": "ai",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-11-09",
-   "title": "What’s All The Hype About The M-Vave FM-1?",
-   "take": "The M-Vave FM-1 is evolving beyond its original design, as independent developers use custom firmware and AI-assisted coding to create entirely new instruments.… Read More What’s All The Hype About The M-Vave FM-1?",
-   "source": "Synthtopia",
-   "url": "https://www.synthtopia.com/content/2026/11/09/155951/"
-  },
-  {
-   "cat": "software",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-11-10",
-   "title": "John Walden Cubase Essentials promotion",
-   "take": "Following the recent release of Cubase 16, regular SOS contributor John Walden has announced that he will be running a 25% promotional discount on his Udemy-based Cubase Essentials course until the end of November 2026.",
-   "source": "Sound On Sound",
-   "url": "https://www.soundonsound.com/news/john-walden-cubase-essentials-promotion"
-  },
-  {
-   "cat": "software",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-11-09",
-   "title": "ClipMap Review: Is This The Multi-Session Pro Tools Fix?",
-   "take": "ClipMap from Sparks Audio seeks to solve the issue of Pro Tools only allowing one session to be open at a time. ClipMap reads .ptx sessions directly, allowing you to browse, audition, and retrieve material and import it into your currently open session in Pro Tools.",
-   "source": "Production Expert",
-   "url": "https://www.production-expert.com/production-expert-1/clipmap-review-is-this-the-multi-session-pro-tools-fix"
+   "take": "SubmitHub's detector rated all 23 tracks on an album by Colored Tears as mostly AI or hybrid; the artist says he used no generative AI, and SubmitHub disputes his reading. Let's Submit scored the same MP3 of one track 61% 'Probably Human' and then 65% 'Probably AI' a week later. SubmitHub does not accept tracks scoring 85% or more.",
+   "title": "AI-music detectors are flagging human recordings, and their scores move with audio quality",
+   "todo": "When a client pitches to submission platforms, send them full-resolution WAVs rather than streamed or transcoded copies, and keep the session archive as proof of human production.",
+   "url": "https://www.digitalmusicnews.com/2026/11/08/ai-detectors-indie-artists-risk/"
   },
   {
    "cat": "post",
-   "signal": 1,
-   "auto": true,
    "date": "2026-11-09",
-   "title": "Placing Lavalier Mics: The Art, Science & Nuances Of The Corporate Events Market",
-   "take": "When your mic stands are walking, talking human beings, mic technique and etiquette can collide -- a long-practicing audio veteran provides key points and approaches to keep in mind. (Part 1 of 2.)",
-   "source": "ProSoundWeb",
-   "url": "https://www.prosoundweb.com/placing-lavalier-mics-part-1-the-art-science-nuances-of-the-corporate-events-market/?utm_source=rss&utm_medium=rss&utm_campaign=placing-lavalier-mics-part-1-the-art-science-nuances-of-the-corporate-events-market"
+   "deep": "Printing deliverables is mostly waiting, which is why engineers already script it with SoundFlow or macros. What StemStation adds is recovery and checking. A batch that dies at 2 a.m. normally stays dead until morning; here the app relaunches Pro Tools and carries on, and it measures each file so a muted bus or a short bounce is caught before the client finds it.\n\nIt works on copies of each session, which avoids saving accidental changes into the master session. It needs an Apple Silicon Mac on macOS 13 or later and Pro Tools 2024.10 or later.\n\nThe limits: it is new, made by one developer, and subscription-only. Test it on finished projects you can compare against existing prints before trusting it with a real delivery, and check how it names files against each client's spec.",
+   "signal": 3,
+   "source": "Production Expert",
+   "take": "StemStation, launched by Nashville mix engineer Dafydd Thomas, batch-prints stems and stereo mixes from a queue of Pro Tools sessions after a pre-flight check. StemGuard restarts Pro Tools after a freeze or crash and resumes from the stem it was printing; StemProof flags stems that are silent or end early, and a PDF report comes out at the end. It is subscription-only: $10/month (25 mixes a month), $20/month unlimited mixes, or $40/month for full stems, with a seven-day trial.",
+   "title": "StemStation prints Pro Tools stems from a queue and restarts Pro Tools if it crashes",
+   "todo": "Run the free trial on an old album or episode whose stems you already delivered, then null-test its prints against yours.",
+   "url": "https://www.production-expert.com/production-expert-1/stemstation-prints-pro-tools-stems-unattended-and-restarts-pro-tools-if-it-crashes"
+  },
+  {
+   "cat": "live",
+   "date": "2026-11-09",
+   "deep": "Two things are worth noting. First, the split between brands: a Yamaha FOH and a DiGiCo monitor desk sharing a stage is common on big tours now, but it means the gain-sharing and preamp ownership plan has to be agreed early, and here the FOH side also brings its own Rupert Neve and Yamaha Rio inputs.\n\nSecond, the cardioid sub layout around a thrust. A thrust puts the artist in front of the main sub line, so ordinary subs would flood the downstage area with low end. Arranging both the flown and ground subs in cardioid keeps more of that energy off the stage and out of the vocal mic, which matters even more with a pop vocal on IEMs.",
+   "signal": 2,
+   "source": "FOH Online",
+   "take": "Clair Global supplies an L-Acoustics K1-over-K2 system for Robyn's tour, with K2 side fill, flown KS28 subs in cardioid and six ground stacks of three KS28s arranged cardioid around the thrust. FOH engineer Klas Holm mixes on a Yamaha Rivage PM5 (CS-R5 surface) with Neve outboard and a Tube-Tech CL-1B; Matt Fury mixes monitors on a DiGiCo Quantum 338 Pulse with 32-bit SD preamps. Mics and IEMs are Shure Axient Digital and Axient Digital PSM, monitored with ShowLink.",
+   "title": "Robyn's arena tour: Yamaha PM5 at FOH, DiGiCo at monitors and cardioid KS28s around a thrust",
+   "url": "https://fohonline.com/featured/robyn-tours-with-clair-supplied-l-acoustics-k1-k2-system/"
+  },
+  {
+   "cat": "live",
+   "date": "2026-11-09",
+   "deep": "The RF plan is the useful part. Sixty channels across mics and in-ears in arenas is a serious coordination job, and the crew split coverage into three zones, partly because a metal staircase centre stage shadowed the signal. A B-stage uses wireless packs so changeovers are quick.\n\nThe second point is how routine feedback-suppression tools have become on acoustic sources. Quiet, exposed strings close to loud monitors are exactly where gain before feedback runs out, and tools like De-Feedback and StageVox remove some of the ringing so the mics can run hotter. They do not replace good mic placement and filtering; the 200 Hz high-pass on the 4099s is still doing basic work.",
+   "signal": 2,
+   "source": "LSi",
+   "take": "Laufey's tour carries 30 channels of Wisycom IEMs and 30 channels of Shure Axient, monitored with ShowLink and split across three transmit zones. FOH engineer Matt Grabe runs a DiGiCo Quantum 338 with 120 live inputs, 128 channels of Pro Tools and Waves SuperRack LiveBox; monitor engineer Sebastian Mut moved to a Quantum 5. Alpha Labs De-Feedback runs at both desks and Cedar StageVox at monitors; the strings are on DPA 4099s high-passed at 200 Hz.",
+   "title": "Laufey's tour runs about 60 RF channels and AI feedback suppression on strings",
+   "url": "https://www.lsionline.com/featured-articles/on-tour-laufey/"
   },
   {
    "cat": "ai",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-11-10",
-   "title": "Avid’s Ready to Edit Brings AI to Media Composer",
-   "take": "New Media Composer extension enables projects to move forward even when footage is missing",
-   "source": "TV Technology",
-   "url": "https://www.tvtechnology.com/production/avids-ready-to-edit-brings-ai-to-media-composer"
-  },
-  {
-   "cat": "software",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-11-10",
-   "title": "noshigeSound releases noshige73 LITE, a FREE 1073-style EQ for macOS and Windows",
-   "take": "noshigeSound has released noshige73, a 1073-style console EQ with a free LITE version for macOS and Windows. Before you continue reading, note that this plugin is very CPU-heavy. Using a GPU can reduce the load, but if that’s not your style, feel free to skip this one.",
-   "source": "Bedroom Producers Blog",
-   "url": "https://bedroomproducersblog.com/2026/11/10/noshigesound-noshige73-lite/",
-   "free": true
-  },
-  {
-   "cat": "instruments",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-11-10",
-   "title": "ttiimmee: Turn Signals into Grain Clouds : Dilating time with effect pedal project",
-   "take": "Here's a nice little 'old time' youtube video showing a guitar effect pedal made form scratch. It's the work of ...",
-   "source": "Sonicstate",
-   "url": "https://sonicstate.com/news/2026/11/10/ttiimmee-turn-signals-grain-clouds/"
-  },
-  {
-   "cat": "software",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-11-10",
-   "title": "Ableton Live 13: ARA 2, Step Sequencer, New Devices and More!",
-   "take": "Ableton Live 13 has arrived with exciting new features, along with a new update for Push 3, and a 20% Off Sale on Live, Move, and Push.",
-   "source": "Gearnews",
-   "url": "https://www.gearnews.com/ableton-live-13-studio/"
-  },
-  {
-   "cat": "live",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-11-10",
-   "title": "Paco Yonque Steakhouse Upgrades to a 1 SOUND System",
-   "take": "Paco Yonque, a steakhouse in the heart of Miraflores in Lima, Peru, just upgraded to a premium audio system incorporating 1 SOUND components.",
-   "source": "FOH",
-   "url": "https://fohonline.com/newsroom/international-news/paco-yonque-steakhouse-upgrades-to-a-1-sound-system/"
-  },
-  {
-   "cat": "software",
-   "signal": 1,
-   "auto": true,
    "date": "2026-11-09",
-   "title": "Logic Pro 13 gets touch right, but stumbles on “intelligent assistant”",
-   "take": "Look past Logic Pro 13's new dark Liquid Glass theme and updated browser, and you'll find Apple focused on two core technologies, touch and \"intelligence\" -- and two very different upgrades.",
-   "source": "CDM",
-   "url": "https://cdm.link/logic-pro-13-touch-and-intelligence/"
+   "deep": "Most AI music tools generate whole songs. NeuSynth works the other way: it listens to what is already in the session and adds parts that fit, delivered as separate files you can edit and mix like any overdub.\n\nNeutone says users keep rights to their uploads and can opt out of model training, but the announcement does not say what the model was trained on. That matters on client work. If a generated layer ends up in a commercial release, the client and label may need to declare AI use, and new distributor standards such as DDEX's AI declarations are heading that way.",
+   "signal": 2,
+   "source": "KVR Audio",
+   "take": "NeuSynth takes up to 60 seconds of a track as context and generates one to six instrument layers as separate WAVs, four variations at a time. You steer it with instrument categories, an audio reference or a text prompt. Plans are $4.99/month for 150 credits and $9.99/month for 400; one credit is one 30-second variation. It is macOS-only for now.",
+   "title": "Neutone NeuSynth generates extra instrument layers inside the DAW",
+   "todo": "If you try it on a client project, tell the client and note which tracks are generated in your session notes.",
+   "url": "https://www.kvraudio.com/news/neutone-announces-neusynth---a-stem-generator-that-works-inside-your-daw-69705/0/9793"
   },
   {
-   "cat": "live",
-   "signal": 1,
-   "auto": true,
+   "cat": "ai",
    "date": "2026-11-09",
-   "title": "PRG welcomes Drew Wilson as Chief Financial Officer",
-   "take": "PRG (Production Resource Group) has appointed Drew Wilson as Chief Financial Officer. Wilson brings more than 20 years of financial and operational leadership across music, media, entertainment and technology, most recently serving as Chief Operating and Financial Officer of SoundCloud.",
-   "source": "TPi",
-   "url": "https://www.tpimagazine.com/prg-welcomes-drew-wilson-as-chief-financial-officer/"
+   "deep": "This is the first time a major DAW ships with a third-party sound generator in its main window, which makes generating a sample as easy as browsing a library. The article gives no price and says nothing about training data.\n\nFor sound design and music work, the same provenance question applies as with any generator: you need to know what you can license onward. Check the Waves terms before using generated material in sync or library deliveries.",
+   "signal": 2,
+   "source": "ProSoundWeb",
+   "take": "Waves and Steinberg have put ILLUGEN 2.5 in Cubase 16's right-hand project panel. It follows the project's tempo, key track and locators and drops generated audio on a new track. There are two engines, Studio for realistic samples and loops and Creative for more experimental sound design; ILLUGEN also runs standalone and as a plugin in other DAWs.",
+   "title": "Waves ILLUGEN 2.5 sample generation is built into Cubase 16",
+   "url": "https://www.prosoundweb.com/waves-steinberg-collaborate-to-bring-illugen-sample-creation-into-cubase-16/"
   },
   {
-   "cat": "gear",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-11-10",
-   "title": "Paul McCartney is officially now a billionaire, but not because of The Beatles",
-   "take": "Macca now 3rd in the musical rich list",
-   "source": "MusicRadar",
-   "url": "https://www.musicradar.com/artists/singers-songwriters/paul-mccartney-is-officially-now-a-billionaire-but-most-of-his-wealth-comes-from-shrewd-investments-not-the-beatles"
+   "cat": "science",
+   "date": "2026-11-09",
+   "deep": "Electric air taxis are a new urban noise source, and acousticians will increasingly be asked to assess vertiports on rooftops and near housing. This work, co-authored by Swinburne University's Justin Leontini, used Munich Aeroacoustics' FLYO software to see how much surface treatment around the pad can do.\n\nThe answer is: some, close by. Barriers and absorptive panels work on the near field and on sound heading back over the pad, but once the aircraft climbs away the source is above the treatment. These are modelled results only, submitted as an abstract to a 2027 conference; lab and field tests come next.",
+   "signal": 2,
+   "source": "EIN Presswire",
+   "take": "Munich Aeroacoustics simulated Skyportz's 'Aeroberm' fractal panels around a vertiport in 18 runs: eight pad treatments and an untreated pad, each at ground level and 30 m up. The best case cut sound exposure level by about 5 dB behind the pad. At 300 m along the departure path the elevated pad still gave about 1 dB and the ground-level pad none, and the benefit largely disappeared beyond that.",
+   "title": "Simulation: treated air-taxi pads cut noise behind them by about 5 dB, but little beyond 300 m",
+   "url": "https://einpresswire.com/article/955508652/air-taxis-are-coming-to-city-rooftops-new-research-tackles-the-noise"
+  },
+  {
+   "cat": "hearing",
+   "date": "2026-11-07",
+   "deep": "The interest here is the test, not the eye. Speech reception threshold in noise is a measure of how well the whole auditory system, including the brain, pulls speech out of background noise, which is exactly the skill that fades first in people who work around loud sound.\n\nThe authors say the effect is very small, its clinical meaning is unclear, and a cross-sectional design cannot show cause. Read it as one more sign that hearing in noise tracks wider neural health, not as a diagnostic tool.",
+   "signal": 2,
+   "source": "Hearing Health & Technology Matters",
+   "take": "A Moorfields Eye Hospital and UCL study of UK Biobank data found the macula was about 0.20 µm thinner for every 1 dB worse speech reception threshold on a speech-in-noise test. About 17% of the 32,613 adults (mean age around 57) had impaired hearing on that objective test. The study is published in IOVS.",
+   "title": "Worse speech-in-noise hearing linked to a slightly thinner retina in 32,613 UK adults",
+   "url": "https://hearinghealthmatters.org/hearing-news-watch/2026/eye-health-hearing-health-retina/"
   },
   {
    "cat": "industry",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-11-10",
-   "title": "SiriusXM’s Jennifer Witz steps down after nearly 25 years; Tubi’s Anjali Sud named CEO from 2027",
-   "take": "Jennifer Witz will remain at the company in an advisory role until the end of 2027. Source",
-   "source": "Music Business Worldwide",
-   "url": "https://www.musicbusinessworldwide.com/siriusxms-jennifer-witz-steps-down-after-nearly-25-years-tubis-anjali-sud-named-ceo-from-2027/"
+   "date": "2026-11-09",
+   "signal": 2,
+   "source": "Digital Music News",
+   "take": "The AEG-run Paris festival will not take place in 2027, citing works around the Domaine de Saint-Cloud including the Saint-Cloud bridge, the A13 tunnel and metro Line 15. Digital Music News also points to cuts in national funding. This year's edition drew about 175,000 people over five days; the festival returns on 23–27 August 2028.",
+   "title": "Rock en Seine will skip 2027 and return in August 2028",
+   "url": "https://www.digitalmusicnews.com/2026/11/09/french-festival-rock-en-seine-pause-riots/"
   },
   {
-   "cat": "speakers",
+   "cat": "plugins",
+   "date": "2026-11-09",
+   "signal": 2,
+   "source": "Production Expert",
+   "take": "Manley, now part of Dirk Ulrich's RCKFRC group alongside Plugin Alliance and Apogee, has announced 'ecliptic', a mid/side tone-shaping EQ with a single set of controls built on transformer, filter and EQ models. It is an original design rather than a model of an existing Manley unit. No price, formats or date are given; Ulrich says a hardware version will follow if enough users want it.",
+   "title": "Manley's first original EQ plugin, 'ecliptic', may later become hardware",
+   "url": "https://www.production-expert.com/production-expert-1/manley-ecliptic-first-manley-eq-plugin-may-become-hardware"
+  },
+  {
+   "cat": "industry",
+   "date": "2026-11-09",
+   "free": true,
+   "signal": 2,
+   "source": "Sound On Sound",
+   "take": "Sonic Days runs on 18–19 November at Sonic College in Kolding, Denmark, with free admission and nine tracks including film and TV sound, game audio and podcasting. Speakers include Golden Reel winner Emma Butt, Foley artist Bastian Gerner, sound designer Peter Albrechtsen and mastering engineer Michael Romanowski.",
+   "title": "Sonic Days in Denmark next week: free talks on film, TV and game sound",
+   "url": "https://www.soundonsound.com/news/sonic-days-2026"
+  },
+  {
+   "cat": "plugins",
+   "date": "2026-11-09",
    "signal": 1,
-   "auto": true,
+   "source": "KVR Audio",
+   "take": "Smooth 7 is a seven-band minimum-phase dynamic EQ aimed at taming resonances, with per-band threshold, range, attack and release and a 6 dB soft knee. It adds tape and transformer saturation and an FFT analyser. VST3 and AU for Mac and Windows; $24.99 until 3 December, then $34.99.",
+   "title": "Rockheyday Smooth 7: a zero-latency, seven-band dynamic EQ for $24.99",
+   "url": "https://www.kvraudio.com/news/rockheyday-releases-smooth-7---dynamic-equalizer-plugin-au-and-vst3-69698"
+  },
+  {
+   "cat": "plugins",
+   "date": "2026-11-09",
+   "signal": 1,
+   "source": "KVR Audio",
+   "take": "Veld, a four-band stereo imager, now lets each band use its own widening engine (Haas, all-pass, velvet or chorus) and shows correlation per band. Spek, a saturator, now compensates gain automatically so the processed and bypassed signals compare at similar loudness. Spek is priced at €49 and Veld at €69.",
+   "title": "Marula Veld 1.1 adds per-band correlation meters; Spek 1.0.4 adds auto gain match",
+   "todo": "When widening a mix, watch the per-band correlation on low mids, where mono collapse is most audible on phones and PA.",
+   "url": "https://www.kvraudio.com/news/marula-music-updates-spek-to-1-0-4-and-veld-to-1-1-69704"
+  },
+  {
+   "cat": "software",
+   "date": "2026-11-07",
+   "signal": 1,
+   "source": "KVR Audio",
+   "take": "The update adds a single Windows ARM64X installer covering x64 and ARM64, a generic Linux tarball and updated JUCE and AAX libraries; it is free for owners. Native ARM builds remain rare on Windows, so each one matters if you are considering a Snapdragon laptop for location or travel work.",
+   "title": "MOK Filtryg 1.2.2 runs natively on Windows on ARM",
+   "url": "https://www.kvraudio.com/news/mok-updates-filtryg-to-v1-2-2-with-windows-arm-support-69685"
+  },
+  {
+   "cat": "plugins",
+   "date": "2026-11-09",
+   "signal": 1,
+   "source": "KVR Audio",
+   "take": "BIAS X can now load NAM captures into its amp slot and run them with its own effects and tone controls. It follows AnalogX Genesis and the Heritage Audio i73 Pro firmware in adopting the open NAM format, which makes community amp captures usable in mainstream reamping tools.",
+   "title": "Positive Grid BIAS X 1.3 loads Neural Amp Modeler captures",
+   "url": "https://www.kvraudio.com/news/positive-grid-adds-support-for-nam-capture-to-bias-x-1-3-69713"
+  },
+  {
+   "cat": "instruments",
+   "date": "2026-11-09",
+   "signal": 1,
+   "source": "Synth Anatomy",
+   "take": "Cross Delay is an 18HP Eurorack module with two independent bucket-brigade delays, each on a Panasonic MN3005 chip with its own LFO, and a switch that feeds each delay into the other; €208.25. The Matrix, made with CMS-LAB, is a 26HP 4×4 matrix mixer with one pot per route and normal and inverted outputs; €190.40. Both are available now.",
+   "title": "Feedback Modules: a dual BBD delay with cross-feedback, and a 4×4 matrix mixer",
+   "url": "https://synthanatomy.com/2026/11/feedback-modules-cross-delay-two-independent-bbd-delays-with-cross-feedback.html"
+  },
+  {
+   "cat": "instruments",
    "date": "2026-11-10",
-   "title": "Flanders Scientific VP and V Series Introduced – Seven QD-OLED Monitors, Up to 4,000 Nits, 12G-SDI and 3D",
-   "take": "Flanders Scientific has announced seven new QD-OLED monitors in two new lines, the VP Series and the V Series. They use the same panels, the same color engine and the same GaiaColor calibration tools as the flagship XMP monitors, but they leave out the onboard scopes, Look LUTs and Livegrade…",
-   "source": "CineD",
-   "url": "https://www.cined.com/flanders-scientific-vp-and-v-series-introduced-seven-qd-oled-monitors-up-to-4000-nits-12g-sdi-and-3d/"
+   "free": true,
+   "signal": 1,
+   "source": "Synth Anatomy",
+   "take": "The free update adds a sequencer mode with up to eight patterns of up to 256 steps, with pressure, slide and pitch drawn as lanes and output over MIDI and CV. It also adds Scala scale import and export and wider faders. Erae II lists at €799 plus VAT.",
+   "title": "Embodme Erae II firmware 2.1 turns the MPE surface into a step sequencer",
+   "url": "https://synthanatomy.com/2026/11/embodme-erae-ii-redesigned-mpe-touch-controller-for-the-modular-world.html"
+  },
+  {
+   "cat": "instruments",
+   "date": "2026-11-09",
+   "signal": 1,
+   "source": "Synth Anatomy",
+   "take": "The S32 sends 14-bit CC, NRPN and SysEx from 32 knobs, with macros of up to four parameters per knob and a built-in MIDI effects engine. An optional CV16 expander adds 16 CV outputs at 16-bit. $529 plus VAT; the first batch is shipping.",
+   "title": "Shik S32, a 32-knob 14-bit MIDI controller, is shipping",
+   "url": "https://synthanatomy.com/2026/11/shik-s32-high-res-performance-midi-controller-with-optional-cv-expansion.html"
+  },
+  {
+   "cat": "instruments",
+   "date": "2026-11-09",
+   "signal": 1,
+   "source": "Sonic State",
+   "take": "FL Pad is a Launchpad-style controller with a sequencer view showing four tracks at once and per-step editing of velocity, pan, repeats and ratchets. Novation says it is available now; no price was reported.",
+   "title": "Novation shows FL Pad, a 64-pad controller for FL Studio, at ADC",
+   "url": "https://sonicstate.com/news/2026/11/09/adc26-novation-fl-pad/"
+  },
+  {
+   "cat": "live",
+   "date": "2026-11-09",
+   "signal": 1,
+   "source": "ProSoundWeb",
+   "take": "Distributor Tommex delivered 18 ViFORCE four-way cardioid modules, four SUB FORCE subs and Dante-enabled LINUS amplification to Led4Live of Opole. The rig debuted at the Warmia and Mazury Philharmonic in Olsztyn.",
+   "title": "First CODA ViFORCE cardioid line array rig goes to a Polish rental firm",
+   "url": "https://www.prosoundweb.com/tommex-delivers-first-coda-audio-viforce-sub-force-components-in-poland/"
+  },
+  {
+   "cat": "hearing",
+   "date": "2026-11-09",
+   "signal": 1,
+   "source": "PR Newswire",
+   "take": "OpenHear BM420 from ShokzHear is a professionally fitted, non-surgical bone-conduction hearing aid with an open-ear design, directional mics and noise reduction. It was named a CES 2027 Innovation Awards honoree and goes on sale in the US on 20 November through clinics. No specs or price were given.",
+   "title": "Shokz's sister brand makes a fitted bone-conduction hearing aid",
+   "url": "https://prnewswire.com/news-releases/openhear-bm420-named-a-ces-2027-innovation-awards-honoree-302933652.html"
+  },
+  {
+   "cat": "tech",
+   "date": "2026-11-08",
+   "signal": 1,
+   "source": "That Eric Alper",
+   "take": "Users can now share and play Atmos content in rednote on compatible iPhones and Android phones, and in Safari on compatible Macs and iPads. No details on authoring tools or delivery specs were given. It is another sign that Atmos is spreading into short-form social video.",
+   "title": "Dolby Atmos arrives on the rednote social video app",
+   "url": "https://thatericalper.com/2026/11/08/dolby-atmos-comes-to-rednote-bringing-immersive-sound-to-short-form-videos-and-music-performances"
+  },
+  {
+   "cat": "industry",
+   "date": "2026-11-10",
+   "signal": 1,
+   "source": "Il Giorno",
+   "take": "The fourth SIAE Music Awards take place at Teatro Arcimboldi on 21 November during Milano Music Week, with 17 categories including soundtrack awards for cinema, TV and streaming. Nominations are based on SIAE-certified usage data and royalties paid in 2026.",
+   "title": "SIAE Music Awards on 21 November in Milan include soundtrack categories",
+   "url": "https://www.ilgiorno.it/milano/cultura/siae-music-awards-2026-x4byz7no"
   }
  ],
- "craft": {
-  "body": "Two stories this week come back to one question: who owns and who has cleared the audio you touch. That covers a Suno cue a director drops into the cut, a stem you separate from a master, and a board recording you make at a gig.\n\nAdd two short lines to your standard quote: the client confirms all supplied material is cleared, and the quote states who owns any recordings you make on the job. It takes five minutes once and protects you on every job after.",
-  "title": "Put the rights question in writing"
- }
+ "key": "2026-11-10",
+ "label": "Tue 10 Nov 2026",
+ "lead": "A thin news window, but two things deserve action. Steinberg ends full support for Nuendo 13 and SpectraLayers 11 on 1 January, so post rooms still on them should upgrade or freeze those machines now. AI-music detectors are flagging human records, with scores that shift with audio quality, which matters whenever a client pitches to playlists. Also: a crash-proof stem printer for Pro Tools, two detailed arena tour specs, and generative tools moving inside the DAW.",
+ "period": "day",
+ "radar": [
+  {
+   "date": "2026-11-17",
+   "note": "$68 until 17 November, then $99; upgrades from version 2 cost $33.",
+   "title": "Acon Restoration Suite 3 intro price ends",
+   "url": "https://www.soundonsound.com/news/acon-digital-release-restoration-suite-3"
+  },
+  {
+   "date": "2026-11-18",
+   "note": "Free two-day conference on film, TV, game and podcast sound, 18–19 November.",
+   "title": "Sonic Days, Kolding",
+   "url": "https://www.soundonsound.com/news/sonic-days-2026"
+  },
+  {
+   "date": "2026-12-03",
+   "note": "$24.99 until 3 December, then $34.99.",
+   "title": "Rockheyday Smooth 7 intro price ends",
+   "url": "https://www.kvraudio.com/news/rockheyday-releases-smooth-7---dynamic-equalizer-plugin-au-and-vst3-69698"
+  },
+  {
+   "date": "2027-01-01",
+   "note": "Only licensing and startup help after this date.",
+   "title": "Nuendo 13 and SpectraLayers 11 support ends",
+   "url": "https://www.production-expert.com/production-expert-1/steinberg-ends-full-support-for-nuendo-13-and-spectralayers-11-in-january-2027"
+  }
+ ],
+ "range": "7–10 Nov 2026"
 }

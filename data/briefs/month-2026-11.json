@@ -1,0 +1,349 @@
+{
+ "craft": {
+  "body": "November's shutdowns and support deadlines all point the same way: a session is only as permanent as the least supported plugin in it. Spitfire LABS disappeared, Nuendo 13 loses full support in January, and AI features increasingly run on someone else's server.\n\nAt the end of every project, print stems with effects, and also print any virtual instrument or cloud-dependent process as audio, then archive the session with a plain-text list of plugins and versions. When a client calls back in three years, you want to open audio files, not a list of missing plugins.",
+  "title": "Print what you cannot reinstall"
+ },
+ "generated": "2026-12-01T07:20:00+01:00",
+ "headline": "Separation everywhere, Suno under siege",
+ "items": [
+  {
+   "cat": "software",
+   "date": "2026-11-19",
+   "deep": "Until now the safe advice for Pro Tools rooms was to hold off on macOS 27. This is Avid's first release that lists Golden Gate as supported, so it removes the host-side blocker. It does not clear your plug-ins and interface drivers: as of early November, Production Expert's compatibility tracker showed most brands still unconfirmed, and several (including some driver vendors) advised waiting.\n\nMeterView is the more interesting addition for post rooms. It puts the S4/S6 master and post metering on a separate screen over the network, which is useful for a client couch, a machine-room check or a second mixer on a dub stage without extra meter hardware. It and the new EQ/DYN maps need Pro Tools 2026.11 or later.\n\nThe update is a sensible step for anyone already on 2026.11. For a working rig, update Pro Tools first on your current macOS, run a real session, then decide on the OS move once every plug-in vendor you rely on has signed off.",
+   "signal": 3,
+   "source": "Production Expert",
+   "take": "Avid's 2026.11.1 update supports macOS Golden Gate (27.2.1) alongside Sonoma 14.8, Sequoia 15.7 and Tahoe 26.6, and needs Windows 11 24H2 or 25H2 on PC. Fixes include EUCON not loading after an upgrade on Windows, a crash in Satellite mode, sluggish video after rapid stop/play, and the HPF button missing from the Mic Pre window. EUCON 2026.11 adds custom insert maps for EQ and dynamics on S1, S3, Dock, Artist and Avid Control, plus MeterView, an app that mirrors S4/S6 Master and Post meters on another computer, up to four instances.",
+   "title": "Pro Tools 2026.11.1 adds macOS 27 support; EUCON 2026.11 brings custom EQ/DYN maps and MeterView",
+   "todo": "Before moving any Pro Tools machine to macOS 27, list every plug-in and driver in your templates and check each vendor's Golden Gate status; clone the system drive first.",
+   "url": "https://www.production-expert.com/production-expert-1/avid-pro-tools-2026111-with-macos-golden-gate-support-and-eucon-202611"
+  },
+  {
+   "cat": "industry",
+   "date": "2026-11-15",
+   "deep": "Article 50(2) puts the duty on providers: tools that generate synthetic audio, images, video or text must mark their output in a machine-readable way, for example a watermark or metadata, so detectors can identify it. For engineers that covers AI voice cloners, ADR and dubbing tools, music generators and generative SFX tools. Commentators also expect signatories of the Commission's code of practice to support interoperable detection by 2 February 2027.\n\nThe practical consequence is downstream. If a tool marks its output and your chain strips the marks (re-encoding, heavy processing, format conversion), you may end up delivering unmarked synthetic content to a client who expects to disclose it. Separately, the deployer rule means that an AI-cloned voice that could pass as a real person must be disclosed to the audience, with lighter treatment for evidently artistic or fictional works.\n\nLimits: ItaliaOggi's article is mostly paywalled and gives no audio-specific detail; check the final Omnibus text and your tool vendors' compliance statements.",
+   "signal": 3,
+   "source": "ItaliaOggi",
+   "take": "ItaliaOggi reports that from 2 December the AI Act's duty to mark AI-generated content so it can be detected applies in full. Under the AI Omnibus timetable described by compliance commentators, Article 50(2) already applied from 2 August to new generative systems; providers of systems on the market before then got a transition window that ends on 2 December. Deepfake disclosure by users (Article 50(4)) has applied since August.",
+   "title": "EU AI Act: legacy generative tools must mark synthetic audio from 2 December",
+   "todo": "Ask each AI voice or SFX vendor you use, in writing, how their output is marked from 2 December and whether your delivery formats keep the mark.",
+   "url": "https://www.italiaoggi.it/diritto-e-fisco/diritto-e-impresa/ia-stretta-sui-contenuti-falsi-obblighi-e-sanzioni-per-i-fornitori-np4zhlra"
+  },
+  {
+   "cat": "ai",
+   "date": "2026-11-07",
+   "deep": "These suits add a second line of attack to the label cases already running. Besides copyright in the recordings and songs, they rely on rights in a person's voice and identity. The ELVIS Act, passed in Tennessee in 2024, was written for exactly this: it makes it unlawful to imitate a performer's voice with AI without consent.\n\nThe same week, Suno asked a Boston court to dismiss a separate class action by Jason Isbell and other artists, arguing that artist names in prompts are just shorthand for genres and are converted to style descriptions before reaching the model (MBW, 4 November). The plaintiffs' reply is due 1 December. Taken together, the courts are being asked whether prompting 'in the style of' a named artist creates liability.\n\nNone of this is decided. But if voice-imitation claims succeed, the risk sits with anyone who delivers AI-generated vocals or stems that sound like a real artist, including the engineer or studio that mixed them.",
+   "signal": 3,
+   "source": "Billboard",
+   "take": "Owners of Elvis Presley's recordings and rights, including Authentic Brands Group, have sued Suno in federal court in California, saying it trained on the music without permission and lets users imitate Presley's voice; the complaint invokes Tennessee's ELVIS Act on voice rights. Separately, Eminem's publisher Eight Mile Style has sued over its compositions; tech press reports put it at 269 works and more than $41 million in damages. Suno had not commented when the suits were reported.",
+   "title": "Elvis Presley rights holders and Eminem's publisher file new lawsuits against Suno",
+   "todo": "If a client brings AI-generated vocals or stems to a session, ask in writing which tool made them and whether a real artist was named in the prompt, and keep that answer with the project files.",
+   "url": "https://www.billboard.com/pro/elvis-presley-ai-voice-cloning-lawsuit-suno/"
+  },
+  {
+   "cat": "hearing",
+   "date": "2026-11-14",
+   "deep": "The meta-analysis numbers are not new, but the Pelù case is the one engineers should study. It was not years of loud gigs. It was one event in a studio, caused by a routing or patching mistake while headphones were on someone's head. That is exactly the failure mode of cue systems, talkback, IEM mixes and headphone amps: a feedback loop, an unmuted oscillator, a plugin that resets to 0 dBFS, a hot-plugged phantom thump.\n\nModern headphone amps can drive low-impedance headphones well past 120 dB SPL, and nothing in a typical cue path stops that. Broadcast and live IEM rigs often have brickwall limiters on every mix; studio cue systems often do not. The article also notes no significant difference between classical and pop-rock musicians, which undercuts the idea that only loud genres are at risk.\n\nLegally, as the engineer running the session you are the person controlling the level. A limiter on every feed that goes to someone's ears costs nothing and could save a career.",
+   "signal": 3,
+   "source": "Adnkronos",
+   "take": "Following Roger Taylor's retirement from Duran Duran, Adnkronos gathered Italian cases. Piero Pelù fainted in October 2022 after a technical error while changing headphones in a recording session sent an acoustic shock into his ears; the damage to his auditory nerve was permanent and his summer 2023 tour was postponed. Caparezza has had tinnitus and hearing loss since 2015. The piece cites a 2026 meta-analysis in Otolaryngology–Head and Neck Surgery: 67 studies, over 28,000 musicians, 42.6% with tinnitus against 13.2% of controls, and 25.7% with hearing loss.",
+   "title": "Pelù's headphone acoustic shock and a 42.6% tinnitus rate: Italian musicians go on record",
+   "todo": "Put a brickwall limiter (ceiling around −6 dBFS, aligned to a safe SPL) as the last insert on every cue, talkback and IEM send, and mute cue feeds before repatching.",
+   "url": "https://www.adnkronos.com/spettacoli/roger-taylor-duran-duran-acufene-caparezza-piero-pelu_5a0eZ2UeRVHonZuBmG8SOW"
+  },
+  {
+   "breakthrough": true,
+   "cat": "science",
+   "date": "2026-11-11",
+   "deep": "Every converter since the early days of PCM has had a hard ceiling. Exceed it and the waveform is flattened, and declipping software can only guess what was lost. The Unlimited Sensing Framework changes how the signal is captured. A folding circuit maps any voltage back into the converter's range, like a counter that wraps around. Because audio changes smoothly between closely spaced samples, the jumps that wrapping creates can be detected and undone in software. That recovers the full waveform.\n\nThe figures are early. The reported 18 dB is measured against a 6-bit converter, not a 24-bit studio ADC. Public summaries do not state the sample rate, the oversampling ratio or the test conditions. Recovery generally relies on oversampling, so expect a trade against sample rate or bandwidth. Nothing here ships yet.\n\nIf the idea scales, it targets the problem field and live recordists hedge against with dual-gain preamps and 32-bit float recorders: the unexpected transient that the safety track also misses. It is worth following, not buying into.",
+   "signal": 2,
+   "source": "Xenospectrum (Imperial College London research)",
+   "take": "Researchers at Imperial College London (Ruiming Guo, Yuliang Zhu and Ayush Bhandari) describe USF-Audio in IEEE Transactions on Audio, Speech and Language Processing. A modulo stage wraps the input before the converter, so overloads fold back into range instead of clipping, and an algorithm unfolds them afterwards. A 6-bit prototype built from off-the-shelf parts gained at least 18 dB of dynamic range, about eight times the amplitude range. A listening test used 52 participants.",
+   "title": "Imperial's 'unlimited sensing' converter folds loud peaks instead of clipping them",
+   "url": "https://xenospectrum.com/usf-audio-modulo-wrapping-adc/"
+  },
+  {
+   "breakthrough": true,
+   "cat": "post",
+   "date": "2026-11-11",
+   "deep": "Most ambisonic mics engineers use are first order: four capsules, giving four channels (Sennheiser AMBEO, RØDE NT-SF1). Higher-order arrays have existed (Zylia's ZM-1 is third order with 19 capsules), but 7th order means 64 channels, (7+1)². Higher order gives much sharper spatial resolution, so sources stay pinned in place on playback instead of smearing. It also gives more freedom to steer virtual mics in post. Doing this needs many closely spaced capsules and a processor to encode them, which is why MEMS parts make sense here.\n\nBlackmagic says it records into Fairlight Live, a macOS Ambisonic Recorder app and the URSA Cine Immersive camera for Apple Immersive video. A USB-to-SMPTE 2110 converter is planned for broadcast.\n\nWhat is not yet published matters: sample rate, channel ordering and normalisation (AmbiX/ACN-SN3D or otherwise), self-noise and wind handling. MEMS capsules are usually noisier than good small-diaphragm condensers, so quiet ambiences are the real test. For VR, installation and immersive ambience work it could replace a first-order mic plus a multitrack recorder, but wait for noise and format specs before booking it on a job.",
+   "signal": 2,
+   "source": "Newsshooter",
+   "take": "Blackmagic has announced the Ambisonic Microphone: 108 MEMS capsules in an aluminium body, with an onboard processor that encodes to 7th-order ambisonics in real time. It outputs 64 channels of 32-bit audio and takes power over a single USB-C cable. It is listed at US$1,909 and due in December.",
+   "title": "Blackmagic's 108-capsule ambisonic mic records 7th order over one USB-C cable",
+   "todo": "Before planning post around it, ask Blackmagic or your dealer for the sample rate, the ambisonic channel convention and the self-noise figure.",
+   "url": "https://www.newsshooter.com/2026/11/11/blackmagic-ambisonic-microphone/"
+  },
+  {
+   "breakthrough": true,
+   "cat": "speakers",
+   "date": "2026-11-11",
+   "deep": "Loudspeaker magnets lose strength as they heat. In a PA or monitor driver pushed hard for hours, the voice coil and motor warm up, the field in the gap weakens and sensitivity drops. That is one part of power compression, alongside the rising resistance of the hot voice coil. Neodymium is strong but sensitive to heat and depends on supply from China. Ferrite is cheap but heavy and also loses flux when hot.\n\nIron nitride is made from iron and nitrogen, so it avoids rare earths entirely. Niron gives a remanence coefficient of −0.04%/°C, much flatter than common magnet grades. The 120°C comparison is modelled, not measured in a running speaker, and the figures come from Niron and its partners. Production at Niron's Minnesota plant is due to scale up to 1,500 tonnes a year from late 2027.\n\nIf independent tests confirm it, drivers that hold their sensitivity when hot would make long, loud shows more consistent, especially the low end, where compression shows first. The supply-chain side may matter just as much for prices of pro drivers.",
+   "signal": 2,
+   "source": "audioXpress",
+   "take": "Niron Magnetics' iron-nitride (FeN) magnet was named a CES 2027 honoree, in the vehicle category. audioXpress reports figures from Niron's AES 2026 paper: in simulation at 120°C, gap flux fell 10.3% with ferrite and 7.1% with neodymium, but by under 1% with FeN. FaitalPRO 8\" and 10\" pro woofers (300 W AES, 91 dB sensitivity, 65 mm voice coils) already use it.",
+   "title": "Rare-earth-free iron-nitride magnets: almost no flux loss with heat, already in FaitalPRO woofers",
+   "url": "https://audioxpress.com/news/niron-magnetics-named-ces-2027-innovation-awards-honoree-for-rare-earth-free-iron-nitride-magnets"
+  },
+  {
+   "breakthrough": true,
+   "cat": "hearing",
+   "date": "2026-11-10",
+   "deep": "Every cochlear implant on sale in the US today relies on an external processor with a microphone, worn on the head. A fully implanted system puts the microphone and battery under the skin, so the wearer hears while sleeping, showering or swimming and nothing is visible. Envoy says its trial is the first US pivotal trial of such a device; it has submitted two of four modules of its FDA approval application, and all 12-month visits are due by early Q2 2027.\n\nThe hard engineering problem is the microphone. An implanted transducer hears the body: chewing, swallowing and muscle movement reach it far more strongly than outside sound, so rejecting that noise is a transducer and signal-processing task as much as a medical one.\n\nThe numbers are early: the 12-month figure comes from 10 people, and the company reports its own results. Fewer than 5% of eligible adults currently get an implant at all.",
+   "signal": 2,
+   "source": "The Hearing Review",
+   "take": "Envoy Medical's Acclaim, a cochlear implant with no external parts, has 56 people in its US pivotal trial and all have passed the 6-month visit. In the first 10 participants, average word recognition (CNC test) rose from 15.2% to 53.2% after 12 months. Separately, Cochlear's totally implantable implant has closed enrolment at 56 people across 11 sites in its ELEVATE Phase 3 trial.",
+   "title": "Fully implanted cochlear implants: first 12-month results from Envoy and a closed Cochlear trial",
+   "url": "https://hearingreview.com/hearing-products/implants-bone-conduction/cochlear-implants/envoy-medical-reports-q3-2026-results-advances-acclaim-cochlear-implant-trial-toward-key-milestones"
+  },
+  {
+   "cat": "live",
+   "date": "2026-11-02",
+   "deep": "Until now, reverb in a KLANG monitor rig meant sending effects returns from the console and spending desk outputs on them. Running reverb inside the KLANG processors lets each musician hear their own amount without the monitor engineer building separate effects for each mix. Saved shows open with reverb off, so nothing changes on an existing show until someone turns it up.\n\nThe safety limiter is the part with the most consequence. A dropped cable, a hot patch or a feedback spike can push a full-scale transient into a performer's ears, and in sealed IEMs nothing else softens it. Having the limiter on by default means a rig is protected even if nobody remembered to set one.\n\nThe failover closes a gap where a console engine switch left the immersive mixes behind. Without a DiGiCo desk, one Action Button in KLANG:app does the same. It is a public preview now and becomes the official release, replacing 6.0, by the end of November.",
+   "free": true,
+   "signal": 2,
+   "source": "ProSoundWeb",
+   "take": "KLANG's free OS update adds a reverb send on every channel of every personal mix, with Room, Hall, Cathedral and Plate types, each with time, return level and 4-band EQ. KLANG:kontroller gets a safety limiter that is on by default to catch full-scale bursts, plus an ambience ducker for audience mics. In a redundant DiGiCo system, a macro or the desk's engine switch moves every musician to a backup KLANG processor with their mix intact.",
+   "title": "KLANG KOS 6.1 adds a default-on IEM safety limiter, per-mix reverb and DiGiCo failover",
+   "todo": "If you mix monitors on KLANG, load the 6.1 preview on a rehearsal rig and test the limiter with a deliberate hot burst at low level before you trust it on a show.",
+   "url": "https://www.prosoundweb.com/new-klang-kos-6-1-update-adds-reverb-to-every-mix/"
+  },
+  {
+   "cat": "post",
+   "date": "2026-11-05",
+   "deep": "RX has offered Dialogue Isolate and Music Rebalance for years, but Photon is built around a different job: taking a finished film or TV mix and getting usable D, M and E stems back without opening a DAW session or extracting audio first. Speaker separation, up to six voices from one mono track, goes beyond what most dialogue tools do today. ARA2 hosts listed are Pro Tools, Cubase, LUNA, Sequoia, Samplitude and REAPER.\n\nThe limits matter. It needs Apple Silicon with macOS 14 or later (no Intel Macs) or a Windows GPU with at least 4 GB of VRAM. No independent listening tests exist yet, and separation artefacts that are fine for a remix can be unacceptable in an M&E delivery that a distributor QCs.\n\nThe obvious uses are archive titles with no stems, M&E rebuilds when the original split is lost, and pulling a clean line out of a crowded production track for ADR reference or a temp mix.",
+   "signal": 2,
+   "source": "Newsshooter",
+   "take": "Photon is a new standalone app and ARA2 plugin from iZotope and its owner Boris FX that runs machine-learning models locally on the GPU. Its Cinema model separates a mix into dialogue, music, effects and other, reading MOV, MXF and MP4 directly and writing back without touching the picture. A Voice Separator splits up to six speakers from one track, and there are Voice Restore and location-specific denoise models. It costs $349, $259 until 7 December, or $49 as a crossgrade from RX Advanced.",
+   "title": "iZotope Photon splits finished mixes into dialogue, music and effects straight from video files",
+   "todo": "Run the trial on a reel where you still have the real stems, null Photon's dialogue output against them, and decide which jobs it is safe for before quoting M&E rebuilds with it.",
+   "url": "https://www.newsshooter.com/2026/11/05/izotope-photon-gpu-powered-audio-processing-software/"
+  },
+  {
+   "cat": "software",
+   "date": "2026-11-19",
+   "deep": "LABS was the free instrument almost everyone installed: soft piano, strings, choirs and textures that ended up in temp scores, demos, library cues and finished mixes. Because it was free and always there, few people printed it. Now the plugin is frozen. It will keep loading until a macOS, Windows or DAW change breaks it, and then any session that relies on it opens with silent tracks.\n\nThe official route is Splice INSTRUMENT, which carries the LABS packs, but instances are not swapped automatically. You have to replace them by hand, and presets and tweaks may not map one to one.\n\nFor film and library work, where a cue may be reopened years later for a recut or a new delivery, the safe move is to print LABS parts to audio now while the plugin still loads. The same lesson applies to any free or subscription instrument whose maker can switch it off.",
+   "signal": 2,
+   "source": "Bedroom Producers Blog",
+   "take": "Spitfire Audio switched off LABS and LABS+ on 31 October. Packs can no longer be installed, repaired or redownloaded from LABS, and LABS+ premium content is gone from the app. Existing installs still run for now, but Spitfire says they could stop at any time after an OS or DAW update and it will not troubleshoot them. All content now lives in Splice INSTRUMENT.",
+   "title": "Spitfire has shut down LABS; old sessions that use it are now at risk",
+   "todo": "Search your session archive for LABS instances, print each part to audio with the MIDI kept alongside, and note the patch name in the track comments.",
+   "url": "https://bedroomproducersblog.com/2026/11/19/spitfire-audio-labs-farewell/"
+  },
+  {
+   "cat": "software",
+   "date": "2026-11-09",
+   "deep": "Steinberg's rule is that a version drops out of full support once two newer versions exist. The previous round, on 1 July 2025, took out Nuendo 12, SpectraLayers 9, Cubase 12 and Dorico 4. This time only Nuendo 13 and SpectraLayers 11 are named.\n\nThe practical problem is the operating system. Once support ends, nobody at Steinberg will fix a crash caused by a new macOS or Windows build, and macOS 27 is already out. Steinberg has not said whether the old versions stay in the Download Assistant or keep activating on new machines, so a dead drive could leave you unable to reinstall.\n\nFor a post room that means two clean choices before January: upgrade and test your templates and plugin set on Nuendo 15, or freeze a Nuendo 13 machine on its current OS and keep its installers and licences backed up.",
+   "signal": 2,
+   "source": "Production Expert",
+   "take": "Steinberg will end full technical support for Nuendo 13 and SpectraLayers 11 on 1 January 2027. After that date it will only help with licensing questions and startup problems on compatible systems. Nuendo 14 and SpectraLayers 12 are not affected; the current versions are Nuendo 15 (March 2026) and SpectraLayers 13 (July 2026).",
+   "title": "Nuendo 13 and SpectraLayers 11 lose full support on 1 January 2027",
+   "todo": "If any of your systems still run Nuendo 13 or SpectraLayers 11, download the installers now and decide before the holidays whether to upgrade or freeze that machine's OS.",
+   "url": "https://www.production-expert.com/production-expert-1/steinberg-ends-full-support-for-nuendo-13-and-spectralayers-11-in-january-2027"
+  },
+  {
+   "cat": "post",
+   "date": "2026-11-18",
+   "deep": "Complaints about mumbled dialogue usually get blamed on the mixer, but TD1009 treats it as a chain problem: performance and recording, the mix and its dynamic range, delivery loudness and metadata, and finally the playback device and the listener's hearing. Having that argued in a free, standards-backed place is new. Before, the material sat in separate technical documents most directors and producers never read.\n\nFor post sound this is a reference you can point to in a spec discussion. When a client asks for a wider dynamic range or quieter dialogue against loud effects, you can show the published reasoning on how that plays on TV speakers and phones. The site does not set new delivery numbers; it explains why existing ones exist and what else affects understanding.\n\nThe line about online content is worth watching. Streaming deliverables already carry loudness targets in many specs, and a regulatory push would make them stricter and more uniform.",
+   "free": true,
+   "signal": 2,
+   "source": "TV Technology",
+   "take": "The AES technical committee on broadcast and online delivery (TC-BOD) has added dialogue-intelligibility material to its public loudness pages. It builds on report TD1009, Improving Dialogue Intelligibility in Media, summarises TD1006, TD1008 and TD1009 and the AES71 and AES77 standards, and adds a glossary that includes hearing-science terms. The committee notes caption and subtitle use is approaching half of all viewing, and its co-chair says loudness regulation is starting to extend to online content.",
+   "title": "AES puts its dialogue-intelligibility guidance on the free loudness website",
+   "todo": "Bookmark aes.org/audio-topics/loudness and keep TD1009 handy for the next client conversation about dialogue level versus dynamic range.",
+   "url": "https://www.tvtechnology.com/standards/aes-adds-dialogue-intelligibility-to-loudness-website"
+  },
+  {
+   "cat": "industry",
+   "date": "2026-11-25",
+   "deep": "Until now platforms have mostly demonetised or labelled AI uploads. Deletion is a harder line, and it makes the boundary between 'assisted' and 'generated' a commercial question for anyone delivering masters.\n\nPlatforms do not agree where that boundary sits. Beatport asks for tracks to be majority human-made; Bandcamp bans music made wholly or in substantial part by AI. CMU says Tidal uses Ircam Amplify for detection, while Production Expert says the method has not been published. Detectors have already been shown to misfire on human recordings.\n\nFor engineers, the risk is a false flag on a client's real record, with no clear appeal route. A record of how the track was made, kept at the time, is the best defence.",
+   "signal": 2,
+   "source": "Complete Music Update",
+   "take": "Tidal will remove tracks it judges to be wholly AI-generated and block new deliveries of them, while AI-assisted tracks stay and keep earning. CMU reports that 43% of deliveries over 90 days were wholly AI-generated, that about 27 million tracks on the service are tagged as AI, and that 96% of those had no streams in three months. Production Expert puts the deletion at around 29 million tracks and says Tidal expects to reject 80,000–85,000 new uploads a day.",
+   "title": "Tidal will delete fully AI-generated music from 9 December",
+   "todo": "Keep session files, stems and a short provenance note for every release you mix or master, so a client can contest a false AI flag.",
+   "url": "https://completemusicupdate.com/tidal-has-banned-ai-generated-music-from-its-platform-but-can-the-industry-agree-where-the-line-between-ai-generated-and-ai-assisted-should-be-drawn/"
+  },
+  {
+   "cat": "software",
+   "date": "2026-11-04",
+   "deep": "The headline features are creative, but two changes matter more to working engineers. Eight Control Room cue mixes, up from four, means a band tracking live can each have their own headphone mix without workarounds. And Cubase now officially supports macOS 27, which Pro Tools still does not.\n\nThe stem separator is the same idea that now appears in Pro Tools, Logic and standalone tools: useful for remixes, sampling and fixing a stereo bounce, not a substitute for real multitracks. Licences activated on or after 7 October 2026 get the update free.",
+   "signal": 1,
+   "source": "Production Expert",
+   "take": "Steinberg released Cubase 16 in Pro, Artist and Elements editions. Pro adds six-stem separation (vocals, drums, bass, piano, guitar, other), Spectral AudioWarp, and doubles sends per channel to 16 and Control Room cue sends to 8. MIDI 2.0 and Ableton Link reach all editions. New prices are €599, €299 and €99.99; updates cost €99.99, €79.99 and €29.99, and it officially supports macOS 27, 26 and 15.",
+   "title": "Cubase 16: six-stem separation, Instrument Stacks and day-one macOS 27 support",
+   "url": "https://www.production-expert.com/production-expert-1/steinberg-cubase-16-adds-instrument-stacks-six-stem-separation-and-omnivocal-basic"
+  },
+  {
+   "cat": "software",
+   "date": "2026-11-10",
+   "deep": "ARA 2 lets a plugin see a whole clip on the timeline instead of only the audio streaming through it in real time. That is how Melodyne and similar clip-level editors work inside other DAWs. Until now Live users have had to bounce audio into a standalone editor or another DAW for detailed pitch and timing work, so this removes a real bottleneck.\n\nThe mixing additions matter as much. Native Multiband and Mid-Side Racks used to need Max devices or third-party utilities. The linear-phase option means splitting a signal into bands or into mid and side does not shift phase between them, so the parts recombine cleanly when you only process one of them (see today's lesson). A native clipper also fills a common mastering and drum-bus gap.\n\nThis is a beta: Ableton has not published system requirements, and ARA behaviour with each plugin still has to be tested. Keep paid sessions on Live 12 until the release.",
+   "signal": 1,
+   "source": "Sound On Sound",
+   "take": "Ableton has put Live 13 into public beta, with the full release set for early 2027. It adds ARA 2 plugin support (Melodyne Essential comes with Suite), Multiband and Mid-Side Racks with linear-phase filter options, a Clipper and Transient Shaper in Suite, a step sequencer and Capture Automation. Push 3 gets matching features in the same beta. No Live 13 prices yet; Live 12 is 20% off and buyers get a free upgrade to the same Live 13 edition.",
+   "title": "Ableton Live 13 enters public beta with ARA 2, mid-side racks and a clipper",
+   "todo": "Install the beta on a non-production machine and test your ARA plugins and a copy of a real session before you rely on it.",
+   "url": "https://www.soundonsound.com/news/ableton-live-13-announced"
+  },
+  {
+   "cat": "industry",
+   "date": "2026-11-13",
+   "deep": "Yamaha already owns the Yamaha console and PA lines, Nexo and Steinberg. Disguise is one of the main media-server platforms for touring video and virtual production. Both companies say the aim is joint audio, video, lighting and media products, with roadmap details promised for 2027. No product, protocol or integration plan has been announced.\n\nFor live engineers the open question is openness. Today a show can run a Yamaha or DiGiCo desk next to a Disguise server, linked over Dante, MIDI, OSC or timecode, and neither side cares about the other's brand. TechTimes notes that neither company has said whether future joint features will work with rival gear.\n\nThis is a deal announcement, not a product, so nothing changes on shows now. Watch for bundled show-control features and whether they rely on open standards such as ST 2110, AES67 and OSC.",
+   "signal": 1,
+   "source": "Disguise",
+   "take": "Yamaha Corporation will buy Disguise, the London media-server and visual-production company used on tours by Beyoncé, Taylor Swift and Bad Bunny. Disguise keeps its brand and staff and becomes a separate business line next to Yamaha's audio business. Yamaha has not disclosed the price. TechTimes, citing Kyodo, puts it at about ¥46.1bn (around $290m) and expects the deal to close in December.",
+   "title": "Yamaha agrees to buy Disguise, the tour media-server maker",
+   "todo": "If you spec shows with Disguise video, note which cues and sync links run through open protocols (timecode, OSC, Dante) so a future bundle cannot lock you into one console brand.",
+   "url": "https://www.disguise.one/en/insights/news/yamaha-corporation-acquires-disguise"
+  },
+  {
+   "cat": "industry",
+   "date": "2026-11-16",
+   "deep": "The agreement keeps the AI protections first agreed in 2025. A digital replica or synthetic voice built from an actor's recordings can only be used with separate, express consent, and that use must be paid appropriately. The BFFS, which has more than 4,300 members, says Netflix intends to keep commissioning a comparable volume of German dubbing.\n\nThis is the shape European voice contracts are taking: consent for cloning is given separately from the session booking, and the cloned voice is paid for, not bundled into the original fee. It follows a German voice-actor dispute with Netflix earlier this year.\n\nFor Italian dubbing and ADR studios, and for engineers who record voice talent, it matters in practice. Session paperwork increasingly needs a clear line saying whether recordings may be used to train or build a synthetic voice. If your session paperwork says nothing about it, the studio, not only the actor, may face questions later.",
+   "signal": 1,
+   "source": "BFFS",
+   "take": "The German actors' union BFFS and Netflix have signed a new joint pay agreement for German-language dubbing, in force from 1 January 2027. Follow-on payments for successful productions rise substantially (no figures given). Netflix will also pay employer contributions to the Pensionskasse Rundfunk, which the BFFS says no other streamer does for dubbing.",
+   "title": "Netflix and German dubbing actors agree higher follow-on pay and keep AI voice consent rules",
+   "todo": "Check whether your voice and ADR session paperwork states, in a separate clause, whether recordings may be used to build a synthetic voice, and who must give consent.",
+   "url": "https://www.bffs.de/pressemitteilung-bffs-und-netflix-einigen-sich-in-neuer-vereinbarung-auf-verbesserte-folgeverguetungen-fuer-schauspielerinnen-im-deutschen-synchronbereich/"
+  },
+  {
+   "cat": "live",
+   "date": "2026-11-06",
+   "deep": "The old touring routine for IEMs was to carry several narrowband systems tuned for different regions and swap them as the tour crossed borders. Spectera uses a single wideband channel and manages many links inside it, so the rig and the frequency plan move with the tour more easily. Digital transmission also keeps the stereo image in the ears stable, where analogue FM stereo IEMs trade range and noise against separation.\n\nThe report comes through Sennheiser's artist relations and gives no channel counts or band details, so read it as a user testimonial rather than a test. The open questions for European work are still regulatory: which bands a wideband system can use in each country, and how it coexists with local narrowband users on a shared festival site.\n\nFor anyone planning EU PMSE spectrum for 2027 touring, this is the clearest sign yet that wideband digital IEMs are past the trial stage on big tours.",
+   "signal": 1,
+   "source": "LSi Online",
+   "take": "Ian Beveridge, monitor engineer for Foo Fighters, describes touring with Sennheiser Spectera, the wideband bidirectional digital system that carries IEM mixes and mic audio on the same link. He coordinates through its web interface, maps a venue by walking one bodypack around it, and assigns each pack its own audio link mode so the singer gets the lowest latency. He used it for the band's SNL UK broadcast in London.",
+   "title": "Foo Fighters' monitor engineer tours on Sennheiser Spectera instead of regional narrowband kits",
+   "todo": "If you rent wireless for Italian shows, ask your supplier which Spectera bands are licensed here and how they coordinate it with existing narrowband kit.",
+   "url": "https://www.lsionline.com/news/spectera-eliminates-rf-anxiety-on-the-road-with-foo-fighters/"
+  },
+  {
+   "breakthrough": true,
+   "cat": "hearing",
+   "date": "2026-11-05",
+   "deep": "Electrical cochlear implants have a basic problem: current spreads through the fluid in the cochlea, so neighbouring electrodes excite overlapping groups of nerve fibres. That smearing limits how many frequency channels a user can actually tell apart, which is why speech in noise and musical pitch remain hard for implant users. Light can be focused much more tightly, so each emitter can address a narrower group of neurons.\n\nThis study is the clearest evidence so far that the idea works with multichannel LED arrays. But it is animal work. The light-sensitive protein (ChReef) closes slowly, which may limit how well it follows fast sounds; behavioural hearing was not tested; some treated ears lost nerve cells; and every patient would need gene therapy first. No clinical timeline was given.\n\nFor engineers, the relevance is long term: better implant resolution would change what music and mixes sound like to a growing group of listeners, and it is a reminder that protecting the hair cells you have is still far better than any replacement.",
+   "signal": 1,
+   "source": "idw / University Medical Center Göttingen",
+   "take": "Researchers led by Tobias Moser at University Medical Center Göttingen used gene therapy to make auditory nerve cells in gerbils respond to light, then stimulated them with implants carrying 5 to 10 tiny green LEDs. Up to 10 LEDs produced distinct responses in the auditory midbrain, even when closely spaced, at pulse energies around 150 nJ. Today's electrical implants have 12 to 24 electrodes but usually give no more than about 10 usable channels. The study appeared in EMBO Molecular Medicine.",
+   "title": "Optical cochlear implants produce sharper, more separate channels than electrical ones in gerbils",
+   "url": "https://nachrichten.idw-online.de/2026/11/05/for-better-hearing-restoration-optical-cochlear-implants-generate-more-precise-neural-activation-than-electrical-model"
+  },
+  {
+   "breakthrough": true,
+   "cat": "science",
+   "date": "2026-11-23",
+   "deep": "The standard model, from Békésy's Nobel-winning work, says each frequency peaks at its own place along the basilar membrane: highs near the base, lows near the apex. That 'place code' is why we draw the cochlea as a frequency map, and it underpins how cochlear implants assign frequencies to electrodes.\n\nThis study, building on the same team's 2022 work, suggests the apex, where low frequencies are handled, filters differently. The authors do not claim the place map is wrong; they say low-frequency coding may rely more on timing than on place. It was done in animals, and what the brain does with this signal was not tested.\n\nFor engineers it is a reminder that pitch and bass perception rest on timing as much as on spectrum, which is consistent with why low-end phase and envelope matter so much to how a mix feels.",
+   "signal": 1,
+   "source": "Hearing Health Matters",
+   "take": "Researchers at OHSU, Linköping, Michigan and Washington used optical coherence tomography with new denoising to watch the guinea-pig cochlea vibrate. Low-frequency vibrations appeared at widely separated points along the cochlea almost at the same moment, often in sync, rather than peaking at one place. The paper is in Science Advances; the release reports no sample sizes or frequency figures.",
+   "title": "The cochlea may not sort low frequencies by place alone",
+   "url": "https://hearinghealthmatters.org/hearing-news-watch/2026/inner-ear-sound-processing-study/"
+  },
+  {
+   "breakthrough": true,
+   "cat": "science",
+   "date": "2026-11-13",
+   "deep": "Flat-panel and distributed-mode speakers are not new; some TVs already shake the screen with a few exciters. What is new here is treating the panel as a dense actuator array. The drive for each of the 80 motors comes from a pseudo-inverse calculation, actuators that transmit poorly are dropped, and the hand-off is smoothed as a source moves across the image. The results were published in the Journal of Mechanical Science and Technology and checked with an acoustic camera. The 99.9% zone-selection figure is self-reported.\n\nThe big limit is the frequency range. Below 500 Hz, wavelengths are long enough that panel zones behave predictably. Speech intelligibility and localisation depend mostly on content above that, which this work has not shown. Claims that the modular grid can add up to woofer-like bass are also untested.\n\nFor post and immersive work, the idea is dialogue tied to the image without a centre channel. If it reaches the higher frequencies, it changes what a 'screen channel' means in a home mix.",
+   "signal": 1,
+   "source": "New Atlas",
+   "take": "The Korea Institute of Machinery and Materials built a roughly 100-inch prototype from transparent LED film on an aluminium panel, driven by 80 voice-coil actuators behind it. Software works out each actuator's drive so that only the zone around a sound source vibrates, and AI source separation decides which objects on screen are making sound. The team reports up to 35 dB between active and inactive zones, but localisation was shown only below 500 Hz.",
+   "title": "A 100-inch screen with 80 actuators puts the voice where the speaker is on screen",
+   "url": "https://newatlas.com/electronics/voice-coil-motor-tv"
+  },
+  {
+   "cat": "ai",
+   "date": "2026-11-12",
+   "deep": "Both figures are simply works multiplied by $150,000, the US statutory maximum for wilful infringement. So the headline numbers are a ceiling, not a likely award. What matters is the direction. Each amendment adds more catalogue, and the claims now cover a lyrics model as well as a music generator.\n\nFor a working engineer, the practical exposure is downstream. If generated material ends up in a cue, a jingle or a sound-design layer you deliver, the client's licence terms and indemnities decide who carries the risk if these cases go against the platforms. Most standard AI-tool terms push that risk onto the user. US statutory damages also depend on the work being registered on time, which is one reason the copyright office's new fees (below) matter to rights holders.",
+   "signal": 1,
+   "source": "Digital Music News",
+   "take": "Publisher Reservoir filed amended complaints on 11 November in the two suits it brought on 22 October. Against Suno, the number of works rises from 1,050 to 1,368, which means up to $205.2 million in statutory damages. Against Anthropic, it rises from 853 to 1,143 works and $171.5 million, with claims that lyrics were reproduced word for word. With the DMCA claims added, the total sought tops $445 million.",
+   "title": "Reservoir raises its claims against Suno and Anthropic to more than $445 million",
+   "todo": "Add a line to your delivery notes or contract saying which AI tools, if any, generated material in the deliverable, and get the client's written approval for their use.",
+   "url": "https://www.digitalmusicnews.com/2026/11/12/reservoir-suno-lawsuit-anthropic-amended/"
+  },
+  {
+   "cat": "ai",
+   "date": "2026-11-08",
+   "deep": "The Digital Music News piece collects several cases where detection scores look unstable. One 1980s recording was flagged as AI when tested from a YouTube link but scored as human from a Spotify link; SubmitHub blamed the low-quality YouTube audio. SubmitHub cites a UMG-commissioned test claiming 99.3% accuracy, while a peer-reviewed TISMIR study found a 4.7% false-alarm rate on human music for a different commercial detector.\n\nFor engineers, the point is that these classifiers judge the file, not the session. Codec damage, heavy vocal tuning and some processing chains appear to push scores around, and a false flag can block a playlist pitch or a distributor upload for a client.\n\nNo detector publishes what features it reacts to, so there is no reliable way to 'mix around' them. The useful defence is evidence: keep multitracks, session files and dated project history that show how a record was made.",
+   "signal": 1,
+   "source": "Digital Music News",
+   "take": "SubmitHub's detector rated all 23 tracks on an album by Colored Tears as mostly AI or hybrid; the artist says he used no generative AI, and SubmitHub disputes his reading. Let's Submit scored the same MP3 of one track 61% 'Probably Human' and then 65% 'Probably AI' a week later. SubmitHub does not accept tracks scoring 85% or more.",
+   "title": "AI-music detectors are flagging human recordings, and their scores move with audio quality",
+   "todo": "When a client pitches to submission platforms, send them full-resolution WAVs rather than streamed or transcoded copies, and keep the session archive as proof of human production.",
+   "url": "https://www.digitalmusicnews.com/2026/11/08/ai-detectors-indie-artists-risk/"
+  },
+  {
+   "cat": "post",
+   "date": "2026-11-17",
+   "deep": "Ambisonic capture has mostly meant dedicated tetrahedral mics such as the Sennheiser Ambeo or Rode NT-SF1 feeding a separate multitrack recorder. The MV360 puts the array, converter and B-format output into one phone-sized USB-C device, and Shure's MOTIV apps and Virtual Mic Editor plug-in let you choose the pattern or render format after the fact. Shure has not said how many capsules the array uses or what ambisonic order it captures, so do not assume it matches a dedicated first-order mic for spatial accuracy.\n\nFor field recordists and post mixers the interest is cheap, fast ambience capture: a 7.1.4 bed or a binaural walk-through recorded on a phone, with the option to re-point it in post. The MV360+ matters more for location work because it records on its own, with only control over the phone link, not the audio. Treat both as a sketchbook or B-roll ambience tool until independent tests show noise floor and spatial image.",
+   "signal": 1,
+   "source": "Shure",
+   "take": "Shure's MV360 is a small all-metal USB-C mic with an internal array that records up to 32-bit float/96 kHz. Besides mono patterns, stereo, binaural and an auto-tracking virtual mic, it captures full AmbiX B-format that can be rendered later to mono, stereo, binaural, 5.1 or up to 7.1.4. It costs $349 and is available now; a battery-powered MV360+ that records to microSD is due early 2027 at $449.",
+   "title": "Shure MV360: a $349 USB-C mic that records ambisonics and renders up to 7.1.4",
+   "todo": "Before trusting it for beds, record the same room tone with the MV360 and your usual ambience rig and compare noise floor and image in a 7.1.4 render.",
+   "url": "https://www.shure.com/en-US/newsroom/shure-launches-mv360-and-previews-mv360-plus-spatial-audio-microphones"
+  },
+  {
+   "cat": "plugins",
+   "date": "2026-11-01",
+   "deep": "Free bundles usually mean a few toys and a nag screen. This one is different in two ways. First, the list includes tools people use on real sessions: Virtual Mix Rack as a channel-strip host, a pair of FET and bus-style compressors, an SSL gate and reverb, and Sonible's puffer:fish. Second, the licences sit in Slate's own account system rather than iLok, so a location or edit laptop without a dongle can run them.\n\nThe limits are the usual ones for account-based licensing. The Hub app has to be installed and signed in, and you depend on Slate's servers for activation and future updates. Nothing here replaces a paid restoration or loudness suite; it is a mixing and colour kit.\n\nFor a freelancer moving between rooms, the useful angle is consistency: a free set you can install on every machine you touch, including a client's Pro Tools rig, so a session opens with the same inserts everywhere.",
+   "free": true,
+   "signal": 1,
+   "source": "Production Expert",
+   "take": "Slate's Complete Access Free Collection bundles ten Slate plugins (including Virtual Mix Rack, Revival, Fresh Air, FG-Red, FG-Bomber and Air & Earth EQ), SSL's X-Orcism II and GateVerb, Harrison's 3D Delay, Tape Saturator and Dyno Mite, and Sonible's puffer:fish. All run as VST3, AU and AAX. You need a free Complete Access account and the Hub app; no iLok or PACE account is required, and Slate says the licences are permanent.",
+   "title": "Slate Digital gives away 16 plugins from four brands, with AAX and no iLok",
+   "todo": "Install it on your travel laptop and check that sessions using these plugins open cleanly in Pro Tools before relying on it with a client.",
+   "url": "https://www.production-expert.com/production-expert-1/slate-digital-release-complete-access-free-collection-16-free-plugins-from-4-brands"
+  },
+  {
+   "cat": "industry",
+   "date": "2026-11-27",
+   "deep": "Most AI-music litigation so far has targeted model makers such as Suno and Udio. This case goes after a downstream business that sells generated music into the public-performance market, which is exactly where collecting societies earn. Selling music as 'royalty-free' to venues takes it out of the blanket licences that pay composers.\n\nThe legal question is whether that claim holds when the music was made by a model trained on members' works. A summary-proceedings ruling in The Hague would not settle the training question, but it could decide whether such a supplier may keep trading while the issue is fought.\n\nFor anyone in Italy, the parallel is direct: SIAE licenses the same shops, gyms and hotels. If the Dutch case succeeds, expect other European societies to test the same route against AI library suppliers.",
+   "signal": 1,
+   "source": "Digital Music News",
+   "take": "The Dutch collecting society BumaStemra is suing YourNeuroTune, which sells background music to gyms and shops as royalty-free and is alleged to generate it with Suno. BumaStemra gave the company a 24-hour ultimatum, then confirmed the suit. Summary proceedings are set for 19 February in The Hague, with IP lawyer Dirk Visser leading the case. No damages figure has been reported.",
+   "title": "BumaStemra sues a seller of 'royalty-free' AI background music",
+   "todo": "If you supply music or sound design to retail or hospitality clients, check whether any AI-generated 'royalty-free' tracks in their playlists came with a real licence.",
+   "url": "https://www.digitalmusicnews.com/2026/11/27/bumastemra-yourneurotune-lawsuit/"
+  },
+  {
+   "cat": "industry",
+   "date": "2026-11-30",
+   "deep": "The report says Willich staff had been setting up a works council, and that Behringer had earlier threatened to close the branch over it. MusicRadar places the move alongside earlier Music Tribe closures, including TC Electronic and TC Helicon in Aarhus and Lab.gruppen's Swedish factory, and quotes Uli Behringer writing on LinkedIn that the company of the future may have no employees.\n\nNothing is confirmed about what happens to X32 and Wing development, firmware or support. These desks sit in a huge share of clubs, theatres, churches, rental stock and small broadcast rooms, so the question is practical, not gossip.\n\nIf you run or spec Wing or X32 systems, the useful response is boring: archive current firmware, editors and show files, note which version each desk runs, and keep an eye on official release notes over the next months rather than forum rumours.",
+   "signal": 1,
+   "source": "MusicRadar",
+   "take": "German site Amazona reports that Behringer has closed its Willich development office, open for 37 years, and laid off most of the staff there. The team worked on mixing consoles including the X32 and Wing, personal monitoring and digital stageboxes. MusicRadar, which relayed the report, says it has asked Behringer for comment; no reply is reported.",
+   "title": "Behringer reportedly shuts its German development centre in Willich",
+   "todo": "Archive the current X32/Wing firmware, editor software and your show files somewhere you control, with version numbers noted.",
+   "url": "https://www.musicradar.com/music-tech/behringer-reportedly-shuts-down-its-german-development-centre-lays-off-employees"
+  }
+ ],
+ "key": "2026-11",
+ "label": "November 2026",
+ "lead": "November was the month stem separation became a standard DAW feature, in Pro Tools, Cubase and Logic, and post tools started splitting finished mixes straight from picture. The legal pressure on AI music sharpened: more suits against Suno, collecting societies going to court, Tidal removing fully AI tracks, and EU marking rules for older generative tools from 2 December. Hardware research delivered converters that fold peaks instead of clipping, rare-earth-free speaker magnets heading for mass production, and fully implanted cochlear implants with a year of data. The month ended with reminders that tools disappear, from Spitfire LABS to the Audient ASP800, and that ears do too.",
+ "period": "month",
+ "radar": [
+  {
+   "date": "2026-12-02",
+   "note": "Machine-readable marking of synthetic audio becomes mandatory for systems placed on the market before August 2026.",
+   "title": "EU AI Act marking for older generative tools"
+  },
+  {
+   "date": "2026-12-09",
+   "note": "Fully AI-generated tracks are removed from the service from this date.",
+   "title": "Tidal deletes fully AI-generated music"
+  },
+  {
+   "date": "2027-01-01",
+   "note": "Plan upgrades or freeze systems before new OS updates arrive.",
+   "title": "Nuendo 13 and SpectraLayers 11 lose full support"
+  },
+  {
+   "date": "2027-02-02",
+   "note": "2–5 February, with 21 audio demo rooms in Hall 8.0.",
+   "title": "ISE 2027, Barcelona",
+   "url": "https://audioxpress.com/news/ise-2027-expands-in-barcelona-as-audio-and-systems-integration-markets-converge"
+  }
+ ],
+ "range": "1–30 Nov 2026"
+}

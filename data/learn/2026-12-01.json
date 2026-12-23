@@ -1,0 +1,166 @@
+{
+ "generated": "2026-12-01T07:20:00+01:00",
+ "key": "2026-12-01",
+ "label": "Tue 1 Dec 2026",
+ "lesson": {
+  "body": "A line array is a vertical column of closely spaced sources driven so that their wavefronts join into one. Close to a long array, the combined wavefront spreads mainly in one dimension, like a cylinder, so the area it covers grows with distance rather than distance squared. In that region level falls by about 3 dB per doubling of distance instead of the 6 dB of a point source. Far enough away, every array looks like a point source again and returns to 6 dB per doubling. One common estimate of where that happens is d ≈ L²f / (2c), with L the array length and c about 343 m/s. For a 4 m array that is about 23 m at 1 kHz but only about 3 m at 125 Hz, so the 'near field' is different at every frequency.\n\nCoupling only works if the sources are close enough. Discrete sources sum cleanly only when their spacing is less than about half a wavelength; beyond that, interference throws extra lobes of energy in unwanted directions. At 4 kHz half a wavelength is about 4.3 cm, which no row of cone drivers can achieve, so the high-frequency section of each box uses a waveguide that produces a flat, in-phase wavefront across the cabinet face. Heil's criteria for a working line source require those flat radiating areas to fill at least about 80% of the array height. At the other end of the band, an array can only control the vertical pattern of frequencies whose wavelength is comparable to or shorter than its length: 100 Hz has a wavelength of 3.43 m, so a short hang barely steers it.\n\nReal arrays are curved. The top boxes use small splay angles, so their energy stacks into a narrow beam aimed at the far seats, while larger angles at the bottom spread energy over the near seats. The resulting J or spiral shape trades the textbook 3 dB per doubling for an even level from front to back. Because the balance between highs and lows still changes with distance, and air absorbs high frequencies over long throws, modern systems add frequency-dependent processing per box or per group.\n\nIn practice you design arrays in prediction software (Soundvision, ArrayCalc, MAPP, DISPLAY), then check them with transfer-function measurements at several distances. Vertical control is also how outdoor shows keep energy off roofs and neighbouring buildings, but it does little below a few hundred hertz, so low-frequency noise has to be handled with sub arrays and cardioid designs.",
+  "inPractice": "On your next array show, measure level and a transfer function at the front, middle and back of the audience with the same pink-noise drive. Compare the level change against 3 and 6 dB per doubling, and note where the low end falls away faster than the top.",
+  "keyPoints": [
+   "Near field of a long line source: about 3 dB loss per doubling of distance; far field: 6 dB, like a point source.",
+   "Transition distance grows with array length squared and with frequency: d ≈ L²f / (2c) is one common estimate.",
+   "Sources couple cleanly only when spaced below about half a wavelength; HF waveguides make a flat wavefront to get around this.",
+   "Vertical pattern control needs an array at least comparable in length to the wavelength; 100 Hz is 3.43 m long.",
+   "J or spiral curvature aims tightly splayed top boxes at the far seats to even out level front to back.",
+   "Vertical control helps with off-site noise above a few hundred hertz, not with the subs."
+  ],
+  "level": "deeper",
+  "mistake": "It is often said that line arrays lose only 3 dB per doubling of distance everywhere. That holds only in the near field and only at frequencies where the array is long relative to wavelength; curved real arrays and all arrays at low frequencies behave closer to the 6 dB point-source rule.",
+  "sayIt": "A line array works like a long tube of sound that loses level more slowly than a single speaker, so we can aim it to keep the back rows almost as loud as the front without blasting the front.",
+  "summary": "A line array is a column of closely spaced sources whose wavefronts merge into one, giving cylindrical spreading of about 3 dB loss per doubling of distance in its near field and normal 6 dB spherical loss beyond it. How far the near field reaches depends on array length and frequency, and coherent coupling needs source spacing below about half a wavelength.",
+  "terms": [
+   {
+    "def": "Spreading of a wavefront in one dimension from a line source, giving about 3 dB loss per doubling of distance.",
+    "term": "Cylindrical spreading"
+   },
+   {
+    "def": "The distance beyond which a line array behaves like a point source; it rises with array length and frequency.",
+    "term": "Transition distance"
+   },
+   {
+    "def": "Unwanted extra beams of energy caused when sources in an array are spaced more than about half a wavelength apart.",
+    "term": "Grating lobes"
+   },
+   {
+    "def": "The angle between adjacent boxes in an array; small at the top for long throw, larger at the bottom for near coverage.",
+    "term": "Splay angle"
+   },
+   {
+    "def": "Heil and Urban's conditions for a working line source, including flat radiating areas covering at least about 80% of the array height.",
+    "term": "WST criteria"
+   }
+  ],
+  "title": "Line arrays: coupling, near field and why they curve",
+  "topic": "Live sound"
+ },
+ "quiz": {
+  "questions": [
+   {
+    "answer": 2,
+    "explain": "4² × 2000 / (2 × 343) = 32,000 / 686 ≈ 47 m. The trap is forgetting that the distance scales with frequency: the same array reaches only about 23 m at 1 kHz.",
+    "level": "advanced",
+    "options": [
+     "About 5 m",
+     "About 23 m",
+     "About 47 m",
+     "About 93 m"
+    ],
+    "q": "Using the estimate d ≈ L²f / (2c) with c = 343 m/s, roughly where does a 4 m line array stop behaving like a line source at 2 kHz?",
+    "topic": "Live sound"
+   },
+   {
+    "answer": 1,
+    "explain": "The wavelength at 4 kHz is 343 / 4000 ≈ 8.6 cm, so half of it is about 4.3 cm. No row of cone drivers can be that close, which is why line-array boxes use waveguides for the high frequencies.",
+    "level": "advanced",
+    "options": [
+     "About 2.1 cm",
+     "About 4.3 cm",
+     "About 8.6 cm",
+     "About 17 cm"
+    ],
+    "q": "For point-like sources to couple without strong side lobes, their spacing should be under about half a wavelength. What is that limit at 4 kHz (c = 343 m/s)?",
+    "topic": "Live sound"
+   },
+   {
+    "answer": 3,
+    "explain": "17.15 cm at 343 m/s is a 0.5 ms delay. The first notch is at 1 / (2 × delay) = 1 / 0.001 s = 1 kHz. Using 1 / delay gives 2 kHz, which is where the first peak above zero sits, not the first notch.",
+    "level": "advanced",
+    "options": [
+     "500 Hz",
+     "2 kHz",
+     "4 kHz",
+     "1 kHz"
+    ],
+    "q": "Two mics pick up a source at equal level, one 17.15 cm farther away than the other (c = 343 m/s). When summed, where is the first comb-filter notch?",
+    "topic": "Phase & polarity"
+   },
+   {
+    "answer": 0,
+    "explain": "Cylindrical spreading increases the covered area in proportion to distance, giving about 3 dB per doubling. The 6 dB figure belongs to a point source or to the array's far field.",
+    "level": "intermediate",
+    "options": [
+     "3 dB",
+     "6 dB",
+     "1.5 dB",
+     "12 dB"
+    ],
+    "q": "In the near field of a long line array, at frequencies where the array is long compared with the wavelength, about how much does level fall per doubling of distance?",
+    "topic": "Live sound"
+   },
+   {
+    "answer": 2,
+    "explain": "Uncorrelated sources add in power: 10·log10(2) ≈ 3 dB, so 93 dB SPL. 6 dB applies only to identical, in-phase (coherent) signals, and decibels never add arithmetically.",
+    "level": "intermediate",
+    "options": [
+     "90 dB SPL",
+     "96 dB SPL",
+     "93 dB SPL",
+     "180 dB SPL"
+    ],
+    "q": "Two uncorrelated noise sources each produce 90 dB SPL at your position. What is the combined level?",
+    "topic": "Acoustics"
+   },
+   {
+    "answer": 0,
+    "explain": "Anything above Nyquist (48 kHz) folds back: 96 − 60 = 36 kHz. That alias is above hearing here, but it can still produce audible products in later non-linear processing.",
+    "level": "intermediate",
+    "options": [
+     "36 kHz",
+     "48 kHz",
+     "60 kHz",
+     "24 kHz"
+    ],
+    "q": "A system samples at 96 kHz with no anti-aliasing filter, and a 60 kHz component reaches the converter. At what frequency does it appear?",
+    "topic": "Digital audio"
+   },
+   {
+    "answer": 1,
+    "explain": "Tight angles at the top concentrate energy toward the back of the audience, while wider angles at the bottom spread energy over the near seats. Horizontal coverage is set by the box's horizontal pattern, not by vertical splay.",
+    "level": "basic",
+    "options": [
+     "To widen the horizontal coverage",
+     "To stack energy into a narrow beam for the far seats",
+     "To lower the crossover frequency",
+     "To stop the subs coupling with the array"
+    ],
+    "q": "In a J-shaped line array, why do the top boxes use small splay angles?",
+    "topic": "Live sound"
+   },
+   {
+    "answer": 3,
+    "explain": "4 m to 16 m is two doublings of distance, and each doubling costs 6 dB under the inverse square law, so 12 dB in total.",
+    "level": "basic",
+    "options": [
+     "6 dB",
+     "18 dB",
+     "24 dB",
+     "12 dB"
+    ],
+    "q": "In a free field, how much does the level from a small point source drop when you move from 4 m to 16 m away?",
+    "topic": "Acoustics"
+   },
+   {
+    "answer": 2,
+    "explain": "Wavelength = c / f = 343 / 1000 ≈ 0.34 m. Knowing that 1 kHz is about 34 cm makes it quick to judge spacing, delay and acoustic treatment by eye.",
+    "level": "basic",
+    "options": [
+     "3.4 m",
+     "3.4 cm",
+     "34 cm",
+     "1 m"
+    ],
+    "q": "Roughly how long is the wavelength of a 1 kHz tone in air (c = 343 m/s)?",
+    "topic": "Acoustics"
+   }
+  ]
+ }
+}

@@ -1,166 +1,169 @@
 {
+ "generated": "2026-11-13T07:20:00+01:00",
  "key": "2026-11-13",
  "label": "Fri 13 Nov 2026",
- "generated": "2026-11-13T14:10:47+01:00",
- "auto": true,
  "lesson": {
-  "title": "Proximity effect and off-axis colour",
-  "topic": "Microphones",
-  "level": "deeper",
-  "summary": "Proximity effect is the rise in bass response of a pressure-gradient (directional) mic when the source is close. Off-axis response is how a mic's frequency response changes away from its main axis. Both decide how close sources and spill sound, not just how loud they are.",
-  "body": "A pressure-gradient mic responds to the difference in pressure between the front and back of its diaphragm. Far from a source, that difference grows with frequency, and the mic's design corrects for it. Close to a small source, the sound waves are curved and the level falls quickly with distance. That adds an extra part to the pressure difference that does not depend on frequency. At low frequencies, this near-field part dominates, so the bass rises. A pure pressure mic (an omni) has no proximity effect.\n\nFor an ideal point source and a figure-8 mic, the bass rise compared with the far field is √(1 + 1/(kr)²), where k = 2πf/c and r is the distance. It reaches +3 dB where kr = 1, that is f = c/(2πr). At 10 cm that is about 546 Hz. A cardioid is half pressure and half gradient, so its rise is √(1 + 1/(2kr)²). It reaches +3 dB at half that frequency, about 273 Hz at 10 cm, and is about 6 dB less than a figure-8's at very low frequencies. Well below that frequency, each halving of distance adds about 6 dB of bass relative to the mids. That is on top of the general level rise.\n\nOff-axis response is a separate effect. An ideal cardioid is 6 dB down at 90° and has its null at 180°. Real mics drift from the ideal at the extremes of the spectrum. At high frequencies, the diaphragm and body become large compared with the wavelength. A 25 mm diaphragm equals one wavelength at about 13.7 kHz, so sound from the side partly cancels across its surface and the mic becomes more directional. Off-axis sound becomes duller and often uneven. Shotgun mics are very directional at high frequencies but much less so in the bass, and their off-axis sound is clearly coloured.\n\nThis shapes daily work. A singer who 'works the mic' uses proximity effect as an EQ. A presenter who leans in sounds boomy. On a boom, keep the distance and angle consistent, because the tone of the dialogue changes with both. Lavaliers are usually omnis, partly to avoid proximity effect so close to the mouth. Spill from cymbals into a tom mic, or from the band into a vocal mic, arrives off-axis, so the tone of that spill matters as much as its level. A bass-cut switch on the mic or preamp counters proximity effect at short distances.",
+  "body": "The standard Lo/Ro (left-only/right-only) downmix is Lo = L + 0.707·C + 0.707·Ls and Ro = R + 0.707·C + 0.707·Rs. A factor of 0.707 is −3 dB. The centre goes into both sides at −3 dB, so when the two sides play together a phantom centre comes out at roughly the right level. The LFE channel is normally discarded, which is why anything the story needs, such as an explosion's body, must also live in the main channels. Lt/Rt (left-total/right-total) is the older matrix version. It mixes the surrounds in with opposite polarity and a phase shift so a Pro Logic decoder can pull them back out, but part of the surround content cancels when Lt and Rt are summed to mono.\n\nThe arithmetic explains most fold-down problems. Coherent signals (the same waveform) add in amplitude: two equal copies give +6 dB. Uncorrelated signals add in power: +3 dB. A sound panned between L and C, or a reverb spread identically across fronts and surrounds, can therefore build up in Lo/Ro and push the peaks over full scale. In the other direction, a wide surround ambience can sound smaller in stereo, and dialogue in the centre can be masked by music folded in from the surrounds.\n\nDolby Atmos adds another layer. A mix is a bed (channel-based, up to 7.1.2, and the only place the LFE can go) plus objects (mono or stereo sounds with position metadata). The renderer allows up to 128 input channels in total. At playback the renderer places everything onto the speakers that are actually present, from 9.1.6 down to 5.1, stereo or binaural. The mixer controls these re-renders with trim and downmix metadata, and with per-object binaural settings, stored in the master file.\n\nIn practice: monitor every format you deliver, not only the largest. Check the stereo and 5.1 re-renders for clipping, dialogue level and loudness, because loudness measured on the downmix can differ from the full mix. Keep low end that matters out of the LFE-only path, and use the trims rather than rebalancing the main mix for one format.",
+  "inPractice": "On your next 5.1 or Atmos job, insert a fold-down on the monitor path and play the busiest scene in stereo and mono. Note the peak, the integrated loudness and whether the dialogue still reads clearly, then fix it with trims or by tidying the mix rather than limiting the downmix.",
   "keyPoints": [
-   "Only pressure-gradient (directional) mics show proximity effect.",
-   "Figure-8: +3 dB at f = c/(2πr); about 546 Hz at 10 cm.",
-   "Cardioid: +3 dB at half that frequency; about 6 dB less bass rise than a figure-8.",
-   "Well below the corner, halving the distance adds about 6 dB of bass.",
-   "Ideal cardioid: −6 dB at 90°, null at 180°.",
-   "Off-axis sound usually gets duller as frequency rises."
+   "Lo/Ro: Lo = L + 0.707C + 0.707Ls; Ro = R + 0.707C + 0.707Rs.",
+   "0.707 = −3 dB. The LFE is normally dropped in a stereo downmix.",
+   "Coherent signals add +6 dB; uncorrelated signals add +3 dB.",
+   "Lt/Rt is a matrix-encoded downmix; its surround content partly cancels in mono.",
+   "Atmos = bed (up to 7.1.2, holds the LFE) + objects, up to 128 inputs.",
+   "Check every delivered fold-down for peaks, dialogue clarity and loudness."
   ],
-  "sayIt": "The closer you get to this mic, the more bass it gives you, so keep a steady distance and your voice will stay the same.",
-  "inPractice": "Record a talker at 5, 10, 20 and 40 cm on a cardioid, then match the levels and compare the low end. Repeat with a figure-8 ribbon and an omni, and note which mic changes most.",
-  "mistake": "Some people think proximity effect is just the mic getting louder when you get closer. It is a change in tonal balance: the bass rises more than the mids, and only on directional mics.",
+  "level": "deeper",
+  "mistake": "Many people assume the LFE channel is part of the stereo version. In a standard downmix it is usually thrown away, so bass that exists only in the LFE disappears for most viewers.",
+  "sayIt": "The stereo version is generated from the surround mix by a fixed recipe, so I check it separately to make sure nothing gets lost, buried or distorted when it's folded down.",
+  "summary": "A downmix turns a mix with more channels into one with fewer by adding channels together with fixed gain coefficients. The standard 5.1-to-stereo fold-down (ITU-R BS.775) adds the centre and each surround into the matching front channel at −3 dB and normally drops the LFE. Because coherent signals add in amplitude, a downmix can be louder, more cluttered or clipped compared with the original.",
   "terms": [
    {
-    "term": "Proximity effect",
-    "def": "The rise in bass response of a pressure-gradient mic when the source is close."
+    "def": "A stereo downmix that adds centre and surrounds into left and right at fixed gains, with no matrix encoding.",
+    "term": "Lo/Ro"
    },
    {
-    "term": "Pressure-gradient mic",
-    "def": "A mic that responds to the pressure difference between the two sides of its diaphragm. Figure-8s are pure gradient; cardioids are partly gradient."
+    "def": "A matrix-encoded stereo downmix that carries surround information a decoder can extract.",
+    "term": "Lt/Rt"
    },
    {
-    "term": "Near field",
-    "def": "The region close to a source where the waves are strongly curved and level falls quickly with distance."
+    "def": "The channel-based part of an Atmos mix, up to 7.1.2, including the LFE.",
+    "term": "Bed"
    },
    {
-    "term": "Off-axis colouration",
-    "def": "The change in a mic's frequency response for sound arriving away from its main axis."
+    "def": "A sound with position metadata that the renderer places onto whatever speakers are present.",
+    "term": "Object"
    },
    {
-    "term": "Bass-cut switch",
-    "def": "A built-in high-pass filter used to counter proximity effect and low-frequency rumble."
+    "def": "A version of an Atmos mix produced by the renderer for a specific speaker layout, such as 5.1 or stereo.",
+    "term": "Re-render"
+   },
+   {
+    "def": "Renderer metadata that adjusts the level of groups of channels in a particular downmix.",
+    "term": "Trim"
    }
-  ]
+  ],
+  "title": "Downmixing: how 5.1 and Atmos fold to stereo",
+  "topic": "Film and post"
  },
  "quiz": {
   "questions": [
    {
-    "level": "advanced",
-    "topic": "Microphones",
-    "q": "A mic has a 25 mm diaphragm. Taking c = 343 m/s, at roughly what frequency does one wavelength equal the diaphragm's diameter?",
-    "options": [
-     "About 1.4 kHz",
-     "About 13.7 kHz",
-     "About 6.9 kHz",
-     "About 27 kHz"
-    ],
-    "answer": 1,
-    "explain": "λ = c/f, so f = 343 / 0.025 ≈ 13.7 kHz. Around and above this, sound from the side partly cancels across the diaphragm and the mic becomes more directional. 27 kHz would be for a 12.7 mm diaphragm."
-   },
-   {
-    "level": "advanced",
-    "topic": "Microphones",
-    "q": "A figure-8 ribbon is 10 cm from a small source. Using f = c/(2πr) with c = 343 m/s, at roughly what frequency has the proximity effect raised the response by 3 dB?",
-    "options": [
-     "About 273 Hz",
-     "About 55 Hz",
-     "About 546 Hz",
-     "About 3.4 kHz"
-    ],
     "answer": 2,
-    "explain": "f = 343 / (2π × 0.1) ≈ 546 Hz. Below that, the bass keeps rising. 273 Hz would be the +3 dB point for a cardioid at the same distance."
+    "explain": "Each side gets the dialogue at −23 dBFS. Lo and Ro carry identical, coherent copies, so summing them adds +6 dB, giving −17 dBFS, 3 dB above the original centre. The trap is adding them in power (+3 dB), which only applies to uncorrelated signals.",
+    "level": "advanced",
+    "options": [
+     "−23 dBFS",
+     "−20 dBFS",
+     "−17 dBFS",
+     "−14 dBFS"
+    ],
+    "q": "A 5.1 mix has dialogue only in the centre channel, at −20 dBFS. It is folded down to Lo/Ro with the centre at −3 dB in each side, and then Lo and Ro are summed to mono at unity gain. What level is the dialogue in the mono sum?",
+    "topic": "Post workflow"
    },
    {
+    "answer": 0,
+    "explain": "In linear terms, −6 dBFS is 0.5, and 0.5 + 0.707 × 0.5 ≈ 0.85, which is about −1.4 dBFS. In-phase signals add in amplitude, so a fold-down can come close to full scale or clip even when no source channel is near it.",
     "level": "advanced",
-    "topic": "Digital audio",
-    "q": "Using SNR = −20·log10(2π·f·tj), what is the best signal-to-noise ratio for a full-scale 20 kHz sine sampled with 1 ns RMS jitter?",
     "options": [
-     "About 104 dB",
-     "About 60 dB",
-     "About 96 dB",
-     "About 78 dB"
+     "About −1.4 dBFS",
+     "−6 dBFS",
+     "About −3 dBFS",
+     "About +0.6 dBFS"
     ],
+    "q": "A 5.1 mix has a sine wave peaking at −6 dBFS in L and an identical, in-phase copy at −6 dBFS in C. Using Lo = L + 0.707·C + 0.707·Ls, where does the peak land in Lo?",
+    "topic": "Post workflow"
+   },
+   {
+    "answer": 1,
+    "explain": "Each bit adds about 6.02 dB, so 18 ÷ 6.02 ≈ 3 bits, which is about eight times the amplitude range (20·log10(8) ≈ 18 dB). Don't confuse the 6 dB per bit with one decibel per bit.",
+    "level": "advanced",
+    "options": [
+     "1 bit",
+     "3 bits",
+     "6 bits",
+     "18 bits"
+    ],
+    "q": "A new converter design claims 18 dB more dynamic range than a standard converter of the same bit depth. In linear PCM terms, that is roughly the same as adding how many bits?",
+    "topic": "Digital audio"
+   },
+   {
     "answer": 3,
-    "explain": "2π × 20 000 × 1×10⁻⁹ ≈ 1.26×10⁻⁴, and −20·log10 of that is about 78 dB. The 104 dB figure is the result at 1 kHz: the effect of jitter grows with frequency."
+    "explain": "The standard fold-down omits the LFE. Low-frequency content that matters to the story must also be in the main channels, or it disappears for stereo listeners.",
+    "level": "intermediate",
+    "options": [
+     "It is added to both sides at −3 dB",
+     "It is added to both sides at 0 dB",
+     "It goes to the left channel only",
+     "It is normally discarded"
+    ],
+    "q": "In a standard ITU-R BS.775 Lo/Ro downmix from 5.1 to stereo, what happens to the LFE channel?",
+    "topic": "Post workflow"
    },
    {
-    "level": "intermediate",
-    "topic": "Microphones",
-    "q": "Ideally, how far below its on-axis level is a cardioid at 90° off-axis?",
-    "options": [
-     "3 dB",
-     "10 dB",
-     "6 dB",
-     "20 dB"
-    ],
     "answer": 2,
-    "explain": "An ideal cardioid follows 0.5 + 0.5·cos θ. At 90°, cos θ = 0, so the response is 0.5, which is −6 dB."
+    "explain": "A bed is fixed to channels (up to 7.1.2) and is the only place for LFE. An object is mono or stereo audio plus position metadata that the renderer maps onto the actual speaker layout at playback.",
+    "level": "intermediate",
+    "options": [
+     "An object always carries the LFE",
+     "An object must be stereo",
+     "An object carries position metadata and is placed by the renderer onto whatever speakers are present",
+     "An object can only be routed to the height speakers"
+    ],
+    "q": "In a Dolby Atmos mix, what distinguishes an object from a bed channel?",
+    "topic": "Post workflow"
    },
    {
-    "level": "intermediate",
-    "topic": "Acoustics",
-    "q": "What is the main difference between a diffuser and an absorber?",
-    "options": [
-     "A diffuser removes energy; an absorber spreads it",
-     "A diffuser scatters reflections in many directions; an absorber turns energy into heat",
-     "Diffusers only work below 100 Hz",
-     "They are the same thing with different names"
-    ],
     "answer": 1,
-    "explain": "Diffusers keep the energy in the room but break up strong reflections. Absorbers reduce the reflected energy."
-   },
-   {
+    "explain": "The filter only affects what the detector hears, not the audio path. Kick and bass no longer trigger most of the gain reduction, so the whole mix stops ducking on every low note.",
     "level": "intermediate",
-    "topic": "Immersive",
-    "q": "A sound designer wants a sub-heavy explosion to feed the LFE channel in an Atmos mix. Where must that LFE content go?",
     "options": [
-     "Into an object with its size set to maximum",
-     "Into an object placed at floor height",
-     "Into the LFE channel of a bed",
-     "Into the binaural render with mode set to Far"
+     "To remove bass from the audio output",
+     "To stop low-frequency energy driving the gain reduction, which reduces pumping",
+     "To make the attack faster",
+     "To add harmonic distortion to the low end"
     ],
+    "q": "Why does a bus compressor offer a sidechain high-pass filter, for example at 120 Hz?",
+    "topic": "Compression"
+   },
+   {
+    "answer": 3,
+    "explain": "The first number counts the listener-level speakers, the second the LFE channel and the third the overhead speakers. So 7.1.4 is seven ear-level speakers, one LFE and four overheads.",
+    "level": "basic",
+    "options": [
+     "Subwoofers",
+     "Rear surround speakers",
+     "Front speakers",
+     "Overhead (height) speakers"
+    ],
+    "q": "In a 7.1.4 speaker layout, what does the '4' count?",
+    "topic": "Post workflow"
+   },
+   {
+    "answer": 1,
+    "explain": "A-weighting cuts low frequencies heavily and the extreme highs slightly, roughly following the ear's sensitivity at moderate levels. It ignores how a sound changes over time and its spectral detail, so two sounds at the same dB(A) can be judged very differently.",
+    "level": "basic",
+    "options": [
+     "It boosts the bass to match how loud it feels",
+     "It reduces low and very high frequencies, roughly following the ear's sensitivity at moderate levels",
+     "It measures only peaks",
+     "It adds a 3 dB safety margin"
+    ],
+    "q": "What does A-weighting (as in dB(A)) do to a measurement?",
+    "topic": "Acoustics"
+   },
+   {
     "answer": 2,
-    "explain": "Only beds have an LFE channel. Objects have no LFE send, though bass management may still route their low end to subwoofers in playback."
-   },
-   {
+    "explain": "A burst of noise circulates through a delay line whose length sets the pitch, and a low-pass filter in the feedback loop makes the high frequencies decay first, the way a real string's do.",
     "level": "basic",
-    "topic": "Microphones",
-    "q": "On a typical large-diaphragm mic, how does sound arriving from the side usually compare with on-axis sound?",
     "options": [
-     "It is duller, with less high-frequency content",
-     "It is brighter, with more high-frequency content",
-     "It has more low-frequency content but identical highs",
-     "It is identical apart from level"
+     "A brass instrument's reed",
+     "Speech formants",
+     "A plucked string, using a short delay line with filtered feedback",
+     "Tape saturation"
     ],
-    "answer": 0,
-    "explain": "At high frequencies the diaphragm and body are large compared with the wavelength, so off-axis highs partly cancel. Off-axis sound is usually duller and less even."
-   },
-   {
-    "level": "basic",
-    "topic": "Immersive",
-    "q": "How many channels does a 7.1.2 bed contain?",
-    "options": [
-     "10",
-     "9",
-     "8",
-     "12"
-    ],
-    "answer": 0,
-    "explain": "Seven main channels, one LFE and two overhead channels: 7 + 1 + 2 = 10."
-   },
-   {
-    "level": "basic",
-    "topic": "Balanced lines",
-    "q": "How many signal conductors does a balanced audio line use, not counting the shield?",
-    "options": [
-     "One",
-     "Three",
-     "Two",
-     "Four"
-    ],
-    "answer": 2,
-    "explain": "A balanced line has hot and cold conductors plus a shield. Star-quad cable uses four wires, but they are paired into two conductors."
+    "q": "What does Karplus-Strong synthesis model?",
+    "topic": "Synthesis"
    }
   ]
  }

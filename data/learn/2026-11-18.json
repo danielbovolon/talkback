@@ -1,165 +1,165 @@
 {
+ "generated": "2026-11-18T07:30:00+01:00",
  "key": "2026-11-18",
  "label": "Wed 18 Nov 2026",
- "generated": "2026-11-18T15:08:24+01:00",
- "auto": true,
  "lesson": {
-  "title": "RF coordination and intermodulation",
-  "topic": "Live sound",
-  "level": "core",
-  "summary": "When two or more radio transmitters operate near each other, non-linear circuits mix their signals and create new frequencies called intermodulation products. Frequency coordination chooses channels so these products do not land on any frequency in use.",
-  "body": "Intermodulation happens in any non-linear stage: transmitter output stages, receiver front ends and amplifiers. Two carriers f1 and f2 produce sums and differences of their multiples. The ones that matter most are the third-order products, 2f1 − f2 and 2f2 − f1. They fall close to the original carriers, inside the same band, so a receiver cannot filter them out. With three or more transmitters you also get three-transmitter products such as f1 + f2 − f3. Fifth-order products, such as 3f1 − 2f2, are weaker but can still matter in a crowded plan.\n\nThe arithmetic is simple. If f1 = 550.000 MHz and f2 = 550.400 MHz, the third-order products sit at 549.600 and 550.800 MHz. That is one spacing below and one spacing above the pair. This leads to an important rule: equally spaced channels clash. With 600.0, 600.5 and 601.0 MHz, 2 × 600.5 − 600.0 = 601.0 MHz, which lands right on the third carrier. The number of products grows fast. N transmitters give N(N − 1) two-transmitter third-order products, so 4 transmitters give 12 and 10 transmitters give 90.\n\nThird-order products also rise faster than the signals that create them. In the ideal model, a 1 dB increase in both carriers raises the third-order products by 3 dB. That is why transmitter power, distance between transmitters and gain staging matter. Bodypacks touching each other in a rack or on a costume rail produce strong products. In-ear monitor transmitters are high-power and run continuously, so they are a classic source. Combine them through a proper combiner and keep their antennas apart from receive antennas.\n\nIn practice, use coordination software or the manufacturer's tools, which calculate the products and check them against your channels and a scan of the venue. In the EU, the UHF TV band now ends at 694 MHz after the 700 MHz band was reassigned to mobile services, so available space is tighter. Licensing and allowed frequencies are set nationally, so check the rules where you work. Always scan the venue first, then coordinate, then do a walk test with every transmitter on.",
+  "body": "A sample rate is a promise that samples are taken or played back at exact intervals: every 20.83 µs at 48 kHz. Each converter has a crystal oscillator to keep that time, but no two crystals agree exactly. If two devices run on their own clocks and pass audio, one will slowly produce samples faster than the other consumes them. The receiving buffer eventually overflows or runs dry, and you hear a click or dropout every few seconds or minutes. The fix is synchronisation: choose one master and make every other device derive its timing from it, either from a dedicated word clock line or from the clock embedded in the digital audio stream itself.\n\nWord clock is a square wave at the sample rate, sent on 75 Ω coaxial cable with BNC connectors. A chain must be terminated with 75 Ω at the last device only, or reflections can distort the edges. AES3 and S/PDIF carry their own clock in the biphase-mark coding, so a receiver can lock to the incoming stream. Dante and AES67 networks distribute time with the Precision Time Protocol (IEEE 1588): Dante natively uses PTPv1 and AES67 uses PTPv2, with one device elected as leader. In post, the audio clock is usually locked to video reference (black burst or tri-level) so a frame always holds the right number of samples: exactly 1920 at 25 fps and 48 kHz, but 1601.6 on average at 29.97 fps, which repeats over a five-frame sequence of 8008 samples.\n\nJitter is the variation of each tick from where it should be. In digital transfer it does not change the data as long as the receiver reads every bit correctly. It matters at the converter, where a sample taken or played at the wrong instant is effectively the wrong value. For a full-scale sine of frequency f and random jitter of RMS value σ, the best possible signal-to-noise ratio is about −20·log10(2π·f·σ). At 20 kHz, 1 ns of jitter limits SNR to about 78 dB; 100 ps gives about 98 dB. Periodic jitter instead creates sidebands either side of the signal.\n\nA good converter on its own internal clock is usually at its best. When it slaves to an external clock, it relies on a phase-locked loop to clean the incoming timing. Sound On Sound's tests found that an expensive external master clock rarely improved a decent converter and could make it slightly worse. The external clock's job is to keep the system in step, not to improve sound.",
+  "inPractice": "On your next multi-device setup, write down which device is master and how each other device locks (word clock, AES, Dante PTP or video reference), then check every device shows a lock indicator at the same sample rate before recording.",
   "keyPoints": [
-   "Third-order IMD: 2f1 − f2 and 2f2 − f1, close to the carriers.",
-   "Equally spaced channels put IMD products on other carriers.",
-   "N transmitters → N(N − 1) two-transmitter third-order products.",
-   "1 dB more drive → about 3 dB more third-order product.",
-   "Separate transmitters, combine IEMs, scan and walk-test."
+   "One clock master per system; everything else follows it.",
+   "Unsynchronised devices drift apart and produce periodic clicks or dropouts.",
+   "Word clock: square wave at the sample rate, 75 Ω coax, terminate once at the end.",
+   "Jitter only damages audio at the A/D or D/A conversion.",
+   "Jitter-limited SNR ≈ −20·log10(2π·f·σ): 1 ns at 20 kHz ≈ 78 dB.",
+   "48 kHz at 29.97 fps averages 1601.6 samples per frame (8008 per five frames)."
   ],
-  "sayIt": "Radio mics can create interference between themselves, so we plan the frequencies as a set and test them all running together before the show.",
-  "inPractice": "Before your next multi-channel job, take your planned frequencies and calculate 2f1 − f2 and 2f2 − f1 for each pair by hand or in a spreadsheet. Compare the result with your coordination software, then walk-test with all transmitters and IEMs on.",
-  "mistake": "Picking channels with neat, equal spacing because it looks tidy. Equal spacing guarantees third-order products land on other channels; coordinated plans look irregular for a reason.",
+  "level": "deeper",
+  "mistake": "Many people believe an expensive external master clock makes a converter sound better. Its real purpose is to keep devices in step; a good converter's internal clock is usually its cleanest timing source.",
+  "sayIt": "All the digital boxes have to march to one drummer; if two keep their own time, they drift apart and you get clicks.",
+  "summary": "Every digital audio device converts and moves samples on the ticks of a clock. In a connected system one device must be the clock master and all others must follow it, and jitter is the small timing error in those ticks, which only matters where audio is converted to or from analog.",
   "terms": [
    {
-    "term": "Intermodulation (IMD)",
-    "def": "New frequencies created when two or more signals pass through a non-linear stage."
+    "def": "A square-wave timing signal at the sample rate, carried on 75 Ω coax, used to synchronise digital devices.",
+    "term": "Word clock"
    },
    {
-    "term": "Third-order product",
-    "def": "IMD product such as 2f1 − f2; strong and close to the carriers."
+    "def": "Short-term variation in the timing of clock edges from their ideal positions.",
+    "term": "Jitter"
    },
    {
-    "term": "Frequency coordination",
-    "def": "Choosing a set of channels so no IMD product or outside signal lands on a channel in use."
+    "def": "Phase-locked loop: a circuit that locks a local oscillator to an incoming clock and can filter its jitter.",
+    "term": "PLL"
    },
    {
-    "term": "Combiner",
-    "def": "Device that joins several transmitter outputs into one antenna while limiting interaction between them."
+    "def": "Precision Time Protocol (IEEE 1588), used by Dante and AES67 to synchronise devices over a network.",
+    "term": "PTP"
    },
    {
-    "term": "Walk test",
-    "def": "Moving a transmitter around the performance area while monitoring receivers for dropouts and noise."
+    "def": "A lost or repeated sample caused when two unsynchronised clocks drift apart, heard as a click.",
+    "term": "Sample slip"
    }
-  ]
+  ],
+  "title": "Word clock, jitter and who is the master",
+  "topic": "Digital audio"
  },
  "quiz": {
   "questions": [
    {
-    "level": "advanced",
-    "topic": "RF & wireless",
-    "q": "In the ideal model, both carriers feeding a non-linear stage rise by 2 dB. Roughly how much do the third-order products rise?",
-    "options": [
-     "2 dB",
-     "6 dB",
-     "4 dB",
-     "9 dB"
-    ],
     "answer": 1,
-    "explain": "Third-order products rise about 3 dB per 1 dB of input, so 2 dB more input gives about 6 dB more product. They grow faster than the wanted signals."
-   },
-   {
+    "explain": "Jitter-limited SNR ≈ −20·log10(2π·f·σ) = −20·log10(2π × 20,000 × 1×10⁻⁹) ≈ 78 dB. Higher frequencies suffer more, because a timing error produces a larger value error where the waveform changes fastest.",
     "level": "advanced",
-    "topic": "RF & wireless",
-    "q": "Two radio mics transmit on 550.000 MHz and 550.400 MHz. Where are their third-order intermodulation products?",
     "options": [
-     "549.600 and 550.800 MHz",
-     "550.200 and 550.600 MHz",
-     "1100.400 and 0.400 MHz",
-     "549.200 and 551.200 MHz"
+     "About 58 dB",
+     "About 78 dB",
+     "About 98 dB",
+     "About 118 dB"
     ],
-    "answer": 0,
-    "explain": "2 × 550.000 − 550.400 = 549.600 and 2 × 550.400 − 550.000 = 550.800 MHz. Sums and differences like 1100.4 and 0.4 MHz are second-order and far outside the band."
+    "q": "A converter has 1 ns RMS random jitter on its sampling clock. Roughly what is the best signal-to-noise ratio it can achieve on a full-scale 20 kHz sine?",
+    "topic": "Digital audio"
    },
    {
-    "level": "advanced",
-    "topic": "Psychoacoustics",
-    "q": "1 sone is defined as a loudness level of 40 phon, and loudness doubles for every 10 phon above that. How many sones is a sound at 70 phon?",
-    "options": [
-     "3 sones",
-     "8 sones",
-     "4 sones",
-     "30 sones"
-    ],
-    "answer": 1,
-    "explain": "70 − 40 = 30 phon, which is three doublings: 2³ = 8 sones. The trap is dividing phons by ten or adding linearly."
-   },
-   {
-    "level": "intermediate",
-    "topic": "RF & wireless",
-    "q": "How many two-transmitter third-order products (of the 2f1 − f2 type) do 4 transmitters produce?",
-    "options": [
-     "4",
-     "6",
-     "8",
-     "12"
-    ],
-    "answer": 3,
-    "explain": "Each ordered pair gives one product: N(N − 1) = 4 × 3 = 12. The trap is counting unordered pairs (6), but each pair makes two products."
-   },
-   {
-    "level": "intermediate",
-    "topic": "Gain staging",
-    "q": "What RMS voltage corresponds to the professional line level of +4 dBu?",
-    "options": [
-     "About 1.23 V",
-     "0.775 V",
-     "1.0 V",
-     "About 1.58 V"
-    ],
-    "answer": 0,
-    "explain": "0 dBu is 0.775 V RMS, so +4 dBu = 0.775 × 10^(4/20) ≈ 1.23 V. 1.0 V is 0 dBV, and 1.58 V would be +4 dBV. Mixing up dBu and dBV is the usual trap."
-   },
-   {
-    "level": "intermediate",
-    "topic": "Immersive",
-    "q": "A sound designer wants a sub-heavy explosion to feed the LFE channel in an Atmos mix. Where must that LFE content go?",
-    "options": [
-     "Into an object with its size set to maximum",
-     "Into an object placed at floor height",
-     "Into the LFE channel of a bed",
-     "Into the binaural render with mode set to Far"
-    ],
     "answer": 2,
-    "explain": "Only beds have an LFE channel. Objects have no LFE send, though bass management may still route their low end to subwoofers in playback."
+    "explain": "48,000 ÷ 29.97 = 1601.6, which is not a whole number, so frames hold slightly different counts in a five-frame cycle totalling 8008 samples. 1920 is the figure for 25 fps.",
+    "level": "advanced",
+    "options": [
+     "Exactly 1600 per frame",
+     "Exactly 1602 per frame",
+     "1601.6 on average, repeating as 8008 samples over five frames",
+     "Exactly 1920 per frame"
+    ],
+    "q": "With audio at 48 kHz locked to 29.97 fps video, how many audio samples fall in each video frame?",
+    "topic": "Post workflow"
    },
    {
-    "level": "basic",
-    "topic": "RF & wireless",
-    "q": "After the 700 MHz band was reassigned to mobile services in the EU, where does the UHF TV band used by many radio mics end?",
-    "options": [
-     "694 MHz",
-     "790 MHz",
-     "862 MHz",
-     "960 MHz"
-    ],
-    "answer": 0,
-    "explain": "The EU TV band now runs from 470 to 694 MHz. Exact use for wireless mics depends on national rules."
-   },
-   {
-    "level": "basic",
-    "topic": "Acoustics",
-    "q": "For a point source in a free field, sound intensity is proportional to what?",
-    "options": [
-     "1/r",
-     "1/r³",
-     "r²",
-     "1/r², where r is distance"
-    ],
     "answer": 3,
-    "explain": "The same power spreads over a sphere of area 4πr², so intensity follows 1/r². 1/r describes sound pressure, not intensity, which is a frequent mix-up."
+    "explain": "+4 dBu is 18 dB below +22 dBu, so it reads −18 dBFS. The trap is adding the numbers instead of taking the difference.",
+    "level": "advanced",
+    "options": [
+     "−4 dBFS",
+     "−22 dBFS",
+     "−26 dBFS",
+     "−18 dBFS"
+    ],
+    "q": "A converter is aligned so 0 dBFS equals +22 dBu. What does a +4 dBu sine read on its meter?",
+    "topic": "Gain staging"
    },
    {
-    "level": "basic",
-    "topic": "Loudness",
-    "q": "What does a change of 1 LU correspond to?",
-    "options": [
-     "1 dB",
-     "3 dB",
-     "10% loudness",
-     "0.5 dB"
-    ],
     "answer": 0,
-    "explain": "Loudness Units are on a decibel scale: a change of 1 LU is a level change of 1 dB."
+    "explain": "Word clock uses 75 Ω coax and needs one 75 Ω termination at the end of the line. Terminating at every device loads the signal; no termination causes reflections that blur the clock edges.",
+    "level": "intermediate",
+    "options": [
+     "With 75 Ω at the last device in the chain only",
+     "With 110 Ω at every device",
+     "With 50 Ω at the master",
+     "It needs no termination"
+    ],
+    "q": "Several devices share one word clock line on BNC cable. How should it be terminated?",
+    "topic": "Digital audio"
+   },
+   {
+    "answer": 2,
+    "explain": "No two crystals run at exactly the same rate, so the receiver's buffer slowly overflows or empties and samples are lost or repeated. Both units must lock to one clock.",
+    "level": "intermediate",
+    "options": [
+     "Nothing, because both are set to 48 kHz",
+     "The audio is pitched up by a semitone",
+     "Periodic clicks or dropouts as samples slip",
+     "The level drops by 6 dB"
+    ],
+    "q": "Two 48 kHz devices each run on their own internal clock and pass audio over AES3 with no synchronisation. What happens?",
+    "topic": "Digital audio"
+   },
+   {
+    "answer": 1,
+    "explain": "AES3 on XLR is specified for 110 Ω balanced cable. 75 Ω applies to the unbalanced coaxial version (AES-3id) and to word clock.",
+    "level": "intermediate",
+    "options": [
+     "75 Ω",
+     "110 Ω",
+     "600 Ω",
+     "50 Ω"
+    ],
+    "q": "What is the nominal characteristic impedance of AES3 cable on XLR connectors?",
+    "topic": "Connectors"
+   },
+   {
+    "answer": 3,
+    "explain": "One device sets the timing and all others follow it. Two masters means two clocks drifting apart.",
+    "level": "basic",
+    "options": [
+     "Every device with an internal clock",
+     "Two, for redundancy",
+     "One for the analog devices and one for the digital ones",
+     "Exactly one"
+    ],
+    "q": "In a digital audio system with several devices, how many should act as the clock master?",
+    "topic": "Digital audio"
+   },
+   {
+    "answer": 1,
+    "explain": "PTP, the Precision Time Protocol, synchronises clocks to sub-microsecond accuracy over Ethernet. NTP is too coarse, and timecode identifies positions rather than sample timing.",
+    "level": "basic",
+    "options": [
+     "NTP",
+     "PTP (IEEE 1588)",
+     "MIDI clock",
+     "Linear timecode (LTC)"
+    ],
+    "q": "Which protocol do Dante and AES67 networks use to keep devices' clocks synchronised?",
+    "topic": "Live sound"
+   },
+   {
+    "answer": 2,
+    "explain": "Sustain is the level held while the key is down. Attack, decay and release are durations.",
+    "level": "basic",
+    "options": [
+     "Attack",
+     "Decay",
+     "Sustain",
+     "Release"
+    ],
+    "q": "In an ADSR envelope, which stage sets a level rather than a time?",
+    "topic": "Synthesis"
    }
   ]
  }

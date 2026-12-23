@@ -1,321 +1,290 @@
 {
- "period": "day",
- "key": "2026-12-20",
- "label": "Sun 20 Dec 2026",
- "range": "18 Dec – 20 Dec 2026",
- "generated": "2026-12-20T11:53:26+01:00",
- "auto": true,
- "headline": "Today's sound headlines",
- "lead": "30 new stories from 11 sound and audio news sources over the last 48 hours, including Sound On Sound, ProSoundWeb, FOH, TV Technology, Gearnews and 6 more. This edition is assembled automatically from the outlets' own feeds: titles and summaries are theirs, sorted into sections. Open a story for the full article.",
+ "craft": {
+  "body": "A working system is a set of versions that happen to agree: operating system, DAW, drivers, plugins and firmware. This week's import bug shows how one small update can break a command you use every day. Switch off automatic updates on machines that earn money, and write down the versions you are running now.\n\nUse the quiet days to make a bootable or full-system backup and test that it restores. When you do update, do it on a second drive or a spare machine, after the job is delivered, and run one real session from import to bounce. Never update in the week of a deadline, even if the release notes promise a fix you want.",
+  "title": "Freeze the rig before the holidays"
+ },
+ "generated": "2026-12-20T07:00:02+01:00",
+ "headline": "Hold that macOS update",
  "items": [
   {
    "cat": "software",
-   "signal": 2,
-   "auto": true,
-   "date": "2026-12-20",
-   "title": "Sonuscore update Lux Orchestral Strings",
-   "take": "Sonuscore’s renowned Lux Orchestral Strings library has just received a free update that introduces some new content and a set of workflow and editing tools that promise to make it faster than ever to build and recall a string setup.",
-   "source": "Sound On Sound",
-   "url": "https://www.soundonsound.com/news/sonuscore-update-lux-orchestral-strings"
+   "date": "2026-12-18",
+   "deep": "The failure arrives with new macOS updates, and it hits three generations of the system at once. Avid has not explained the cause. That matters because the usual advice, staying one major version behind, does not protect you here: the point updates for the older systems are affected too. The failure is also quiet. The dialog closes as if the import had worked, so an assistant loading a delivery in a hurry could miss it.\n\nAvid's knowledge base lists the bug as PT-363476. The coverage names no specific Pro Tools versions, so assume yours is affected until you have tested it. Avid repeats its usual advice: run only supported macOS versions and check the compatibility chart before updating. Our check is based on pages stored on 19 December, so look for a newer notice before you act.\n\nDrag and drop gets the audio in, but it is a different route from the dialog. If your workflow relies on the dialog's options for copying, converting or choosing a destination, check sample rate, file location and clip names after the drag. In a film conform or a festival multitrack handover, a linked file left on a client's drive is the expensive mistake.",
+   "signal": 3,
+   "source": "Production Expert",
+   "take": "Avid has confirmed that Import Audio does nothing on macOS Sequoia 15.8.4, Tahoe 26.7.4 and Golden Gate 27.3. You pick files, click Open, the dialog closes and no audio arrives. Dragging the same files into the Edit window or Clip List still works. No fix or date has been announced in the reports we read.",
+   "title": "Pro Tools' Import Audio command fails on the latest macOS updates",
+   "todo": "Turn off automatic macOS updates on every Pro Tools machine today; if one has already updated, import by drag and drop and check that the files were copied into the session's Audio Files folder.",
+   "url": "https://www.production-expert.com/production-expert-1/avid-pro-tools-import-audio-issue-with-latest-macos-updates"
   },
   {
    "cat": "live",
-   "signal": 2,
-   "auto": true,
    "date": "2026-12-18",
-   "title": "KV2 Audio Covers Three Stages At Fabrika Festival In Tunisia",
-   "take": "Local production partners Stage Production and SF Events supplied sound reinforcement systems for the event, including VHD2.0 enclosures and more for the main stage.",
+   "deep": "DAD's interfaces are found mostly in music, post and Atmos rooms, while Milan lives mainly in touring and installed PA. Milan is a tighter profile of the AVB standards, with defined stream formats and clocking so that devices from different makers connect predictably. Putting it directly in a studio interface removes an external bridge when one facility does both jobs, such as a theatre with a recording room or a live-to-immersive capture.\n\nThe sample-rate converters are the practical part. A network port normally forces everyone onto one clock. With conversion at the card, a 96 kHz PA network can feed a 48 kHz film session without either side giving up its master. The trade-off is a little extra delay, and the announcement gives no figure for it.\n\nPlenty is missing: card price, supported rates, shipping date and Milan certification status. AVB also needs switches that support it, unlike Dante, which runs on most managed gigabit hardware. \"Zero-latency\" for DADlink is the maker's phrase, so treat it as very low rather than nil.",
+   "signal": 3,
    "source": "ProSoundWeb",
-   "url": "https://www.prosoundweb.com/kv2-audio-covers-three-stages-at-fabrika-festival-in-tunisia/"
+   "take": "Digital Audio Denmark has a new 64-channel AVB Milan card for the Thunder | Core, Penta and AX32. It converts sample rate between the network and the unit's own clock. New firmware with DADman 5.8.3 also lets existing CARD-2MADI and CARD-2MADI-SO cards run DADlink, the company's own transport between its units. Software and firmware are free; no card price is given.",
+   "title": "DAD adds a 64-channel Milan card to its studio interfaces",
+   "todo": "If you own a DAD unit with a MADI card, read the DADman 5.8.3 notes before updating, and ask your dealer for the Milan card's price, sample rates and conversion latency.",
+   "url": "https://www.prosoundweb.com/digital-audio-denmark-adds-avb-milan-extended-dadlink-functionality-to-three-product-series/"
   },
   {
    "cat": "plugins",
+   "date": "2026-12-17",
+   "deep": "The useful piece for post is the clone stamp. Spectral repair tools usually guess what should fill a gap from what surrounds it. A clone stamp lets you choose the source yourself, as in a photo editor, so you can cover a chair creak with a clean patch of the same room tone. The announcement gives no detail on how it blends edges or handles phase, so try it on exposed dialogue first.\n\nPer-clip gain, document relinking and DDP export show where the program is heading: an editor for people who deliver finished files. The page does not list plugin formats, so check for AAX before you buy for Pro Tools.",
    "signal": 2,
-   "auto": true,
-   "date": "2026-12-20",
-   "title": "STIMMVERK, VORLAN, loadNgo: Free Plugins of the Week",
-   "take": "STIMMVERK brings Kraftwerk's robot voices to your DAW, VORLAN is a multi-engine synth, and loadNgo lets you mix and match IRs: Free Plugins of the Week!",
-   "source": "Gearnews",
-   "url": "https://www.gearnews.com/stimmverk-free-plugins/",
-   "free": true
-  },
-  {
-   "cat": "live",
-   "signal": 2,
-   "auto": true,
-   "date": "2026-12-19",
-   "title": "60th CMA Awards’ Lead Vocalists Perform with Shure Axient",
-   "take": "NASHVILLE – At the 60th annual CMA Awards, held at Nashville’s Bridgestone Arena on Nov. 18, ATK/Clair Global provided the Shure Axient Digital wireless system and handheld mics, which supported the night’s performances from the Dolly Parton tribute at the show’s opening along with the performances…",
-   "source": "FOH",
-   "url": "https://fohonline.com/featured/60th-cma-awards-lead-vocalists-perform-with-shure-axient/"
-  },
-  {
-   "cat": "plugins",
-   "signal": 2,
-   "auto": true,
-   "date": "2026-12-19",
-   "title": "The 8 best FREE reverb plugins of 2026",
-   "take": "2026 was an unusually busy year for plugins overall, but I think we’re especially spoiled when it comes to free reverb plugins.",
-   "source": "Bedroom Producers Blog",
-   "url": "https://bedroomproducersblog.com/2026/12/19/free-reverbs-2026/",
-   "free": true
-  },
-  {
-   "cat": "live",
-   "signal": 2,
-   "auto": true,
-   "date": "2026-12-18",
-   "title": "Netflix Makes Its World Cup Win Official",
-   "take": "Streamer promises to \"provide free access to in-person watch parties through partnerships with community organizations and commercial establishments\"",
-   "source": "TV Technology",
-   "url": "https://www.tvtechnology.com/business/netflix-makes-its-world-cup-win-official"
-  },
-  {
-   "cat": "instruments",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-12-19",
-   "title": "MICROWAVE//SAMPLER Brings Beatmaking And Scratching To iPhone And iPad",
-   "take": "MICROWAVE//SAMPLER is an iPhone and iPad beatmaking app combining sample chopping, stem separation, performance effects and touch-controlled scratching, with recorded gestures integrated into its arrangement timeline.… Read More MICROWAVE//SAMPLER Brings Beatmaking And Scratching To iPhone And iPad",
-   "source": "Synthtopia",
-   "url": "https://www.synthtopia.com/content/2026/12/19/microwave-sampler-brings-beatmaking-and-scratching-to-iphone-and-ipad/"
+   "source": "Sound On Sound",
+   "take": "Mix & Mastering Suite 2 has seven plugins, including a new Saturate, and one all-in-one processor. Equalize 3 gains dynamic EQ and a sidechain input on every band. Acoustica 8.1 is free for version 8 owners and adds a Spectral Clone Stamp, per-clip gain and, in Ultimate, 64-channel support. The suite costs $149, or $75 as an upgrade.",
+   "title": "Acon Digital rebuilds its mastering suite and adds spectral cloning to Acoustica",
+   "todo": "Acoustica 8 owners: update, then compare the clone stamp with your usual repair tool on one real dialogue noise. The launch discount ends on 4 January.",
+   "url": "https://www.soundonsound.com/news/acon-digital-release-mix-mastering-suite-2"
   },
   {
    "cat": "gear",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-12-19",
-   "title": "“The versatility of the EAD is extremely impressive, with applications across the board”: Yamaha EAD20 review",
-   "take": "Yamaha expands on its Electronic Acoustic Drum range for the second time in 2026 with a feature-packed new addition",
-   "source": "MusicRadar",
-   "url": "https://www.musicradar.com/drums/drum-gear/yamaha-ead20-review"
-  },
-  {
-   "cat": "instruments",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-12-19",
-   "title": "Daisy Audio Seed3 Dev Kits: build hardware synths & effects as easily as patching a software modular",
-   "take": "Daisy Audio Seed3 Dev Kits let you build your own synths and effects like patching a software modular synthesizer. In October, I wrote about the new Daisy Audio Seed3 Dev Kits (full details below), which [...]",
-   "source": "Synth Anatomy",
-   "url": "https://synthanatomy.com/2026/12/daisy-audio-seed3-dev-kits-three-open-hardware-platforms-for-your-custom-synths-modules-and-pedals.html"
-  },
-  {
-   "cat": "industry",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-12-19",
-   "title": "Latest Music Industry Hires: FBMM, Vydia/gamma, BMG, Big Loud, Breakaway, See Tickets, The Team, Hekta Music Group, More",
-   "take": "Here’s a recap of recent music industry hires and in-house promotions as of December 18th, 2026. If you have a job shuffle to share, we’re all ears. Send us a note to news@digitalmusicnews.com. If you’d like to post a job on our Job Board, just send us a request to noah@digitalmusicnews.com.",
-   "source": "Digital Music News",
-   "url": "https://www.digitalmusicnews.com/2026/12/18/music-industry-hires-dec-18-2026/"
-  },
-  {
-   "cat": "industry",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-12-18",
-   "title": "The MBW Podcast: Sir Lucian Grainge, Reservoir, Frank Sinatra, Moneyballing",
-   "take": "It's available to watch/listen to right here, or on your favorite podcast platform now (Spotify, YouTube, Apple Podcasts, etc.) Source",
-   "source": "Music Business Worldwide",
-   "url": "https://www.musicbusinessworldwide.com/the-mbw-podcast-sir-lucian-grainge-reservoir-frank-sinatra-and-moneyballing/"
+   "date": "2026-12-17",
+   "deep": "The change removes a real annoyance. Until now, deep control in some DAWs meant loading an SSL plugin across the session just so the hardware could see the tracks. Logic now gets fader, pan, mute, solo and colour over OSC, and the footswitch inputs can handle talkback or transport.\n\nOne trap: the software mixer can take over control-room level, which disables the knob on the interface itself. If the computer hangs, you want to know which control still works. The report centres on the SSL 12 and 18, so check support for other models.",
+   "signal": 2,
+   "source": "Gearnews",
+   "take": "Version 2.2.12 lets a UF8 or UF1 run the monitor section of SSL interfaces: control-room level, speaker switching, dim, mono, cut and polarity. In Logic and Pro Tools, the controllers no longer need an SSL plugin on every track for basic mixing. On the SSL 18, the Windows driver supports monitoring up to 7.1.2.",
+   "title": "SSL 360° 2.2 turns the UF8 and UF1 into a monitor controller",
+   "todo": "After updating, find out which physical knob or button still mutes your monitors when the SSL software is not running.",
+   "url": "https://www.gearnews.com/ssl-360-studio/"
   },
   {
    "cat": "post",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-12-18",
-   "title": "Baltic Studios Engineer Digby Smith Utilizing NUGEN Audio For Dolby Atmos Mixing",
-   "take": "Employs Halo Upmix software to isolate effects from stereo signals and position them within the immersive sound field.",
-   "source": "ProSoundWeb",
-   "url": "https://www.prosoundweb.com/baltic-studios-engineer-digby-smith-utilizing-nugen-audio-for-dolby-atmos-mixing/"
+   "date": "2026-12-17",
+   "deep": "Order sets how finely an ambisonic recording can separate directions. First order uses four channels; a full-sphere seventh-order recording uses 64, from (7 + 1)². More order means sharper images and a larger listening area, but also far more data and a decoder that can handle it. A phone's few built-in mics cannot match that, so treat the two modes as different sources that share an app.\n\nFor post, the likely effect is more phone footage arriving with a spatial track attached. Find out before the shoot what is inside the file, because a folded-down or wrongly ordered spatial track can sound hollow in stereo without any obvious error.",
+   "free": true,
+   "signal": 2,
+   "source": "ProVideo Coalition",
+   "take": "The free iOS app can now record spatial audio from the phone's own mics. It also supports Blackmagic's Ambisonic Microphone, a seventh-order array with 108 digital MEMS capsules. The update adds direct streaming to Instagram and Facebook and metadata for Cinematic clips. The report does not name the audio file format or the mic's price.",
+   "title": "Blackmagic Camera 3.6 records spatial audio on iPhone",
+   "todo": "Ask for a ten-second test clip with a person walking around the camera while counting, and check format, channel order and stereo fold-down before the job starts.",
+   "url": "https://provideocoalition.com/blackmagic-camera-3-6-ios-update"
   },
   {
    "cat": "live",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-12-19",
-   "title": "Shure Axient Digital PSM Powers IEMs at the Latin Grammy Awards",
-   "take": "LAS VEGAS – At the Latin Grammy Awards on Nov. 12 at MGM Grand Garden Arena, broadcast on Univision, Shure technology helped artists, mixers and broadcast engineers deliver a show with dozens of wireless performances across multiple genres.",
-   "source": "FOH",
-   "url": "https://fohonline.com/featured/shure-axient-digital-psm-powers-iems-at-the-latin-grammy-awards/"
+   "date": "2026-12-18",
+   "deep": "An all-pass filter changes phase around a chosen frequency and leaves level alone. That makes it the right tool when two parts of a PA arrive together but still cancel over part of their overlap, which delay alone cannot solve because delay shifts every frequency in proportion. The cost is that it only fixes the positions where the phase relationship is similar, so it needs checking across several seats.\n\nThe rig also had two power supplies and simultaneous digital and analogue fallback outputs. This is a supplier's account with no filter values or before-and-after traces, so take the method from it, not proof of the result.",
+   "signal": 2,
+   "source": "ProSoundWeb",
+   "take": "For the 9 December show, a DirectOut PRODIGY.MP sat between a Yamaha Rivage PM5 and the hall's d&b system, feeding left, right, subs and fills. Systems engineer Oli Crump says it replaced two or three processors and a matrix. He aligned parts of the PA with all-pass filters and checked the result in Smaart.",
+   "title": "Rick Astley at the Albert Hall: one box for matrix, routing and phase",
+   "todo": "Next time sub and main won't sum after time alignment, try one all-pass near the crossover and measure at three positions, not one.",
+   "url": "https://www.prosoundweb.com/directout-handles-pa-processing-for-rick-astleys-swining-christmas-at-royal-albert-hall-in-london/"
+  },
+  {
+   "cat": "live",
+   "date": "2026-12-18",
+   "deep": "Multi-use rooms usually get one PA position and a compromise. Here both heights were modelled in Soundvision and each has its own tuning, which is the part worth copying: a preset is only valid for the geometry it was measured in. The flown cardioid subs address a reverberant shell by keeping low end off the stage and rear wall.\n\nThe PA feed also mutes automatically in an emergency. The article gives no SPL, reverberation time or cost, and it comes from the companies involved.",
+   "signal": 2,
+   "source": "FRONT of HOUSE",
+   "take": "The Warehouse, a 3,500-capacity former factory, hangs one L-Acoustics L2 over one L2D per side on motors. For concerts both run at show height. On matchdays they go up and the L2D covers the floor alone. Nine KS28 subs fly in three cardioid arrays above the stage, and four system modes are recalled from a touchscreen.",
+   "title": "Aston Villa's new venue drops half its main array on matchdays",
+   "todo": "For any venue with moving rigging, tie each trim height to its own named preset so nobody can recall one without the other.",
+   "url": "https://fohonline.com/featured/solotech-and-l-acoustics-support-a-premier-league-first"
+  },
+  {
+   "cat": "tech",
+   "date": "2026-12-18",
+   "deep": "AAC is in nearly every phone, TV and streaming box. If a maker already pays for it, adding MPEG-H playback no longer brings a separate patent negotiation. That removes one obstacle to wider support for MPEG-H, the object-based format behind Sony's 360 Reality Audio and some broadcast systems.\n\nA licence is not a player, though. Decoding still needs software, testing and a reason to ship it, and Dolby Atmos has a large head start in content. The claimed 97% patent coverage is the pool's own figure. Nothing in the report suggests any new fee for people who mix or encode.",
+   "signal": 2,
+   "source": "audioXpress",
+   "take": "Via Licensing Alliance has combined the essential patents for both codecs in one pool, with 14 founding licensors including Dolby, Fraunhofer IIS, Sony and Philips. It says the bundle costs essentially the same as the AAC licence alone. No rates are given. The separate programmes remain for now.",
+   "title": "One patent licence now covers AAC and MPEG-H 3D Audio",
+   "url": "https://audioxpress.com/news/via-licensing-alliance-launches-mpeg-audio-patent-pool-combining-aac-and-mpeg-h-3d-audio"
   },
   {
    "cat": "instruments",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-12-19",
-   "title": "Mad Filter 2 adds a step sequencer and goes FREE for Christmas",
-   "take": "The new step sequencer in Mad Filter 2 lets you turn a sustained chord into a rhythmic pattern with different types of filter modulation. Rast Sound is giving away the full version of the filter plugin (regularly €79) for three weeks as a Christmas gift.",
-   "source": "Bedroom Producers Blog",
-   "url": "https://bedroomproducersblog.com/2026/12/19/mad-filter-2-free/",
-   "free": true
+   "date": "2026-12-18",
+   "deep": "Standalone instruments tend to die with their maker's interest. Giving users root access and an SDK is the opposite bet: the box becomes a small Linux audio computer with good pads, and others can keep it useful. Only Linux builds will load, so your existing Mac or Windows plugins won't simply move across.\n\nThe report mentions no support policy for modified units. SSH is off by default, and a factory reset turns it off again. Any plugin you add shares the same modest processor as the sampler, so test a full set at show buffer sizes before trusting it on stage.",
+   "free": true,
+   "signal": 2,
+   "source": "Sonicstate",
+   "take": "Native Instruments' free OS 2.4 lets the standalone Maschine+ load Linux x86-64 VST3 and VST2 plugins from its SD card. Owners can also edit scripts and skins and log in over SSH. An official MCP server lets an AI agent create clips, load instruments and work the mixer. All of this sits behind a one-time opt-in.",
+   "title": "Maschine+ opens up: Linux plugins, root access and AI agents",
+   "todo": "If you play live with one, leave the unlock alone until after your next show, then test on a backed-up SD card.",
+   "url": "https://sonicstate.com/news/2026/12/18/native-instruments-opens-maschine-to-ai-agents/"
   },
   {
    "cat": "gear",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-12-19",
-   "title": "What is the Future of Guitar?",
-   "take": "This week I discuss some of my thoughts on the future of the guitar. Could it become even better?",
-   "source": "Gearnews",
-   "url": "https://www.gearnews.com/what-is-the-future-of-guitar/"
+   "date": "2026-12-17",
+   "deep": "The gain is fewer conversions and no patching: the H90's two stereo effects appear as USB pairs, with its analogue inputs and outputs on the other four channels. Routing between insert and dual modes can only be changed on the pedal. In insert mode both algorithms share one stereo path.\n\nWatch the dry signal. Unless \"kill dry\" is on, the pedal's bypass sends the full dry sound back to the DAW, and a late dry copy on top of the original is a comb filter. A 7.8 ms delay puts the first notch near 64 Hz, with more every 128 Hz above.",
+   "free": true,
+   "signal": 2,
+   "source": "Production Expert",
+   "take": "A free 2.0 update gives the H90 eight USB channels each way and the H9 Gen 2 four. You can use the pedals as hardware inserts or as a basic interface. In Logic, the reviewer measured 7.8 ms round trip.",
+   "title": "Eventide's H90 and H9 Gen 2 become USB effects for your DAW",
+   "todo": "Use it on a send with kill dry enabled, and let the DAW measure and compensate the round trip.",
+   "url": "https://www.production-expert.com/production-expert-1/eventide-h90-and-h9-gen-2-usb-audio-update-what-does-it-change"
   },
   {
-   "cat": "live",
-   "signal": 1,
-   "auto": true,
+   "cat": "industry",
    "date": "2026-12-18",
-   "title": "Read What the FCC Commissioners Said About the Ownership Order",
-   "take": "\"The FCC should be making it easier, not harder, for them to fulfill that obligation\"",
-   "source": "TV Technology",
-   "url": "https://www.tvtechnology.com/regulatory-legal/fcc/read-what-the-fcc-commissioners-said-about-the-ownership-order"
+   "deep": "Music offered inside a social app is generally cleared for personal use, not for selling a product. Brands keep treating the two as the same, and majors keep suing. The notable part is the reach to creators on commission, who may look like private users but are paid to promote.\n\nThese are allegations under US law, not findings. For anyone who edits or mixes branded clips in Italy, the lesson still holds: the person who lays a track under a paid ad needs to know who licensed it. Universal says more than 200 posts went up after Ryze's lawyers had acknowledged its first letter.",
+   "signal": 2,
+   "source": "Music Business Worldwide",
+   "take": "Universal's labels and publishers filed against Ryze in Massachusetts on 17 December, alleging hundreds of unlicensed uses on Instagram and TikTok. They seek up to $150,000 per work in statutory damages. The complaint also covers paid creators posting on their own accounts. The report carries no response from Ryze.",
+   "title": "Universal sues a coffee brand over music in its social posts",
+   "todo": "Add a line to your quotes for branded content: the client supplies and is responsible for all music licences, including social and paid use, and confirms this in writing before delivery.",
+   "url": "https://www.musicbusinessworldwide.com/universal-music-sues-mushroom-coffee-brand-ryze-over-hundreds-of-unlicensed-uses-of-its-music-in-social-media-ads/"
+  },
+  {
+   "cat": "ai",
+   "date": "2026-12-17",
+   "deep": "The picture is of a repair tool rather than a daily one. Remixing and sampling led the uses at 33%, close to restoration at 30% and post at 29%. People were evenly split on whether they would miss the feature if their DAW dropped it.\n\nThe poll did not ask which uses were the paid ones, and \"post\" covers everything from rescuing dialogue to building an M&E. So it cannot tell you whether peers trust separated dialogue in a final mix. Keep your own standard: solo the separated stem on headphones, then listen for what it does to reverb tails and consonants.",
+   "signal": 1,
+   "source": "Production Expert",
+   "take": "Of 627 Production Expert voters, 59% separate stems occasionally, 15% weekly, 6% daily and 19% never. Among the 515 who said how they use the results, 54% use them on paid work and 46% only for reference. Post production was named by 29%. It is an open reader poll, so the voters chose themselves.",
+   "title": "Poll: four in five audio pros use stem separation, few use it weekly",
+   "url": "https://www.production-expert.com/production-expert-1/do-audio-professionals-care-about-stem-separators-the-poll-results"
   },
   {
    "cat": "plugins",
+   "date": "2026-12-18",
+   "free": true,
    "signal": 1,
-   "auto": true,
-   "date": "2026-12-19",
-   "title": "Chroma Audio Announces Free Chroma Pocket Groovebox And Plugin Collection",
-   "take": "Chroma Audio has announced Chroma Pocket, a free eight-track browser and mobile groovebox, alongside a Windows collection of plugins and additional free audio effects for music production.… Read More Chroma Audio Announces Free Chroma Pocket Groovebox And Plugin Collection",
-   "source": "Synthtopia",
-   "url": "https://www.synthtopia.com/content/2026/12/19/chroma-audio-announces-free-chroma-pocket-groovebox-and-plugin-collection/",
-   "free": true
+   "source": "KVR Audio",
+   "take": "Vitric Audio has made its Bevel EQ free for Mac and Windows in VST3, AU and AAX. Each of 24 bands can work on stereo, left, right, mid or side, and bells and shelves can be dynamic. Cut filters run from 12 to 96 dB per octave. External sidechain is listed for VST3 and AU only, and you need to give an email address.",
+   "title": "Free: Bevel EQ offers 24 dynamic bands, AAX included",
+   "todo": "Before relying on it, check its latency and CPU load in your own DAW, because neither is published.",
+   "url": "https://www.kvraudio.com/news/vitric-audio-makes-bevel-eq-free-au-aax-and-vst3-70693"
   },
   {
-   "cat": "instruments",
+   "cat": "science",
+   "date": "2026-12-18",
+   "deep": "The method is the interesting part. Earlier work often recorded listeners alone or with playback. Here players and audience wore synchronised fNIRS caps, which track blood oxygen near the brain's surface, during real performances. That gives a way to study what a live show adds beyond the sound.\n\nThe limits are large. There was one trio playing three pieces, the release gives no audience size or effect sizes, and this kind of statistics cannot prove that one brain drives another. Nor did the study test PA, mix or room. It says nothing yet about how sound design changes that link, though the same setup could be used to ask.",
+   "signal": 2,
+   "source": "EurekAlert",
+   "take": "Researchers at Tsinghua University and the Shanghai Mental Health Center put optical brain sensors on a trio and its listeners across four concerts. Coupling between players and audience statistically explained part of the link between coordination in the band and in the crowd. The effect held after accounting for the music's acoustic features.",
+   "title": "Brain recordings link a band's coordination to its audience's",
+   "url": "https://www.eurekalert.org/news-releases/1156630"
+  },
+  {
+   "cat": "science",
+   "date": "2026-12-17",
    "signal": 1,
-   "auto": true,
-   "date": "2026-12-19",
-   "title": "Baby Audio BA-Connect: a modular synth playground without the virtual Eurorack look and feel",
-   "take": "Baby Audio BA-Connect is a new modular synthesizer playground for macOS and Windows, without the look and feel of a virtual Eurorack – now in free public beta. Modular Synthesizer plugins are booming. Just last [...]",
-   "source": "Synth Anatomy",
-   "url": "https://synthanatomy.com/2026/12/baby-audio-ba-connect-modular-synth-playground-without-the-virtual-eurorack-look-and-feel.html"
+   "source": "audioXpress",
+   "take": "HEAD acoustics' analysis software gains perceptIQ, which looks at a recording and ranks psychoacoustic metrics by relevance. Another module, trained on listening tests, scores air-taxi noise from 0 to 10. A third matches signals to equal loudness before comparison. No price or independent validation is given.",
+   "title": "ArtemiS SUITE 18.5 suggests which noise metric to use",
+   "url": "https://audioxpress.com/news/head-acoustics-artemis-suite-18-5-adds-ai-based-psychoacoustic-guidance-and-pre-trained-neural-noise-assessment"
   },
   {
    "cat": "hearing",
+   "date": "2026-12-17",
    "signal": 1,
-   "auto": true,
-   "date": "2026-12-19",
-   "title": "The story of melancholy classic Handbags and Gladrags, with new insight from the man who wrote it",
-   "take": "After countless covers and its memorable use as the opening credits of The Office (UK), Handbags and Gladrags has become a cherished song - but as its writer Mike d’Abo tells us, his Manfred Mann bandmates were less than impressed when first hearing it",
-   "source": "MusicRadar",
-   "url": "https://www.musicradar.com/artists/singers-songwriters/the-song-is-a-comment-its-a-sermon-on-materialism-the-story-of-melancholy-classic-handbags-and-gladrags-with-new-insight-from-the-man-who-wrote-it"
-  },
-  {
-   "cat": "industry",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-12-18",
-   "title": "Chuck Schumer Presses StubHub to Reverse Arbitration Changes While Threatening FTC Probe",
-   "take": "Senate Democratic Leader Chuck Schumer (D-NY) has demanded that StubHub reverse new terms of service that he says make it harder and costlier for customers to seek relief. He warned that he will ask the Federal Trade Commission (FTC) to investigate if the company refuses.",
-   "source": "Digital Music News",
-   "url": "https://www.digitalmusicnews.com/2026/12/18/chuck-schumer-statement-stubhub-arbitration-changes/"
-  },
-  {
-   "cat": "industry",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-12-18",
-   "title": "EMPIRE sues Create Music Group over Lucki recordings, alleging willful copyright infringement",
-   "take": "Create, which is majority-owned by its founders, completed a fundraise of more than USD $450 million in equity and debt in March, at a valuation of USD $2.2 billion Source",
-   "source": "Music Business Worldwide",
-   "url": "https://www.musicbusinessworldwide.com/empire-sues-create-music-group-over-lucki-recordings-alleging-willful-copyright-infringement/"
-  },
-  {
-   "cat": "live",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-12-18",
-   "title": "Domo Broadcast Systems Announces Leadership Transition",
-   "take": "Stuart and Helen Brown retiring at the end of the year, with Tony Northmore appointed as broadcast sales engineer.",
-   "source": "ProSoundWeb",
-   "url": "https://www.prosoundweb.com/domo-broadcast-systems-announces-leadership-transition/"
+   "source": "ByteWire News",
+   "take": "A narrative review in Cureus, as summarised by ByteWire, says people can have a normal audiogram and still struggle to hear, especially in noise. Damage to the connections between hair cells and nerve is one candidate cause, but it is hard to confirm in living people. Drug and regenerative treatments still lack clinical proof. This is a review, not new data, and we read the summary, not the paper.",
+   "title": "Review: a normal hearing test can miss noise damage",
+   "todo": "At your next hearing check, ask for a speech-in-noise test as well as the tone test, and keep both results as a baseline.",
+   "url": "https://bytewire.news/narrative-review-details-noise-induced-hearing-loss-tinnitus-mechanisms"
   },
   {
    "cat": "hearing",
-   "signal": 1,
-   "auto": true,
    "date": "2026-12-18",
-   "title": "Ear-Goes Earplugs",
-   "take": "Ear-Goes is a line of ear plugs with filters that reduce sound frequencies evenly without simply blocking out sound like old-fashioned ear plugs.",
-   "source": "FOH",
-   "url": "https://fohonline.com/blogs/new-gear/ear-goes-earplugs/"
+   "signal": 1,
+   "source": "HearingTracker",
+   "take": "The final group in the pivotal Acclaim trial has begun its 12-month visits. The implant has no external processor and is meant for adults with severe-to-profound loss. No safety or performance results have been released, and an FDA filing would come only after the trial. The news rests on a company release.",
+   "title": "Envoy's fully implanted cochlear device enters its last follow-up phase",
+   "url": "https://news.hearingtracker.com/news/5a163c44-25e2-4fe9-90f1-386748df1a2e"
   },
   {
-   "cat": "gear",
-   "signal": 1,
-   "auto": true,
+   "cat": "craft",
    "date": "2026-12-18",
-   "title": "Best Christmas Guitar Songs: 5 Riffs to Jingle Your Bells",
-   "take": "The best Christmas guitar songs are subjective to your own tastes. However, here are 5 picks that are undeniably great fun to play on guitar.",
-   "source": "Gearnews",
-   "url": "https://www.gearnews.com/best-christmas-guitar-songs-5-riffs/"
-  },
-  {
-   "cat": "instruments",
    "signal": 1,
-   "auto": true,
-   "date": "2026-12-18",
-   "title": "Get W.A. Production’s Bass House Burst sample pack FREE with a coupon",
-   "take": "W.A. Production’s Bass House Burst sample pack comes with 60 MIDI loops, so you can play the riffs with your favorite synth. Use the coupon code BHB100 to get the $29.90 pack for free. A big thank you to BPB reader javieremanuelg for sharing the coupon code with our community.",
-   "source": "Bedroom Producers Blog",
-   "url": "https://bedroomproducersblog.com/2026/12/18/wa-bass-house-burst/",
-   "free": true
-  },
-  {
-   "cat": "instruments",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-12-19",
-   "title": "Steinberg Cubasis 3.9 Adds Stem Separation, Tape Saturation And A New Arpeggiator",
-   "take": "Steinberg Cubasis 3.9 adds up-to-six-part stem separation, AUv3 MIDI Learn, a tape saturation effect and a new Arpeggiator, alongside MediaBay improvements and support for iOS 27 and iPhone Duo.… Read More Steinberg Cubasis 3.9 Adds Stem Separation, Tape Saturation And A New Arpeggiator",
-   "source": "Synthtopia",
-   "url": "https://www.synthtopia.com/content/2026/12/19/steinberg-cubasis-3-9-adds-stem-separation-tape-saturation-and-a-new-arpeggiator/"
-  },
-  {
-   "cat": "software",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-12-19",
-   "title": "Numerical Audio DAWless: a clip launcher groovebox for iPadOS",
-   "take": "Numerical Audio DAWless is not a DAW but a clip launcher groovebox for iPadOS with built-in instruments and effects plus AUv3 plugin hosting. A veritable flood of new releases has hit the App Store over [...]",
-   "source": "Synth Anatomy",
-   "url": "https://synthanatomy.com/2026/12/numerical-audio-dawless-a-clip-launcher-groovebox-for-ipados.html"
-  },
-  {
-   "cat": "industry",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-12-18",
-   "title": "Who’s Really Behind the Ticket Pricing War? After Live Nation Ties Surface, I.M.P. Calls Out the National Consumer League’s Calls for Transparency",
-   "take": "Washington DC-based independent promoter I.M.P.’s Audrey Schaefer has hit back at the National Consumers League after it questioned the ties between ticket-reform advocates and Live Nation. Schaefer retorts that the NCL has long been funded by the resale industry it claims to police.",
-   "source": "Digital Music News",
-   "url": "https://www.digitalmusicnews.com/2026/12/18/ncl-vs-niva-audrey-schaefer-arguments-transparency/"
-  },
-  {
-   "cat": "industry",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-12-18",
-   "title": "Kanye West and Marshall Jefferson settle lawsuit over uncleared Move Your Body sample",
-   "take": "Dispute had been drawn out for over four years",
-   "source": "MusicRadar",
-   "url": "https://www.musicradar.com/artists/producers-engineers/kanye-west-settles-lawsuit-over-uncleared-move-your-body-sample"
-  },
-  {
-   "cat": "live",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-12-18",
-   "title": "Big Thief’s Engineers Get Big Assist from DiGiCo Quantum326 Pulse",
-   "take": "BROOKLYN, NY – On their 2026 Somersault Slide 360 tour, Big Thief visited venues in the UK/Europe and North America. Longtime DiGiCo users Alice Wilder and Aleda Deroche built a solid yet fluid workflow at FOH and monitors using Quantum326 Pulse consoles supplied by Worley Sound.",
-   "source": "FOH",
+   "source": "FRONT of HOUSE",
+   "take": "FOH engineer Alice Wilder runs a DiGiCo Quantum326 with no snapshots: there is no click and no fixed setlist, so she rides effects returns by hand. On monitors, Aleda Deroche uses presets and macros instead of scenes. Nodal processing lets her send one channel to different wedges with different EQ.",
+   "title": "Big Thief mix without snapshots because the set changes nightly",
+   "todo": "For bands that change the set, build per-song presets for single channels or effects, not full-desk scenes.",
    "url": "https://fohonline.com/featured/big-thiefs-engineers-get-big-assist-from-digico-quantum326-pulse/"
+  },
+  {
+   "cat": "post",
+   "date": "2026-12-17",
+   "signal": 1,
+   "source": "Production Expert",
+   "take": "Palma Studio's player follows a DAW on the same computer and plays ProRes and DNxHD without transcoding. It costs €199 including VAT, with a 14-day trial, and has been on sale since 24 November. It shows picture only: no file audio, streamers or burn-in. The developer has not published sync accuracy and tested mainly with Pro Tools.",
+   "title": "ProChase gives picture to any DAW that sends MIDI Time Code",
+   "todo": "During the trial, film the screen and a speaker together while a 2-pop plays, then set the millisecond offset from that.",
+   "url": "https://www.production-expert.com/production-expert-1/prochase-locks-external-video-playback-to-any-daw-that-sends-midi-time-code"
+  },
+  {
+   "cat": "post",
+   "date": "2026-12-18",
+   "signal": 1,
+   "source": "A Sound Effect",
+   "take": "A Sound Effect's latest round-up includes Thunder Designer, synthesised thunder with no rain or wind, from $71. Spark 2 has 1,099 electrical sounds for $29, and a 26-file hydrophone set covers sites in Serbia and Croatia for $35. Warband, a $45 Windows plugin, turns one shout into as many as 128 voices. The list comes from the shop that sells them.",
+   "title": "29 new SFX libraries, with dry thunder at five distances",
+   "url": "https://www.asoundeffect.com/29-new-sound-effects-libraries-electric-zaps-dry-thunder/"
+  },
+  {
+   "cat": "plugins",
+   "date": "2026-12-18",
+   "free": true,
+   "signal": 1,
+   "source": "KVR Audio",
+   "take": "Blush Audio's plugin has two bloom and eight reverse reverbs, described as rebuilt from the programs of a late-80s rack unit it does not name. It runs on Mac, Windows and Linux as VST3 or AU, with source code under GPL-3.0. No AAX version is listed.",
+   "title": "Free and open source: Bloom Verb rebuilds late-80s rack reverbs",
+   "url": "https://www.kvraudio.com/news/blush-audio-releases-bloom-verb---free-reverb-plug-in-au-and-vst3-70695"
+  },
+  {
+   "cat": "ai",
+   "date": "2026-12-18",
+   "signal": 1,
+   "source": "Production Expert",
+   "take": "Forte's Mac app imports stems, names, colours and orders tracks, strips silence and bounces mixes from typed tasks. There is a free tier using your own AI model; paid plans start at €20 a month billed annually. In one demo it could not confirm that fades had been applied. We found no independent test.",
+   "title": "Braus puts an AI assistant on session prep in Pro Tools, Logic and Live",
+   "todo": "It asks for screen recording and input monitoring, so check your NDA before running it on client sessions, and work on a copy.",
+   "url": "https://www.production-expert.com/production-expert-1/braus-from-forte-ai-workers-that-handle-the-session-admin-inside-your-daw"
+  },
+  {
+   "cat": "ai",
+   "date": "2026-12-17",
+   "signal": 1,
+   "source": "Music Business Worldwide",
+   "take": "The Indian arms of Sony, Universal and Warner, plus T-Series, want to intervene in news agency ANI's case. In July a Delhi judge refused an interim ban, finding at that stage that training fell under fair dealing. The next listing is 15 March 2027. The case concerns news text, and the filings are known only through press reports.",
+   "title": "Majors try to join India's OpenAI copyright appeal",
+   "url": "https://www.musicbusinessworldwide.com/sony-universal-warner-and-t-series-seek-to-overturn-indian-court-ruling-that-favored-openai-on-ai-training-report/"
+  },
+  {
+   "cat": "instruments",
+   "date": "2026-12-18",
+   "signal": 1,
+   "source": "Sonicstate",
+   "take": "The 4 x 4 cm box sends MIDI over Bluetooth 6.2 with a stated latency as low as 0.75 ms, and connects up to four wireless devices. It takes TRS and USB MIDI and records incoming MIDI all the time. It costs €89 before VAT on pre-order, with shipping estimated for February 2027. There are no independent figures for range or jitter.",
+   "title": "Wavy Beacon claims wireless MIDI under 1 ms",
+   "url": "https://sonicstate.com/news/2026/12/18/wavy-industries-beacon-/"
   }
  ],
- "craft": {
-  "body": "October's lesson is that a new Mac decides which macOS you run, and your DAW vendor decides whether that is supported. Before buying any machine for client work, list every piece of software and hardware in your chain (DAW, plugins, interface drivers, iLok, control surfaces) and check each against the OS the machine ships with.\n\nIf anything is not qualified, either buy an older model that can still run your current OS, or keep your existing machine as the main rig until the chain catches up. A new laptop that cannot open a client's session is not an upgrade.",
-  "title": "Don't let a new computer choose your OS"
- }
+ "key": "2026-12-20",
+ "label": "Sun 20 Dec 2026",
+ "lead": "Leave your Pro Tools machines alone for now: the latest updates to three macOS versions break the Import Audio command, and drag and drop is the only workaround so far. Digital Audio Denmark is bringing Milan networking to interfaces better known in Atmos rooms, with sample-rate conversion at the port. It was a good few days for free tools, including a 24-band dynamic EQ and USB audio for Eventide's pedals. Research was thin, with no true breakthrough in the window, and news is slowing down for the holidays.",
+ "period": "day",
+ "radar": [
+  {
+   "date": "2027-01-04",
+   "note": "30% off Mix & Mastering Suite 2 and Equalize 3, and 25% off Acoustica 8.1 licences, until this date.",
+   "title": "Acon Digital launch discounts end",
+   "url": "https://www.soundonsound.com/news/acon-digital-release-mix-mastering-suite-2"
+  },
+  {
+   "date": "2027-01-06",
+   "note": "Runs 6–9 January; Flow DSP and Fraunhofer will show voice isolation and spatial audio for PCs and headsets.",
+   "title": "CES 2027 opens in Las Vegas",
+   "url": "https://audioxpress.com/news/flow-dsp-and-fraunhofer-iis-bring-field-proven-uphear-ai-voice-and-spatial-audio-for-pc-and-gaming-to-ces-2027"
+  },
+  {
+   "date": "2027-01-28",
+   "note": "RIVAGE, DM7 and DM5 sessions run 28–30 January in Anaheim; seats are limited and a NAMM badge is needed.",
+   "title": "Yamaha hands-on training at NAMM",
+   "url": "https://www.prosoundweb.com/yamaha-returning-audioversity-training-to-2027-namm-show/"
+  },
+  {
+   "note": "The synth is €49 during its public beta and €79 from the final release.",
+   "title": "u-he Tyrell Pro leaves beta",
+   "url": "https://www.kvraudio.com/news/u-he-releases-tyrell-pro-public-beta-70629",
+   "when": "Q1 2027"
+  }
+ ],
+ "range": "17–20 Dec 2026"
 }

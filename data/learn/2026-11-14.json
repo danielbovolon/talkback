@@ -1,170 +1,165 @@
 {
+ "generated": "2026-11-14T07:20:00+01:00",
  "key": "2026-11-14",
  "label": "Sat 14 Nov 2026",
- "generated": "2026-11-14T13:15:55+01:00",
- "auto": true,
  "lesson": {
-  "title": "Reverb and delay design",
-  "topic": "Processing",
-  "level": "core",
-  "summary": "Artificial reverb and delay are built from delayed copies of a signal. Pre-delay sets the gap before the reverb starts, early reflections suggest the size and shape of the space, and decay time and damping set how long the tail lasts and how its tone changes. In a delay, feedback sets how quickly the repeats die away.",
-  "body": "In a real room, the direct sound arrives first, then a set of early reflections, then a dense, decaying tail. Reverb plugins copy this structure. Pre-delay sets the gap between the direct sound and the start of the reverb. In concert-hall acoustics, the gap before the first reflection is called the initial time delay gap. Sound travels about 34 cm per millisecond, so a reflection with 6.86 m of extra path arrives 20 ms after the direct sound. Longer pre-delay keeps a vocal or dialogue line clear of its reverb, and makes a space feel larger without a longer tail.\n\nEarly reflections, roughly the first 50 to 80 ms, tell the ear about the size and shape of the space and the source's position in it. Decay time is usually given as RT60, the time for the tail to fall by 60 dB. Damping makes high frequencies die away faster than low ones, as air and soft surfaces do in real rooms. More damping gives a darker, more natural tail that sits behind the mix. Many reverbs also have a bass multiplier for the decay at low frequencies. Diffusion sets how quickly the echoes blur into a smooth tail.\n\nA feedback delay sends part of its output back to its input. With feedback gain g, each repeat is 20·log10(g) dB below the last. At 50% (g = 0.5) each repeat is about 6 dB down, so it takes about 10 repeats to fall 60 dB. With a 375 ms delay that is about 3.7 s. Gain at or above 1 never decays and runs away. Short delays with feedback form a feedback comb filter with resonant peaks every 1/t Hz. A 5 ms loop rings at 200, 400, 600 Hz and so on, which is the metallic tone of flanging and of a badly tuned reverb. Algorithmic reverbs avoid this by mixing many such loops of unrelated lengths, as in Schroeder designs and feedback delay networks.\n\nIn practice, set the pre-delay first, then the decay, then the damping. For music, delay times are often set to tempo: a quarter note at 100 BPM is 600 ms. In post, match a reverb to the location by its early reflections and decay, and use damping so ADR sits with production dialogue. Live, keep reverb tails short in reverberant venues, because the room adds its own decay.",
+  "body": "A panner sends one mono signal to two outputs with two gains, gL and gR. Hard left is gL = 1, gR = 0. The question is what to do in the middle. If you sent the full signal to both sides (0 dB each), a centred source would be clearly louder than the same source hard-panned, so the level would jump as you swept the pot. Every pan law turns the centre down; the only question is by how much.\n\nThe constant-power (sine/cosine) law uses gL = cos θ and gR = sin θ, with θ running from 0° to 90°. Because cos² + sin² = 1, the total power stays the same at every position. At the centre each side is 0.707, which is −3.01 dB. This suits speaker playback, where the two speakers' outputs combine at your ears roughly as power, especially at mid and high frequencies. The linear law uses gL = 1 − p and gR = p, so each side is 0.5 (−6.02 dB) at the centre. Electrically the two halves add back to exactly 1 when the mix is summed to mono, so a centred source has the same level in mono as a hard-panned one. On speakers, though, the power at the centre is 0.25 + 0.25 = 0.5, so the source sounds about 3 dB quieter in the middle.\n\nThat is the trade-off. With a −3 dB law, a centre-panned source is about 3 dB louder than a hard-panned one when the mix is folded to mono (0.707 + 0.707 = 1.414, or +3 dB). With a −6 dB law the mono sum is even, but the stereo image dips at the centre. Low frequencies tend to add coherently even on speakers, so the real answer lies between the two. That is why many DAWs and consoles also offer −4.5 dB, and some offer −2.5 dB or 0 dB.\n\nIn practice: know which law your DAW session uses, and don't change it mid-mix, because every panned element will shift in level against the centred ones. When you move a mix between DAWs, a different default law can change the balance of panned elements by a few dB. For broadcast and other jobs where mono fold-down matters, check the mix in mono: with a −3 dB law, centred vocals, kick and bass get louder against panned guitars and overheads. Remember too that a 'balance' control on a stereo track is not a panner. It only turns one side down, and it never moves content across.",
+  "inPractice": "Put pink noise on a mono track, sweep the pan from hard left to centre, and watch the master meter and your ears; then sum the output to mono and repeat. Note your DAW's pan-law setting in your session template so every project starts the same.",
   "keyPoints": [
-   "Pre-delay: gap before the reverb; about 2.9 ms per metre of extra path.",
-   "Early reflections give size, shape and position cues.",
-   "RT60 is the time for the tail to fall by 60 dB.",
-   "Damping shortens the high-frequency decay.",
-   "Each repeat falls by 20·log10(g) dB; g = 0.5 gives about 6 dB per repeat.",
-   "A short feedback loop rings at multiples of 1/t."
+   "Constant-power law: cos/sin gains, −3 dB per side at centre, steady loudness on speakers.",
+   "Linear law: −6 dB per side at centre, steady level in a mono sum.",
+   "With −3 dB, a centred source is about +3 dB louder in mono than when hard-panned.",
+   "−4.5 dB is a compromise because low frequencies add coherently, highs roughly as power.",
+   "Changing pan law mid-mix shifts every panned element against centred ones.",
+   "A stereo balance control only attenuates one side; it does not pan."
   ],
-  "sayIt": "The gap before the reverb lets your voice speak clearly first, and then the space blooms behind it.",
-  "inPractice": "On a dry vocal, set a plate to 2 s decay and sweep the pre-delay from 0 to 60 ms. Note where the words stay clear but the space still feels joined to the voice, then adjust the damping until the tail stops competing with the consonants.",
-  "mistake": "People often lengthen the decay to make a space sound bigger, and the mix turns muddy. Pre-delay and early reflections convey size more cleanly; keep the tail only as long as the tempo or scene allows.",
+  "level": "core",
+  "mistake": "Many people think the pan law only affects stereo playback. It matters most when the mix is summed to mono, where a −3 dB law makes centred elements about 3 dB louder than panned ones.",
+  "sayIt": "When you pan a sound to the middle it plays from both speakers, so the desk turns it down a little to keep it from jumping out; the pan law is just the rule for how much.",
+  "summary": "A pan law sets how much a mono source is turned down in each channel when it is panned to the centre, compared with hard left or right. A constant-power law uses −3 dB per side so the acoustic power stays the same across the pan. A linear law uses −6 dB per side so the mono sum stays the same.",
   "terms": [
    {
-    "term": "Pre-delay",
-    "def": "The time between the direct sound and the start of the reverb."
+    "def": "The gain applied to each channel when a mono source is panned to the centre, relative to hard left or right.",
+    "term": "Pan law"
    },
    {
-    "term": "Early reflections",
-    "def": "The first distinct reflections, roughly within 50–80 ms, which give cues about the size and shape of a space."
+    "def": "A pan law with sine/cosine gains, so the sum of the squared gains is always 1; −3 dB per side at the centre.",
+    "term": "Constant-power pan"
    },
    {
-    "term": "RT60",
-    "def": "The time it takes for the reverb tail to decay by 60 dB."
+    "def": "A pan law whose gains add to 1, so the mono sum is constant; −6 dB per side at the centre.",
+    "term": "Linear pan"
    },
    {
-    "term": "Damping",
-    "def": "A control that makes high frequencies decay faster than low frequencies."
+    "def": "The image of a sound between two speakers, created by sending equal signals to both.",
+    "term": "Phantom centre"
    },
    {
-    "term": "Feedback",
-    "def": "The part of a delay's output fed back to its input, which sets how many repeats you hear."
-   },
-   {
-    "term": "Initial time delay gap",
-    "def": "In concert-hall acoustics, the time between the direct sound and the first reflection."
+    "def": "Summing left and right into one channel, as on mono radios, phones and some broadcast paths.",
+    "term": "Mono fold-down"
    }
-  ]
+  ],
+  "title": "Pan laws: why the centre is turned down",
+  "topic": "Mixing and mastering"
  },
  "quiz": {
   "questions": [
    {
+    "answer": 1,
+    "explain": "Hard left gives 1 + 0 = 1 in the sum. At centre each side is 0.707, and the two coherent halves add to 1.414, which is 20·log10(1.414) ≈ +3 dB. That is why centred elements grow in mono with a −3 dB law.",
     "level": "advanced",
-    "topic": "Reverb & delay",
-    "q": "A delay is set to 375 ms with 50% feedback (each repeat at half the amplitude of the last). Roughly how long does it take for the repeats to fall by 60 dB?",
     "options": [
-     "About 1.9 seconds",
-     "About 0.75 seconds",
-     "About 3.7 seconds",
-     "About 7.5 seconds"
+     "The same level",
+     "About +3 dB louder",
+     "About +6 dB louder",
+     "About 3 dB quieter"
     ],
-    "answer": 2,
-    "explain": "Each repeat is 20·log10(0.5) ≈ −6 dB, so 60 dB needs about 10 repeats. 10 × 375 ms ≈ 3.7 s. The trap is to treat 50% as a 3 dB drop per repeat."
+    "q": "A mono source is panned to the centre with a constant-power (−3 dB) law, and the stereo mix is then summed to mono as L + R. Compared with the same source panned hard left, how loud is it in the mono sum?",
+    "topic": "Pan law"
    },
    {
-    "level": "advanced",
-    "topic": "Reverb & delay",
-    "q": "The first reflection travels 6.86 m further than the direct sound (c = 343 m/s). What pre-delay does that correspond to?",
-    "options": [
-     "20 ms",
-     "2 ms",
-     "6.86 ms",
-     "40 ms"
-    ],
-    "answer": 0,
-    "explain": "t = 6.86 / 343 = 0.020 s = 20 ms. Sound travels about 34 cm per millisecond, so each metre of extra path adds about 2.9 ms."
-   },
-   {
-    "level": "advanced",
-    "topic": "Live sound",
-    "q": "A gradient cardioid pair has the rear sub 0.86 m behind the front sub, inverted and delayed by d/c (c = 343 m/s). In front of the array, near which frequency does the sum cancel?",
-    "options": [
-     "About 100 Hz",
-     "About 50 Hz",
-     "About 400 Hz",
-     "About 200 Hz"
-    ],
     "answer": 3,
-    "explain": "In front, the rear sub arrives 2d/c late and inverted. When 2d equals one full wavelength (d = λ/2), the inversion causes cancellation: 343 / 1.72 ≈ 200 Hz."
+    "explain": "Each speaker gets 0.5 amplitude, which is 0.25 in power. Two of those add to 0.5 of the hard-panned power, which is −3 dB. The trap is to add the amplitudes, which only applies when the signals add coherently, as in an electrical mono sum.",
+    "level": "advanced",
+    "options": [
+     "The same level",
+     "About +3 dB",
+     "About −6 dB",
+     "About −3 dB"
+    ],
+    "q": "With a linear (−6 dB) pan law, a centre-panned source plays from two speakers whose outputs add as power at the listener. Compared with the source hard-panned to one speaker, roughly what level do you hear?",
+    "topic": "Pan law"
    },
    {
-    "level": "intermediate",
-    "topic": "Delay & time",
-    "q": "A song runs at 100 BPM. What delay time gives a quarter-note echo?",
-    "options": [
-     "300 ms",
-     "600 ms",
-     "450 ms",
-     "1.2 s"
-    ],
-    "answer": 1,
-    "explain": "One beat is 60 / 100 = 0.6 s. The other options are an eighth note (300 ms), a dotted eighth (450 ms) and a half note (1.2 s)."
-   },
-   {
-    "level": "intermediate",
-    "topic": "EQ & filters",
-    "q": "You want to EQ a snare top mic without changing how it sums with the snare bottom mic. Which EQ type keeps the phase relationship between the two unchanged?",
-    "options": [
-     "Linear-phase EQ, with delay compensation on",
-     "Minimum-phase EQ with a high Q",
-     "Minimum-phase EQ with a low Q",
-     "Any EQ, as long as you flip the polarity of the bottom mic"
-    ],
-    "answer": 0,
-    "explain": "Linear-phase EQ delays all frequencies equally, and delay compensation removes that delay, so only the level changes. Any minimum-phase move changes phase around the band and alters how the two mics sum."
-   },
-   {
-    "level": "intermediate",
-    "topic": "Live sound",
-    "q": "In a gradient cardioid sub pair, how is the rear sub set compared with the front sub?",
-    "options": [
-     "Polarity reversed and delayed by the spacing divided by c",
-     "Same polarity and no delay",
-     "Same polarity and 10 dB quieter",
-     "Polarity reversed with no delay"
-    ],
-    "answer": 0,
-    "explain": "Delay lines up the arrivals behind the array, and the polarity flip makes them cancel there."
-   },
-   {
-    "level": "basic",
-    "topic": "Reverb & delay",
-    "q": "What does RT60 describe?",
-    "options": [
-     "The time before the first reflection arrives",
-     "The time it takes for the reverb to decay by 60 dB",
-     "The reverb level 60 ms after the direct sound",
-     "The time it takes for the reverb to build to full level"
-    ],
-    "answer": 1,
-    "explain": "RT60 is the standard measure of decay time: how long the sound takes to fall by 60 dB after the source stops."
-   },
-   {
-    "level": "basic",
-    "topic": "RF & wireless",
-    "q": "After the 700 MHz band was reassigned to mobile services in the EU, where does the UHF TV band used by many radio mics end?",
-    "options": [
-     "694 MHz",
-     "790 MHz",
-     "862 MHz",
-     "960 MHz"
-    ],
-    "answer": 0,
-    "explain": "The EU TV band now runs from 470 to 694 MHz. Exact use for wireless mics depends on national rules."
-   },
-   {
-    "level": "basic",
-    "topic": "Professional practice",
-    "q": "What does the 3-2-1 backup rule ask for?",
-    "options": [
-     "Three drives, two computers and one cloud account",
-     "Backups every 3 days, kept 2 weeks, 1 restore test a year",
-     "Three copies, on two different types of storage, with one off site",
-     "Three versions of each mix, two stems and one master"
-    ],
     "answer": 2,
-    "explain": "Three copies, two media types, one off site: so no single failure or disaster can destroy all your work."
+    "explain": "The sidebands land at 300, 500, 200, 600, 100, 700 Hz and so on, all multiples of 100 Hz, so the spectrum is harmonic with a 100 Hz fundamental. Integer carrier-to-modulator ratios give harmonic spectra; non-integer ratios give inharmonic, bell-like ones.",
+    "level": "advanced",
+    "options": [
+     "400 Hz",
+     "500 Hz",
+     "100 Hz",
+     "200 Hz"
+    ],
+    "q": "In simple FM, sidebands appear at fc ± n·fm. With a 400 Hz carrier and a 100 Hz modulator, what fundamental pitch does the resulting spectrum have?",
+    "topic": "Synthesis"
+   },
+   {
+    "answer": 0,
+    "explain": "−3 dB per side keeps total power constant, which suits speaker playback. Keeping the mono sum constant is what the −6 dB linear law does, so that option describes the other law.",
+    "level": "intermediate",
+    "options": [
+     "So perceived loudness stays roughly steady across the pan on speakers, where the two outputs add roughly as power",
+     "So the mix cannot clip when summed to mono",
+     "So a centred source keeps exactly the same level in a mono sum",
+     "To follow the equal-loudness contours at low frequencies"
+    ],
+    "q": "Why does a constant-power pan law put the centre at −3 dB rather than −6 dB per side?",
+    "topic": "Pan law"
+   },
+   {
+    "answer": 1,
+    "explain": "A balance control attenuates one side of a stereo signal; it never routes content across. To move right-channel content left you need a stereo panner (dual pan) or a channel-routing tool.",
+    "level": "intermediate",
+    "options": [
+     "It moves to the left speaker",
+     "It disappears, because balance only turns the right side down",
+     "It is summed to mono and sent left",
+     "It swaps channels with the left side"
+    ],
+    "q": "On a stereo track, you turn the DAW's balance control fully left. What happens to an instrument recorded only on the right channel?",
+    "topic": "Pan law"
+   },
+   {
+    "answer": 3,
+    "explain": "The timecode runs 0.1% slow, so after 3,600 real seconds it shows about 3,596.4 s: 3.6 s behind. 23.976 has no drop-frame mode, so this drift is normal and the editor's clock simply runs slow.",
+    "level": "intermediate",
+    "options": [
+     "0 s",
+     "36 s",
+     "0.36 s",
+     "3.6 s"
+    ],
+    "q": "23.976 fps timecode counts 24 frames per timecode second but runs at 24/1.001 frames per real second. Over one hour of real time, about how far does non-drop 23.976 timecode fall behind the wall clock?",
+    "topic": "Post workflow"
+   },
+   {
+    "answer": 2,
+    "explain": "cos 45° = sin 45° = 0.707, which is −3 dB. −6 dB belongs to the linear law.",
+    "level": "basic",
+    "options": [
+     "−6 dB",
+     "0 dB",
+     "−3 dB",
+     "−1.5 dB"
+    ],
+    "q": "With a constant-power pan law, what gain goes to each channel when a mono source is panned to the centre?",
+    "topic": "Pan law"
+   },
+   {
+    "answer": 1,
+    "explain": "A solid-state condenser needs power to polarise its capsule (unless it is an electret) and to run its impedance converter, usually P48 phantom. Dynamics and passive ribbons generate their output from motion in a magnetic field, so they need no power.",
+    "level": "basic",
+    "options": [
+     "A moving-coil dynamic mic",
+     "A non-tube studio condenser mic with an XLR output",
+     "A passive ribbon mic",
+     "A piezo contact mic into a high-impedance input"
+    ],
+    "q": "Which of these microphones needs phantom power to work?",
+    "topic": "Microphones"
+   },
+   {
+    "answer": 0,
+    "explain": "The directive sets a lower action value of 80 dB(A), an upper action value of 85 dB(A), and an exposure limit of 87 dB(A), which takes the attenuation of hearing protection into account. At 85 dB(A), hearing protection must be worn.",
+    "level": "basic",
+    "options": [
+     "85 dB(A)",
+     "80 dB(A)",
+     "87 dB(A)",
+     "90 dB(A)"
+    ],
+    "q": "Under the EU noise-at-work directive (2003/10/EC), what is the upper exposure action value for daily noise exposure (LEX,8h)?",
+    "topic": "Hearing protection"
    }
   ]
  }

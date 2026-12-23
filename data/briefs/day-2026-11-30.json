@@ -1,319 +1,283 @@
 {
- "period": "day",
- "key": "2026-11-30",
- "label": "Mon 30 Nov 2026",
- "range": "27 Nov – 30 Nov 2026",
- "generated": "2026-11-30T18:00:04+01:00",
- "auto": true,
- "headline": "Today's sound headlines",
- "lead": "30 new stories from 16 sound and audio news sources over the last 72 hours, including Sound On Sound, Production Expert, ProSoundWeb, FOH, TV Technology and 11 more. This edition is assembled automatically from the outlets' own feeds: titles and summaries are theirs, sorted into sections. Open a story for the full article.",
+ "craft": {
+  "body": "Platforms, collecting societies and courts are now drawing lines between human-made, AI-assisted and AI-generated audio, and the line decides whether a track stays online or earns royalties. The only proof you will have is what you wrote down at the time. For every project, keep a short provenance note: who performed, what was recorded, which tools generated or transformed material, and which samples or libraries were used under which licence.\n\nStore it with the session and the deliverables. It takes five minutes per job, and it is the document a client, a distributor or a lawyer will ask for when a track is flagged.",
+  "title": "Keep a record of how every track was made"
+ },
+ "generated": "2026-11-30T07:40:00+01:00",
+ "headline": "Collecting societies come for AI music",
  "items": [
   {
-   "cat": "plugins",
-   "signal": 2,
-   "auto": true,
-   "date": "2026-11-30",
-   "title": "Waves Introduces New Rogue Modules Plugin Collection",
-   "take": "Includes six processors modeled on less familiar analog hardware, along with Rogue Rack, a modular environment for building custom signal chains.",
-   "source": "ProSoundWeb",
-   "url": "https://www.prosoundweb.com/waves-introduces-new-rogue-modules-plugin-collection/"
-  },
-  {
-   "cat": "instruments",
-   "signal": 2,
-   "auto": true,
-   "date": "2026-11-30",
-   "title": "Bits Happen from ALM/Busy Circuits",
-   "take": "ALM/Busy Circuits’ latest Eurorack module combines the immediacy of an analogue VCO with the flexibility of digital waveforms, resulting in a “distinctive and playful tool for audio, modulation, rhythm, sequencing and self-patching chaos”.",
-   "source": "Sound On Sound",
-   "url": "https://www.soundonsound.com/news/bits-happen-almbusy-circuits"
-  },
-  {
-   "cat": "science",
-   "signal": 2,
-   "auto": true,
-   "date": "2026-11-30",
-   "title": "Scientists challenge a Nobel Prize-winning theory of how we hear",
-   "take": "New research challenges a Nobel Prize-winning understanding of hearing, revealing that low-frequency sounds trigger synchronized vibrations across distant regions of the inner ear.",
-   "source": "ScienceDaily (hearing)",
-   "url": "https://www.sciencedaily.com/releases/2026/11/261130004227.htm"
-  },
-  {
-   "cat": "live",
-   "signal": 2,
-   "auto": true,
-   "date": "2026-11-30",
-   "title": "Waves Rogue Modules: 6 Analogue-Modelled Processors And A Rack To Chain Them",
-   "take": "Waves has released Rogue Modules, a collection of six analogue-modelled processors plus Rogue Rack, a modular host for chaining them together. The set draws on rare and overlooked hardware, from 1970s console modules to vintage sampler converters and bucket-brigade delays.",
-   "source": "Production Expert",
-   "url": "https://www.production-expert.com/production-expert-1/waves-rogue-modules-6-analogue-modelled-processors-and-a-rack-to-chain-them"
-  },
-  {
-   "cat": "gear",
-   "signal": 2,
-   "auto": true,
-   "date": "2026-11-30",
-   "title": "The Best Compact Analog Mixers for Your Studio",
-   "take": "Running out of inputs on your interface? We're checking out the best compact analog mixers for expanding your music production setup.",
-   "source": "Gearnews",
-   "url": "https://www.gearnews.com/best-compact-analog-mixers-live/"
-  },
-  {
-   "cat": "plugins",
-   "signal": 2,
-   "auto": true,
-   "date": "2026-11-30",
-   "title": "Get Excite Audio’s Bloom Palette Object Lite found-sound instrument for FREE",
-   "take": "Signing up for Plugin Boutique’s Beat Challenge gets you Bloom Palette Object Lite for free. It’s a sample-based instrument from Excite Audio built around everyday objects, percussion, and acoustic instruments.",
-   "source": "Bedroom Producers Blog",
-   "url": "https://bedroomproducersblog.com/2026/11/30/excite-audios-bloom-palette-object-lite/",
-   "free": true
-  },
-  {
-   "cat": "software",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-11-30",
-   "title": "Feel like screaming? Crying? Shouting for joy? Free Obliterate 2 understands",
-   "take": "Newfangled Audio's all-destruction Obliterate was a free, rage-worthy gem. Now it's back in an all-new version to suit \"a broader palette of emotions,\" with new forms of Obliteration, noise-generating Desecration, modulation, and a tunable reverb called Divination. We feel it all, Newfangled.",
-   "source": "CDM",
-   "url": "https://cdm.link/free-obliterate-2/",
-   "free": true
-  },
-  {
-   "cat": "post",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-11-30",
-   "title": "New Viz Engine 5.6 Integrates Gaussian Splatting",
-   "take": "Available as a new licensed feature, Gaussian splatting creates immersive viewing experiences",
-   "source": "TV Technology",
-   "url": "https://www.tvtechnology.com/production/virtual-production/new-viz-engine-5-6-integrates-gaussian-splatting"
-  },
-  {
-   "cat": "instruments",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-11-30",
-   "title": "Do You Know Funktion One? : Discussion with the people who make them",
-   "take": "We covered th...",
-   "source": "Sonicstate",
-   "url": "https://sonicstate.com/news/2026/11/30/do-you-know-funktion-one-/"
-  },
-  {
-   "cat": "live",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-11-28",
-   "title": "LEA Pro is Live in Specifi",
-   "take": "LEA Professional today announces its partnership with Specifi, the business management platform built for AV integrators.",
-   "source": "FOH",
-   "url": "https://fohonline.com/newsroom/on-the-move/lea-pro-is-live-in-specifi/"
-  },
-  {
-   "cat": "plugins",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-11-30",
-   "title": "$1499 worth of IK Multimedia software for $49? No, that’s not a typo",
-   "take": "I can’t quite believe this Cyber Monday deal on IK Multimedia’s mammoth 680GB Total VI Max 2 bundle at Plugin Boutique",
-   "source": "MusicRadar",
-   "url": "https://www.musicradar.com/music-tech/usd1499-worth-of-ik-multimedia-software-for-usd49-no-thats-not-a-typo"
-  },
-  {
-   "cat": "instruments",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-11-30",
-   "title": "DataMind Audio Zeelay Turns Cross-Feedback Delay Lines Into A Playable Synth",
-   "take": "DataMind Audio Zeelay turns four cross-connected delay lines per voice into a playable instrument, morphing between tempo-synced echoes and tuned resonators with up to 16-voice polyphony.… Read More DataMind Audio Zeelay Turns Cross-Feedback Delay Lines Into A Playable Synth",
-   "source": "Synthtopia",
-   "url": "https://www.synthtopia.com/content/2026/11/30/datamind-audio-zeelay-cross-feedback-delay-synth/"
-  },
-  {
    "cat": "industry",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-11-30",
-   "title": "AEG Presents appoints B:Music’s Chris Proctor as Programming Director for four UK venues, including British Airways ARC",
-   "take": "Proctor, who spent 18 years at the Birmingham music charity, will report to Lucy Noble, AEG Presents' SVP, UK Venues, from December 7. Source",
-   "source": "Music Business Worldwide",
-   "url": "https://www.musicbusinessworldwide.com/proctor-who-spent-18-years-at-the-birmingham-music-charity-will-report-to-lucy-noble-aeg-presents-svp-uk-venues-from-december-7/"
-  },
-  {
-   "cat": "post",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-11-30",
-   "title": "Ruko F11PRO 2 Plus (RC4) Drone Introduced – 5.5-Inch 1,200-Nit Controller, and More",
-   "take": "Ruko has introduced the F11PRO 2 Plus (RC4), a version of its foldable F11PRO 2 Plus camera drone that comes with a dedicated touchscreen remote controller.",
-   "source": "CineD",
-   "url": "https://www.cined.com/ruko-f11pro-2-plus-rc4-drone-introduced-5-5-inch-1200-nit-controller-and-more/"
-  },
-  {
-   "cat": "instruments",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-11-30",
-   "title": "Behringer shuts down its German development center after 37 Years",
-   "take": "According to employees, Behringer is shutting down its development center in Germany (Wing…) after 37 years. Over the past few months, Behringer has made numerous announcements about open-source projects and new product releases. But it’s [...]",
-   "source": "Synth Anatomy",
-   "url": "https://synthanatomy.com/2026/11/behringer-shuts-down-its-german-development-center-after-37-years.html"
-  },
-  {
-   "cat": "industry",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-11-30",
-   "title": "Beach Boys Co-Founder Mike Love Dead at 85",
-   "take": "Beach Boys singer and longstanding frontman Mike Love, who co-founded the band with his cousins, passed away over the weekend at his home in Malibu. Singer-songwriter Mike Love, the Beach Boys’ longtime frontman and co-founder, passed away on Saturday at his home in Malibu, California. He was 85.",
+   "date": "2026-11-27",
+   "deep": "Most AI-music litigation so far has targeted model makers such as Suno and Udio. This case goes after a downstream business that sells generated music into the public-performance market, which is exactly where collecting societies earn. Selling music as 'royalty-free' to venues takes it out of the blanket licences that pay composers.\n\nThe legal question is whether that claim holds when the music was made by a model trained on members' works. A summary-proceedings ruling in The Hague would not settle the training question, but it could decide whether such a supplier may keep trading while the issue is fought.\n\nFor anyone in Italy, the parallel is direct: SIAE licenses the same shops, gyms and hotels. If the Dutch case succeeds, expect other European societies to test the same route against AI library suppliers.",
+   "signal": 3,
    "source": "Digital Music News",
-   "url": "https://www.digitalmusicnews.com/2026/11/29/beach-boys-co-founder-mike-love-dead-at-85/"
-  },
-  {
-   "cat": "speakers",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-11-30",
-   "title": "Road Test: Yamaha VXS Series Loudspeakers",
-   "take": "Evaluating the recently released VXS8 surface-mount loudspeaker and VXS10T subwoofer, both designed for a range of commercial audio applications.",
-   "source": "ProSoundWeb",
-   "url": "https://www.prosoundweb.com/road-test-yamaha-vxs-series-loudspeakers/"
-  },
-  {
-   "cat": "gear",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-11-30",
-   "title": "Audient Discontinues The ASP800 Eight-Channel Mic Preamp After 11 Years",
-   "take": "Audient has announced that it has discontinued the ASP800 eight-channel microphone preamp, and production has ended. Launched in 2015, the 1U unit combined eight channels of Audient's console mic preamp design and an ADAT output in one rack space, becoming a common way to expand an interface's…",
-   "source": "Production Expert",
-   "url": "https://www.production-expert.com/production-expert-1/audient-discontinues-the-asp800-eight-channel-mic-preamp-after-11-years"
-  },
-  {
-   "cat": "gear",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-11-30",
-   "title": "Voodoo Lab refresh the Amp Selector line-up",
-   "take": "Guitar power supply and switching experts Voodoo Lab have just revealed two products that build on the foundations laid by their Amp Selector unit.",
-   "source": "Sound On Sound",
-   "url": "https://www.soundonsound.com/news/voodoo-lab-refresh-amp-selector-line"
-  },
-  {
-   "cat": "gear",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-11-30",
-   "title": "Death By Audio Mini Fuzz War: The Fattest Fuzz Gets the Tiniest Box",
-   "take": "Death by Audio has launched the Mini Fuzz War, a shrunk edition of their famous fuzz pedal. It sounds just as mean.",
-   "source": "Gearnews",
-   "url": "https://www.gearnews.com/death-by-audio-mini-fuzz-war-guitar/"
-  },
-  {
-   "cat": "plugins",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-11-30",
-   "title": "The Crow Hill Company releases GUM, a plugin with 128 free instruments",
-   "take": "The Crow Hill Company has released GUM, a plugin containing 128 free instruments. The Crow Hill Company (Pedal Bass, Harmonic Piano, and Vintage String Synth) is back with another freebie, and this one’s been a few years in the making.",
-   "source": "Bedroom Producers Blog",
-   "url": "https://bedroomproducersblog.com/2026/11/30/crow-hill-gum-free/",
-   "free": true
-  },
-  {
-   "cat": "science",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-11-30",
-   "title": "Ampere: U.S. Overtakes Germany as World’s Second-Largest Soccer Media Rights Market",
-   "take": "Men’s World Cup helped lift U.S. football (soccer) media rights spending to $2.3B according to to research firm",
-   "source": "TV Technology",
-   "url": "https://www.tvtechnology.com/business/ampere-u-s-overtakes-germany-as-worlds-second-largest-soccer-media-rights-market"
-  },
-  {
-   "cat": "plugins",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-11-30",
-   "title": "Waves Audio Launches Rogue Modules : Six character-driven, rare analog-modeled plugins, with one rack to chain them",
-   "take": "Waves Audio has announced the launch of Rogue Modules , which they describe as a new...",
-   "source": "Sonicstate",
-   "url": "https://sonicstate.com/news/2026/11/30/waves-audio-launches-rogue-modules-/"
-  },
-  {
-   "cat": "live",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-11-28",
-   "title": "Islamic Institute of America Upgrades with EAW AC6",
-   "take": "Mercury Sound & Lighting employed EAW AC6 ADAPTive columns, MK Series monitors and a Dante network to deliver clear, consistent speech while preserving the architecture of the Islamic Institute of America",
-   "source": "FOH",
-   "url": "https://fohonline.com/newsroom/news/islamic-institute-of-america-upgrades-with-eaw-ac6/"
-  },
-  {
-   "cat": "instruments",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-11-30",
-   "title": "Mullret Intros Polyfray 8-Voice Textural Synthesizer",
-   "take": "Mullret Polyfray is an eight-voice macOS synthesizer combining dual oscillators and organic sample sources with stacked modulation, fragmentation, tape, distortion and spatial effects.… Read More Mullret Intros Polyfray 8-Voice Textural Synthesizer",
-   "source": "Synthtopia",
-   "url": "https://www.synthtopia.com/content/2026/11/30/mullret-intros-polyfray-8-voice-textural-synthesizer/"
-  },
-  {
-   "cat": "industry",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-11-30",
-   "title": "From Roblox royalties to a GTA VI buyout offer: Inside the music industry’s fight to fix gaming’s broken licensing model",
-   "take": "PRS's push for recurring royalties gains ground as GTA VI's record launch puts one-off payments back in the spotlight. Source",
-   "source": "Music Business Worldwide",
-   "url": "https://www.musicbusinessworldwide.com/from-roblox-royalties-to-a-gta-vi-buyout-offer-inside-the-music-industrys-fight-to-fix-gamings-broken-licensing-model/"
-  },
-  {
-   "cat": "instruments",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-11-30",
-   "title": "Dreadbox has discontinued Nymphes – if you’re quick you can bag an analogue poly for less than $400",
-   "take": "Grab a Juno-inspired desktop synthesizer at a killer price, before they disappear for good",
-   "source": "MusicRadar",
-   "url": "https://www.musicradar.com/music-tech/synths/dreadbox-has-just-discontinued-its-analogue-polysynth-nymphes-if-youre-quick-you-can-bag-one-of-the-last-ones-for-less-than-usd400"
-  },
-  {
-   "cat": "post",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-11-30",
-   "title": "Sigma 85mm F1.2 DG Art Now Available – Dual HLA AF, 13 Blades, Minimal Focus Breathing",
-   "take": "Sigma’s 85mm F1.2 DG | Art is now on sale in L-Mount and Sony E-mount. The medium-telephoto prime completes the company’s F1.2 Art trio for full-frame mirrorless cameras, pairs a dual HLA autofocus system with a 13-blade aperture, and is designed to minimize focus breathing for video work.",
-   "source": "CineD",
-   "url": "https://www.cined.com/sigma-85mm-f1-2-dg-art-now-available-dual-hla-af-13-blades-minimal-focus-breathing/"
-  },
-  {
-   "cat": "instruments",
-   "signal": 1,
-   "auto": true,
-   "date": "2026-11-30",
-   "title": "Sonicware ELZ_1 core is available now: the ELZ_1 multi-engine synth in a compact synth",
-   "take": "Sonicware ELZ_1 core brings the colorful multi-engine of the ELZ_1 Play into a more compact desktop instrument: available now Update: the new Sonicware ELZ_1 core is available now Many hardware synthesizers, such as the MicroFreak [...]",
-   "source": "Synth Anatomy",
-   "url": "https://synthanatomy.com/2026/11/sonicware-elz-1-core-the-elz_1-multi-engine-synth-gets-a-compact-desktop-version.html"
+   "take": "The Dutch collecting society BumaStemra is suing YourNeuroTune, which sells background music to gyms and shops as royalty-free and is alleged to generate it with Suno. BumaStemra gave the company a 24-hour ultimatum, then confirmed the suit. Summary proceedings are set for 19 February in The Hague, with IP lawyer Dirk Visser leading the case. No damages figure has been reported.",
+   "title": "BumaStemra sues a seller of 'royalty-free' AI background music",
+   "todo": "If you supply music or sound design to retail or hospitality clients, check whether any AI-generated 'royalty-free' tracks in their playlists came with a real licence.",
+   "url": "https://www.digitalmusicnews.com/2026/11/27/bumastemra-yourneurotune-lawsuit/"
   },
   {
    "cat": "ai",
-   "signal": 1,
-   "auto": true,
+   "date": "2026-11-26",
+   "deep": "Copyright protects recordings and compositions, not a style or a voice. Publicity rights, which in the US are set by each state, protect a person's name, likeness and sometimes voice from commercial use. If they extend to prompts such as 'in the style of' a named artist, AI services would need far stricter controls on what users can ask for.\n\nThe ruling is procedural: the original motion fell because the complaint changed, and Suno will keep arguing that state publicity law does not cover artist names used this way. Nothing has been decided on the merits.\n\nFor engineers, voice and identity rights are becoming the main legal tool around cloning. Session singers, voice actors and artists you work with may soon expect explicit clauses about whether their voice can be used to train or drive a model.",
+   "signal": 3,
+   "source": "Complete Music Update",
+   "take": "Jason Isbell's class action says Suno exploits artists' names and identities, a publicity-rights claim rather than a copyright one. An amended complaint adds 16 plaintiffs, including The Chicks, Carl Craig, Ezra Furman and the estates of Willie Colón and Sam Moore, and now targets Suno's v6 model. Judge Angel Kelley denied Suno's motion to dismiss in light of the amended complaint. Suno says v6 was trained only on licensed music.",
+   "title": "Isbell's publicity-rights case against Suno survives and gains 16 artists",
+   "todo": "Add a line to your session and voice-over agreements stating that recordings may not be used to train or clone a voice without separate written consent.",
+   "url": "https://completemusicupdate.com/judge-declines-to-dismiss-suno-publicity-rights-case-as-sixteen-more-musicians-join-the-legal-battle/"
+  },
+  {
+   "breakthrough": true,
+   "cat": "speakers",
+   "date": "2026-11-27",
+   "deep": "Almost every high-output pro driver uses neodymium magnets, which depend on rare earths mostly refined in China. Ferrite is the fallback, but it is heavy. Iron nitride is made from iron and nitrogen, and in an AES 2026 simulation paper a woofer reached its target gap flux with about 460 g less magnet than a ferrite design, while flux changed by under 1% across the modelled temperatures.\n\nThat thermal stability matters on stage: neodymium motors lose flux as they heat, which adds to power compression in long, loud sets. The limits are real too. Coercivity is lower than most sintered neodymium grades, the published numbers are simulations and prototypes, and no shipping pro line array uses the material yet.\n\nA factory at this scale is what would make it a normal option for loudspeaker makers rather than a lab curiosity, with supply and pricing less tied to rare-earth politics.",
+   "signal": 3,
+   "source": "audioXpress",
+   "take": "Niron Magnetics will build a $1.8 billion campus in Dothan, Alabama, to make iron-nitride (Fe16N2) magnets, up to 10,000 tons a year with 700 jobs. Construction is expected in 2028 and production in 2029. Its first plant, in Sartell, Minnesota, opens in 2027 at up to 1,500 tons a year. FaitalPRO has already shown woofer prototypes using the material.",
+   "title": "Niron plans a $1.8 billion plant for rare-earth-free iron-nitride magnets",
+   "url": "https://audioxpress.com/news/niron-magnetics-announces-1-8-billion-alabama-plant-for-rare-earth-free-magnets"
+  },
+  {
+   "breakthrough": true,
+   "cat": "hearing",
+   "date": "2026-11-27",
+   "deep": "The idea being tested is that sleep consolidates changes in the brain, and that the hours just after an acoustic injury could be when tinnitus becomes fixed. The mouse result points that way, which sits awkwardly with the ferret result where sleep seemed to help. Both studies are tiny and in animals.\n\nThere is no clinical advice here, and nobody should try to stay awake after a loud show on the strength of six mice. What the work does add is a reason to treat the first hours after a noise injury as a window that matters, which is also the window where rest from further noise is already advised.\n\nWatch for the peer-reviewed version and for any human study; until then, prevention remains the only reliable tool.",
+   "signal": 2,
+   "source": "ScienceAlert",
+   "take": "An Oxford team's preprint reports that after noise trauma, 8 mice kept awake for six hours showed fewer behavioural signs of tinnitus than 6 mice allowed to sleep. The same group found in 2024 that sleep temporarily eased tinnitus-related brain activity in 8 ferrets. The work is on bioRxiv and has not been peer reviewed.",
+   "title": "Mouse study: staying awake after noise trauma meant fewer tinnitus signs",
+   "url": "https://www.sciencealert.com/tinnitus-is-connected-somehow-to-a-crucial-bodily-function"
+  },
+  {
+   "cat": "plugins",
+   "date": "2026-11-27",
+   "deep": "Most analysers use FFT, which trades time resolution against frequency resolution and adds latency. A filter bank behaves more like the ear's band-by-band analysis and reacts without block delay, which helps when you are watching transients or low-end movement.\n\nThe per-band correlation meter is the practical win. A single correlation needle tells you a mix has phase problems somewhere; 31 bands tell you whether it is the sub, the kick or a widened synth pad. Moving the work to the GPU keeps CPU free in large sessions where several meters run on the master.",
+   "signal": 2,
+   "source": "Production Expert",
+   "take": "HOFA Analyzer V3 uses a filter bank instead of FFT and runs it on the graphics card. It adds a 31-band stereo correlation display that flags a low end too wide for mono, EBU R128 loudness with histograms and a target, a goniometer and custom layouts saved as presets. Offline analysis is up to eight times faster. It is €159, or €99 on the current offer, in VST3, AU, AAX and standalone.",
+   "title": "HOFA Analyzer V3 moves filter-bank analysis to the GPU",
+   "url": "https://www.production-expert.com/production-expert-1/hofa-analyzer-v3-moves-its-filter-bank-analysis-to-the-gpu-and-adds-a-custom-layout-mode"
+  },
+  {
+   "cat": "live",
+   "date": "2026-11-26",
+   "deep": "Spectera puts many mic and in-ear channels into one wide RF channel and sends both directions through the same bodypack. The pitch is less rack space and fewer frequencies to coordinate. These are among the first published channel counts from working tours rather than demos.\n\nThe article does not report the frequency band or prices, and Spectera licensing differs by country. 22live also reports five training days so far, with about half the attendees freelancers, which suggests the skill is moving from manufacturer engineers to the people who will be hired to run it.",
+   "signal": 2,
+   "source": "TPi",
+   "take": "22live is expanding its Spectera wideband wireless stock. One show runs 38 two-way bodypacks (in-ear plus mic or instrument) and 6 handhelds from two base stations, where the old system took up to 16U. Ezra Collective bought a system outright for a six-month run, with a Ferrofish unit bridging to Dante, and Enter Shikari's rig is the firm's first RF-over-fibre deployment.",
+   "title": "UK rental firm 22live builds up Sennheiser Spectera stock for tours",
+   "todo": "Before taking a Spectera job in Italy, ask the rental company which band the system uses and who holds the licence for that venue.",
+   "url": "https://www.tpimagazine.com/22live-invests-in-sennheiser-spectera-to-broaden-its-rental-and-sales-offering/"
+  },
+  {
+   "cat": "post",
    "date": "2026-11-28",
-   "title": "Exclusive: BumaStemra Officially Commences Legal Action Against AI Background Music Provider YourNeuroTune, Adds Veteran IP Attorney to Its Team",
-   "take": "Days after threatening legal action against YourNeuroTune, BumaStemra is taking the AI background music provider to court. BumaStemra confirmed the lawsuit in an email to Digital Music News on Thursday (November 26th), thereby kicking off yet another AI-focused courtroom confrontation.",
-   "source": "Digital Music News",
-   "url": "https://www.digitalmusicnews.com/2026/11/27/bumastemra-yourneurotune-lawsuit/"
+   "deep": "Narration is steady work for many freelancers, and ACX rejects files for small technical faults that are tedious to check by hand across 30 chapters. A batch checker with pass or fail per test saves that time.\n\nThe reviewer points out real limits: the pass and fail thresholds are not published, the tool does not fix anything, and it has no track record yet. Test it first on files ACX has already accepted and rejected, so you know it agrees with the real gatekeeper. Because it also runs as a plugin, you can check a chapter on the master bus before bouncing rather than after.",
+   "free": true,
+   "signal": 2,
+   "source": "Production Expert",
+   "take": "Audiobook Checker 1.0.5 from 23audio checks RMS, peak, noise floor, MP3 bitrate, sample rate and mono/stereo consistency for ACX submission. It also checks for room tone at the head and tail of each chapter and flags digital silence left by gating. It is free with no sign-up, as a standalone app plus VST3 and AAX on Windows, and AU, VST3 and AAX on macOS 11 or later.",
+   "title": "Free Audiobook Checker tests files against ACX rules before you upload",
+   "todo": "Run it on one chapter ACX has already accepted and one it rejected, and see whether the results match.",
+   "url": "https://www.production-expert.com/production-expert-1/audiobook-checker-a-free-checker-for-audio-book-producers"
+  },
+  {
+   "cat": "plugins",
+   "date": "2026-11-29",
+   "deep": "Free pitch correction usually means a real-time effect with a key and a speed knob. ARA 2 lets Siren see the whole clip on the timeline, so you can edit individual notes graphically, which is what most vocal editing actually needs.\n\nBR108's measured channels mean each instance can behave slightly differently, as on a real desk. AAX and Linux support make both tools usable in a Pro Tools post room or a Linux machine, which most free plugins do not cover. As always with free tools, check how the developer handles updates before building a client workflow around them.",
+   "free": true,
+   "signal": 2,
+   "source": "Gearnews",
+   "take": "Mercurial Tones Siren is a free pitch corrector with a piano-roll editor and ARA 2, in VST3, AU and AAX for macOS and Windows. Box Of Rules BR108 is a channel strip based on a 1980s British console, with 20 measured channels, three-band EQ and filters. It used to be for paying supporters and is now free in VST3, AU and AAX for macOS, Windows and Linux.",
+   "title": "Free: Siren ARA 2 pitch correction, and the BR108 console strip with Linux builds",
+   "url": "https://www.gearnews.com/supermassive-siren-br108-free-plugins/"
+  },
+  {
+   "cat": "live",
+   "date": "2026-11-26",
+   "deep": "The SPX90 was the standard rack effect of the late 1980s, and its short bandwidth and grainy tails are part of many records and live sounds. Running the models at the hardware's own sample rate, rather than at the session rate, is what keeps the aliasing and band-limiting that give it that character.\n\nThe live angle is the useful part. Being able to load the same effect on a VENUE desk and in a DAW means a show's FX choices can move between studio and stage without substitutes. Perpetual iLok licences and a $49.99 upgrade for owners of Neyrinck's Symphonic product keep the cost low.",
+   "signal": 2,
+   "source": "Production Expert",
+   "take": "Neyrinck V-90 Complete is five plugins covering 24 SPX90 effects, each running at the original 31.25 kHz internal rate. It comes as AAX DSP and Native, VST3 and AU, so it runs on Avid VENUE consoles and on Fourier's transform.engine; the Reflections plugin is not yet on AAX DSP. It is $99.99 until 5 December, then $139.99.",
+   "title": "Neyrinck V-90 models 24 Yamaha SPX90 effects, including on Avid VENUE",
+   "url": "https://www.production-expert.com/production-expert-1/neyrinck-v-90-complete-models-24-yamaha-spx-90-effects-for-daws-and-live-sound"
+  },
+  {
+   "cat": "ai",
+   "date": "2026-11-26",
+   "deep": "Temp ADR, scratch narration and line fixes are where voice AI is entering post first. Doing it inside the timeline through ARA removes the export and re-import step, which is the main time saving.\n\nThe consent tools are the more interesting part. A voice actor who can see a log of every line generated with their clone, and revoke access, is a model that fits where the law is heading. Processing runs on EU servers, with zero retention stated for text- and speech-to-speech. The developer is not named on the review, which is worth asking about before sending client dialogue anywhere.",
+   "signal": 2,
+   "source": "Production Expert",
+   "take": "VoiceWunder is an ARA 2 plugin for Pro Tools, also usable in Premiere, with text-to-speech, speech-to-speech, transcription, one-click dialogue denoise, voice cloning from 1–5 minutes of audio, voice design and remix, in 91 languages. A free tier allows no commercial use; paid plans are €25 and €99 a month. Cloning needs a consent declaration, and a free Voice Talent account lets actors license their clone to chosen studios, revoke it and see every generation.",
+   "title": "VoiceWunder puts AI voice cloning and dialogue repair on the Pro Tools timeline",
+   "todo": "Before using any voice-cloning tool on a client project, get the actor's written consent and check where the audio is processed and stored.",
+   "url": "https://www.production-expert.com/production-expert-1/ai-voice-production-directly-in-pro-tools-with-voicewunder"
+  },
+  {
+   "cat": "instruments",
+   "date": "2026-11-26",
+   "deep": "Hardware samplers have usually been closed systems: you get the effects the maker ships. Akai is now inviting outside developers in, while Elektron has banned sharing modified firmware on its forum. MusicRadar's feature this week sets out both positions.\n\nFor a studio, open firmware cuts both ways. It can turn a cheap box into a more capable sound-design tool, but third-party code on a unit you depend on adds a reliability question, so keep a stable firmware for sessions and experiment on a spare. Akai also warns that community mods built for firmware 1.3 may need updating, which is exactly the kind of break to test before a session.",
+   "signal": 2,
+   "source": "Sound On Sound",
+   "take": "MPC Sample firmware 1.4 adds beta support for community Knob FX plugins built with Akai's MPC Plugin Builder SDK, plus USB remote access, screenshots and screen and audio sharing for developers. It also adds resample and flatten per pad, looper-style recording, scale modes for 16-Level Tune and a RAM warning above 80%. The update is free; community mods built for 1.3 may need updating.",
+   "title": "Akai MPC Sample 1.4 opens the box to community effect plugins",
+   "url": "https://www.soundonsound.com/news/akai-update-mpc-sample"
+  },
+  {
+   "cat": "ai",
+   "date": "2026-11-26",
+   "deep": "ElevenLabs is the dominant supplier of synthetic voice for dubbing, narration, games and ads, and it is now worth about six times Suno's last reported valuation. Money at that level goes into better voices and more languages, which puts direct pressure on the lower end of dubbing, narration and temp-voice work.\n\nIt also funds the tools post engineers increasingly receive as source: AI-voiced temp tracks, localised dialogue and generated voice-overs that arrive for mixing with no original recording behind them. The round is not confirmed and the company has not commented, so treat the figure as a report rather than a done deal.",
+   "signal": 2,
+   "source": "Music Business Worldwide",
+   "take": "Citing Bloomberg, Music Business Worldwide reports that ElevenLabs is in early talks to raise money at a $33 billion valuation, with the round planned for early 2027. Its last valuation was $22 billion in September. Annual recurring revenue is reported at about $700 million, and the company declined to comment.",
+   "title": "ElevenLabs is reported to be raising at a $33 billion valuation",
+   "url": "https://www.musicbusinessworldwide.com/elevenlabs-in-early-talks-to-raise-at-33b-valuation-more-than-six-times-that-of-ai-music-rival-suno-report/"
+  },
+  {
+   "cat": "plugins",
+   "date": "2026-11-28",
+   "free": true,
+   "signal": 1,
+   "source": "Bedroom Producers Blog",
+   "take": "AIR Music Technology is giving away Vocal Distortion until 6 December. It runs from saturation to overdrive, with input and output high- and low-pass filters at 6, 12 or 24 dB per octave, plus mix and output controls. Formats are VST, VST3 and AAX on Windows and macOS, AU on Mac and an MPC standalone version; authorisation needs an internet connection.",
+   "title": "Free until 6 December: AIR Vocal Distortion with AAX",
+   "url": "https://bedroomproducersblog.com/2026/11/28/air-vocal-distortion-free/"
+  },
+  {
+   "cat": "plugins",
+   "date": "2026-11-29",
+   "free": true,
+   "signal": 1,
+   "source": "Gearnews",
+   "take": "ValhallaSupermassive 6.0 adds one new reverb mode and 20 presets. KVR reported the mode as Helios; Gearnews says it has been renamed Sól and brings the total to 23 modes. It remains free in VST, VST3, AU and AAX on Windows and Mac.",
+   "title": "Valhalla Supermassive 6.0 adds a new hall mode, still free",
+   "url": "https://www.gearnews.com/supermassive-siren-br108-free-plugins/"
+  },
+  {
+   "cat": "plugins",
+   "date": "2026-11-27",
+   "free": true,
+   "signal": 1,
+   "source": "Bedroom Producers Blog",
+   "take": "Waves is offering its Rogue Pre-Focus analogue preamp plugin free over the Black Friday weekend, one licence per customer while limited licences last. It has six models: Tape, Heat, Body, Bite, Silk and Iron. It comes in VST3, AU and AAX for macOS and Windows, and needs a Waves account and Waves Central.",
+   "title": "Waves gives away Rogue Pre-Focus for a limited time",
+   "url": "https://bedroomproducersblog.com/2026/11/27/waves-rogue-free/"
+  },
+  {
+   "cat": "plugins",
+   "date": "2026-11-27",
+   "signal": 1,
+   "source": "Sound On Sound",
+   "take": "KIT Plugins and H2 Audio released H2 0011, modelled on the Helios 0011 preamp and three-band EQ with a Lustraphone input transformer, and H2 Comp, an emulation of the H760 FET compressor with a combined comp and limiter mode and pre-emphasis. They are $37.50 each or $75 for both until 1 December, then $75 each. Formats are VST3, AU and AAX.",
+   "title": "KIT Plugins model the Helios 0011 channel and a FET compressor",
+   "url": "https://www.soundonsound.com/news/kit-plugins-release-h2-0011-h2-comp"
+  },
+  {
+   "cat": "plugins",
+   "date": "2026-11-28",
+   "signal": 1,
+   "source": "KVR Audio",
+   "take": "Smart DSP's Spatializer 1.5.0 and Sublimer 1.5 now run as AU on Apple Silicon and Intel Macs, alongside VST3, with offline activation. Sublimer is a clipper with Digital, Transformer and Diode characters and improved oversampling; Spatializer adds multi-track editing and per-track gain. Spatializer 1.5 is free for 1.0 owners.",
+   "title": "Smart DSP Spatializer and Sublimer 1.5 add AU for Logic users",
+   "url": "https://www.kvraudio.com/news/smart-dsp-updates-spatializer-and-sublimer-to-v1-5-with-au-support-and-more-70254"
+  },
+  {
+   "cat": "gear",
+   "date": "2026-11-28",
+   "free": true,
+   "signal": 1,
+   "source": "Sound On Sound",
+   "take": "Melbourne Instruments' motorised Roto-Control now integrates with Cubase 15 and later, controlling tracks, sends, plugins and transport, with track names and colours on the unit and knobs that follow on-screen changes. There is a Control Room level view and a knob that controls whatever the mouse hovers over. FL Studio 25 users get Channel Rack step editing. The update is free.",
+   "title": "Roto-Control gets free Cubase and FL Studio integration",
+   "url": "https://www.soundonsound.com/news/melbourne-instruments-update-roto-control"
+  },
+  {
+   "cat": "instruments",
+   "date": "2026-11-27",
+   "signal": 1,
+   "source": "Sonic State",
+   "take": "Canada's Amiteque Electronics has announced the FM-01, which uses the real YM2164 chip found in the Yamaha FB-01. It offers four-operator FM with 8 algorithms, 8 voices, 8-part multitimbrality and 960 voice slots, with full FB-01 SysEx compatibility and a browser editor. Price and availability have not been announced.",
+   "title": "Amiteque FM-01 is a new synth built on Yamaha's original YM2164 chip",
+   "url": "https://sonicstate.com/news/2026/11/27/hardware-fm-synth-uses-original-yamaha-chip/"
+  },
+  {
+   "cat": "instruments",
+   "date": "2026-11-27",
+   "signal": 1,
+   "source": "Synth Anatomy",
+   "take": "Dreadbox is ending the Nymphes, a six-voice analogue polysynth with MPE and polyphonic aftertouch, about five years after its 2021 debut. The final price is €329 plus VAT, down from €412. No successor has been announced.",
+   "title": "Dreadbox discontinues the Nymphes analogue poly",
+   "url": "https://synthanatomy.com/2026/11/dreadbox-nymphes-a-compact-analog-polyphonic-synthesizer-says-goodbye.html"
+  },
+  {
+   "cat": "live",
+   "date": "2026-11-27",
+   "signal": 1,
+   "source": "FOH",
+   "take": "A prayer hall of about 10,583 sq ft in Dearborn Heights, Michigan, now uses EAW AC6 ADAPTive columns, three per side in the front corners, with single units on the side walls as rear delays. Processing is BSS with Dante, an Allen & Heath SQ mixes, and AMX handles daily control. Each AC6 needs only power, two network cables and a mount.",
+   "title": "Steerable EAW columns handle speech in a reverberant prayer hall",
+   "url": "https://fohonline.com/newsroom/news/islamic-institute-of-america-upgrades-with-eaw-ac6/"
+  },
+  {
+   "cat": "post",
+   "date": "2026-11-29",
+   "signal": 1,
+   "source": "CineD",
+   "take": "David Fincher has described telling his editor to take a line reading from a different take than the picture, and said AI could re-lip the shot if the sync does not hold. He also spoke of a future where crews shoot only a master and AI generates the coverage. CineD's report does not describe any audio-specific tools.",
+   "title": "Fincher on picking audio from one take and matching lips with AI",
+   "url": "https://www.cined.com/david-fincher-explains-ai-use-in-cliff-booth-re-lipped-takes-and-a-future-where-only-the-master-is-shot/"
+  },
+  {
+   "cat": "plugins",
+   "date": "2026-11-26",
+   "free": true,
+   "signal": 1,
+   "source": "Bedroom Producers Blog",
+   "take": "Bedroom Producers Blog's free Microspace uses impulse responses of all 16 modes of the Alesis Microverb II, with decay, pre-delay, filters and a Dirt control for bit and sample-rate reduction. It runs as VST3 and AU on Windows and macOS; there is no AAX.",
+   "title": "Free: BPB Microspace, a convolution reverb from the Alesis Microverb II",
+   "url": "https://bedroomproducersblog.com/2026/11/26/bpb-microspace/"
+  },
+  {
+   "cat": "craft",
+   "date": "2026-11-26",
+   "signal": 1,
+   "source": "Production Expert",
+   "take": "Production Expert asked 11 working post-sound people, including Tim Nielsen of Skywalker and Karol Urban, how to build a career. The common advice is reputation, reliability and skills over gear. One contributor argues that services earn less than ownership, and suggests learning about intellectual property and joining a performing-rights organisation.",
+   "title": "Eleven post-sound professionals on how to get into the work",
+   "url": "https://www.production-expert.com/production-expert-1/want-to-work-in-audio-post-production-advice-from-experienced-professionals"
   }
  ],
- "craft": {
-  "body": "This year Atmos, MPEG-H and binaural delivery moved into ordinary DAWs. The tools will keep changing; the formats last longer. Spend a day with the actual delivery specs you are likely to meet (bed and object counts, loudness targets, binaural render modes) so that when a client asks for immersive delivery, the conversation is about creative choices rather than technical surprises.",
-  "title": "Learn the formats, not just the tools"
- }
+ "key": "2026-11-30",
+ "label": "Mon 30 Nov 2026",
+ "lead": "A Dutch collecting society has sued a company that sells 'royalty-free' AI background music to gyms and shops. In the US, a publicity-rights class action against Suno survived a dismissal attempt and gained 16 more artists. Together they suggest that AI music will be fought over through licensing and identity rights, not only copyright. Elsewhere over the holiday weekend: a $1.8 billion plant for rare-earth-free speaker magnets, early evidence that sleep after a noise injury may matter for tinnitus, a batch of genuinely useful free plugins, and wideband wireless arriving in UK rental stock.",
+ "period": "day",
+ "radar": [
+  {
+   "date": "2026-12-02",
+   "note": "Generative AI systems already on the market before 2 August must apply machine-readable marking to synthetic content, audio included, from this date.",
+   "title": "EU AI Act marking deadline for existing generative tools",
+   "url": "https://www.reedsmith.com/our-insights/blogs/viewpoints/102nbz0/transparency-obligations-for-ai-generated-content-the-code-of-practice-adequacy/"
+  },
+  {
+   "date": "2026-12-06",
+   "note": "Claim it before then if you want a free AAX distortion with pre- and post-filters.",
+   "title": "AIR Vocal Distortion giveaway ends",
+   "url": "https://bedroomproducersblog.com/2026/11/28/air-vocal-distortion-free/"
+  },
+  {
+   "date": "2026-12-09",
+   "note": "AI-assisted tracks stay; fully generated ones are deleted and blocked from new delivery.",
+   "title": "Tidal starts removing fully AI-generated tracks",
+   "url": "https://www.production-expert.com/production-expert-1/tidal-will-remove-fully-ai-generated-music-from-9-december-deleting-around-29-million-tracks"
+  },
+  {
+   "note": "The first European test of a collecting society against an AI background-music seller.",
+   "title": "BumaStemra v YourNeuroTune summary hearing, The Hague",
+   "url": "https://www.digitalmusicnews.com/2026/11/27/bumastemra-yourneurotune-lawsuit/",
+   "when": "19 Feb"
+  }
+ ],
+ "range": "26–30 Nov 2026"
 }
