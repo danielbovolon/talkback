@@ -1,0 +1,166 @@
+{
+ "key": "2026-12-24",
+ "label": "Thu 24 Dec 2026",
+ "generated": "2026-12-24T07:01:55+01:00",
+ "lesson": {
+  "title": "Reference level: tying your meters to your ears",
+  "topic": "Mixing and mastering",
+  "level": "deeper",
+  "summary": "A reference monitoring level fixes how loud your room plays when the meters show a known signal. You play pink noise at -20 dBFS RMS through one speaker at a time and set the monitor gain until a sound level meter at the mix position reads a chosen value. After that, the position of the volume control means something, and your sense of loudness stays the same from day to day.",
+  "body": "The method comes from cinema. SMPTE RP 200 sets each screen channel in a theatre to 85 dB, measured with C-weighting and slow response, from a reference signal 20 dB below full scale. Because the scale is fixed, everything else follows: a signal at 0 dBFS RMS would play 20 dB higher, at 105 dB. That is the origin of \"85 at minus 20\", with 20 dB of headroom above the reference.\n\nA small room should not run at 85. Nearby walls send strong early reflections, you sit closer to the speakers, and the same meter reading feels louder. The US broadcast guide ATSC A/85 therefore links the level to room volume: 85 dB above 20,000 cubic feet (about 566 m³), 82 dB down to 10,000, 80 dB down to 5,000, 78 dB down to 1,500 (about 42 m³), and 76 dB below that. Most project studios land at 76 or 78. The guide uses pink noise limited to 500 Hz–2 kHz, because room modes would otherwise swing the reading at low frequencies.\n\nCalibrate one speaker at a time. Two speakers playing unrelated noise at the same level read 3 dB higher than one; three read about 4.8 dB higher. The LFE channel is a special case: it has 10 dB of extra in-band gain by design, and it should be set with a real-time analyser, not with a simple broadband meter reading.\n\nThe reason to do this is hearing. The ear's frequency balance changes with level: turn a mix down and the bass seems to fade first. If your level wanders during the day, your EQ decisions wander with it. With a fixed level you also learn what a normal voice or a loud chorus feels like, and your mixes land close to the loudness target before you look at the meter. Work lower than the reference when you like, but return to a marked position for decisions. It protects your ears too, since the level no longer creeps up.",
+  "keyPoints": [
+   "Reference signal: pink noise at -20 dBFS RMS, one speaker at a time.",
+   "Measure at the mix position, C-weighted, slow.",
+   "Cinema uses 85 dB; ATSC A/85 gives 76 to 78 dB for most small rooms.",
+   "500 Hz–2 kHz noise keeps room modes out of the reading.",
+   "Two speakers with unrelated noise read 3 dB more than one; three read about 4.8 dB more.",
+   "Mark the calibrated position on the monitor control and return to it."
+  ],
+  "sayIt": "I set my speakers to a fixed, measured loudness, so when something sounds too loud or too quiet it is the mix, not my volume knob.",
+  "inPractice": "Play 500 Hz–2 kHz pink noise at -20 dBFS RMS through the left speaker only, set 76 or 78 dB C slow at your head position, then match the right speaker to within half a decibel. Mark that position on the monitor control and mix one familiar programme there.",
+  "mistake": "Many people set 85 dB in a small room because it is \"the standard\". That figure was made for cinemas; in a room of 40 m³ it is tiring, and it leads to mixes that sound thin at normal listening levels.",
+  "terms": [
+   {
+    "term": "Pink noise",
+    "def": "Noise with equal energy in every octave, so its level falls 3 dB per octave as frequency rises."
+   },
+   {
+    "term": "C-weighting",
+    "def": "A nearly flat meter curve that keeps most of the low end, unlike A-weighting."
+   },
+   {
+    "term": "Slow response",
+    "def": "A meter setting with one-second averaging, which steadies the reading of noise."
+   },
+   {
+    "term": "Headroom",
+    "def": "The distance between the reference level and the maximum level, 20 dB in this system."
+   },
+   {
+    "term": "In-band gain",
+    "def": "The extra 10 dB with which an LFE channel plays, compared with a main channel over the same low band."
+   }
+  ]
+ },
+ "quiz": {
+  "questions": [
+   {
+    "level": "advanced",
+    "topic": "Loudness",
+    "q": "A speaker is calibrated so that -20 dBFS RMS gives 78 dB SPL. You play a sine wave whose peaks just reach 0 dBFS (true RMS level about -3 dBFS). With a linear system, what SPL do you expect?",
+    "options": [
+     "98 dB",
+     "95 dB",
+     "101 dB",
+     "92 dB"
+    ],
+    "answer": 1,
+    "explain": "The sine's RMS level is 17 dB above the -20 dBFS reference, so 78 + 17 = 95 dB. The 98 dB answer uses the peak level, but the SPL reading follows RMS."
+   },
+   {
+    "level": "advanced",
+    "topic": "Loudness",
+    "q": "Left, centre and right are each calibrated to 78 dB SPL on their own. All three now play unrelated pink noise at the reference level. What does the meter read at the mix position?",
+    "options": [
+     "About 78 dB",
+     "About 81 dB",
+     "About 87.5 dB",
+     "About 83 dB"
+    ],
+    "answer": 3,
+    "explain": "Unrelated signals add in power: 10·log10(3) ≈ 4.8 dB, so about 82.8 dB. The 87.5 dB answer adds pressures, 20·log10(3) ≈ 9.5 dB, which applies only to identical signals arriving in phase."
+   },
+   {
+    "level": "advanced",
+    "topic": "Impedance",
+    "q": "A source with 10 kΩ output impedance drives 10 m of cable with a capacitance of 100 pF per metre. Ignoring the load, where is the -3 dB point of the treble loss?",
+    "options": [
+     "About 16 kHz",
+     "About 160 kHz",
+     "About 1.6 kHz",
+     "About 100 kHz"
+    ],
+    "answer": 0,
+    "explain": "The cable adds 1,000 pF = 1 nF. f = 1 ÷ (2π·R·C) = 1 ÷ (2π × 10,000 × 1 nF) ≈ 15.9 kHz. The 100 kHz answer forgets the 2π. This is why high-impedance sources need short cables or a DI box."
+   },
+   {
+    "level": "intermediate",
+    "topic": "Loudness",
+    "q": "Why does small-room calibration often use pink noise limited to 500 Hz–2 kHz instead of full-range pink noise?",
+    "options": [
+     "Speakers cannot reproduce full-range pink noise",
+     "C-weighting only works in that band",
+     "Room modes make low-frequency readings change strongly with position",
+     "It makes the reading 10 dB higher and easier to see"
+    ],
+    "answer": 2,
+    "explain": "In a small room, bass level varies a lot from one point to the next because of modes. Limiting the band gives a steady reading that represents the midrange, where loudness judgements are most reliable. C-weighting covers nearly the whole audible range."
+   },
+   {
+    "level": "intermediate",
+    "topic": "Microphone technique",
+    "q": "You record a forest ambience of 25 dBA with a microphone whose self-noise is 20 dBA. What signal-to-noise ratio does the mic itself allow?",
+    "options": [
+     "20 dB",
+     "5 dB",
+     "45 dB",
+     "74 dB"
+    ],
+    "answer": 1,
+    "explain": "Self-noise is stated as an equivalent sound level, so subtract it: 25 - 20 = 5 dB. The 74 dB figure is the one on data sheets, which assumes a 94 dB source (94 - 20). For quiet places, choose a mic with self-noise well below the scene."
+   },
+   {
+    "level": "intermediate",
+    "topic": "Compression",
+    "q": "PA spill in a live vocal mic arrives 12 dB below the voice. You then add a compressor that reduces the voice peaks by 8 dB and make up those 8 dB. Assuming no gain reduction in the pauses, where does the spill sit in the pauses, compared with the voice peaks?",
+    "options": [
+     "20 dB below",
+     "12 dB below",
+     "8 dB below",
+     "4 dB below"
+    ],
+    "answer": 3,
+    "explain": "The make-up gain lifts the pauses by 8 dB while the peaks end where they started, so 12 - 8 = 4 dB. That is why spill should be reduced before the compressor, not after it."
+   },
+   {
+    "level": "basic",
+    "topic": "Loudness",
+    "q": "Which description fits pink noise?",
+    "options": [
+     "Equal energy in every octave",
+     "Equal energy in every hertz",
+     "Energy only below 1 kHz",
+     "A single tone that sweeps up in pitch"
+    ],
+    "answer": 0,
+    "explain": "Pink noise has equal energy per octave, which looks flat on a third-octave analyser. Equal energy per hertz is white noise, which sounds much brighter."
+   },
+   {
+    "level": "basic",
+    "topic": "Loudness",
+    "q": "Which sound level meter setting is standard for calibrating studio monitors with pink noise?",
+    "options": [
+     "A-weighted, fast",
+     "A-weighted, peak hold",
+     "C-weighted, slow",
+     "Unweighted, impulse"
+    ],
+    "answer": 2,
+    "explain": "C-weighting is nearly flat, and slow averaging steadies the noise reading. A-weighting removes much of the low end and is used for noise exposure, not for monitor alignment."
+   },
+   {
+    "level": "basic",
+    "topic": "Reverb & delay",
+    "q": "What does the predelay control on a reverb set?",
+    "options": [
+     "How long the reverb takes to die away",
+     "The time between the dry sound and the start of the reverb",
+     "How much high end the reverb loses",
+     "The level of the reverb against the dry sound"
+    ],
+    "answer": 1,
+    "explain": "Predelay is the gap before the reverb begins. A few tens of milliseconds keep a voice clear in front of its reverb. Decay time sets how long the tail lasts."
+   }
+  ]
+ }
+}

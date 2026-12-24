@@ -1,0 +1,277 @@
+{
+ "period": "day",
+ "key": "2026-12-24",
+ "label": "Thu 24 Dec 2026",
+ "range": "21–24 Dec 2026",
+ "generated": "2026-12-24T07:01:55+01:00",
+ "headline": "The file can fail the AI test",
+ "lead": "It is a quiet Christmas Eve for launches, so research and craft lead. A preprint shows that many AI-music detectors react to the length and format of a file, which puts short human-made cues at risk of a false flag. Music Mix Mobile explains how it cleaned PA spill from award-show vocals and recalled each act's own effects. In Italy, the Senate voted to push the performing-arts code back to 31 March. Owners of the dMix 128 console get computer-free multitrack recording at no cost.",
+ "items": [
+  {
+   "cat": "science",
+   "signal": 3,
+   "date": "2026-12-21",
+   "title": "AI-music detectors can flag human recordings because of the file",
+   "take": "A new preprint ran 21 AI-music detectors on human-made music, changing one property of the file at a time. For 13 of them, a different length or format alone moved the share of tracks flagged as AI by more than 10 percentage points. Detectors that fill short clips with silence flagged 63% to 97% of 30-second human excerpts. When the same excerpt was repeated to fill the time, that fell to 2% to 31%.",
+   "source": "arXiv",
+   "url": "https://arxiv.org/abs/2612.33975",
+   "breakthrough": true,
+   "deep": "News reports have already described human artists being flagged. What is new here is a controlled test that points at a cause. Many detectors expect a fixed input length. A short clip is padded with zeros, and the padding itself pushes the score towards \"AI\". Test sets often pair short AI songs with long human ones, so the same effect makes detectors look better in benchmarks than they are.\n\nThis is a preprint by one author and has not been peer reviewed. We read the abstract, which does not name the detectors, so it is not known whether the systems used by Tidal, Deezer or distributors behave this way.\n\nThe risk for engineers sits in short files: library cues, stingers, trailer edits, stems and 30-second previews. A flag may say more about how the file was cut and encoded than about who made it. Your best defence is evidence that no detector can produce: dated sessions, raw takes and stems.",
+   "todo": "If a short cue is flagged as AI, send the full-length version for a second check, and keep the dated session and raw takes ready."
+  },
+  {
+   "cat": "live",
+   "signal": 3,
+   "date": "2026-12-22",
+   "title": "How a broadcast truck gave award-show vocals a studio sound",
+   "take": "Music Mix Mobile recorded the Rock & Roll Hall of Fame ceremony in Los Angeles on 14 November and remixed it for ABC's broadcast on 8 December. Alpha Labs De-Feedback reduced the house PA spill in the vocal mics, before a Waves F6 EQ and compression shaped the voice. The truck recalled each act's effects, down to reverb time and density. A Lawo console and two 192-track recorders captured the show.",
+   "source": "Mix",
+   "url": "https://www.mixonline.com/post-and-broadcast/music-mix-mobile-rocks-the-hall-of-fame",
+   "deep": "Two ideas here travel well beyond award shows. The first is using a feedback suppressor as a spill cleaner. PA sound returning to a vocal mic is what feeds a howl, and it is also what makes a live vocal sound distant in a broadcast mix. Taking it out first means that EQ and compression work on the voice and do not lift the room.\n\nThe second is treating effects as part of an artist's identity. The team accepts settings from an artist's representative and loads the same third-party plugin in the truck, instead of guessing at a similar reverb. For a tribute to Joy Division and New Order they rebuilt the original vocal reverb and delay.\n\nThe article leans on Waves products and gives no latency figures, settings or loudness targets. The company also mixed the NBC100 live special; ProSoundWeb puts that at about 224 stage inputs, with a stereo-style bus compressor wrapped around the 5.1 output.",
+   "todo": "For the next multi-act recording, ask each artist's engineer for the plugin name and preset file of their main vocal effects, not a description."
+  },
+  {
+   "cat": "industry",
+   "signal": 2,
+   "date": "2026-12-23",
+   "title": "Italy's performing-arts code slips again, to 31 March",
+   "take": "The Senate approved a bill that moves the deadline for the Codice dello spettacolo to 31 March, with 105 votes in favour, none against and 21 abstentions. It now goes to the Chamber. The previous deadline was 31 December 2026. The government says it needs time for hearings and amendments. For technicians in live performance, nothing changes yet.",
+   "source": "AgenziaCult",
+   "url": "https://www.agenziacult.it/parlamento/codice-dello-spettacolo-ok-senato-alla-proroga-delle-deleghe-al-31-marzo/",
+   "deep": "The code is meant to gather Italy's rules on live performance into one law. The union FIALS counts this as the fourth extension of a mandate that first expired in May 2023. A draft with 89 articles received preliminary approval from the government on 18 November. If it passed unchanged, it would take effect on 1 January 2028 and replace the current live-performance fund with a new one.\n\nFour unions object that they were not consulted. They also oppose a clause that would treat first broadcasts and live TV broadcasts as essential public services, because that limits the right to strike. They have announced mobilisation, up to a strike across the sector.\n\nWe could read only the open part of the AgenziaCult report. The extension is not final until the Chamber votes. The months to March are when comments from working technicians can still reach the text.",
+   "todo": "If you work in Italian theatre or live TV, ask your union or trade association what the draft says about technical crews before the hearings start."
+  },
+  {
+   "cat": "live",
+   "signal": 2,
+   "date": "2026-12-23",
+   "title": "Free V3 firmware turns the dMix 128 into its own multitrack recorder",
+   "take": "Violet Audio's V3 update records multitrack FLAC or WAV straight to a USB drive and plays sessions back at 96 kHz for virtual soundcheck, with no computer. The mixer also works as a USB interface with 2 to 128 channels at 48 or 96 kHz. Aux buses rise from 24 to 32 and the matrix from 12×12 to 16×16. It is a free download for owners.",
+   "source": "ProSoundWeb",
+   "url": "https://www.prosoundweb.com/violet-audio-announces-new-v3-firmware-for-dmix-128-mixing-platform/",
+   "free": true,
+   "deep": "Larger consoles have offered this for years, usually with a separate recorder or a laptop on the network. Putting it in firmware removes one machine and one point of failure from a small touring or installation rig. USB interface mode is independent of the USB recording, so a laptop can take a second copy.\n\nAlso new are two automatic-mixing groups with up to 32 inputs each, which suit panels and worship. Expansion capacity doubles to 128 channels each way, but the 128×128 Dante card that would use it is only planned, with no date or price.\n\nThe announcement does not say how many tracks the direct recorder can capture at each sample rate. That figure decides whether it can replace your current recorder, so ask before you rely on it.",
+   "todo": "Before trusting it on a show, record the full channel count to your own USB drive for the length of a set and check the files."
+  },
+  {
+   "cat": "science",
+   "signal": 2,
+   "date": "2026-12-23",
+   "title": "Pilot study: audio professionals are harder to fool with spatial audio",
+   "take": "Researchers in Italy asked 8 audio experts and 8 non-musicians to rate virtual sound heard through AirPods Pro in transparency mode. The experts gave significantly lower ratings. Rendering with an HRTF, the filter that describes how a head shapes sound, helped overall. A personalised HRTF was not preferred over a generic one.",
+   "source": "Frontiers in Virtual Reality",
+   "url": "https://www.frontiersin.org/journals/virtual-reality/articles/10.3389/frvir.2026.1692872/full",
+   "deep": "Augmented-reality sound has to pass as part of the real room, not just sound spacious. The team used a quick tablet test to compare 36 combinations of reverb, HRTF, headphone equalisation and level, in sessions of about 25 minutes.\n\nHeadphone equalisation lowered the ratings, which is the opposite of what theory suggests. The authors point to the earphones' own adaptive EQ, which cannot be switched off. The hidden reference also scored lower than many simulated versions, a sign that listeners were not judging closeness to the real sound in the way the test intended.\n\nThe sample was 16 men, room noise was not controlled, and tracking delay was not measured. The authors call it a pilot. It does not prove that personal HRTFs are a waste of money. It is a good reason to play a binaural mix to people outside the trade, because their reaction may differ from yours.",
+   "todo": "Play your next binaural mix to two people who do not work in audio before you change the rendering."
+  },
+  {
+   "cat": "science",
+   "signal": 2,
+   "date": "2026-12-21",
+   "title": "A network copies a guitar effect from a finished recording",
+   "take": "Researchers trained a system that listens to a processed guitar recording, extracts a fingerprint of the effect and applies it to a different signal. It was tested on reverb, delay and distortion. In a listening test with 10 people, the real effect scored 92.4 out of 100 and the copy 90.3, with no significant difference between them.",
+   "source": "arXiv",
+   "url": "https://arxiv.org/abs/2612.34637",
+   "breakthrough": true,
+   "deep": "Today's neural captures of amps and pedals need the unit in the room and a test signal played through it. This work needs only the recording. The authors use hyper-networks, where one network sets the weights of another, and train the whole chain together with no pretraining. That beat an older method called FiLM, which scored 87.5.\n\nThe caveats matter. Ten listeners are too few to show that two sounds are identical; the test only failed to find a difference. A model trained for one single effect scored slightly higher, at 91.9. The abstract covers three effects and does not mention chains, latency or a plugin.\n\nIf it holds up, the uses go beyond guitar: matching the space or echo on an old recording for a pick-up line, or rebuilding a lost effect from a mixdown."
+  },
+  {
+   "cat": "ai",
+   "signal": 2,
+   "date": "2026-12-22",
+   "title": "ByteDance generates sound from video as separate tracks",
+   "take": "Seed Audio 1.5 watches a clip and generates voices, effects and ambience on separate tracks, split further by character or sound type. One generation can run for six minutes, up from two. It went live on 30 November in Dreamina, CapCut and the BytePlus platform; CineD's detailed report is new. ByteDance admits the tracks may leak into each other.",
+   "source": "CineD",
+   "url": "https://www.cined.com/bytedance-seed-audio-1-5-video-referenced-sound-separate-tracks-six-minute-generations/",
+   "deep": "A single mixed file from a video-to-sound tool is of little use in post, because you cannot lower the footsteps without lowering the dialogue. Separate tracks change that. ByteDance says timing, level balance and stereo image hold together when the tracks are played back together.\n\nThat is still far from a delivery. Leakage between tracks causes trouble as soon as you mute one, and an M&E needs clean separation from the voice. We found nothing on sample rate in the coverage, and training data and rights need checking in the terms of whichever platform you use.\n\nThe realistic use today is a temp track or a pitch. The realistic risk is a client who treats that temp as finished and asks you to \"just clean it up\".",
+   "todo": "If a client sends AI-generated stems, solo each one and note leakage and format in writing before you quote for the mix."
+  },
+  {
+   "cat": "plugins",
+   "signal": 2,
+   "date": "2026-12-23",
+   "title": "The LOOG: a vintage-style EQ with full dynamics on each band",
+   "take": "Korneff Audio's three-band parametric is modelled at component level on a hardware unit it does not name. A switch turns it into a dynamic EQ with threshold, ratio, attack and release per band, and any band can be keyed from another track. Bands overlap widely, with up to 20 dB of boost or cut. It costs $49.99 for a limited time, then $99.99, in VST3, AU and AAX for Windows, macOS and Linux.",
+   "source": "Rekkerd",
+   "url": "https://rekkerd.org/korneff-audio-releases-the-loog-vintage-parametric-eq-with-dynamics-on-every-band/",
+   "todo": "Try keying the mid band of a music stem from the dialogue bus, and compare it with ducking the whole stem."
+  },
+  {
+   "cat": "plugins",
+   "signal": 2,
+   "date": "2026-12-23",
+   "title": "Free: DustGlass moves from an AMS-style delay to a cloud of grains",
+   "take": "Pointless Audio's delay takes its character from the AMS DMX 15-80S. A converter sits inside the feedback loop, so each repeat is a little more worn than the last. One control breaks the clean taps into grains drawn from the same buffer, using modified code from Mutable Instruments Beads. It is free in VST3, AU, CLAP and AAX, for Windows, macOS and Linux.",
+   "source": "Rekkerd",
+   "url": "https://rekkerd.org/free-dustglass-digital-delay-plugin-by-pointless-audio/",
+   "free": true,
+   "todo": "Automate the Dissolve control on the last word of a line to turn an echo into an ambience."
+  },
+  {
+   "cat": "live",
+   "signal": 2,
+   "date": "2026-12-22",
+   "title": "London's first city-wide licensing policy takes effect",
+   "take": "All of London's licensing authorities must now have regard to one strategic policy. It asks councils to consider flexible and staggered closing times, to judge each application on evidence and to avoid blanket conditions. The mayor can call in decisions of strategic importance. The reports we read give no sound-level limits.",
+   "source": "Local Government Lawyer",
+   "url": "https://www.localgovernmentlawyer.co.uk/licensing/399-licensing-news/102656-mayor-hails-biggest-licensing-reforms-in-a-generation-as-london-wide-strategic-policy-comes-into-force",
+   "deep": "For sound engineers the important part is Agent of Change. The principle says that whoever brings the change carries the cost: if flats are built next to an existing club, the developer should deal with the sound insulation. The policy tells councils to work more closely with planning teams so that established pubs and music venues are protected.\n\nIt does not remove noise conditions. The four objectives of the 2003 Licensing Act, which include preventing public nuisance, are unchanged, and \"have regard to\" is weaker than \"must follow\". Existing licences keep the conditions they already have.\n\nStill, blanket limits copied from one licence to the next are a familiar problem for house engineers. A venue can now point to a city policy when it argues for a condition based on measurements at its own site.",
+   "todo": "If you run sound at a London venue, keep dated level logs at the desk and at the nearest home; evidence now carries more weight."
+  },
+  {
+   "cat": "post",
+   "signal": 2,
+   "date": "2026-12-23",
+   "title": "Blade Runner 2099: new sounds for a world everyone remembers",
+   "take": "Tonebenders interviews supervising sound editor Brennan Mercer, supervising dialogue editor Claire Dobson and re-recording mixers Matt Chan and Graham Rogers at Picture Shop Toronto. The team had to make entirely new sounds that still belong to the world of the 1982 film. Outboard effect pedals gave the series part of its off-kilter sound. We read the episode page, not the audio.",
+   "source": "Tonebenders",
+   "url": "https://tonebenderspodcast.com/392-blade-runner-2099/",
+   "free": true
+  },
+  {
+   "cat": "gear",
+   "signal": 2,
+   "date": "2026-12-23",
+   "title": "Behringer opens orders for its Mutator stereo filter at €249",
+   "take": "The clone of the 1996 Mutronics Mutator has two 24 dB per octave analogue low-pass filters, each with a VCA, an envelope follower and an LFO. It takes external triggers and control voltages, and has audio jacks at the back in 6.3 mm size. Shops list it at €249, with no shipping date. A used-market rarity becomes a cheap way to put a moving analogue filter on a stereo bus.",
+   "source": "Synth Anatomy",
+   "url": "https://synthanatomy.com/2026/12/behringer-mutator.html"
+  },
+  {
+   "cat": "gear",
+   "signal": 1,
+   "date": "2026-12-23",
+   "title": "Stam Audio takes orders for a replica of the brass-capsule C414EB",
+   "take": "The SA-414 copies the 1970s AKG mic from its original schematic, with an edge-terminated brass capsule and a custom output transformer. It has four polar patterns, pads and a high-pass at 75 or 150 Hz. Gearnews lists it at $1,090 on pre-order; Mix, two days earlier, reported $990, so check the maker's page. We found no measurements against an original.",
+   "source": "Gearnews",
+   "url": "https://www.gearnews.com/stam-audio-sa-414-studio/"
+  },
+  {
+   "cat": "hearing",
+   "signal": 1,
+   "date": "2026-12-23",
+   "title": "Tinnitus injection study shows a big effect, but the design is weak",
+   "take": "In a Pakistani hospital study, four weekly steroid injections through the eardrum cut the average tinnitus handicap score from 76.7 to 23.5 after three months. A group on oral drugs barely changed. Patients were not randomised, nobody was blinded and there was no placebo, so the result cannot be taken at face value. Two of 40 injected patients had a perforated eardrum, reported healed.",
+   "source": "Scienmag",
+   "url": "https://scienmag.com/small-study-links-ear-injections-to-lower-tinnitus-scores/"
+  },
+  {
+   "cat": "speakers",
+   "signal": 1,
+   "date": "2026-12-23",
+   "title": "Voice Coil models the folded tweeter and tests a 1-inch compression driver",
+   "take": "The January issue uses COMSOL simulation to show how the shape of an air motion transformer affects its directivity. It also tests FaitalPRO's HF1006, rated at 110 dB sensitivity and 60 W AES with a recommended 1 kHz crossover. A survey looks at distortion-cancelling processing, metamaterial absorbers and tiny solid-state coolers for drivers. This is a preview, so the measurements are in the issue itself.",
+   "source": "audioXpress",
+   "url": "https://audioxpress.com/news/voice-coil-january-2027-amt-simulation-driver-innovations-and-two-very-different-test-bench-drivers"
+  },
+  {
+   "cat": "speakers",
+   "signal": 1,
+   "date": "2026-12-23",
+   "title": "SB Acoustics publishes 3D models and measurement files for its drivers",
+   "take": "Every driver on the new site has a STEP model, and most have FRD response and ZMA impedance files that load into crossover design software. A comparison tool puts Thiele-Small parameters side by side. It covers the hi-fi range and the SB Audience pro drivers. Useful if you build or repair monitors, though the report does not state the measurement conditions.",
+   "source": "audioXpress",
+   "url": "https://audioxpress.com/news/sb-acoustics-launches-new-website-with-3d-models-frd-zma-data-and-product-comparison-for-speaker-designers",
+   "free": true
+  },
+  {
+   "cat": "games",
+   "signal": 1,
+   "date": "2026-12-23",
+   "title": "Godot 4.9 preview fixes clicks when synced music layers change volume",
+   "take": "The first development build of Godot 4.9 repairs the AudioStreamSynchronized node, which popped and clicked when the volume of one stream changed. That node plays several streams in step, the usual way to fade music layers in and out with the action. It is a test build, so work on a copy of the project.",
+   "source": "Godot Engine",
+   "url": "https://godotengine.org/article/dev-snapshot-godot-4-9-dev-1/",
+   "free": true
+  },
+  {
+   "cat": "live",
+   "signal": 1,
+   "date": "2026-12-23",
+   "title": "Jakarta concert: cardioid subs for a 200-piece orchestra and choir",
+   "take": "KV2 supplied a 46-piece point-source system for about 20,000 people, with an audience area wider than 180 degrees. Sixteen subs stood in two cardioid arrays of eight, to keep low end off a stage full of open mics. The report claims up to 30 dB of rear rejection at certain frequencies and ±2.5 dB between the front of the stage and the mix position 70 m away. It does not say how either was measured.",
+   "source": "ProSoundWeb",
+   "url": "https://www.prosoundweb.com/kv2-audio-delivers-consistency-at-jakartas-monas-grand-concert-2026-in-indonesia/"
+  },
+  {
+   "cat": "industry",
+   "signal": 1,
+   "date": "2026-12-21",
+   "title": "Radio automation maker BSI stops taking orders and support renewals",
+   "take": "A recorded message at BSI, which makes the Simian and OpX playout systems, says it accepts no new orders or support renewals. Plans that expire in November or December are honoured until 31 December. Its owner, Cumulus Media, recently came out of bankruptcy protection and cut staff. It is not clear whether this means a sale or a closure.",
+   "source": "Radio World",
+   "url": "https://www.radioworld.com/news-and-business/headlines/bsi-stops-accepting-orders-support-renewals-amid-cumulus-cuts",
+   "todo": "If a station you work for runs Simian or OpX, back up the installers, licence files and databases before 31 December."
+  },
+  {
+   "cat": "industry",
+   "signal": 1,
+   "date": "2026-12-23",
+   "title": "Ye and Trax Records settle over a house sample",
+   "take": "A US court closed the case over \"Flowers\", from Donda 2, on 17 December after hearing of a deal. The label said the track repeated Marshall Jefferson's \"Move Your Body\" at least 22 times without a licence. Ye denied infringement and no court ruled on it. The song's publisher had settled separately in 2023, a reminder that one sample needs two clearances: the recording and the composition.",
+   "source": "Music Business Worldwide",
+   "url": "https://www.musicbusinessworldwide.com/kanye-west-settles-trax-records-lawsuit-over-house-music-sample-on-donda-2/"
+  },
+  {
+   "cat": "ai",
+   "signal": 1,
+   "date": "2026-12-22",
+   "title": "Udio gets until 19 February to hand Sony its prompt logs",
+   "take": "A New York judge granted both sides more time on 18 December. The sample of prompts and outputs must be chosen by 15 January and delivered by 19 February. Sony could use it to see how often the generator returns something close to its catalogue. The first case covers 333 recordings, and no trial date is set.",
+   "source": "The Music Tech",
+   "url": "https://themusic.tech/news/udio-sony-prompt-output-logs-sample-deadline-extended"
+  },
+  {
+   "cat": "instruments",
+   "signal": 1,
+   "date": "2026-12-23",
+   "title": "preenFM3 beta firmware adds new engines and USB audio",
+   "take": "Firmware 2.0 for the open FM synth lets each of its six slots run a different engine: DX7-compatible FM, virtual analogue, drum and bass-line models, or a WAV sampler. Shared voices rise from 16 to 20, and USB now carries audio in both directions. It is a beta, so keep the old firmware ready.",
+   "source": "Synth Anatomy",
+   "url": "https://synthanatomy.com/2026/12/ixox-preenfm3-firmware-2-0-from-an-fm-synth-to-a-multi-layer-multi-engine-open-powerhouse.html"
+  },
+  {
+   "cat": "instruments",
+   "signal": 1,
+   "date": "2026-12-23",
+   "title": "eSPi Mini prototype brings real 12-bit sampling to a portable box",
+   "take": "Low Hiss Systems is building a battery-powered take on the E-mu SP-1200, with 12-bit converters at the original 26,040 Hz and analogue filters. It reads and writes SP-1200 disks, and the software is planned as open source. The target is 2027 at under $1,000, but the price is not fixed and this is still a prototype.",
+   "source": "Gearnews",
+   "url": "https://www.gearnews.com/low-hiss-systems-espi-mini-synth/"
+  },
+  {
+   "cat": "plugins",
+   "signal": 1,
+   "date": "2026-12-23",
+   "title": "Free: Full Bucket Subverb is a deliberately crude reverb",
+   "take": "The reverb from the free ModulAir synth is now a plugin of its own. Alongside room size, predelay, damping and length, a control called Strain feeds a pitch-shifted copy of the reverb back in. It comes in VST2, VST3, CLAP, AU and AAX for Windows and macOS, with no account needed. Use it for broken or unreal spaces, not for a natural room.",
+   "source": "Bedroom Producers Blog",
+   "url": "https://bedroomproducersblog.com/2026/12/23/full-bucket-subverb/",
+   "free": true
+  }
+ ],
+ "radar": [
+  {
+   "date": "2026-12-31",
+   "title": "BSI support plans end",
+   "note": "Simian and OpX radio customers whose plans expired in November or December are covered only until this date.",
+   "url": "https://www.radioworld.com/news-and-business/headlines/bsi-stops-accepting-orders-support-renewals-amid-cumulus-cuts"
+  },
+  {
+   "date": "2027-02-19",
+   "title": "Udio must deliver its prompt-log sample to Sony",
+   "note": "The sample has to be identified by 15 January; no trial date is set.",
+   "url": "https://themusic.tech/news/udio-sony-prompt-output-logs-sample-deadline-extended"
+  },
+  {
+   "date": "2027-03-31",
+   "title": "New deadline for Italy's performing-arts code",
+   "note": "The Chamber still has to approve the extension voted by the Senate.",
+   "url": "https://www.agenziacult.it/parlamento/codice-dello-spettacolo-ok-senato-alla-proroga-delle-deleghe-al-31-marzo/"
+  }
+ ],
+ "craft": {
+  "title": "Keep proof that you made it",
+  "body": "A detector that changes its mind when a file gets shorter is a poor judge, but you may still have to answer to it. Build the evidence while you work, because it is hard to recreate afterwards. Save the session under a new dated name at each milestone, keep the raw takes, and export stems from the final version.\n\nAdd a short text file to the project folder that says who played, who recorded, which libraries you used and whether any AI tool touched the audio. The same folder answers a rights query, a tax-credit request or a recall two years from now. Ten minutes at the end of a job is cheaper than arguing with an automated system later."
+ }
+}
