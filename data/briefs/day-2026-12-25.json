@@ -1,0 +1,290 @@
+{
+ "period": "day",
+ "key": "2026-12-25",
+ "label": "Fri 25 Dec 2026",
+ "range": "22–25 Dec 2026",
+ "generated": "2026-12-25T07:03:57+01:00",
+ "headline": "Check who still holds your keys",
+ "lead": "Security leads on a quiet Christmas Day. Native Instruments confirmed that customer data was copied through a credential nobody had switched off, so treat emails about your account with suspicion. Comrex's FieldLink codec, the one left without a patch, now has a reported fix. In research, new models try to repair audio without inventing it and to leave good masters alone. For sound designers there is a real present: the spectral effect SpectrumWorx is back, free and open source.",
+ "items": [
+  {
+   "cat": "industry",
+   "signal": 3,
+   "date": "2026-12-22",
+   "title": "Native Instruments customer data was copied: expect phishing",
+   "take": "Native Instruments says someone used a credential that should have been switched off to copy a limited set of customer account data. It found out on 1 December and informed a data protection authority on 3 December. Customer emails reportedly list names, postal and email addresses and licence serial numbers. NI says passwords, logins and payment details were not copied, and that licences still work as normal.",
+   "source": "The Music Tech",
+   "url": "https://themusic.tech/news/native-instruments-data-incident-customer-account-information-copied",
+   "deep": "The credential belonged to what NI calls a related party. That person's own access had been withdrawn, but the technical key stayed active. NI has revoked it, has asked for the data to be deleted and says it sees no sign of misuse. It has not said how many customers are affected, and its notice names only Native Instruments, not other brands.\n\nThe practical danger is a believable email. A message that quotes your real address and a real Kontakt or Maschine serial number looks genuine, and many engineers would click it in the middle of a job. NI says it never asks for payment details by email and advises going to its site directly instead of following links.\n\nThere is a lesson for small studios too. Shared logins, old assistants' access to a cloud drive and forgotten API keys are the same mistake at a smaller scale. When someone leaves a project, their personal account is only half of what has to be closed.",
+   "todo": "Ignore any email link about your NI account, log in by typing the address yourself, and change the password anywhere you reused it."
+  },
+  {
+   "cat": "live",
+   "signal": 3,
+   "date": "2026-12-24",
+   "title": "Update: Comrex FieldLink now has a reported fix, firmware 2.0-p1",
+   "take": "On 23 December we reported that hacked Comrex codecs could be patched, except for FieldLink. A security round-up now says revision 4 of Comrex's advisory lists FieldLink firmware 2.0-p1 as fixed. ACCESS and BRIC-Link need 5.5-p6, as before. We could not open the advisory itself, so confirm the version with Comrex.",
+   "source": "Security Boulevard",
+   "url": "https://securityboulevard.com/2026/12/daily-ot-security-news-december-24-2026/",
+   "deep": "The round-up also explains the flaw. It sits in Dropbear, a small program that provides remote login on many embedded devices. Versions before 2026.95 leak tiny timing differences when they use one type of key (ECDSA), and an attacker on the network can rebuild the private key from them. Its severity is rated 8.7 out of 10.\n\nThat has two consequences. The first is that a patch stops the leak but does not change a key that has already been copied. The coverage does not say whether the Comrex update replaces keys, so it is a fair question for their support team.\n\nThe second is that Dropbear is not a Comrex product. Other networked audio devices may include it. We found no list of affected audio brands, and that silence is not proof that they are safe.",
+   "todo": "Ask Comrex support two things: is 2.0-p1 the right version for your FieldLink, and does the update generate new SSH keys?"
+  },
+  {
+   "cat": "science",
+   "signal": 3,
+   "date": "2026-12-22",
+   "title": "One restoration model for speech and music, built to invent less",
+   "take": "AnyEnhance2 is a research model that repairs speech, singing and music with the same network. Its authors focus on the main fault of generative clean-up: producing plausible sound that was never in the recording. Across six test sets, the average quality score rose from 2.55 for the damaged audio to 4.12. This is a preprint; we read the abstract.",
+   "source": "arXiv",
+   "url": "https://arxiv.org/abs/2612.37562",
+   "breakthrough": true,
+   "deep": "Older restoration tools subtract what they think is noise. Generative ones rebuild the signal, which works far better on badly damaged audio but can swap a consonant or a note. AnyEnhance2 adds two brakes. In training, a type of audio that has stopped improving is pulled back to a safe target, so it is not pushed until it starts to degrade. In use, the model is steered away from a scrambled copy of the input's own content, which keeps it closer to what was really there.\n\nThe summary does not say whether the quality scores come from listeners or from a prediction model, and it gives no sample rate or speed. We found no plugin and no released code. A demo page has before and after clips.\n\nFor dialogue and archive work, this is the right question to put to any vendor: how much does your tool invent, and how do you measure it?",
+   "todo": "Next time you demo a generative restoration plugin, null its output against the raw take and read the script along with it."
+  },
+  {
+   "cat": "plugins",
+   "signal": 2,
+   "date": "2026-12-24",
+   "title": "Free: SpectrumWorx returns with 57 spectral modules",
+   "take": "Surge Synth Team has re-released Little Endian's spectral effect, whose commercial development stopped in 2016. Version 3.0 keeps the processing of all 57 modules unchanged and adds a scalable interface, 100-step undo and support for current systems. It comes as CLAP, VST3, AU and standalone for Windows, macOS and Linux. AAX is not listed. The code is under the GPL3 licence.",
+   "source": "KVR Audio",
+   "url": "https://www.kvraudio.com/news/surge-synth-team-updates-surge-xt-and-ob-xf-and-re-releases-spectrumworx-70731",
+   "free": true,
+   "deep": "Spectral effects split sound into many narrow frequency bands, change them separately and put them back together. That allows things an ordinary EQ or delay cannot do, such as freezing a texture, blurring speech into a pad or giving one sound the spectral shape of another.\n\nFree tools in this area are usually single effects. Here there are 57 modules and 288 presets, and old presets still load, so projects from a decade ago can be reopened. Open code also means it no longer depends on one company staying in business.\n\nThe cost is latency, which grows with the analysis size, so use it for design and printing, not for monitoring. Pro Tools users will need a wrapper or the standalone version.\n\nThe same team also updated its free synths: Surge XT 1.4 gains a convolution effect with about 490 impulse responses, and OB-Xf 1.1 gets full MPE.",
+   "todo": "Run one dry voice line through a few modules, print the results and keep the best as layers for a creature or spirit voice."
+  },
+  {
+   "cat": "industry",
+   "signal": 2,
+   "date": "2026-12-24",
+   "title": "Italy: only €10 million of the last €50 million may go to Italian films",
+   "take": "The culture ministry proposes to split the remaining €50 million of the 2026 cinema fund three ways: €10 million for Italian film productions, €20 million for international productions and €20 million for audiovisual works, including TV series. Trade bodies including Anica and CNA have asked for more support for national cinema. The plan goes to the sector's advisory council on Monday 28 December, and a decree follows.",
+   "source": "Box Office",
+   "url": "https://boxofficebiz.it/news/fondo-cinema-solo-10-milioni-alle-produzioni-italiane-nel-nuovo-riparto/",
+   "deep": "The money comes from cohesion funds, so 40% must be spent in southern Italy. According to the report, the ministry finds that easier to achieve through international productions. It adds that the companies receiving the credit for foreign films are often Italian. Undersecretary Borgonzoni says the limits cannot be waived and announces a new allocation soon.\n\nThis is a proposal, not a decision, and the article does not mention sound. The link to our work is indirect but real. When Italian features wait for finance, start dates slip, and post production is usually the budget line that gets squeezed at the end.\n\nThe council had already asked in November for proper funding of the technical industries. International shoots do hire local crews, so for a location mixer the picture may differ from that of a dubbing stage.",
+   "todo": "If you have an Italian feature pencilled in for early 2027, ask the producer which funds are confirmed before you turn down other work."
+  },
+  {
+   "cat": "science",
+   "signal": 2,
+   "date": "2026-12-23",
+   "title": "A tool that turns an unknown effect into editable code",
+   "take": "InvDSP listens to a dry recording and the same recording through an effect, then writes a program that imitates it. A language model proposes the signal chain and an ordinary optimiser sets the values. The result is Faust code, which can be compiled into a plugin. In the author's tests on 12 stereo effects, the average spectral error was 2.48 dB. The code is free under the MIT licence.",
+   "source": "arXiv",
+   "url": "https://arxiv.org/abs/2612.38842",
+   "breakthrough": true,
+   "free": true,
+   "deep": "Yesterday's brief covered a neural network that copies a guitar effect. That kind of model works as a sealed box: it sounds right, but you cannot open it and change the delay time. InvDSP goes the other way and returns a readable signal chain with named controls. It needs no training, but it does need both the dry and the processed audio.\n\nThe limits are clear. The project has one author and a small test set, and its results on polyphonic synths were much weaker, at 4.77 dB. A spectral error of 2.5 dB can still be audible. The full process needs access to a language model, either online or on your own machine.\n\nA good use would be rescuing the sound of a discontinued plugin or a failing pedal for an old project. Whether you may distribute such a copy is a separate legal question.",
+   "todo": "Print a dry and a wet pass of any ageing plugin you depend on now, while it still opens."
+  },
+  {
+   "cat": "ai",
+   "signal": 2,
+   "date": "2026-12-22",
+   "title": "An AI mastering model is trained to leave good masters alone",
+   "take": "PRISM learns from recordings damaged by up to eight faults in a row, and from finished masters that need nothing. On already mastered music it scored 0.98 for similarity to the original, against 0.82 for the earlier SonicMaster. On 574 real low-quality releases, its predicted quality rose from 5.36 to 5.87, and 79.3% of tracks improved.",
+   "source": "arXiv",
+   "url": "https://arxiv.org/abs/2612.37037",
+   "deep": "Most automatic mastering tools have no concept of \"done\": feed them a finished master and they will process it again. Including untouched examples in the training is a simple idea that directly addresses this. The chains of faults also match reality better than single defects, since a bad home recording is usually noisy, boxy and clipped at the same time.\n\nRead the other figure the other way round. By its own measure, about one track in five did not get better. And that measure is a prediction by software, not the verdict of listeners. The abstract mentions no listening test.\n\nThe idea is useful even without the model. It gives you a quick, fair test for any automatic mastering service you are asked to compare yourself with.",
+   "todo": "Send one of your finished masters through an automatic service, match the loudness, and check what it changed that needed no change."
+  },
+  {
+   "cat": "industry",
+   "signal": 2,
+   "date": "2026-12-24",
+   "title": "Valencia sets public dubbing rates to 2030, but no AI rules",
+   "take": "A new agreement for dubbing actors and directors in Spain's Valencia region was published on 23 December and runs until the end of 2030. Series pay €3.19 per take plus a €30.94 call fee; cinema pays €4.15 plus €35. Games start at €85 for the first half hour. Weekends, holidays and work after 10 p.m. pay double. On AI, it only provides for a study commission if one side asks for it.",
+   "source": "Voice Over Herald",
+   "url": "https://www.voiceoverherald.com/valencia-dubbing-agreement-2026-2030-ai-committee/",
+   "deep": "The rates cover actors and directors, not mixers or recordists, and the report gives no figures for technicians. They are still useful for anyone who budgets ADR or dubbing sessions, because public numbers are rare in this field.\n\nThe structure is worth copying. There is a call fee on top of the piece rate, a clear night and weekend rule, and a payment deadline: the 10th of the following month. From 2027 the rates rise every year with inflation plus one point, by at least 3% and at most 5%.\n\nWhat is missing matters as well. There is no consent rule for voice cloning and no fee for synthetic copies, for an agreement that lasts until 2030. The report notes that it is unclear how the clause on using recordings only for their original purpose applies to training a voice model.",
+   "todo": "Compare your own terms with this structure: call fee, night and weekend rate, payment date and a yearly increase."
+  },
+  {
+   "cat": "plugins",
+   "signal": 2,
+   "date": "2026-12-24",
+   "title": "Crave EQ 3 lets you choose between latency and phase shift",
+   "take": "The 32-band EQ offers four phase modes with the same curve: Digital with no added latency, Analog with 48 samples, Transparent with 1.25 to 50 ms and Linear with 75 to 1,000 ms. Slopes on all filter types are now continuous from 0 to 48 dB per octave. It costs €59 and is a free upgrade for owners. Formats are VST, VST3, AAX and, on Mac, AU.",
+   "source": "KVR Audio",
+   "url": "https://www.kvraudio.com/news/crave-dsp-releases-crave-eq-3-70823",
+   "deep": "Every EQ makes this trade. A filter that adds no delay has to shift phase around the frequencies it changes. A linear-phase filter keeps the timing of all frequencies together, but it has to look ahead, which costs latency and can smear a transient slightly before it happens. Showing both costs in one plugin, with numbers, makes the choice easier.\n\nThe middle mode is the interesting one. Transparent keeps natural behaviour in the low end, where linear-phase filters need the most time and ring the longest, and reduces phase shift higher up.\n\nThe claims are the developer's own and we have not seen measurements. We saw no mention of dynamic bands or of surround channels. The trial is complete, but fades the audio at intervals.",
+   "todo": "On a kick or a tom, make the same steep low cut in Digital and Linear mode and listen to the start of the hit."
+  },
+  {
+   "cat": "live",
+   "signal": 2,
+   "date": "2026-12-23",
+   "title": "European festivals: weather worries double, ticket prices stand still",
+   "take": "IQ's survey of 189 festivals shows that 45% named extreme weather as a challenge this year, up from 21% in 2025. Artist fees came first at 75% and production costs second at 59%. Sales were strong: 29% sold every ticket, against 17% last year. Even so, the average day ticket rose only 0.2%, to €102.67.",
+   "source": "IQ Magazine",
+   "url": "https://www.iqmagazine.com/magazine/european-festival-survey-2026/",
+   "deep": "For sound suppliers, the useful reading lies between the lines. Costs are rising, income per ticket is flat, and 71% of organisers expect production costs to be a problem in future. When a festival cannot raise prices or cut the headliner's fee, it looks at crew hours, stage counts and equipment.\n\nSize matters. Nearly half of the large festivals sold out, but only 9% of the small ones, the same as last year. Smaller events are where many freelancers work, and where a late cancellation hurts most.\n\nThe survey page has no data on crew pay, suppliers or noise limits, so the effect on audio budgets is our conclusion and not a finding.",
+   "todo": "Put a weather clause in your 2027 festival offers: what is paid if the show stops, and who covers wet equipment."
+  },
+  {
+   "cat": "gear",
+   "signal": 2,
+   "date": "2026-12-23",
+   "title": "Review: SSL 2 MKII improves its converters, not its preamp noise",
+   "take": "AudioTechnology compares the new SSL 2 and 2+ with the 2020 originals. Dynamic range rises from 112 to 120 dB at the balanced outputs, and from 111 to 119.5 dB at the headphones. Preamp noise is unchanged at -130.5 dBu, with 2 dB more gain. The reviewer's only complaint is that there is still no mute or dim button for the monitors. Prices are A$419 and A$524.",
+   "source": "AudioTechnology",
+   "url": "https://www.audiotechnology.com/reviews/solid-state-logic-ssl-2-mkii-ssl-2-mkii",
+   "todo": "If two people need different headphone mixes, choose the 2+; the second headphone output on the SSL 2 follows the main mix."
+  },
+  {
+   "cat": "live",
+   "signal": 2,
+   "date": "2026-12-24",
+   "title": "New Year's Eve music in Italy: the cut-off changes from town to town",
+   "take": "Local rules for 31 December differ widely. Messina lets bars play amplified music until 1:30 and licensed entertainment venues until 4:30, with noise limits unchanged. Foggia allows music in the centre only from 10:00 to 19:30, with speakers facing the road and not the houses, and requires liability insurance. We read local press reports, not the ordinances themselves.",
+   "source": "StatoQuotidiano",
+   "url": "https://www.statoquotidiano.it/24/12/2026/foggia-musica-e-intrattenimento-in-centro-per-le-vigilie-di-natale-e-capodanno",
+   "deep": "Three details are easy to miss. First, a longer closing time is not a higher limit: in Messina the acoustic impact papers must still be available on site. Second, the rules can cover speaker direction, which changes your system plan and not just the running order. Third, one event can silence its neighbours. In Vibo Valentia, an event on 26 December may play until 2:00 at no more than 55 dB(A), while other amplified outdoor music in the area is suspended.\n\nFor scale, 55 dB(A) is below the level of normal conversation at one metre. The report does not say where or over what time it is measured, and that decides whether the figure is workable for a concert at all.",
+   "todo": "Ask the organiser for the text of the ordinance and the permit before 31 December, and note the limit, the measuring point and the end time."
+  },
+  {
+   "cat": "science",
+   "signal": 1,
+   "date": "2026-12-22",
+   "title": "Why denoisers delete shouting and laughter",
+   "take": "A short preprint names a fault that dialogue editors know well: denoisers trained on calm speech, such as meetings, tend to remove long bursts of shouting, laughter or singing. The authors suggest retraining the models with anonymous recordings from users who agree to it. The abstract gives no figures. Until that changes, automate the amount down on emotional scenes.",
+   "source": "arXiv",
+   "url": "https://arxiv.org/abs/2612.37452"
+  },
+  {
+   "cat": "craft",
+   "signal": 1,
+   "date": "2026-12-24",
+   "title": "Lasagne for ice, corn flakes for snow: a stage Foley kit",
+   "take": "Krotos looks at the live effects in the Broadway radio-play version of It's a Wonderful Life. Foley artist Leslie Bloome snaps lasagne sheets for breaking ice and uses canvas over a spinning wooden barrel for wind. Other theatres use corn flakes, or cornstarch squeezed in a leather pouch, for snow. For wind at home, drag a bedsheet slowly over the back of a chair.",
+   "source": "Krotos",
+   "url": "https://krotos.studio/blog/its-a-wonderful-life-radio-play-sound-effects",
+   "free": true,
+   "todo": "Record one kitchen prop today at three mic distances and keep the takes as separate files."
+  },
+  {
+   "cat": "post",
+   "signal": 1,
+   "date": "2026-12-22",
+   "title": "RØDECaster Video 1.5 fixes distorted and dropped USB audio",
+   "take": "The free update cures distortion on USB 1 during direct monitoring and dropouts in stereo USB recordings. It also stops the USB-C output setting from affecting HDMI programme audio. Camera switching that follows the active microphone now works in both capture modes, including with channels from a RØDECaster Pro II. If you record podcasts or panels on one, the audio fixes are the reason to update.",
+   "source": "RØDE",
+   "url": "https://update.rode.com/notes/rcv/",
+   "free": true
+  },
+  {
+   "cat": "live",
+   "signal": 1,
+   "date": "2026-12-24",
+   "title": "Two steered columns make speech clear in a hard-surfaced church",
+   "take": "A century-old church in Oklahoma, with plaster walls and wooden floors, now uses one AtlasIED steerable column on each side of the sanctuary. A single Dante unit provides eight zones of processing and 1,200 W of amplification. The team demonstrated the columns in the room before the final installation. The article gives no reverberation time or intelligibility figure.",
+   "source": "AVNetwork",
+   "url": "https://www.avnetwork.com/news/atlasied-helps-restore-clarity-and-connection-at-historic-st-mary-catholic-church"
+  },
+  {
+   "cat": "instruments",
+   "signal": 1,
+   "date": "2026-12-24",
+   "title": "Isla S2400 beta adds an SP-1200 mode and a two-deck DJ mode",
+   "take": "Every S2400 owner can test a Classic Mode that samples and sequences like the SP-1200, reads its disk images and works with a floppy adapter. A DJ mode supports vinyl and timecode control. A new mixer, 36 effects and a synth need the optional DSP card. The maker says not to use this public beta for critical work.",
+   "source": "Isla Instruments",
+   "url": "https://forum.islaelectronics.com/t/s2400-beta-xmas-26-major-firmware-update/12777",
+   "todo": "Back up the SD card and test on copies of your projects."
+  },
+  {
+   "cat": "instruments",
+   "signal": 1,
+   "date": "2026-12-24",
+   "title": "DVS.1 reads timecode vinyl inside a 4HP module",
+   "take": "Skratch Logic's module turns the movement of a timecode record into control voltage, with no computer or interface. It also captures a few seconds of stereo sound for scratching and has a delay and looper that follow the rack's clock. It costs €392, and a turntable preamp in the rack is needed. The first batch has sold out; the next is planned for late January.",
+   "source": "Gearnews",
+   "url": "https://www.gearnews.com/chromaphon-x-kaleidoscope-synth-journal/"
+  },
+  {
+   "cat": "instruments",
+   "signal": 1,
+   "date": "2026-12-25",
+   "title": "Review: Gretsch Catalina EVO e-drums sound good, but the shells talk back",
+   "take": "Amazona likes the acoustic Gretsch kits in this wooden-shell electronic set, which records eight channels over USB-C. The shells can ring audibly, above all the kick, and the hi-hat needs patient setup through the app. Four direct outputs and two mains are all mono. Prices run from €1,999 to €2,499. On a miked stage, check how much of the shell noise reaches the vocal mics.",
+   "source": "Amazona",
+   "url": "https://www.amazona.de/test-gretsch-catalina-evo-e-drums/"
+  },
+  {
+   "cat": "plugins",
+   "signal": 1,
+   "date": "2026-12-24",
+   "title": "Free until 10 January: Mad Filter 2, with AAX",
+   "take": "Rast Sound is giving away the full version of its creative filter, normally €79. The update adds two filter models, smooth blending between filter shapes and five movement modes for rhythmic sweeps. It runs on Windows and macOS in VST3, AU and AAX. Claim it before the deadline if you want a moving filter inside Pro Tools.",
+   "source": "KVR Audio",
+   "url": "https://www.kvraudio.com/news/rast-sound-releases-mad-filter-v2-0---free-until-january-10th-70802",
+   "free": true
+  },
+  {
+   "cat": "plugins",
+   "signal": 1,
+   "date": "2026-12-24",
+   "title": "Time Room chains old mics, tapes and radios, with a free edition",
+   "take": "Cozy Audio's rack holds up to 20 devices from the 1960s to today, including microphones, desks, tape machines and cassette players. Lite is free with 23 devices. Paid versions start at $79 until 5 January, then $149. A text assistant builds chains from a description. It is a quick source of period sound for flashbacks and radio voices, but only in VST3 and AU.",
+   "source": "Rekkerd",
+   "url": "https://rekkerd.org/cozy-audio-releases-time-room-multi-effect-plugin/",
+   "free": true
+  },
+  {
+   "cat": "plugins",
+   "signal": 1,
+   "date": "2026-12-24",
+   "title": "discoDSP fixes freezes in Logic 13 and FL Studio",
+   "take": "OB-Xd 4.4 repairs an editor that froze in Logic Pro 13 and a freeze when a mapped MIDI controller moved. TED-8 1.7 no longer hangs FL Studio on Windows, and Bliss 3.29.1 stops losing parameters while a project loads. If an old session with one of these synths misbehaves, update before you look for the fault elsewhere.",
+   "source": "KVR Audio",
+   "url": "https://www.kvraudio.com/news/discodsp-updates-ted-8-to-1-7-ob-xd-to-4-4-discovery-pro-to-9-11-corona-to-7-2-and-more-70818"
+  },
+  {
+   "cat": "ai",
+   "signal": 1,
+   "date": "2026-12-22",
+   "title": "Korea will register AI-assisted songs only if a person leads the work",
+   "take": "From 4 January, the collecting society KOMCA accepts such songs when a human made the leading creative contribution to the lyrics, music or arrangement. Writers must declare where they used AI, and have 30 days to explain a doubtful case. The report is unclear about which penalties for false claims made it into the final text. It applies only in Korea, but it shows the kind of proof other societies may ask for: keep sessions and notes.",
+   "source": "The Music Tech",
+   "url": "https://themusic.tech/news/komca-ai-assisted-songs-royalties-human-contribution"
+  },
+  {
+   "cat": "ai",
+   "signal": 1,
+   "date": "2026-12-22",
+   "title": "Indian court bars AI copies of a singer's voice, disclaimer or not",
+   "take": "An interim order from the Bombay High Court stops platforms from offering voice models of Shreya Ghoshal without her permission. According to Krotos, the court did not accept an \"AI-generated\" label as a defence. The order dates from 17 December and the case returns on 30 March. If you use voice models for guide vocals or temp ADR, get written consent; a label may not protect you.",
+   "source": "Krotos",
+   "url": "https://krotos.studio/blog/shreya-ghoshal-ai-voice-cloning-ruling"
+  }
+ ],
+ "radar": [
+  {
+   "date": "2026-12-28",
+   "title": "Italian cinema council reviews the €50 million split",
+   "note": "The ministry plans to present its proposal; the decree comes afterwards.",
+   "url": "https://boxofficebiz.it/news/fondo-cinema-solo-10-milioni-alle-produzioni-italiane-nel-nuovo-riparto/"
+  },
+  {
+   "date": "2027-01-04",
+   "title": "Korea's rules on AI-assisted songs start",
+   "note": "KOMCA will require a declaration of where AI was used.",
+   "url": "https://themusic.tech/news/komca-ai-assisted-songs-royalties-human-contribution"
+  },
+  {
+   "date": "2027-01-10",
+   "title": "Last day to claim Mad Filter 2 for free",
+   "note": "The full version normally costs €79.",
+   "url": "https://www.kvraudio.com/news/rast-sound-releases-mad-filter-v2-0---free-until-january-10th-70802"
+  },
+  {
+   "date": "2027-03-30",
+   "title": "Bombay High Court returns to the voice-cloning case",
+   "note": "The interim protection for Shreya Ghoshal runs until 31 March.",
+   "url": "https://krotos.studio/blog/shreya-ghoshal-ai-voice-cloning-ruling"
+  }
+ ],
+ "craft": {
+  "title": "Close the doors you left open",
+  "body": "Native Instruments did not lose data to a clever attack. An old key still worked. Most freelancers have a few of these: a cloud folder shared with a client from 2023, an assistant's login to the studio NAS, a plugin account registered on a computer you sold.\n\nTake half an hour this week and go through your shared folders, remote-access tools and licence accounts. Remove everyone who is no longer on the job, deactivate old machines and give each account its own password. Then add one line to your end-of-project checklist: who had access, and has it been closed? Clients rarely ask about this, but they remember the engineer whose link leaked a rough cut."
+ }
+}

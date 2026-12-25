@@ -1,0 +1,166 @@
+{
+ "key": "2026-12-25",
+ "label": "Fri 25 Dec 2026",
+ "generated": "2026-12-25T07:03:57+01:00",
+ "lesson": {
+  "title": "Sound outdoors: temperature, humidity and wind",
+  "topic": "Physics of sound",
+  "level": "deeper",
+  "summary": "The speed of sound in air depends almost only on temperature: about 331 m/s at 0 °C and 343 m/s at 20 °C. Air also absorbs sound, high frequencies far more than low ones, and by an amount that depends strongly on humidity. Outdoors, differences in temperature and wind with height bend sound up or down, so the same system can sound different at soundcheck and at night.",
+  "body": "The speed follows c = 331.3 × √(1 + T ÷ 273.15), with T in °C. Near room temperature that is about 0.6 m/s more per degree. Air pressure has practically no effect, and humidity changes the speed by less than 1%. Take a delay tower 60 m from the main PA. At 30 °C sound needs 172 ms to reach it; at 10 °C it needs 178 ms. If you set the delay in the afternoon and the evening cools by 20 degrees, the main PA arrives 6 ms later than planned and the tower is early. Good system processors let you enter the temperature for this reason.\n\nAir absorption comes on top of the loss from distance. It is given in dB per 100 m and rises steeply with frequency. Calculated with ISO 9613-1 for 20 °C and 70% relative humidity, it is about 1 dB per 100 m at 2 kHz and about 8 dB at 8 kHz. In dry air at 20% humidity, 8 kHz loses about 22 dB per 100 m. That is why the top end at the back of a field can vanish on a dry afternoon and come back when the air turns damp. Boosting the highs at the mixing desk hurts the front rows; it is better to adjust only the long-throw boxes or the delay towers.\n\nLayers of air act like a lens. On a sunny day the ground is warm and the air above is cooler, so sound bends upwards and distant listeners sit in a shadow. On a clear night the ground cools first, the air above stays warmer, and sound bends back down. The far field gets louder, and so do the neighbours several streets away. Wind does something similar: sound bends down when it travels with the wind and up against it, because wind speed increases with height.\n\nField recordists can use the same physics. Cold, still mornings carry distant sounds clearly, while midday heat and wind swallow them.",
+  "keyPoints": [
+   "Speed of sound: about 331 m/s at 0 °C, 343 m/s at 20 °C, plus 0.6 m/s per degree.",
+   "Temperature sets the speed; pressure hardly matters and humidity very little.",
+   "Air absorbs highs most, and dry air absorbs more than moderately humid air.",
+   "Over 60 m, a drop from 30 °C to 10 °C adds about 6 ms of travel time.",
+   "Warm ground bends sound up; a night-time inversion bends it down to the neighbours.",
+   "Correct lost highs in the long-throw zones, not on the main mix."
+  ],
+  "sayIt": "Air is part of the sound system: when it cools down or dries out, the sound arrives later and loses treble, so I check the back of the field again after sunset.",
+  "inPractice": "At your next outdoor show, note temperature and humidity at soundcheck and again an hour before the headliner. Recalculate the delay times for the new temperature and walk to the back row to check the top end before you touch the EQ.",
+  "mistake": "Many people think the wind blows the sound away. Wind is slow compared with sound; what matters is that it bends the path up or down, because it blows faster higher above the ground.",
+  "terms": [
+   {
+    "term": "Air absorption",
+    "def": "Loss of sound energy in the air itself, which grows with distance and strongly with frequency."
+   },
+   {
+    "term": "Refraction",
+    "def": "The bending of sound as it passes through layers with different speeds."
+   },
+   {
+    "term": "Temperature inversion",
+    "def": "Warm air lying above cooler air near the ground, common on clear, calm nights."
+   },
+   {
+    "term": "Shadow zone",
+    "def": "An area where little direct sound arrives because it has been bent upwards."
+   },
+   {
+    "term": "Relative humidity",
+    "def": "The water vapour in the air as a percentage of the maximum it can hold at that temperature."
+   }
+  ]
+ },
+ "quiz": {
+  "questions": [
+   {
+    "level": "advanced",
+    "topic": "Live sound",
+    "q": "A delay tower 60 m from the main PA is aligned at 30 °C (speed of sound 349 m/s). By show time it is 10 °C (337 m/s). How should you change the tower's delay to keep the same alignment?",
+    "options": [
+     "Reduce it by about 6 ms",
+     "Increase it by about 0.6 ms",
+     "Increase it by about 6 ms",
+     "Leave it, because both signals slow down equally"
+    ],
+    "answer": 2,
+    "explain": "60 ÷ 349 = 172 ms and 60 ÷ 337 = 178 ms, so the main PA arrives about 6 ms later and the tower must wait 6 ms longer. The last option is the trap: the signal to the tower travels by cable, which is not affected by the air."
+   },
+   {
+    "level": "advanced",
+    "topic": "Acoustics",
+    "q": "Air absorption at 8 kHz is 20 dB per 100 m on a dry day. How much lower is the 8 kHz level of a point source at 100 m than at 25 m?",
+    "options": [
+     "12 dB",
+     "27 dB",
+     "32 dB",
+     "15 dB"
+    ],
+    "answer": 1,
+    "explain": "Distance: 20·log10(100 ÷ 25) = 12 dB. Air: 75 m of extra path × 0.2 dB per metre = 15 dB. Together 27 dB. The 32 dB answer charges absorption for the full 100 m, although the first 25 m affect both positions."
+   },
+   {
+    "level": "advanced",
+    "topic": "Digital audio",
+    "q": "You record 8 mono tracks at 96 kHz and 24 bit for one hour, uncompressed. How much storage do you need, roughly?",
+    "options": [
+     "About 1 GB",
+     "About 4 GB",
+     "About 66 GB",
+     "About 8.3 GB"
+    ],
+    "answer": 3,
+    "explain": "96,000 × 3 bytes × 8 tracks = 2.304 MB per second; × 3,600 s ≈ 8.3 GB. The 66 GB answer comes from mixing up bits and bytes."
+   },
+   {
+    "level": "intermediate",
+    "topic": "Acoustics",
+    "q": "On a clear, calm night after a warm day, neighbours far from an open-air concert complain more than they did during the afternoon soundcheck at the same level. What is the main physical reason?",
+    "options": [
+     "A temperature inversion bends the sound back towards the ground",
+     "Cold air makes sound travel faster",
+     "The night air absorbs more low frequencies",
+     "Loudspeakers become more efficient at night"
+    ],
+    "answer": 0,
+    "explain": "At night the air near the ground cools first and warmer air lies above it, so sound that would escape upwards is bent down again. Sound travels more slowly in cold air, not faster."
+   },
+   {
+    "level": "intermediate",
+    "topic": "Synthesis",
+    "q": "In a spectral effect at 48 kHz you raise the FFT size from 1,024 to 8,192 samples. What changes?",
+    "options": [
+     "Coarser frequency detail and tighter timing",
+     "A higher maximum audio frequency",
+     "Finer frequency detail, but more latency and blurred transients",
+     "Nothing except a higher CPU load"
+    ],
+    "answer": 2,
+    "explain": "The width of each band falls from about 47 Hz to about 6 Hz, but each analysis window now lasts 171 ms instead of 21 ms. Frequency and time precision always trade against each other."
+   },
+   {
+    "level": "intermediate",
+    "topic": "Gain staging",
+    "q": "A microphone preamp has an equivalent input noise (EIN) of -130 dBu. At 60 dB of gain, what noise level do you expect at its output, considering the preamp noise alone?",
+    "options": [
+     "-190 dBu",
+     "-70 dBu",
+     "-60 dBu",
+     "-130 dBu"
+    ],
+    "answer": 1,
+    "explain": "EIN refers the noise to the input, so add the gain: -130 + 60 = -70 dBu. EIN figures are only comparable when they are measured with the same source resistance and bandwidth."
+   },
+   {
+    "level": "basic",
+    "topic": "Acoustics",
+    "q": "Which property of the air has the greatest effect on the speed of sound?",
+    "options": [
+     "Air pressure",
+     "Humidity",
+     "The loudness of the sound",
+     "Temperature"
+    ],
+    "answer": 3,
+    "explain": "Speed rises by about 0.6 m/s for each degree. Humidity has a very small effect, and pressure practically none, because density changes along with it."
+   },
+   {
+    "level": "basic",
+    "topic": "Acoustics",
+    "q": "Over a long distance outdoors, which part of the sound does the air absorb most?",
+    "options": [
+     "High frequencies",
+     "Low frequencies",
+     "The midrange around 500 Hz",
+     "All frequencies equally"
+    ],
+    "answer": 0,
+    "explain": "Absorption rises steeply with frequency. This is why distant thunder is a low rumble while a close strike has a sharp crack."
+   },
+   {
+    "level": "basic",
+    "topic": "Post workflow",
+    "q": "What is Foley in film sound?",
+    "options": [
+     "Dialogue re-recorded in a studio",
+     "Background recordings of places",
+     "Sounds performed in sync with the picture, such as footsteps and cloth",
+     "The final balance of all sound elements"
+    ],
+    "answer": 2,
+    "explain": "Foley is performed to picture by an artist. Re-recorded dialogue is ADR, recordings of places are ambiences, and the final balance is the re-recording mix."
+   }
+  ]
+ }
+}
