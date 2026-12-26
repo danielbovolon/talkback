@@ -1,0 +1,285 @@
+{
+ "period": "day",
+ "key": "2026-12-26",
+ "label": "Sat 26 Dec 2026",
+ "range": "22–26 Dec 2026",
+ "generated": "2026-12-26T07:01:22+01:00",
+ "headline": "Same subs, six different answers",
+ "lead": "The holidays are quiet for product news, so today is about things to check. A comparison of six design programs shows that the same subwoofer array gets very different delays depending on the software. Riverside and Descript appear on a list of services that can train AI on your recordings, and BandLab closes its free studio on 22 January. In Italy, the Senate is due to vote on the 2027 budget on Tuesday, and new film tax credits have been approved.",
+ "items": [
+  {
+   "cat": "live",
+   "signal": 3,
+   "date": "2026-12-22",
+   "title": "Six subwoofer-array tools, one design, six different delay settings",
+   "take": "An acoustics engineer at TW Audio ran 22 tests on the delay algorithms used by six prediction programs. With identical inputs, the delays differed by up to 1.9 ms at 0.6 m spacing and up to 3.6 ms at 2.5 m, which equals 130° of phase at 100 Hz. One program applies no delay at all below a certain angle. The programs are not named.",
+   "source": "ProSoundWeb",
+   "url": "https://www.prosoundweb.com/going-inside-subwoofer-arrays-searching-for-the-ideal-line/",
+   "deep": "A straight line of subs gets narrower as frequency rises. Delaying the outer boxes bends the wavefront as if the line were curved, and that widens the coverage. Formulas for this exist, but each program uses its own. In the tests, some gave almost circular curves with long delays, one gave short elliptical ones, and one rose nearly in a straight line towards the ends. None of them reduced the level of the outer boxes.\n\nSo \"90° arc\" is not a setting you can copy from one program to another. If a rental company sends a file made in one tool and you rebuild it by angle in a second one, the low end may cover a different area.\n\nThis is part 1 of 3 and compares delay times only. It does not yet show which result covers the audience better. Sound-field comparisons and measurements are due in the next parts. The author works for a loudspeaker maker, which is worth knowing, although no brand is judged here.",
+   "todo": "When you hand over a sub array design, send the delay time and position of every box, not just the angle, and check the result with measurements off to the sides."
+  },
+  {
+   "cat": "industry",
+   "signal": 3,
+   "date": "2026-12-25",
+   "title": "Riverside and Descript can train AI on your recordings: check before client work",
+   "take": "Voice Over Herald compared the terms of 14 platforms. It lists six that can train AI on what you upload, including Riverside and Descript, which many people use for interviews and podcasts. Riverside offers an opt-out only to business customers with a written agreement. Descript has a switch that users can turn off. The site read the US versions, and the classification is its own.",
+   "source": "Voice Over Herald",
+   "url": "https://www.voiceoverherald.com/upload-platforms-ai-training-terms-voice-actors-we-checked/",
+   "deep": "The other four are TikTok, Meta, X and LinkedIn. Five ask for consent first: YouTube, for outside AI companies, plus Vimeo, SoundCloud, Bandcamp and Zoom. Spotify, Apple Podcasts and Audiomack do not say clearly.\n\nDescript is a good example of why the settings matter. Its help page describes training as something you opt into, but the article says the switch called \"Share data with Descript\" is set to \"Allowed\" by default. Turning it off afterwards may not undo training that has already taken place.\n\nFor an engineer this is a contract question. A confidentiality agreement for a documentary or an unreleased series normally covers the voices in the raw recordings. If the remote recording service has a licence to train on them, you may have broken your promise by pressing record. We have not read the platforms' own terms, and EU versions may differ, so read the version that applies to your account.",
+   "todo": "Open Descript's App Settings, then Profile, and check the \"Share data with Descript\" switch; for Riverside, ask the client in writing before you record."
+  },
+  {
+   "cat": "software",
+   "signal": 3,
+   "date": "2026-12-25",
+   "title": "BandLab Studio closes to free users on 22 January, old projects included",
+   "take": "From 22 January, opening, creating or editing a project in BandLab Studio needs a paid membership on web, iOS and Android. Some regions have already changed. Projects stay in the library, and mixdowns and stems can still be downloaded. MIDI is the weak point: export it while you can still open the project. Pro costs $14.99 a month, or $70 for the first year and then $149.",
+   "source": "Bedroom Producers Blog",
+   "url": "https://bedroomproducersblog.com/2026/12/25/bandlab-studio-no-longer-free/",
+   "deep": "You may never use BandLab yourself, but young artists, songwriters and schools do, and their demos arrive at your studio as BandLab projects. After the change, a client on the free plan can still give you stems but can no longer fix a note, mute an effect or read the tempo from the session.\n\nBandLab's own notice adds a detail for collaborations: everyone who works on a shared project needs a paid plan. The date can also vary by account and region, so 22 January should not be treated as a safe deadline.\n\nNeither page says what this means for Cakewalk Sonar, which belongs to the same company and has a free version. The wider point is older than BandLab: a free cloud studio is a service on loan. Audio files, MIDI files and a note of the tempo will still open in ten years.",
+   "todo": "Message every client with an open BandLab project this week and ask for stems, MIDI, tempo and key."
+  },
+  {
+   "cat": "post",
+   "signal": 2,
+   "date": "2026-12-25",
+   "title": "CommandPost can swap the soundtrack of a finished ProRes master",
+   "take": "Version 3.3.0 of the Mac tool adds Audio Layback, which replaces the audio in a ProRes MOV with a new WAV or BWF mix and leaves the compressed picture untouched. It lines up by BWF timecode, handles mono to 7.1 and writes a quality report. The same update brings a role-based mixer and loudness meter for Final Cut Pro.",
+   "source": "FCP Cafe",
+   "url": "https://fcp.cafe/news/20261225/",
+   "deep": "A late mix change is a classic problem. The picture is approved and exported, then the client wants the music 2 dB lower. Exporting everything again takes time and creates a new picture file that somebody should check. Replacing only the audio avoids both.\n\nThe report covers loudness, true peak, silence, clipping and phase, and is saved as CSV and PDF together with checksums. That is useful as proof of what you delivered. Batch processing and watched folders are included. The loudness section has 11 delivery presets based on BS.1770-4.\n\nThese are the developer's claims, on a site close to the project, and we found no independent test. The page gives no price. Before you trust it with a real master, try it on a copy and check sync at the start and the end, the channel order and the timecode track.",
+   "todo": "Test it with a ProRes file that has a sync pop at both ends, and compare the picture streams before and after."
+  },
+  {
+   "cat": "post",
+   "signal": 2,
+   "date": "2026-12-23",
+   "title": "fcp2aaf keeps muted sound in the handover from Final Cut",
+   "take": "When a picture editor silences part of a clip in Final Cut, version 26.12.03 now sends that part to the AAF as a separate clip, turned all the way down. The dialogue editor can bring it back with clip gain. Clips with speed changes arrive at their original speed, with the durations listed in a report. Dissolves and volume ramps follow Final Cut more closely.",
+   "source": "fcp2aaf",
+   "url": "https://fcp2aaf.com/changelog/",
+   "deep": "Picture editors often mute a breath, an overlap or a bad line simply because it disturbs the cut. For the dialogue editor that material can be gold: a clean syllable, a bit of room tone, or an alternative mic. In many handovers it is simply gone, and somebody has to go back to the camera files or the sound rolls.\n\nThe treatment of speed changes needs care. The original sound is more useful than a processed version, but it will not match the picture until you apply the speed change yourself. The report gives the lengths you need for that.\n\nIf an external drive drops out during export, the app now delivers what it could read and lists what is missing. So a finished export is not necessarily a complete one. Read the report before you start editing.",
+   "todo": "Ask the editor to send the conversion report along with the AAF, and look at the missing-media lines first."
+  },
+  {
+   "cat": "industry",
+   "signal": 2,
+   "date": "2026-12-23",
+   "title": "Italian budget: tax withheld on invoices between businesses would reach 3%",
+   "take": "The 2027 budget bill raises a planned withholding on payments between businesses: 1% in 2028, 2% in 2029, 2.5% in 2030 and 2031, and 3% from 2032. Current law sets 0.5% in 2028 and 1% afterwards. Nothing changes on invoices in 2027. The Senate's final vote is expected on Tuesday 29 December.",
+   "source": "Partitaiva.it",
+   "url": "https://www.partitaiva.it/manovra-2027-partite-iva/",
+   "deep": "The client keeps back the percentage from the amount before VAT and pays it to the state for you. It is an advance and not an extra tax: you deduct it from your income tax later. The cost is in cash flow. On a €10,000 invoice at 3%, €300 reaches you months later.\n\nThe tax site Fiscomania says that income under the flat-rate scheme (regime forfettario) is excluded. It also says the measure does not replace the 20% withholding on professional fees, which keeps its own rules. How the two fit together is one of the things to ask your accountant, because the tax agency's instructions are still to come.\n\nA second change could be felt sooner. Businesses with overdue tax debts could no longer offset credits above €30,000 of debt, instead of €50,000. All of this is still a bill. If you rent out equipment or run a company under the ordinary scheme, it belongs in your plans for 2028.",
+   "todo": "Ask your accountant whether your invoices would fall under the new withholding, and wait for the published text before you change anything."
+  },
+  {
+   "cat": "industry",
+   "signal": 2,
+   "date": "2026-12-23",
+   "title": "Italy publishes new film tax credit approvals, and nobody gets a letter",
+   "take": "The culture ministry released five decrees on 23 December covering tax credits for films, TV and web series, animation, shorts, documentaries, music videos, foreign productions and distribution. Publication counts as the official notice, and no certified emails are sent. The credit can be used from the 10th or the 15th of the following month, depending on which rules apply.",
+   "source": "DG Cinema e audiovisivo",
+   "url": "https://cinema.cultura.gov.it/avvisi/tax-credit-decreti-del-23-dicembre-2026-di-riconoscimento-crediti-dimposta-ed-eleggibilita-culturale/",
+   "deep": "Many Italian productions finance the last part of their budget with this credit, and post production is often paid from that last part. \"We are waiting for the tax credit\" is a sentence most sound editors have heard. These lists let you check it.\n\nOne decree covers preliminary requests and another final requests. The first is an approval at the planning stage; the second concerns the closing accounts. Applications that are still being examined are not in the documents and will follow in later decrees, so a missing title does not mean a refusal.\n\nWe read the notice, not the PDFs with names and amounts. And an approved credit is not a guarantee for suppliers: the producer decides which bills to pay first. But if the credit is approved and usable, you have a good reason to ask for a payment date.",
+   "todo": "If a production owes you money, search the lists for its title and then ask for a date in writing."
+  },
+  {
+   "cat": "craft",
+   "signal": 2,
+   "date": "2026-12-24",
+   "title": "Zappa in Atmos: objects only, with the bed kept for the LFE",
+   "take": "Karma Auger and Erich Gobel mixed Frank Zappa's One Size Fits All from the 24-track tapes using only Atmos objects. The 7.1 bed carries nothing but the LFE. They moved sounds by hand and avoided automated panning. Matching the songs to the length of the stereo version can take up to 100 hours for an album.",
+   "source": "Mix",
+   "url": "https://www.mixonline.com/recording/music-production/bringing-zappas-one-size-fits-all-to-immersive-audio",
+   "deep": "An object has a position in the room, and the renderer works out which speakers to use for it. A bed is tied to fixed channels. Working only with objects lets every sound be placed freely, including overhead. In return you have more to manage, and shared reverbs need a plan.\n\nThe 100 hours are the figure to remember when you quote. Apple Music offers the Atmos and stereo versions side by side, so the lengths must match exactly. Old analogue tapes drift, and edits made on the stereo master do not exist on the multitracks. Somebody has to rebuild them.\n\nThe songs also run into each other. To keep a reverb tail alive across the join, the mixers sometimes load the finished ADM of one song into the next session. The article does not name monitors or plugins and does not discuss the headphone version.",
+   "todo": "When you quote an Atmos mix of an old album, list editing and sync to the stereo master as a separate line."
+  },
+  {
+   "cat": "hearing",
+   "signal": 2,
+   "date": "2026-12-23",
+   "title": "Alertness decides whether older listeners follow the right voice",
+   "take": "Researchers at Mass General Brigham asked 183 adults aged 18 to 76 to follow one voice while two others spoke. They measured the pupils in the second before the speech began. Older listeners made more mistakes when their pupils were relatively small or large, signs of being drowsy or on edge. Younger listeners were much less affected.",
+   "source": "Mass General Brigham",
+   "url": "https://news.massgeneralbrigham.org/en/pupil-size-helps-predict-listening-lapses-in-older-adults",
+   "breakthrough": true,
+   "deep": "The new part is the timing. Because the pupils were measured before any sound, the effect cannot come from the effort of listening. It suggests that part of the \"I can't follow the dialogue\" problem changes from moment to moment and does not sit in the ear. The mistakes were not random either: people reported words from a competing speaker.\n\nThis was a laboratory task, and the researchers say it still has to hold up in realistic conditions. The press release gives no effect sizes, and we have not read the paper.\n\nFor mixing, our reading is this. A voice against other clear voices is the hardest case, harder than a voice against steady noise. If a plot line is spoken over a talking crowd, background words that can be understood are the risk. Older viewers at the end of a long day are exactly the audience that will lose the line.",
+   "todo": "In crowd scenes, make the background voices unintelligible under key lines, instead of only turning them down."
+  },
+  {
+   "cat": "science",
+   "signal": 2,
+   "date": "2026-12-23",
+   "title": "Deepfake detectors fail when one setting of the voice generator changes",
+   "take": "A new dataset holds about 178,000 cloned and 34,000 real voice clips from ten systems, each used at eight settings of a control called temperature. With one of the systems, four published detectors went from error rates of 12 to 26% at the default setting to between 62 and 88% at the lowest. This is a preprint and we read only the abstract.",
+   "source": "arXiv",
+   "url": "https://arxiv.org/abs/2612.35993",
+   "breakthrough": true,
+   "deep": "Temperature controls how much randomness a generator uses. Most test collections contain only the default value, so detectors learn to recognise what the default sounds like. Change it, and they are lost. An error rate above 50% means the detector is worse than tossing a coin.\n\nThe paper also describes what you might hear. At low temperature, some systems produce a constant drone and drift away from the voice they should copy. At high temperature, others carry over more of the room and the microphone of the sample recording.\n\nThe big failure figure comes from one voice-cloning system, so it does not prove that every detector fails everywhere. The authors also show the remedy: a detector trained on mixed temperatures made fewer mistakes than one trained on low temperatures only. For anyone asked to confirm that a recording is genuine, a detector score is a hint. The original file, its metadata and the session notes are evidence.",
+   "todo": "Keep the original recorder files of interviews and voice sessions with their metadata; they are the best proof that a voice is real."
+  },
+  {
+   "cat": "live",
+   "signal": 2,
+   "date": "2026-12-23",
+   "title": "ESPN gives its commentators a separate audio kit on battery power",
+   "take": "For two of its five NBA games on Christmas Day, ESPN planned a \"Doomsday Kit\": a complete announce system with its own battery, camera and technicians, independent of the broadcast truck. It is used only if the truck fails completely. Transmission has three or four routes per game, on separate networks. The article is a preview, so we do not know if it was needed.",
+   "source": "Sports Video Group",
+   "url": "https://www.sportsvideo.org/2026/12/23/nba-on-christmas-day-espn-set-to-tip-off-five-game-13-hour-marathon-across-three-time-zones/",
+   "deep": "Most backup plans duplicate equipment inside the same system: a second console engine, a second power supply, a spare transmitter. ESPN's kit follows another idea. It assumes that the whole system is gone and asks what the audience needs most. The answer is a voice and one picture.\n\nThe idea works at any size. For a conference it could be one wired microphone into a small battery-powered mixer with its own path to the stream. For a theatre it could be a microphone for safety announcements that does not pass through the main console. The important word is independent: other power, other cables, other network.\n\nThe article names no audio equipment and does not explain how the switch-over works.",
+   "todo": "For your next live stream, work out which single microphone would keep the show alive, and give it a path that shares nothing with the main system."
+  },
+  {
+   "cat": "ai",
+   "signal": 1,
+   "date": "2026-12-24",
+   "title": "Update: court blocks the musicians' union from widening its AI case for now",
+   "take": "We reported on 21 December that the American Federation of Musicians wanted to add claims to its suit against Universal and Warner companies. The court has refused for now, because it will first decide whether the current case is dismissed. The union may ask again later. The question of whether session players share in AI licence income stays open, and no date is given.",
+   "source": "The Music Tech",
+   "url": "https://themusic.tech/news/judge-denies-musicians-union-amend-ai-lawsuit-universal-warner"
+  },
+  {
+   "cat": "ai",
+   "signal": 1,
+   "date": "2026-12-25",
+   "title": "French Overwatch voices are on hold over AI cloning terms",
+   "take": "Geneviève Doang, the French voice of D.Va, says recording sessions are partly on hold because actors want contracts that rule out voice cloning and AI training. In April, Blizzard said replicas need the performer's consent and payment, but did not mention training. Nobody has published the contract. If you record dubbing, ask who keeps the raw takes and what they may be used for.",
+   "source": "Voice Over Herald",
+   "url": "https://www.voiceoverherald.com/overwatch-french-voice-actors-pause-recording-ai-cloning-dva/"
+  },
+  {
+   "cat": "ai",
+   "signal": 1,
+   "date": "2026-12-23",
+   "title": "ChatGPT now generates sound effects, ambience and instrumental music",
+   "take": "The function works on all paid plans and produces stereo sound from a text description. It cannot edit or clean up a recording, use one as a reference, clone a voice or produce singing. Every clip carries an inaudible watermark, and the help page names no file formats. Treat it as a sketching tool; for a delivery, use sounds whose licence you can show.",
+   "source": "The Music Tech",
+   "url": "https://themusic.tech/news/chatgpt-codex-sound-generation-instrumental-music-no-songs-midi"
+  },
+  {
+   "cat": "plugins",
+   "signal": 1,
+   "date": "2026-12-24",
+   "title": "Free: Gainlab plugin stores your outboard settings in the session",
+   "take": "Recall Sheet shows the front panels of Gainlab's analogue units, and you copy the knob positions into it. The settings are then saved with the DAW project. It documents the hardware and does not control it. It runs on Windows and on Intel and Apple Silicon Macs, but the report does not name the plugin formats. For other brands, a photo saved in the session folder does the same job.",
+   "source": "Sound On Sound",
+   "url": "https://www.soundonsound.com/news/gainlab-audio-release-plugin-recall-sheet",
+   "free": true
+  },
+  {
+   "cat": "plugins",
+   "signal": 1,
+   "date": "2026-12-23",
+   "title": "omniFX chains up to 64 effect modules, with AAX",
+   "take": "Rapid Flow's plugin combines 12 effects, including filter, tape, convolution, pitch shift, clipper and limiter, in any order. Nine of them can be limited to a frequency range. EQ, compressor and sidechain modules are planned but missing today. It costs £46 ($57) at launch and £76 ($95) later, in VST3, AU and AAX. It suits sound design chains that you want to reuse as one preset.",
+   "source": "Sound On Sound",
+   "url": "https://www.soundonsound.com/news/rapid-flow-introduce-omnifx"
+  },
+  {
+   "cat": "post",
+   "signal": 1,
+   "date": "2026-12-24",
+   "title": "Featherbreath turns down breaths by itself, but not in Pro Tools",
+   "take": "The plugin finds breaths in speech and lowers them, from $9 to $39 depending on the version. In the maker's own test, the detector in the top version caught 90.8% of breaths and wrongly touched 3.6% of words; the simpler one managed 57% and 15%. There is no AAX, and it needs 200 ms of look-ahead. It has not been tested on singing or studio mics.",
+   "source": "Rekkerd",
+   "url": "https://rekkerd.org/2026-52-round-up-granular-synth-spectral-delay-virtual-erhu-more/",
+   "todo": "Try the 14-day trial on a long podcast and count the word endings it damages."
+  },
+  {
+   "cat": "instruments",
+   "signal": 1,
+   "date": "2026-12-25",
+   "title": "Free: Xfer's Shrub synth now runs as a VST3 plugin",
+   "take": "The cut-down relative of Serum began as firmware for a small hardware synth. It is now a free plugin for Windows, macOS 11 or later and Linux, with two wavetable oscillators, 76 filter types, a drum machine and a bass synth. All notes of a chord share one filter, unlike in Serum. Parts can be sent to separate DAW tracks, so the kick can have its own compressor.",
+   "source": "Bedroom Producers Blog",
+   "url": "https://bedroomproducersblog.com/2026/12/25/xfer-shrub-serum-free/",
+   "free": true
+  },
+  {
+   "cat": "instruments",
+   "signal": 1,
+   "date": "2026-12-25",
+   "title": "Free until 6 January: a music box played through a guitar body",
+   "take": "Klevgrand's Speldosa is a sampled music box whose tines resonate through an acoustic guitar. It has four models, two rooms and a new damper control, and was made with the musician Wintergatan. It runs on macOS and Windows as AAX, AU and VST3. For film work it gives you a small, breakable sound that is less clinical than a dry sample.",
+   "source": "CDM",
+   "url": "https://cdm.link/klevgrand-wintergatan-music-box-free/",
+   "free": true
+  },
+  {
+   "cat": "gear",
+   "signal": 1,
+   "date": "2026-12-23",
+   "title": "Review: ART Pro MPA III lets you change the load on the mic",
+   "take": "The two-channel preamp for €649 switches between tube and transistor stages and offers an input impedance from 600 Ω to 80 kΩ. The makers quote 70 dB of gain and -128 dBu input noise (A-weighted). Delamar gives it full marks but took no measurements, and found one of the tone switches hard to hear. The variable load is most useful with dynamic and ribbon mics.",
+   "source": "Delamar",
+   "url": "https://www.delamar.de/test/art-pro-mpa-iii-test-v8/"
+  },
+  {
+   "cat": "speakers",
+   "signal": 1,
+   "date": "2026-12-23",
+   "title": "Review: a cardioid column PA for 100 guests, at €2,499",
+   "take": "LD Systems' MAUI 44 G3 combines a 15-inch sub with a column that, according to the maker, is up to 18 dB quieter behind between 100 Hz and 1 kHz. Delamar ran one unit for hours at a party without feedback or audible distortion. It weighs 46.5 kg, has no mic preamps and is approved for indoor use only. Bring a small mixer for speeches.",
+   "source": "Delamar",
+   "url": "https://www.delamar.de/test/ld-systems-maui-44-g3-test-v5/"
+  },
+  {
+   "cat": "instruments",
+   "signal": 1,
+   "date": "2026-12-24",
+   "title": "RINGFOLD puts a ring modulator, wavefolder and feedback in 6HP",
+   "take": "Artifact Instruments' €150 Eurorack module sends a diode ring modulator into a wavefolder, with an output for each. A second ring modulator feeds the result back into the input. It passes slow control voltages as well as audio. Run a voice through it and record both outputs on separate tracks to get two layers for robots or damaged radios.",
+   "source": "Synthtopia",
+   "url": "https://www.synthtopia.com/content/2026/12/24/artifact-instruments-ringfold-combines-ring-modulation-wavefolding-and-feedback/"
+  },
+  {
+   "cat": "tech",
+   "signal": 1,
+   "date": "2026-12-23",
+   "title": "RADE V2 sends neural speech through 820 Hz of shortwave",
+   "take": "This experimental radio codec by David Rowe fits speech into a third of the width of a normal voice channel. Rowe reports intelligibility 10 dB better than analogue radio and 3 dB better than the first version, in simulations and on real channels. It works in 40 ms frames and rebuilds the voice at the far end. It is for radio links, not for wireless mics. We read the abstract.",
+   "source": "arXiv",
+   "url": "https://arxiv.org/abs/2612.38097"
+  },
+  {
+   "cat": "industry",
+   "signal": 1,
+   "date": "2026-12-25",
+   "title": "Songs from 1931 become free to use in the US on 1 January",
+   "take": "The compositions include All of Me, As Time Goes By and Mood Indigo. Recordings first published in 1926 also become free, such as Louis Armstrong's Heebie Jeebies. Later recordings of the same songs stay protected. This is US law only: in Europe the term depends on when the authors died, so clear each title separately for an Italian production.",
+   "source": "The Music Tech",
+   "url": "https://themusic.tech/news/public-domain-day-2027-songs-minnie-the-moocher-all-of-me"
+  }
+ ],
+ "radar": [
+  {
+   "date": "2026-12-29",
+   "title": "Italian Senate votes on the 2027 budget",
+   "note": "Confidence vote from about 12:30, then the final vote on the whole bill.",
+   "url": "https://canaledieci.it/2026/12/24/manovra-rush-finale-in-senato-dopo-natale-martedi-29-atteso-il-via-libera-definitivo/"
+  },
+  {
+   "date": "2027-01-01",
+   "title": "1931 songs enter the US public domain",
+   "note": "US law only; recordings first published in 1926 follow on the same day.",
+   "url": "https://themusic.tech/news/public-domain-day-2027-songs-minnie-the-moocher-all-of-me"
+  },
+  {
+   "date": "2027-01-06",
+   "title": "Last day for the free Speldosa music box",
+   "note": "Klevgrand gives it away in AAX, AU and VST3.",
+   "url": "https://cdm.link/klevgrand-wintergatan-music-box-free/"
+  },
+  {
+   "date": "2027-01-22",
+   "title": "BandLab Studio needs a paid plan",
+   "note": "Some regions have already changed, so export MIDI now.",
+   "url": "https://help.bandlab.com/hc/en-us/articles/63415042774553-An-update-to-BandLab-s-Free-Plan"
+  }
+ ],
+ "craft": {
+  "title": "Hand over numbers, not names",
+  "body": "Today's subwoofer story has a lesson for every handover. \"90° arc\" meant six different things in six programs. In the same way, \"the vocal reverb\", \"minus three on the bus\" or \"the usual levels\" mean something only to the person who set them.\n\nWhen you pass work on, write down values that do not depend on your software: delay times in milliseconds, loudness in LUFS, tempo in BPM, sample rate, channel order. Export MIDI and print the effects that matter. Then ask yourself if a colleague could rebuild the job with nothing but that page and the audio files. If so, your notes are finished, and you are also safe on the day a service closes or a plugin no longer opens."
+ }
+}

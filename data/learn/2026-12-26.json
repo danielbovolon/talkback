@@ -1,0 +1,166 @@
+{
+ "key": "2026-12-26",
+ "label": "Sat 26 Dec 2026",
+ "generated": "2026-12-26T07:01:22+01:00",
+ "lesson": {
+  "title": "How a reverb is built: feedback, density and impulse responses",
+  "topic": "Processing",
+  "level": "deeper",
+  "summary": "An algorithmic reverb builds a tail out of delays that feed back into themselves, and the feedback gain sets how fast the tail dies away. A convolution reverb applies the recorded impulse response of a real space or device. The first is easy to reshape and can move; the second is faithful but fixed.",
+  "body": "In a room, a clap returns first as a few separate reflections and then as a dense wash that fades out. A digital reverb has to imitate both parts. Manfred Schroeder published the classic method in 1962: several delay lines side by side, each feeding its output back to its input (feedback comb filters), followed by all-pass filters that multiply the echoes. He wrote that about 1,000 echoes per second are needed before the ear stops hearing flutter.\n\nThe decay time follows from two numbers. Each trip round a loop takes the delay time τ and loses a fixed number of decibels. RT60 is the time needed to lose 60 dB, so the loss per trip is 60 × τ ÷ RT60. For a 50 ms loop and a 2-second tail that is 1.5 dB, a gain of 0.84. Longer loops need more loss per trip. If all loops had the same gain, the long ones would ring on after the short ones had stopped.\n\nThe delay lengths matter too. Schroeder spread his four combs between 30 and 45 ms, with lengths that share no simple ratio. If the lengths were multiples of each other, echoes would pile up at the same moments and the tail would sound metallic. Filters inside the loops make highs fade faster than lows, as air and soft surfaces do. Many designs also vary the delays slowly, which smooths the ringing but can make a held piano note waver.\n\nConvolution takes another route. You record how a space answers a very short click, or a sine sweep that is converted into one. The plugin then applies that response to every sample of your sound. The result is convincing for real places, which makes it the usual choice for matching ADR to a location. But an impulse response is one position in one space at one moment. It cannot capture distortion, compression or movement, such as the chorus in some digital reverbs, and stretching it far sounds unnatural.",
+  "keyPoints": [
+   "Loss per loop in dB = 60 × delay time ÷ RT60.",
+   "50 ms loop, 2 s tail: 1.5 dB per trip, a gain of about 0.84.",
+   "About 1,000 echoes per second are needed for a smooth tail.",
+   "Unrelated delay lengths avoid a metallic, ringing sound.",
+   "Convolution captures one position in a space, without movement or distortion.",
+   "Highs should normally fade faster than lows."
+  ],
+  "sayIt": "One kind of reverb invents a room out of echoes, the other uses a sound fingerprint of a real place.",
+  "inPractice": "Send a single click through three of your reverbs and zoom in on the printed result. Look for the gap before the first reflection, the spacing of the early echoes and the point where they merge into a smooth tail. Then repeat it with a held piano note and listen for wavering.",
+  "mistake": "Many people think a longer decay makes a room sound bigger. Size is suggested mainly by the timing of the first reflections; a small tiled bathroom can ring for a long time and still sound small.",
+  "terms": [
+   {
+    "term": "Impulse response",
+    "def": "The output of a room or device when it is fed an extremely short click."
+   },
+   {
+    "term": "Feedback comb filter",
+    "def": "A delay whose output returns to its input at reduced level, giving evenly spaced, fading echoes."
+   },
+   {
+    "term": "All-pass filter",
+    "def": "A filter that passes all frequencies at equal level but changes their timing."
+   },
+   {
+    "term": "Echo density",
+    "def": "The number of separate echoes per second in a reverb."
+   },
+   {
+    "term": "Convolution",
+    "def": "The calculation that applies an impulse response to every sample of a signal."
+   }
+  ]
+ },
+ "quiz": {
+  "questions": [
+   {
+    "level": "advanced",
+    "topic": "Reverb & delay",
+    "q": "A feedback delay loop inside a reverb is 50 ms long. How much must the level fall on each trip round the loop to give a decay time (RT60) of 2 seconds?",
+    "options": [
+     "3 dB",
+     "0.5 dB",
+     "6 dB",
+     "1.5 dB"
+    ],
+    "answer": 3,
+    "explain": "In 2 seconds the sound passes 2,000 ÷ 50 = 40 times. 60 dB ÷ 40 = 1.5 dB per pass, a gain of about 0.84."
+   },
+   {
+    "level": "advanced",
+    "topic": "Reverb & delay",
+    "q": "A delay is set to 400 ms with 50% feedback, so each repeat has half the amplitude of the one before. Roughly how long do the repeats take to fall by 60 dB?",
+    "options": [
+     "4 seconds",
+     "2 seconds",
+     "8 seconds",
+     "1.2 seconds"
+    ],
+    "answer": 0,
+    "explain": "Half the amplitude is -6 dB, so about 10 repeats are needed: 10 × 400 ms = 4 s. If you treat 50% as -3 dB, you wrongly get 8 s."
+   },
+   {
+    "level": "advanced",
+    "topic": "Live sound",
+    "q": "Subwoofers stand in a line with 2.5 m between their centres (speed of sound 343 m/s). At which frequency does the spacing reach half a wavelength, above which strong side lobes begin to appear?",
+    "options": [
+     "About 137 Hz",
+     "About 69 Hz",
+     "About 34 Hz",
+     "About 100 Hz"
+    ],
+    "answer": 1,
+    "explain": "Half a wavelength is 2.5 m, so the wavelength is 5 m and 343 ÷ 5 = 68.6 Hz. The 137 Hz answer uses 2.5 m as the full wavelength."
+   },
+   {
+    "level": "intermediate",
+    "topic": "Reverb & delay",
+    "q": "Why does a reverb designer choose delay lengths without simple ratios, such as 30, 37, 41 and 45 ms, instead of 10, 20, 30 and 40 ms?",
+    "options": [
+     "To reduce the latency of the plugin",
+     "To make the high frequencies fade faster",
+     "So the echoes do not pile up at the same moments and ring",
+     "To keep the tail in time with the tempo"
+    ],
+    "answer": 2,
+    "explain": "Related lengths produce echoes that coincide again and again, and the ear hears a metallic pitch. Faster decay of the highs comes from filters inside the loops."
+   },
+   {
+    "level": "intermediate",
+    "topic": "Reverb & delay",
+    "q": "You capture a digital reverb with a slow chorus in its tail as a single impulse response. What will the convolution plugin fail to reproduce?",
+    "options": [
+     "The decay time",
+     "The movement of the chorus",
+     "The tone of the tail",
+     "The gap before the first reflection"
+    ],
+    "answer": 1,
+    "explain": "An impulse response is a frozen picture of a system that does not change. Timing, tone and decay are captured, but modulation and distortion are not."
+   },
+   {
+    "level": "intermediate",
+    "topic": "Loudness",
+    "q": "A finished mix measures -19.5 LUFS integrated with a true peak of -2.0 dBTP. You lower the whole mix to reach -23 LUFS. What is the new true peak?",
+    "options": [
+     "-2.0 dBTP",
+     "+1.5 dBTP",
+     "-3.5 dBTP",
+     "-5.5 dBTP"
+    ],
+    "answer": 3,
+    "explain": "The gain change is -23 - (-19.5) = -3.5 dB, and it moves the peak by the same amount: -2.0 - 3.5 = -5.5 dBTP."
+   },
+   {
+    "level": "basic",
+    "topic": "Reverb & delay",
+    "q": "What does an impulse response describe?",
+    "options": [
+     "How a room or device answers a very short click",
+     "The loudest peak in a recording",
+     "The noise floor of a microphone",
+     "How fast a compressor reacts"
+    ],
+    "answer": 0,
+    "explain": "It holds the reflections, tone and decay of the space or device. Convolution reverbs and many speaker-cabinet simulators are based on it."
+   },
+   {
+    "level": "basic",
+    "topic": "Post workflow",
+    "q": "What is an AAF file mainly used for in film post production?",
+    "options": [
+     "Streaming a finished film to viewers",
+     "Measuring the loudness of a mix",
+     "Passing an edited timeline from the picture editor to the sound department",
+     "Storing the Dolby Atmos master"
+    ],
+    "answer": 2,
+    "explain": "An AAF carries clips, positions, fades and volume data, with or without the audio itself. An Atmos master is usually delivered as an ADM BWF file."
+   },
+   {
+    "level": "basic",
+    "topic": "Synthesis",
+    "q": "What does the release stage of an ADSR envelope control?",
+    "options": [
+     "How quickly the sound reaches its full level",
+     "What happens after the key is let go",
+     "The level while the key is held",
+     "The pitch of the note"
+    ],
+    "answer": 1,
+    "explain": "Release is the time the sound takes to fade once the key is let go. The level while the key is held is set by sustain."
+   }
+  ]
+ }
+}
