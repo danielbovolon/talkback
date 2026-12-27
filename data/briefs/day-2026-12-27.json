@@ -1,0 +1,276 @@
+{
+ "period": "day",
+ "key": "2026-12-27",
+ "label": "Sun 27 Dec 2026",
+ "range": "24–27 Dec 2026",
+ "generated": "2026-12-27T07:02:31+01:00",
+ "headline": "Check the papers, protect your ears",
+ "lead": "Few products appear between the holidays, but there are three warnings worth your time. Servers running CatDV, a media library used in post production, are being attacked and need an update. A theatre in Mantua has lost its New Year's concert over missing certificates. And on 31 December, fireworks can injure hearing in one instant, crews included. On the bright side, microphones frozen into an ice rink show how much a surface can tell you.",
+ "items": [
+  {
+   "cat": "post",
+   "signal": 3,
+   "date": "2026-12-25",
+   "title": "Media servers running CatDV are under attack: install 10.8.1 now",
+   "take": "Attackers have used two flaws in Quantum's CatDV Server, a media library system found in post houses and broadcasters. One lets anyone on the network create an administrator account without logging in, and is rated 9.1 out of 10. All versions before 10.8.1 are affected. The fix came out on 4 December, and US authorities added the flaws to their list of actively exploited bugs on 23 December.",
+   "source": "CiphersSecurity",
+   "url": "https://cipherssecurity.com/quantum-catdv-cve-2026-156441-exploited/",
+   "deep": "Quantum describes the case of one customer. The attackers created their own administrator accounts, logged in and used the reporting function to write files to the server. The company says no deletion or damage of data has been confirmed. It warns that attackers could run commands and reach stored passwords.\n\nThe update alone does not solve everything. Accounts that were created before the update stay in place, so somebody has to go through the user list. Quantum also advises checking the server for unknown programs, reading the logs and limiting access from the internet. If the update has to wait, the server should be taken offline. Customers without a support contract must ask their sales contact or dealer for it.\n\nThe desktop and web clients are not the weak point, according to the report. As a freelancer you probably do not run such a server, but your logins and your clients' unreleased material may be on one. The holidays are a good time for attackers, because nobody is watching.",
+   "todo": "If a client gives you CatDV access, ask whether the server runs 10.8.1, and change that password if you use it anywhere else."
+  },
+  {
+   "cat": "hearing",
+   "signal": 3,
+   "date": "2026-12-26",
+   "title": "New Year's Eve: how far to stand from a 170 dB firecracker",
+   "take": "Fireworks can reach peaks of 150 to 175 dB, an Italian health site reminds readers. The WHO limits it quotes are 140 dB for adults and 120 dB for children. For a 170 dB blast, audiologists at Boys Town hospital recommend at least 15 to 20 metres for adults and 50 to 60 metres for children. If your ears still ring the next day, see a specialist.",
+   "source": "Dossier Salute",
+   "url": "https://www.dossiersalute.com/botti-di-capodanno-rischi-mani-occhi-udito-distanza/",
+   "deep": "This is general advice and not a new study, and the article does not say at what distance the 170 dB was measured. That matters. If it was one metre, simple distance loss of 6 dB per doubling brings the peak down to 140 dB only at about 32 metres, and to 120 dB at more than 300 metres. So treat the recommended distances as a minimum.\n\nA single impulse is a different danger from a long loud concert. It can injure the inner ear before you react, and the ear's own muscle reflex is too slow to help. Dose rules based on hours do not describe it well.\n\nCrews are more exposed than guests, because they often work behind the barrier, close to the launch area. In-ear monitors help only if they seal, and one ear pulled out is an unprotected ear. If you record fireworks, use a mic with a high maximum level, a pad and low gain, and leave the recorder there while you walk away.",
+   "todo": "If you work on 31 December, pack foam plugs and earmuffs, and ask where the fireworks are launched before you choose your position."
+  },
+  {
+   "cat": "industry",
+   "signal": 3,
+   "date": "2026-12-26",
+   "title": "Mantua loses its New Year's concert because the theatre's papers were missing",
+   "take": "The concert at the Teatro Sociale on 1 January is postponed because the theatre has no valid permit to admit an audience. The city's safety commission suspended the permit on 18 December. Original plans and test certificates for the electrical and fire systems were missing, and the fire prevention certificate had expired. The documents have since arrived, but the commission will not meet before 6 January.",
+   "source": "Mantovauno",
+   "url": "https://mantovauno.it/cultura-e-spettacolo/concerto-di-capodanno-rinviato-ipotesi-febbraio-per-carnevale-arrivati-i-documenti-mancanti-del-sociale/",
+   "deep": "The theatre holds almost 1,000 people. The Nutcracker has moved to 23 January and La Traviata to 6 February; another show has no new date, and the concert may take place in February. Alternative halls were too small or not suitable. The reports do not say if crews and suppliers will be paid for the lost dates.\n\nFor a freelancer the point is simple. You can have a signed order, a tested rig and a sold-out hall, and lose the job over a certificate you never see. The permit, called agibilità, belongs to the venue. Its loss is not your fault, but without a clause in your contract it easily becomes your loss.\n\nThis kind of check is not specific to Mantua. Older theatres and multi-purpose halls often have gaps in their files after decades of small changes. Your part of the paperwork, such as declarations for temporary electrical systems and rigging, should be complete before anyone asks for it.",
+   "todo": "Add a line to your offers: if the venue's permit is missing or suspended, a set part of the fee is still due."
+  },
+  {
+   "cat": "science",
+   "signal": 2,
+   "date": "2026-12-25",
+   "title": "Mics frozen into the ice can hear which jump a skater does",
+   "take": "Stephen Murray, a former elite skater who studies underwater acoustics at MIT and Woods Hole, embedded microphones in the ice of a rink on Cape Cod and added fibre-optic cable to locate sounds. After removing the rink noise, Murray could recognise jumps, double Axels and twizzles by their sound. The results are preliminary, with no accuracy figures.",
+   "source": "WAER / NPR",
+   "url": "https://www.waer.org/2026-12-25/sound-may-someday-be-an-aspect-of-ice-skating-judging",
+   "breakthrough": true,
+   "deep": "A rink is a hard place to record: concrete, glass, a long reverb, music and an audience. Air microphones pick up all of it. A sensor inside the ice picks up mainly what travels through the ice, so the blade is close and the room is far away. Broadcasters already use the idea for television; the maker of the mics heard at the Olympics sent some of them to Murray after the Games.\n\nThe research goal is to help judges, for example by counting turns. That is a long way off. The work was presented at a conference, and other researchers have not yet checked it in a journal.\n\nThe recording principle is useful today. When a room is too loud or too live, look for the solid object that carries the sound: a stage floor, a railing, a frozen lake, a door. A contact mic or a hydrophone on it gives a dry layer, which you can mix under the air mic.",
+   "todo": "Tape a contact mic to a surface on your next Foley or field session and blend it with the normal mic."
+  },
+  {
+   "cat": "live",
+   "signal": 2,
+   "date": "2026-12-26",
+   "title": "New Year's Eve in Merano: barriers from 18:00, music until 2:00",
+   "take": "Merano has two music areas on 31 December, both from 22:00 to 2:00: a covered stage on Corso Libertà with a band and two DJs, and a DJ set on Piazza Terme. The barriers go up at 18:00, and people can then enter only through staffed gates. Glass and fireworks are banned.",
+   "source": "Buongiorno Südtirol",
+   "url": "https://www.buongiornosuedtirol.it/2026/12/26/merano-festeggia-il-capodanno-in-piazza-musica-dj-set-e-pattini-fino-alle-2/",
+   "deep": "Bolzano spreads the night over three places, according to the city's notice of 15 December. Piazza Matteotti has music and a laser show from 18:00 to 19:30. Piazza Domenicani follows from 22:00 to 2:00 with DJs and a 15-minute multimedia show before midnight. The trade fair hall runs from 23:00 to 5:00, for €5 and from the age of 16.\n\nNone of the notices gives noise limits, audience numbers, PA suppliers or rules for crew vehicles. For anyone working there, the 18:00 closure in Merano is the time that matters. Whatever is missing on site by then will probably have to be carried in through a gate.\n\nThe plans also show a trend: the cities are replacing fireworks with light and laser shows. Those shows need sync with music, reliable playback and somebody who is responsible for the start signal at midnight.",
+   "todo": "If you work in one of these squares, get your vehicle pass and the name of the gate contact before the afternoon of 31 December."
+  },
+  {
+   "cat": "post",
+   "signal": 2,
+   "date": "2026-12-25",
+   "title": "Three dialogue plugins for Resolve and Final Cut, bought once",
+   "take": "Driftwood's DialogLAB reduces noise, hum, room echo and sharp S sounds, and shows the spoken words during playback. DialogDirector sets the level for a chosen destination, such as streaming or broadcast. DialogSoundFX creates over 1,000 backgrounds that do not loop. The suite costs $229, with 25% off until 23 January. Pro Tools versions are not out yet.",
+   "source": "Newsshooter",
+   "url": "https://www.newsshooter.com/2026/12/25/driftwood-dialoglab-dialogdirector-dialogsoundfx/",
+   "deep": "The plugins come as AU, VST3 and CLAP, work on two computers and process everything on your own machine. That last point matters for material under a confidentiality agreement, after yesterday's story about cloud services that may train on recordings.\n\nThe display of the words is a clever detail. The usual damage from strong noise reduction is a lost consonant, and it is easy to miss when you know the line. Seeing the text next to the sound can make you listen again.\n\nTreat the quality claims with care. The article says DialogLAB was tested against leading noise reduction plugins, but that comes from the maker. It does not state the loudness targets of DialogDirector or any latency. And since both Mac and Windows ask you to allow the installer by hand, a post house with locked computers may not be able to use it.",
+   "todo": "Use the 7-day trial on your three worst dialogue clips and check the loudness result with your own meter."
+  },
+  {
+   "cat": "post",
+   "signal": 2,
+   "date": "2026-12-26",
+   "title": "Update: CommandPost adds ADR cues and a 5.1 meter for Final Cut",
+   "take": "One day after the soundtrack swap we reported yesterday, version 3.5.0 brings tools for recording ADR: visual countdown streamers, an iPad prompter for the actor and comping of takes. It also adds a six-channel BS.1770-4 meter, a host for other makers' meter plugins and loudness presets for games. The notes are short and give no price.",
+   "source": "FCP Cafe",
+   "url": "https://fcp.cafe/news/20261226/",
+   "deep": "ADR in a small room usually means a DAW, a separate cue program and a second screen. Putting the streamer, the text and the take selection next to the picture edit could be enough for a documentary or a short film. The voice recordings would still go to the dialogue editor for the final fit.\n\nThe 5.1 panner is for checking only. The page says it does not change the hardware output or the Final Cut mix. A sync link to a DAW over MIDI timecode, machine control or OSC is included, together with a generator for engines, footsteps and weather sounds that exports Broadcast Wave.\n\nThis is a very long list for a release that follows another within a day. We found no independent test, and new features at this speed usually bring new bugs. Do not update in the middle of a delivery.",
+   "todo": "Try the ADR cues on a scene you have already finished, and compare the sync of the exported takes with your old session."
+  },
+  {
+   "cat": "plugins",
+   "signal": 2,
+   "date": "2026-12-26",
+   "title": "TB Audio updates 19 Windows plugins, and some old sessions may change",
+   "take": "The developer lists the risks openly. Some processing will sound different, and sessions saved with four of the plugins in bypass can reopen with the effect switched on. The new TB EQ keeps its old behaviour in existing sessions. All are VST3 for Windows. The notes say the builds were checked automatically, but not by listening in a DAW.",
+   "source": "GitHub / TB Audio",
+   "url": "https://github.com/TaebeumKim/TB_Audio-Plugins/releases/tag/plugin-windows-updates-2026-12-26",
+   "deep": "The four are Distortion, Colorizer, Scrambler and Spectral Transient Shaper. Pitch Shifter can sound different after the update, Delay gets brighter at high SMEAR settings, and Ring Modulation can shift the phase of its filter. Geometry Reverb gains an export of its impulse response as a WAV.\n\nThe bypass problem is the nasty one. A plugin you had turned off during the mix is suddenly active, and nothing on the screen warns you. You notice it when the client asks why the recall sounds different.\n\nThe rule is the same for every maker, but few write it down this clearly. A major version number, such as 2.1 to 3.0, is permission to change the sound. Before you update, print the tracks that depend on the plugin, and keep the old installer. Then open the session and compare it with your last bounce by inverting the polarity of one of them.",
+   "todo": "Before updating, bounce every track that uses one of these plugins, and note which instances are bypassed."
+  },
+  {
+   "cat": "plugins",
+   "signal": 2,
+   "date": "2026-12-24",
+   "title": "Free: Clyft lowers only the frequencies where two sounds collide",
+   "take": "BorealSound's plugin listens to a second track and turns down only the bands in which it masks the first. It works with 32 bands spaced like those of the ear, from 32 Hz to 17.5 kHz, with mid/side balance and a mode that plays only what is removed. It comes as VST3 for Windows and VST3 and AU for Mac, without account or copy protection. AAX is not listed.",
+   "source": "NewVSTs",
+   "url": "https://newvsts.com/plugins/borealsound-clyft/",
+   "free": true,
+   "deep": "Normal ducking turns the whole music down when the voice speaks, and the listener hears the pumping. A spectral version makes a hole only where the voice needs it, so the bass and the air of the music stay. Commercial plugins have done this for years; a free one without registration is rarer.\n\nThe band spacing follows the Bark scale, which describes how the ear groups frequencies. Bands are narrow at the bottom and wide at the top, which fits the way masking works.\n\nThis is version 1.0.0 from a small developer, and we have not tested it. The listing promises zero latency; check that by nulling it against a dry copy. With this kind of tool, the danger is doing too much. If the listen mode plays clear words or whole notes, the setting is too strong.",
+   "todo": "Put it on the music under a voice-over, aim for no more than 3 to 4 dB of reduction, and compare it with a simple fader ride."
+  },
+  {
+   "cat": "speakers",
+   "signal": 2,
+   "date": "2026-12-24",
+   "title": "Report: Pioneer to close the plant that builds TAD speakers",
+   "take": "Pioneer reportedly plans to end production at its Tendo factory in northern Japan by the end of 2027. TAD loudspeakers are expected to move to the Kawagoe plant near Tokyo. The source is a regional newspaper with a follow-up by the trade site PHILE WEB. The article quotes no statement from Pioneer or TAD.",
+   "source": "eCoustics",
+   "url": "https://www.ecoustics.com/news/pioneer-tendo-plant-production-tad-future/",
+   "deep": "The Tendo site dates from 1966, and TAD's drivers with beryllium diaphragms made the name known in studios and live sound. Pioneer has belonged to CarUX, a company of the Taiwanese Innolux group, since December 2025. CarUX makes displays and electronics for cars, and a small high-end speaker line is not at the centre of that business.\n\nThe author says clearly that this is not an announcement that TAD is closing. Nothing is known about capacity, prices or delivery times after the move.\n\nFor owners of older TAD monitors and compression drivers, spare parts are the open question. Moving a hand-built production takes time, and service parts tend to come after new products. There is no reason to panic, but it is sensible to ask now, while the people who know the old drivers are still at their benches.",
+   "todo": "If your studio or hire stock depends on TAD drivers, ask your dealer about diaphragm availability for the next two years."
+  },
+  {
+   "cat": "post",
+   "signal": 2,
+   "date": "2026-12-26",
+   "title": "Free until 28 December: one SoundMorph effects library",
+   "take": "You can choose one of four libraries in 24-bit/96 kHz: Tension with dark drones, Sinematic Worldized with impacts and risers, Modular UI with interface sounds by Richard Devine, or Solar Sky with spaceships. They hold between 2.2 and 7.6 GB. The offer ends at 23:59 Pacific time, which is 8:59 on 29 December in Italy. An account is needed.",
+   "source": "Bedroom Producers Blog",
+   "url": "https://bedroomproducersblog.com/2026/12/26/soundmorph-christmas-2026/",
+   "free": true,
+   "deep": "Sinematic Worldized is the most interesting choice for film. The sounds were played through loudspeakers on location and recorded again, and you get the dry and the re-recorded version. Worldizing, as this is called, gives an effect a real space with all its irregularities, which a reverb plugin rarely manages. With both versions side by side, it is also a good way to learn the technique.\n\nModular UI is the practical one for games, apps and science fiction screens, with more than 1,000 short sounds.\n\nThe article says the files can be used in commercial music and must not be passed on in a sample pack. It does not mention film and games, so read the licence text during checkout and save a copy with the library. The site contains affiliate links and sells paid bundles next to the free choice, so check that the total is zero.",
+   "todo": "Save the licence as a PDF in the same folder as the sounds, with the date of the download."
+  },
+  {
+   "cat": "instruments",
+   "signal": 1,
+   "date": "2026-12-26",
+   "title": "Behringer Pro-VS Mini 3.0 adds FM and USB audio, with one trap",
+   "take": "The free firmware lets the four oscillators modulate each other, brings the number of effects to seven and sends audio over USB in mono at 48 kHz. The new factory sounds appear only after a factory reset. According to the manual, that reset deletes your own presets and starts without asking. Save them by SysEx first.",
+   "source": "Synth Anatomy",
+   "url": "https://synthanatomy.com/2026/12/behringer-pro-vs-mini-3-0-new-update-supercharges-it-with-4op-fm-new-effects-and-more.html",
+   "free": true
+  },
+  {
+   "cat": "ai",
+   "signal": 1,
+   "date": "2026-12-24",
+   "title": "New York wants AI audio labelled and training data listed",
+   "take": "Makers of generative AI tools offered in New York must publish a summary of their training data by 1 January. From mid-June, tools must also label audio they create or substantially change, with penalties of up to $25,000. Standard editing is exempt. The label law is still to be amended. For client work, the summaries may show what a voice or music tool was trained on.",
+   "source": "Voice Over Herald",
+   "url": "https://www.voiceoverherald.com/new-york-ai-audio-labels-training-data-law-voice-actors/"
+  },
+  {
+   "cat": "ai",
+   "signal": 1,
+   "date": "2026-12-26",
+   "title": "Free: Digital Digger splits songs into six stems on your own computer",
+   "take": "The standalone sampler separates vocals, drums, bass, guitar, piano and the rest without uploading anything. It needs an Apple Silicon Mac with macOS 14 for the separation, or 64-bit Windows 10 or 11. The Windows installer is unsigned, and the model is not named. It is handy for rehearsal tracks and analysis; using the stems in a release still needs the owner's permission.",
+   "source": "The Music Tech",
+   "url": "https://themusic.tech/news/digital-digger-free-sampling-app-ai-stem-separation-mac-windows",
+   "free": true
+  },
+  {
+   "cat": "science",
+   "signal": 1,
+   "date": "2026-12-24",
+   "title": "97,000 playable instruments for teaching machines to recognise sounds",
+   "take": "The SIMAP dataset collects 97,494 sampled instruments that can be played by MIDI, with a Python tool to render them. A model trained on it was better at finding the same instrument again than one trained on the older NSynth set, 20.5 against 15.4% on the score used. No licence is stated. The likely benefit is better search by sound in large libraries. We read the abstract.",
+   "source": "arXiv",
+   "url": "https://arxiv.org/abs/2612.37858"
+  },
+  {
+   "cat": "gear",
+   "signal": 1,
+   "date": "2026-12-26",
+   "title": "Faderfox Christa: 82 knobs, one for each parameter",
+   "take": "The successor to the PC44 sends almost any MIDI message, including NRPN and SysEx, from potentiometers with about 1,000 steps each. It has 128 presets, two USB-C ports and two sets of MIDI in and out, for €999. The knobs are not motorised, so use the snap or track mode after changing presets, or values will jump. A version with faders is due in January or February.",
+   "source": "Synth Anatomy",
+   "url": "https://synthanatomy.com/2026/12/faderfox-christa-a-fully-customizable-82-knob-midi-controller.html"
+  },
+  {
+   "cat": "gear",
+   "signal": 1,
+   "date": "2026-12-26",
+   "title": "Azden SGM-PX: a 14 cm shotgun mic with XLR for $179",
+   "take": "The mic weighs 110 g, has a fixed 36 cm cable and runs on phantom power from 11 to 50 V, which suits small cameras. The maker states a maximum level of 130 dB but no self-noise in the article. The pattern is given as cardioid, so expect less side rejection than from a longer shotgun. For quiet dialogue, ask for the noise figure first.",
+   "source": "Newsshooter",
+   "url": "https://www.newsshooter.com/2026/12/26/azden-sgm-px-compact-cardioid-shotgun-microphone/"
+  },
+  {
+   "cat": "plugins",
+   "signal": 1,
+   "date": "2026-12-26",
+   "title": "Elastic Bender 3 models two old pitch shifters and a BF-2 flanger",
+   "take": "Aly James Lab has redesigned its 2014 plugin. It has two pitch circuits with short and long delay, a flanger modelled on the BOSS BF-2 and a new effect called Rubber Tone, with 165 presets. It costs €39 and is free for owners of version 2, in VST3 and AU. The rough artefacts of early pitch shifters are useful for doubling and for creature voices.",
+   "source": "KVR Audio",
+   "url": "https://www.kvraudio.com/news/aly-james-lab-releases-elastic-bender-v3-0-vintage-pitch-shifting-bf-2-flanger-emulation-and-new-rubber-tone-effect-70842"
+  },
+  {
+   "cat": "plugins",
+   "signal": 1,
+   "date": "2026-12-26",
+   "title": "Free: a tape stop that another track can control",
+   "take": "FreQtik's Tape Stop changes tape speed from a sidechain signal, following its level or its transients. Manual stops, patterns in tempo and a slow drift can run at the same time. It is VST3 for Windows only. Try feeding it from a door slam or a gunshot, so the music staggers exactly on the event without any automation.",
+   "source": "KVR Audio",
+   "url": "https://www.kvraudio.com/news/freqtik-introduces-tape-stop-tape-effect-with-sidechain-and-drift-motor-for-windows-70081",
+   "free": true
+  },
+  {
+   "cat": "plugins",
+   "signal": 1,
+   "date": "2026-12-24",
+   "title": "Carbonator 3: five kinds of saturation for $20, AAX on Mac only",
+   "take": "The five modes cover console-style glue, parallel tube, worn tape, a high-frequency exciter and a resonant low-pass with drive. A Mix knob is new, and the drive now runs from clean to full in every mode. On Windows it is VST3 only. Because the drive range has changed, compare old sessions with a bounce before you update.",
+   "source": "KVR Audio",
+   "url": "https://www.kvraudio.com/news/carbonated-audio-releases-carbonator-3-70829"
+  },
+  {
+   "cat": "instruments",
+   "signal": 1,
+   "date": "2026-12-26",
+   "title": "Review: Dreadbox Alecto drums well, but choose the power supply carefully",
+   "take": "Sonicstate likes the two-voice analogue percussion synth for its bass and its range, from kicks to Simmons-style toms. The reviewer found that poor USB power supplies can add noise, and missed a control input for decay. It costs about €250 as a kit without soldering, or €315 built. For recording, test it with a good supply or a battery pack.",
+   "source": "Sonicstate",
+   "url": "https://sonicstate.com/news/2026/12/26/soniclab-dreadbox-alecto-analogue-percusion/"
+  },
+  {
+   "cat": "live",
+   "signal": 1,
+   "date": "2026-12-26",
+   "title": "d&b audiotechnik hires a research chief from the semiconductor world",
+   "take": "Philipp Kreuter becomes head of research and development and will be responsible for the product roadmap. Kreuter comes from senior posts in optoelectronics, including at ams OSRAM, with experience in simulation, data science and AI. No products were announced. The choice suggests that d&b sees its future in software and modelling as much as in cabinets, but that is our reading.",
+   "source": "FOH",
+   "url": "https://fohonline.com/newsroom/on-the-move/philipp-kreuter-named-db-audiotechnik-vp-research-development/"
+  },
+  {
+   "cat": "industry",
+   "signal": 1,
+   "date": "2026-12-24",
+   "title": "Italy offers €1 million for live shows in museums and heritage sites",
+   "take": "The culture ministry's call for 2027 pays up to €50,000 per project, and applications close on 29 January. The ranking is expected by March. We could read only the public part of the report, so check the call for who may apply. These places are acoustically difficult and often protected, which is a reason to offer a site visit and a sound plan while budgets are being written.",
+   "source": "AgenziaCult",
+   "url": "https://www.agenziacult.it/bandi/mic-un-milione-di-euro-per-lo-spettacolo-dal-vivo-nei-luoghi-della-cultura/"
+  }
+ ],
+ "radar": [
+  {
+   "date": "2026-12-28",
+   "title": "Italian cinema council reviews the split of €50 million",
+   "note": "The proposal gives €10 million of the remaining 2026 fund to Italian films.",
+   "url": "https://boxofficebiz.it/news/fondo-cinema-solo-10-milioni-alle-produzioni-italiane-nel-nuovo-riparto/"
+  },
+  {
+   "date": "2027-01-01",
+   "title": "New legal references on Italian invoices",
+   "note": "The new VAT code changes the article numbers, and the flat-rate scheme gets new ones too; the tax agency says an old reference alone is not fined.",
+   "url": "https://www.tusciafisco.it/dal-1-gennaio-2027-cosa-cambia-nei-riferimenti-in-fattura/"
+  },
+  {
+   "date": "2027-01-01",
+   "title": "New SIAE fees for music nights in Italian bars",
+   "note": "The venue pays €62 to €105 per evening depending on size and turnover, or a percentage above €7,500 of takings.",
+   "url": "https://www.confcommerciosavona.it/musica-nei-bar-e-nei-ristoranti-dal-2027-cambiano-i-costi-siae-per-le-serate-musicali/"
+  },
+  {
+   "date": "2027-01-29",
+   "title": "Deadline for live shows in Italian museums",
+   "note": "Up to €50,000 per project from the culture ministry.",
+   "url": "https://www.agenziacult.it/bandi/mic-un-milione-di-euro-per-lo-spettacolo-dal-vivo-nei-luoghi-della-cultura/"
+  }
+ ],
+ "craft": {
+  "title": "Ask the boring questions first",
+  "body": "In Mantua the show did not fail because of the sound, the artists or the ticket sales. It failed because of documents. Before you accept a date, ask three questions: does the venue have a valid permit for this audience, who signs for the temporary electrical and rigging work, and what do I get paid if the answer changes?\n\nAsk by email, in a friendly tone, and early. A good organiser will be glad that someone thinks along. If nobody can answer, you have learned something important about the job while you can still plan for it."
+ }
+}

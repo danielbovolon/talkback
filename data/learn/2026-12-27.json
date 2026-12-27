@@ -1,0 +1,166 @@
+{
+ "key": "2026-12-27",
+ "label": "Sun 27 Dec 2026",
+ "generated": "2026-12-27T07:02:31+01:00",
+ "lesson": {
+  "title": "Isolation is not treatment: how walls stop sound",
+  "topic": "Studio acoustics and monitoring",
+  "level": "deeper",
+  "summary": "Acoustic treatment controls how sound behaves inside a room; isolation controls how much of it gets through to the next one. Isolation comes from mass, airtightness and mechanical separation, not from foam. It is measured as transmission loss in decibels, and it is always weakest in the bass.",
+  "body": "A porous panel turns some sound energy into heat, so less is reflected and the room sounds drier. But most of the sound that reaches the panel at low frequencies passes straight through it, and through whatever is behind it. Even perfect absorption of half the energy would lower the level by only 3 dB. That is why a room full of foam still disturbs the neighbours.\n\nThe first tool is mass. For a simple wall, transmission loss follows roughly 20 × log10(mass per square metre × frequency) - 48 dB. Doubling the mass gives about 6 dB, and so does going up one octave. A wall of 20 kg/m² reaches about 32 dB at 500 Hz but only 14 dB at 63 Hz. Real walls also have a dip at their coincidence frequency, where bending waves in the wall match the sound in the air.\n\nThe second tool is separation. Two independent walls with an air gap do much better than one wall of the same total mass, but only above their resonance: the air works as a spring between two masses. It lies at about 60 × √((m1 + m2) ÷ (m1 × m2 × d)), with masses in kg/m² and the gap d in metres. Two leaves of 20 kg/m² with 10 cm between them resonate at 60 Hz. Around that frequency the double wall can be worse than a single one, so designers push it down with more mass or a wider gap. Soft filling in the gap damps resonances; rigid studs connect the leaves and waste much of the effort.\n\nThe third tool is the seal. If an opening covers 1% of a wall, the whole wall can never do better than 20 dB, however heavy it is. Doors, cable holes and ventilation decide the result. Sound also takes side routes through floors, ceilings and pipes, which is called flanking. This is why serious studios float the complete inner room.",
+  "keyPoints": [
+   "Treatment changes the sound in the room; isolation keeps it in or out.",
+   "Mass law: about 6 dB more per doubling of mass or frequency.",
+   "Two separated walls beat one heavy wall, but only above their resonance.",
+   "A 1% opening limits the wall to about 20 dB.",
+   "Bass is the hardest part; check it at 63 Hz, not at 1 kHz.",
+   "Fix leaks and doors before adding mass."
+  ],
+  "sayIt": "Foam makes a room sound better inside, but only heavy, airtight and separated walls stop your neighbour from hearing it.",
+  "inPractice": "Play pink noise in your control room at a moderate level and walk around outside with your ear close to door edges, sockets and cable holes. Then measure the level difference in octave bands from 63 Hz to 4 kHz, and see which band sets the limit.",
+  "mistake": "Many people buy foam or egg boxes to stop sound from leaving a room. These materials are light and porous, so they reduce reflections but let sound through almost unchanged.",
+  "terms": [
+   {
+    "term": "Transmission loss",
+    "def": "How many decibels a wall takes from the sound passing through it."
+   },
+   {
+    "term": "Mass law",
+    "def": "The rule that isolation grows by about 6 dB when mass or frequency doubles."
+   },
+   {
+    "term": "Mass-air-mass resonance",
+    "def": "The frequency at which two leaves bounce on the air between them and isolation collapses."
+   },
+   {
+    "term": "Flanking",
+    "def": "Sound that travels around a wall through connected parts of the building."
+   },
+   {
+    "term": "Decoupling",
+    "def": "Separating two structures so vibration cannot pass directly from one to the other."
+   }
+  ]
+ },
+ "quiz": {
+  "questions": [
+   {
+    "level": "advanced",
+    "topic": "Acoustics",
+    "q": "A double wall has two equal leaves and a 10 cm air gap, and its mass-air-mass resonance is at 60 Hz. You widen the gap to 20 cm. Where is the resonance now?",
+    "options": [
+     "30 Hz",
+     "About 42 Hz",
+     "About 85 Hz",
+     "60 Hz, because the mass has not changed"
+    ],
+    "answer": 1,
+    "explain": "The resonance follows 1 ÷ √d. Doubling the gap divides it by 1.41: 60 ÷ 1.41 = 42 Hz. Halving to 30 Hz would need a gap four times as wide."
+   },
+   {
+    "level": "advanced",
+    "topic": "Acoustics",
+    "q": "A wall has a transmission loss of 50 dB, but a gap under the door makes up 1% of the total area. What isolation can you expect at best, roughly?",
+    "options": [
+     "49.5 dB",
+     "40 dB",
+     "30 dB",
+     "20 dB"
+    ],
+    "answer": 3,
+    "explain": "An opening lets all the sound through: 1% of the energy is 10 × log10(100) = 20 dB. What passes through the 50 dB wall itself hardly counts beside that."
+   },
+   {
+    "level": "advanced",
+    "topic": "Hearing protection",
+    "q": "A firework produces a peak of 170 dB SPL at 1 m. Assuming free-field spherical spreading and nothing else, at what distance does the peak fall to 140 dB?",
+    "options": [
+     "About 32 m",
+     "About 5 m",
+     "About 15 m",
+     "About 100 m"
+    ],
+    "answer": 0,
+    "explain": "The level must fall by 30 dB, and 10^(30/20) = 31.6. The trap is to stop at 5 m because five steps of 6 dB are needed: each step doubles the distance, 1, 2, 4, 8, 16, 32 m."
+   },
+   {
+    "level": "intermediate",
+    "topic": "Acoustics",
+    "q": "According to the mass law, how does the transmission loss of a simple wall at 63 Hz compare with its value at 500 Hz?",
+    "options": [
+     "It is the same at both frequencies",
+     "About 6 dB lower",
+     "About 18 dB lower",
+     "About 18 dB higher"
+    ],
+    "answer": 2,
+    "explain": "From 500 down to 63 Hz is three octaves, and each octave costs about 6 dB. This is why neighbours hear the bass and not the voice."
+   },
+   {
+    "level": "intermediate",
+    "topic": "Microphone technique",
+    "q": "A piezo contact mic sounds thin when plugged directly into a line input with 10 kΩ input impedance. Why?",
+    "options": [
+     "The input adds phantom power to the piezo",
+     "The piezo produces no low frequencies",
+     "The cable is unbalanced",
+     "The piezo behaves like a small capacitor, and the low impedance forms a high-pass filter with it"
+    ],
+    "answer": 3,
+    "explain": "With a few nanofarads of capacitance, 10 kΩ puts the cutoff in the kilohertz range. An input of 1 MΩ or more, such as a suitable DI or a buffer, brings back the bass."
+   },
+   {
+    "level": "intermediate",
+    "topic": "Phase & polarity",
+    "q": "You want to check that a plugin update has not changed the sound of a mix. Which test shows even small differences most reliably?",
+    "options": [
+     "Compare the peak levels of both bounces",
+     "Line up the old and new bounce, invert the polarity of one and listen to the sum",
+     "Look at both waveforms at full zoom-out",
+     "Compare the file sizes"
+    ],
+    "answer": 1,
+    "explain": "Identical signals cancel completely, so whatever remains is the difference. Time-varying effects such as chorus or random noise will not cancel even when nothing has changed."
+   },
+   {
+    "level": "basic",
+    "topic": "Acoustics",
+    "q": "A musician puts thin foam on the walls because the neighbours complain. What will mainly happen?",
+    "options": [
+     "The room sounds drier, but the neighbours hear almost the same",
+     "The neighbours hear nothing from now on",
+     "Only the bass is blocked",
+     "The room becomes louder inside"
+    ],
+    "answer": 0,
+    "explain": "Foam absorbs reflections of mid and high frequencies inside the room. It has almost no mass, so it does not stop sound from passing through the wall."
+   },
+   {
+    "level": "basic",
+    "topic": "Digital audio",
+    "q": "Which of these formats reduces file size without losing any audio data?",
+    "options": [
+     "MP3",
+     "AAC",
+     "FLAC",
+     "Ogg Vorbis"
+    ],
+    "answer": 2,
+    "explain": "FLAC is lossless: the decoded audio is identical to the original. The other three throw away information that the ear is expected to miss."
+   },
+   {
+    "level": "basic",
+    "topic": "Compression",
+    "q": "What does the sidechain input of a compressor do?",
+    "options": [
+     "It adds reverb to the signal",
+     "It lets another signal control the gain reduction",
+     "It sends the compressed sound to a second output",
+     "It raises the noise floor"
+    ],
+    "answer": 1,
+    "explain": "The compressor reacts to the sidechain signal but changes the level of the main one. That is how music is lowered under a voice."
+   }
+  ]
+ }
+}
