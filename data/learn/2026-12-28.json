@@ -1,0 +1,165 @@
+{
+ "key": "2026-12-28",
+ "label": "Mon 28 Dec 2026",
+ "generated": "2026-12-28T07:02:27+01:00",
+ "lesson": {
+  "title": "Granular synthesis: grain size, density and overlap",
+  "topic": "Sound design",
+  "level": "deeper",
+  "summary": "Granular synthesis builds sound from very short pieces called grains. Three settings do most of the work: how long each grain is, how many start per second, and where in the source they are read. Together they decide whether you hear a pitch, a texture or a stretched version of the original.",
+  "body": "A grain is a short slice of sound, usually between 1 and 100 milliseconds long. Each one has its own small volume envelope that fades it in and out. Without that fade, every grain would start and stop with a click. One grain alone is hardly a sound. Hundreds of them per second become a cloud, a tone or a stretched voice. The idea goes back to the physicist Dennis Gabor in 1947; Curtis Roads first ran it on a computer in the 1970s.\n\nGrain length controls how much pitch survives. A 50 ms grain holds five cycles of a 100 Hz tone, so the ear still recognises it. A 5 ms grain holds only half a cycle, and the result sounds more like a click with a colour. The rule behind this is that a shorter event has a wider spectrum, roughly one divided by its length: about 20 Hz for 50 ms, and about 200 Hz for 5 ms.\n\nDensity is the number of grains per second. Multiply it by the grain length and you get the average overlap: 40 grains per second of 50 ms each give two grains at any moment. Below one there are gaps, and the sound stutters. If the grains start at exactly equal intervals, the rhythm itself becomes a pitch once it is fast enough. A hundred grains per second add a buzz at 100 Hz. Random start times break that pattern and turn the buzz into a smoother texture.\n\nThe third control is the reading position. In normal playback it moves through the file at normal speed. If it moves at half speed while each grain still plays at its original speed, the sound becomes twice as long at the same pitch. If you change the speed inside the grains instead, the pitch changes but the length does not. This separation of time and pitch is the reason that many time-stretching tools use grains.",
+  "keyPoints": [
+   "Grains usually last between 1 and 100 ms, each with its own fade.",
+   "Short grains blur the pitch; longer grains keep it.",
+   "Average overlap = grains per second × grain length in seconds.",
+   "Equal spacing creates a buzz at the grain rate; random timing smooths it.",
+   "The reading position controls time, and the speed inside the grain controls pitch."
+  ],
+  "sayIt": "Granular synthesis cuts a sound into tiny faded pieces, so you can change how long it lasts without changing its pitch.",
+  "inPractice": "Load a spoken word into any granular plugin. Set 50 ms grains and 40 grains per second, then slow the reading position until it nearly stops. Now shorten the grains to 5 ms and hear the vowel turn to dust. Go back to 50 ms and add random timing until the buzz disappears.",
+  "mistake": "Many people add reverb to hide a buzzing granular sound. The buzz usually comes from grains that start at equal intervals, so add a little random timing or change the density first.",
+  "terms": [
+   {
+    "term": "Grain",
+    "def": "A very short slice of sound with its own fade in and fade out."
+   },
+   {
+    "term": "Density",
+    "def": "The number of grains that start each second."
+   },
+   {
+    "term": "Overlap",
+    "def": "How many grains sound at the same moment, on average."
+   },
+   {
+    "term": "Scatter",
+    "def": "Random variation of the start time or reading position of grains, also called jitter or spray."
+   },
+   {
+    "term": "Synchronous",
+    "def": "Grains that start at exactly equal intervals."
+   }
+  ]
+ },
+ "quiz": {
+  "questions": [
+   {
+    "level": "advanced",
+    "topic": "Sound design",
+    "q": "A granular synth plays 80 ms grains at 25 grains per second. How many grains sound at the same time on average?",
+    "options": [
+     "0.5",
+     "3.2",
+     "2",
+     "20"
+    ],
+    "answer": 2,
+    "explain": "Overlap is density times length: 25 × 0.08 s = 2."
+   },
+   {
+    "level": "advanced",
+    "topic": "Sound design",
+    "q": "Identical grains start at exactly 110 per second. Which spectrum do you expect?",
+    "options": [
+     "Lines at multiples of 110 Hz",
+     "Smooth noise with no lines",
+     "A single line at 55 Hz",
+     "Only frequencies below 110 Hz"
+    ],
+    "answer": 0,
+    "explain": "A signal that repeats exactly 110 times per second is periodic, so its energy sits at 110 Hz and its multiples."
+   },
+   {
+    "level": "advanced",
+    "topic": "Post workflow",
+    "q": "Two recorders run 57 parts per million apart and are in sync at the start. How far apart are they after one hour, at 25 fps?",
+    "options": [
+     "About half a frame",
+     "About 1 frame",
+     "About 20 frames",
+     "About 5 frames"
+    ],
+    "answer": 3,
+    "explain": "3,600 s × 0.000057 = 0.205 s. At 40 ms per frame that is about 5 frames."
+   },
+   {
+    "level": "intermediate",
+    "topic": "Sound design",
+    "q": "You shorten the grains from 50 ms to 5 ms and leave the source alone. What happens to a low note?",
+    "options": [
+     "It drops by an octave",
+     "Its pitch becomes blurred and more click-like",
+     "It becomes a pure sine wave",
+     "It lasts ten times longer"
+    ],
+    "answer": 1,
+    "explain": "A shorter grain has a wider spectrum and holds too few cycles of a low note for a clear pitch."
+   },
+   {
+    "level": "intermediate",
+    "topic": "Hearing science",
+    "q": "A study reports a correlation of −0.58 between two hearing measures. How much of the variation in one is explained by a straight-line link with the other?",
+    "options": [
+     "About 58%",
+     "About 76%",
+     "About 34%",
+     "About 6%"
+    ],
+    "answer": 2,
+    "explain": "The share of explained variance is the correlation squared: 0.58² ≈ 0.34."
+   },
+   {
+    "level": "intermediate",
+    "topic": "Digital audio",
+    "q": "Roughly how much disk space does one hour of uncompressed stereo at 48 kHz and 24-bit need?",
+    "options": [
+     "About 1 GB",
+     "About 350 MB",
+     "About 4 GB",
+     "About 100 MB"
+    ],
+    "answer": 0,
+    "explain": "48,000 × 3 bytes × 2 channels × 3,600 s = 1.04 billion bytes."
+   },
+   {
+    "level": "basic",
+    "topic": "Sound design",
+    "q": "Why does each grain in granular synthesis have its own volume envelope?",
+    "options": [
+     "To make the file smaller",
+     "To avoid clicks at its start and end",
+     "To raise the sample rate",
+     "To convert it to stereo"
+    ],
+    "answer": 1,
+    "explain": "A short fade in and out stops the sudden jump that would be heard as a click."
+   },
+   {
+    "level": "basic",
+    "topic": "DAW basics",
+    "q": "What does freezing a track in a DAW do?",
+    "options": [
+     "Locks the faders of all tracks",
+     "Deletes the plugins for good",
+     "Lowers the sample rate of the session",
+     "Renders it with its plugins to temporary audio to free the processor"
+    ],
+    "answer": 3,
+    "explain": "The computer plays the rendered audio instead of running the plugins live; you can unfreeze it later."
+   },
+   {
+    "level": "basic",
+    "topic": "Hearing health",
+    "q": "What are otoacoustic emissions?",
+    "options": [
+     "Noise made by hearing aids",
+     "Echoes from the walls of a test booth",
+     "Faint sounds produced by the inner ear",
+     "Sounds made by the jaw joint"
+    ],
+    "answer": 2,
+    "explain": "The outer hair cells of a healthy inner ear produce faint sounds that a microphone in the ear canal can record."
+   }
+  ]
+ }
+}

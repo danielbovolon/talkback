@@ -1,0 +1,238 @@
+{
+ "period": "day",
+ "key": "2026-12-28",
+ "label": "Mon 28 Dec 2026",
+ "range": "25–28 Dec 2026",
+ "generated": "2026-12-28T07:02:27+01:00",
+ "headline": "Check your exports, save your voices",
+ "lead": "A crush at the gates of a concert in Yaoundé killed at least 21 people, and it raises a question for every large show: who can stop it, and who can speak to the queue? In post, FCP Mixer Pro can misplace automation in exported files even though playback sounds right. ElevenLabs switches off its 19 stock voices on Thursday, so render what you still need. In research, cloned voices turned out to be easier to understand in noise than the people they copy.",
+ "items": [
+  {
+   "cat": "live",
+   "signal": 3,
+   "date": "2026-12-26",
+   "title": "Yaoundé crowd crush: at least 21 dead at the gates before the show",
+   "take": "At least 21 people died and 31 were injured on Saturday evening outside a Tiakola concert at the Ngoa-Ekellé military stadium in Yaoundé, Cameroon. The figures are provisional. The communication minister said heavy pressure at the gates made people fall, and spoke of many fans without tickets and of poor organisation. The organisers were arrested while officials work out who is responsible.",
+   "source": "The Korea Times",
+   "url": "https://www.koreatimes.co.kr/world/20261228/stampede-ahead-of-french-rapper-tiakolas-concert-in-cameroon-kills-at-least-21-people",
+   "deep": "Officials say the injured are not in danger. The rapper's company, M3lo World, cancelled the rest of the African tour. A show in Abidjan a week earlier had also seen disruptions, without reported deaths. Yaoundé has been here before: a crush at the Olembe stadium in 2022 killed at least eight people.\n\nMuch is still unknown. The reports do not give the venue's capacity, the number of people outside or how many gates were open. The causes are early statements from officials, not the result of an investigation, so treat them with care.\n\nWhat follows is our own reading, not a finding. The danger was outside, before the concert, where the sound crew usually has no view and often no speakers. Still, the PA may be the fastest way to speak to thousands of people. Two things are worth settling at every large show: who may order a stop or a delayed start, and whether a live microphone can reach the queue as well as the audience.",
+   "todo": "Before your next large show, ask who can order a show stop, and test one announcement microphone that also covers the entrance area."
+  },
+  {
+   "cat": "post",
+   "signal": 3,
+   "date": "2026-12-26",
+   "title": "FCP Mixer Pro can put automation in the wrong place when you export",
+   "take": "The free mixer for Final Cut Pro, which we covered on 22 December, has a serious known fault. In betas 142 to 162, a channel with automation and more than one clip may get its automation at the wrong point in the exported file. Playback sounds correct, so you will not notice it while mixing. A fix is being tested.",
+   "source": "Production Expert",
+   "url": "https://www.production-expert.com/fcp-mixer-pro",
+   "free": true,
+   "deep": "This is a bad kind of bug because everything you check in the timeline is fine. The mistake exists only in the file you send. Production Expert, which makes the tool, says to listen to the whole export before delivery. Until the fix arrives, that is the only safe method the page gives.\n\nThe new versions also bring useful things. Beta 142 added a loudness panel, delivery targets and a check of the exported file. Beta 153 added a monitor section with two outputs, for a control room and a voice-over booth. Beta 162 adds insert presets, a polarity button on each channel and volume keys that control the monitor level.\n\nKnow the limits before you use it on paid work. It hosts Audio Units only and supports stereo projects; 5.1 is untested. Reverse or fast playback can make Final Cut hang. It is still a public beta, so keep a mix made with Final Cut's own tools as a fallback.",
+   "todo": "Export, bring the file back into a new timeline, and listen from start to end with your automation moves in view."
+  },
+  {
+   "cat": "ai",
+   "signal": 3,
+   "date": "2026-12-27",
+   "title": "ElevenLabs switches off its 19 stock voices on Thursday",
+   "take": "ElevenLabs' Default voices, including well-known ones such as Roger, Sarah and George, expire on 31 December. Only accounts created before March 2026 have them. The company offers new Infinity voices in their place, but says they are not a strict one-to-one match and that tone and style may differ.",
+   "source": "Voice Over Herald",
+   "url": "https://www.voiceoverherald.com/elevenlabs-default-voices-expire-december-31-infinity-voices/",
+   "deep": "This matters for more than new projects. Phone menus, e-learning courses and explainer videos often need one corrected sentence months later. If the voice is gone, the new sentence will not match the old ones and the whole text may need a new recording.\n\nThe deadline is not completely clear. ElevenLabs' main help page says all Default voices stop being accessible after 31 December. A second help article says voices that are not redirected can stop working at any time in 2027. The safe plan is to use the earlier date.\n\nThe suggested pairs include Roger to Darian, Sarah to Talia and George to Eldrin. ElevenLabs says the new voices are built from licensed recordings. Voice Over Herald points out that it does not say who recorded them or how those people are paid. For voice actors this is also an argument to use with clients: a rented voice can be withdrawn by its owner.",
+   "todo": "Before Thursday evening, list every live project that uses a Default voice, render the lines you still need and save them as WAV files."
+  },
+  {
+   "cat": "hearing",
+   "signal": 2,
+   "date": "2026-12-26",
+   "title": "Ear-emission tests cannot replace the hearing test, a review of 61 studies finds",
+   "take": "Otoacoustic emissions are faint sounds that a healthy inner ear produces, and they are often described as an early warning for noise damage. A review of 61 studies finds only a weak to moderate link with the normal hearing test, strongest at 3 kHz (a correlation of −0.58). The authors say it may support the audiogram but should not replace it.",
+   "source": "Audiology Research",
+   "url": "https://www.mdpi.com/2039-4349/17/1/7",
+   "deep": "The test plays two tones into the ear and records the extra tone that the inner ear sends back. It needs no answer from the person, which makes it attractive for workers and musicians. The question was how well it matches a standard hearing test in people exposed to noise.\n\nThe answer varies too much to trust a single result. In five studies, the test found between 37% and 100% of people with hearing loss, partly because each study used its own limits. Only six of the 61 studies had a low risk of bias, and the authors rate the certainty of the evidence as very low. Only two studies looked at whether a change in emissions predicts later hearing loss, and evidence there is sparse and conflicting.\n\nThe useful advice is about comparison. The authors want changes judged against each person's own earlier result. We read most, but not all, of the paper.",
+   "todo": "If a clinic offers you this test, ask for a normal audiogram on the same day and keep both as your personal baseline."
+  },
+  {
+   "cat": "science",
+   "signal": 2,
+   "date": "2026-12-24",
+   "title": "Cloned voices were easier to understand in noise than the real speakers",
+   "take": "Researchers compared four open-source voice-cloning systems with the ten people they copied, at four noise levels. The clones were generally easier to understand in noise, by up to 16.2% with the best system, Fun-CosyVoice3. Speakers who were hard to understand gained the most.",
+   "source": "arXiv",
+   "url": "https://arxiv.org/abs/2612.40385",
+   "breakthrough": true,
+   "deep": "Earlier work had found this effect mostly with one commercial product. The new preprint suggests it is more general. The team scored most of the material with speech recognition software and reports that the results closely matched those of human listeners.\n\nThe surprising part is what happened with more training. Teaching a system extra material from one speaker helped only XTTS-v2, the one that had learned from the smallest data set. For two others it made the speech slightly harder to understand. The authors suggest that a closer copy also copies the habits that make a person unclear.\n\nWe read only the abstract, which does not explain exactly which features of the sound make the difference. The authors see uses in personal and assistive communication. For a mixer it is a reminder that a voice can be made clearer without being made louder. It also warns against using clones as neutral test material for hearing."
+  },
+  {
+   "cat": "science",
+   "signal": 2,
+   "date": "2026-12-24",
+   "title": "One attack removed seven different watermarks from AI speech",
+   "take": "Watermarks are hidden signals that mark a voice as made by AI. A new preprint describes a method that removes seven publicly released ones without access to the detector, while keeping speech quality competitive with earlier attacks. The authors ask watermark designers to test against it before release.",
+   "source": "arXiv",
+   "url": "https://arxiv.org/abs/2612.40493",
+   "deep": "The weak point, say the authors, is a trend in the design. Many new watermarks are tied to neural audio codecs, the systems that squeeze speech into a small set of numbers. That close link also gives an attacker a good place to look for the mark.\n\nThe practical lesson is about what a check can prove. If a detector finds a watermark, that is useful information. If it finds nothing, that proves nothing: the file may be human, may come from a tool without a watermark, or may have been cleaned. The same caution applies to AI detectors that judge the sound itself.\n\nThese are the authors' own claims, and we read only the abstract. For voice work, evidence from the session is stronger than any scan. A signed contract, dated raw takes and a clear chain of files show where a recording came from.",
+   "todo": "For voice jobs, archive the raw takes with the session date and the signed release, and do not rely on a watermark check as proof."
+  },
+  {
+   "cat": "science",
+   "signal": 2,
+   "date": "2026-12-24",
+   "title": "Meta's music score counts drum hits where people hear syncopation",
+   "take": "Meta's Audiobox Aesthetics gives music automatic scores, including one for production complexity. A preprint tested it on 40 drum patterns that 220 people had rated for complexity. The match was weak and not statistically significant. The model mostly followed the number of hits, while people reacted most strongly to syncopation.",
+   "source": "arXiv",
+   "url": "https://arxiv.org/abs/2612.41032",
+   "deep": "The figures show the gap. The correlation between the model and the listeners was 0.29, too low to be sure that it was not chance. Human ratings followed a measure of syncopation at 0.76. The model followed the number of notes at 0.59.\n\nSo a busy but plain pattern can score as complex, while a sparse groove with accents in unexpected places may not. Listeners do respond to density too, but it is only part of what they hear.\n\nThis is a small test: drums only, 40 patterns, and a preprint without peer review. The score is also called production complexity, which is not exactly what the listeners were asked about. Still, scores like this are tempting for sorting music libraries or training generators. The author warns against using them as a substitute for human judgement."
+  },
+  {
+   "cat": "software",
+   "signal": 2,
+   "date": "2026-12-27",
+   "title": "Vegas Pro 2027.0.2 fixes slow plugin scans and VST crashes",
+   "take": "The update makes the VST3 scan at start-up much shorter, which should help people with large collections such as Waves. It also removes a short freeze when you move or cut audio events with VST effects on them, and a crash when closing such projects. The WAV export window now says 5.1 or 7.1 surround instead of only a number of channels.",
+   "source": "CineD",
+   "url": "https://www.cined.com/vegas-pro-2027-0-2-released-faster-gpu-exports-smoother-mp4-playback/",
+   "todo": "Finish running jobs first, then update through the Boris FX Hub and open one old project with many VST effects as a test. You need an active subscription or an upgrade and support plan."
+  },
+  {
+   "cat": "ai",
+   "signal": 2,
+   "date": "2026-12-27",
+   "title": "A free tool syncs interview cameras by sound and cuts to the speaker",
+   "take": "Version 0.53.0 of fcp-mcp-server lets an AI assistant build a real Final Cut multicam from camera files and microphones. It lines everything up by sound, cuts to the person who is talking and keeps every microphone on its own role. The files stay on your computer. The makers say they have not yet tried it on a real shoot.",
+   "source": "fcp-mcp-server on GitHub",
+   "url": "https://github.com/DareDev256/fcp-mcp-server/blob/v0.53.0/docs/multicam.md",
+   "free": true,
+   "deep": "The strongest part is that the result stays editable. You get a normal multicam clip, and each person's microphone runs under every camera angle. If you change a shot, the sound does not change with it. That is how a dialogue editor would want to receive it.\n\nThe tests used generated material. In an artificial hour with three speakers, noise and room echo, the clocks of the devices ran up to 57 parts per million apart. The tool stayed within half a frame. It does this by lining the files up in the middle of the take. It warns you when the ends are out by a frame or more, but it does not correct the drift.\n\nOther limits are practical. It accepts one file per camera, so split recordings must be joined first. Clip-on microphones work much better than camera sound. If the microphones hear everyone equally, you get a synced multicam without cuts.",
+   "todo": "Try it on a finished interview and compare sync at the start, middle and end."
+  },
+  {
+   "cat": "live",
+   "signal": 2,
+   "date": "2026-12-27",
+   "title": "Milan and Palermo: two ways to limit a free New Year crowd",
+   "take": "Milan brings its New Year concert back to Piazza Duomo for the first time since 2019, with at most 20,000 people. Tickets are free but carry a name, and nobody who leaves may come back in. Palermo hosts the Rai 1 show with 17,000 free passes, which are booked online today from 15:00 to 20:00.",
+   "source": "Il Giorno",
+   "url": "https://www.ilgiorno.it/milano/cultura/concerto-capodanno-piazza-duomo-biglietti-jlnw6n2n",
+   "deep": "Both cities let each person book two places at most. In Milan a QR code is checked at gates outside the square. DJs start at 20:30 and live music at 22:30. In Palermo, according to the local broadcaster Teleacras, visitors need the pass and an identity document at one of five gates. The streets around the square close from the afternoon of 30 December until 7:00 on 1 January.\n\nTeleacras also gives figures for the Palermo stage: 55 metres wide, 33 metres deep and a roof 22 metres high that carries up to 40 tonnes. Four technical towers of 14 metres stand at the sides. Neither report says anything about the sound system.\n\nFor crews, a closed area changes the working day. Deliveries, late equipment and shift changes need passes and an agreed gate. A rule against re-entry is meant for the public, but it is wise to get the crew exception in writing.",
+   "todo": "Working inside a closed zone this week? Send plate numbers and crew names now, and ask which gate stays open for a spare-parts run."
+  },
+  {
+   "cat": "software",
+   "signal": 2,
+   "date": "2026-12-26",
+   "title": "REAPER test build adds freeze for ARA plugins and imports parts of projects",
+   "take": "The latest development build of REAPER, 7.86+dev1226, can freeze tracks that use ARA plugins, the type that works directly on the audio in the timeline. You can also import single elements from another project. Timeline sequences, which keep several timelines in one project, continue to grow. This is a test version, not the stable release.",
+   "source": "Cockos",
+   "url": "https://www.landoleet.org/whatsnew.txt",
+   "deep": "Freeze support is useful for anyone who edits pitch or repairs sound inside ARA plugins. Freezing turns the processed track into plain audio, which frees the processor and protects the result if the plugin is missing later. The notes list it as a feature in development and do not say which plugins were tested.\n\nImporting single elements could save time for people who work from templates or series. Instead of opening an old episode and copying, you choose what you need. The build also fixes several faults in this same import function, so it is clearly still being worked on.\n\nThe build contains many smaller things too: notes for each track, actions that start a saved render preset and a new wildcard that puts the sequence name into the file name. Development features can change or disappear before release. Use a separate portable installation, and never open your only copy of a project in it.",
+   "todo": "Install the test build as a portable copy, open a duplicate project and freeze one ARA track."
+  },
+  {
+   "cat": "plugins",
+   "signal": 1,
+   "date": "2026-12-25",
+   "title": "Airwindows ConsoleR: a free channel with retro EQ and dynamics",
+   "take": "ConsoleR is a new console-style plugin from Airwindows, inspired by the EMI REDD desks. It combines resonant boosts with dynamics that look ahead without adding latency. It comes as Audio Unit for Mac and as VST for Mac, Windows and Linux, and the code is open. The installer will not run if an Audio Unit with the same name is already there.",
+   "source": "Airwindows",
+   "url": "https://www.airwindows.com/consoler-is-retro/",
+   "free": true
+  },
+  {
+   "cat": "plugins",
+   "signal": 1,
+   "date": "2026-12-26",
+   "title": "Around 700 free plugins in one searchable list",
+   "take": "Production Expert has cleaned up its database of free AU, VST and AAX plugins. Dead links and discontinued products are gone and nearly 150 plugins are new. The list covers more than 240 developers and has no paid placements.",
+   "source": "Production Expert",
+   "url": "https://www.production-expert.com/production-expert-1/over-700-free-plugins-for-pro-tools-and-other-daws-in-our-searchable-database",
+   "free": true,
+   "todo": "Search for one tool you miss on your travel laptop, and install only that one."
+  },
+  {
+   "cat": "gear",
+   "signal": 1,
+   "date": "2026-12-27",
+   "title": "Tascam RX-BT10MK2 review: solid Bluetooth for fixed installations",
+   "take": "Delamar tested Tascam's Bluetooth receiver with balanced XLR and RCA outputs. The connection held through walls and doors at about ten metres, and the noise was barely audible. Only one device can connect at a time, the name can be changed only from Windows 11, and the review gives no latency figure. It costs €318 and scored 4.5 out of 5.",
+   "source": "Delamar",
+   "url": "https://www.delamar.de/test/tascam-rx-bt10mk2-test-v1/",
+   "todo": "Do not use a Bluetooth input for anything that must match picture or live players until you have measured the delay."
+  },
+  {
+   "cat": "live",
+   "signal": 1,
+   "date": "2026-12-27",
+   "title": "DJ Hugel blames stage sound delay for a broken set in Delhi",
+   "take": "After a show in New Delhi on 26 December, Hugel wrote that the sound on stage arrived so late that mixing was impossible. Booth monitors and headphones did not solve it. This is the artist's account only; no technical cause has been published.",
+   "source": "The Daily Jagran",
+   "url": "https://thedailyjagran.com/entertainment/news/dj-hugel-calls-out-delhi-organisers-after-sound-issues-disrupt-his-set-know-what-happened-10341489",
+   "todo": "Feed the DJ booth from its own output, before any delay that aligns the main system, and clap-test it at soundcheck."
+  },
+  {
+   "cat": "instruments",
+   "signal": 1,
+   "date": "2026-12-28",
+   "title": "Free custom firmware turns the Behringer Pro-800 into a two-layer MPE synth",
+   "take": "PRO-8000 is a firmware by the developer Klaine, made possible because Behringer opened up the Pro-800 in October. It adds two sound layers, MPE, a 16-route modulation matrix per layer, a 64-step sequencer and an editor in the browser. The developer calls it experimental. Behringer says the protected bootloader lets you restore the unit if an update fails.",
+   "source": "Synth Anatomy",
+   "url": "https://synthanatomy.com/2026/12/behringer-pro-800-is-open-source-and-custom-pro-8000-multi-timbral-mpe-firmware.html",
+   "free": true,
+   "todo": "Back up your patches before you try it."
+  },
+  {
+   "cat": "instruments",
+   "signal": 1,
+   "date": "2026-12-27",
+   "title": "Befaco ARK 1.1 brings granular and FM voices to the Eurorack groovebox",
+   "take": "The free update adds a polyphonic granular engine with grains of up to 800 ms, a four-operator FM voice and five new effects, including a reverb and a frequency shifter. The firmware is now open source. The module itself is listed at €629. Today's lesson explains what grain size and density do.",
+   "source": "Synth Anatomy",
+   "url": "https://synthanatomy.com/2026/12/befaco-ark-a-eurorack-groovebox-with-synths-samples-and-sequencing.html",
+   "free": true
+  },
+  {
+   "cat": "instruments",
+   "signal": 1,
+   "date": "2026-12-27",
+   "title": "Polymorph: a Soviet Polivoks as a plugin, free until Thursday",
+   "take": "Morphoice has modelled the circuits of the 1982 Formanta Polivoks, a synth known for its rough filter. The VST3 plugin runs on Mac, Windows and Linux. It is free until 31 December and costs €49 from 1 January.",
+   "source": "Synth Anatomy",
+   "url": "https://synthanatomy.com/2026/12/morphoice-polymorph-a-formanta-polivoks-emulation-free-for-a-limited-time.html",
+   "free": true
+  },
+  {
+   "cat": "plugins",
+   "signal": 1,
+   "date": "2026-12-25",
+   "title": "Channel Time Delayer moves left and right apart, band by band",
+   "take": "This small Windows VST3 plugin splits the signal into up to nine linear-phase bands and lets you delay left and right separately in each one. With mute and solo per band it can also serve as a crossover or multiband filter. It costs €5 after a 15-day trial.",
+   "source": "KVR Audio",
+   "url": "https://www.kvraudio.com/news/jesus-gomez-calero-releases-channel-time-delayer-for-windows-70839",
+   "todo": "Check the result in mono: a time difference between the channels turns into comb filtering when they are summed."
+  }
+ ],
+ "radar": [
+  {
+   "date": "2026-12-29",
+   "title": "Final Senate vote on the Italian budget",
+   "note": "The confidence roll call is planned from about 12:30, followed by the final vote; 30 December is a reserve day.",
+   "url": "https://www.ilpoliticoweb.it/manovra-senato-decreto-ucraina-29-dicembre/"
+  },
+  {
+   "date": "2026-12-31",
+   "title": "ElevenLabs Default voices expire",
+   "note": "Test the replacement voices and save any lines you still need before then.",
+   "url": "https://www.voiceoverherald.com/elevenlabs-default-voices-expire-december-31-infinity-voices/"
+  },
+  {
+   "date": "2027-01-13",
+   "title": "Italian tax credit for technical and post-production companies closes",
+   "note": "30% for small and medium companies on finished innovation projects, first come, first served, until 23:59; capital of at least €40,000 is required.",
+   "url": "https://www.pmi.it/economia/finanziamenti/484119/tax-credit-cinema.html"
+  }
+ ],
+ "craft": {
+  "title": "Check the file, not the session",
+  "body": "The Final Cut bug has a lesson for every system: the session is not what you deliver. A mix can play perfectly and still leave the computer with a mistake in it. Make the export itself the thing you check. Bring it into an empty project, listen from start to end, and look at the loudness, the length and the last second. If time is short, listen at least to every place with automation, because that is where the timeline and the file can disagree. Write the time of your check in the delivery mail; it takes ten seconds and makes you do it."
+ }
+}

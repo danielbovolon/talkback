@@ -1,0 +1,355 @@
+{
+ "period": "week",
+ "key": "2026-W52",
+ "label": "Week 52 · 2026",
+ "range": "21–27 Dec 2026",
+ "generated": "2026-12-28T07:02:27+01:00",
+ "headline": "Security holes and a deadly crush",
+ "lead": "The week ended with a tragedy: at least 21 people died at the gates of a concert in Yaoundé. It was also a week of security trouble, with malware on Comrex codecs, attacks on CatDV media servers and copied customer data at Native Instruments. Rented tools showed their weak side, as BandLab Studio closes to free users in January and ElevenLabs withdraws its stock voices. Useful research appeared too, from subwoofer tools that disagree on the same design to a restoration model built to invent less.",
+ "items": [
+  {
+   "cat": "live",
+   "signal": 3,
+   "date": "2026-12-26",
+   "title": "Yaoundé crowd crush: at least 21 dead at the gates before the show",
+   "take": "At least 21 people died and 31 were injured on Saturday evening outside a Tiakola concert at the Ngoa-Ekellé military stadium in Yaoundé, Cameroon. The figures are provisional. The communication minister said heavy pressure at the gates made people fall, and spoke of many fans without tickets and of poor organisation. The organisers were arrested while officials work out who is responsible.",
+   "source": "The Korea Times",
+   "url": "https://www.koreatimes.co.kr/world/20261228/stampede-ahead-of-french-rapper-tiakolas-concert-in-cameroon-kills-at-least-21-people",
+   "deep": "Officials say the injured are not in danger. The rapper's company, M3lo World, cancelled the rest of the African tour. A show in Abidjan a week earlier had also seen disruptions, without reported deaths. Yaoundé has been here before: a crush at the Olembe stadium in 2022 killed at least eight people.\n\nMuch is still unknown. The reports do not give the venue's capacity, the number of people outside or how many gates were open. The causes are early statements from officials, not the result of an investigation, so treat them with care.\n\nWhat follows is our own reading, not a finding. The danger was outside, before the concert, where the sound crew usually has no view and often no speakers. Still, the PA may be the fastest way to speak to thousands of people. Two things are worth settling at every large show: who may order a stop or a delayed start, and whether a live microphone can reach the queue as well as the audience.",
+   "todo": "Before your next large show, ask who can order a show stop, and test one announcement microphone that also covers the entrance area."
+  },
+  {
+   "cat": "live",
+   "date": "2026-12-24",
+   "deep": "These boxes carry live audio between a venue and a studio, so they often sit on public internet addresses with management ports open. Dropbear versions before 2026.95 leak tiny timing differences with one type of key, and an attacker can rebuild the private key from them.\n\nA patch stops the leak, but it does not change a key that has already been copied. The coverage does not say whether the Comrex update replaces keys. It also does not say what the malware did on the infected units, or whether any broadcast was disturbed. Comrex says most of its installed products were not affected and that the incident is contained.\n\nThe lesson goes beyond one brand. Codecs, stageboxes, consoles and network recorders are often small computers with remote login, and other networked audio devices may include the same component. We found no list of affected audio brands, and that silence is not proof that they are safe.",
+   "signal": 3,
+   "source": "Security Boulevard",
+   "take": "Comrex found malware on customers' IP audio codecs on 16 December and estimates that 1.2% of users connected to its Switchboard service were affected. The way in was a flaw in Dropbear, an open-source SSH component. Firmware 5.5-p6 fixes the ACCESS and BRIC-Link models. A later security round-up lists FieldLink 2.0-p1 as fixed too; we could not open Comrex's own advisory, so confirm that version with the company.",
+   "title": "Hacked Comrex codecs: install the fixes, FieldLink included",
+   "todo": "Check the firmware on every codec you own or rent, update it, change default passwords, and ask Comrex whether the update creates new SSH keys.",
+   "url": "https://securityboulevard.com/2026/12/daily-ot-security-news-december-24-2026/"
+  },
+  {
+   "cat": "industry",
+   "date": "2026-12-22",
+   "deep": "The credential belonged to what NI calls a related party. That person's own access had been withdrawn, but the technical key stayed active. NI has revoked it, has asked for the data to be deleted and says it sees no sign of misuse. It has not said how many customers are affected, and its notice names only Native Instruments, not other brands.\n\nThe practical danger is a believable email. A message that quotes your real address and a real Kontakt or Maschine serial number looks genuine, and many engineers would click it in the middle of a job. NI says it never asks for payment details by email and advises going to its site directly instead of following links.\n\nThere is a lesson for small studios too. Shared logins, old assistants' access to a cloud drive and forgotten API keys are the same mistake at a smaller scale. When someone leaves a project, their personal account is only half of what has to be closed.",
+   "signal": 3,
+   "source": "The Music Tech",
+   "take": "Native Instruments says someone used a credential that should have been switched off to copy a limited set of customer account data. It found out on 1 December and informed a data protection authority on 3 December. Customer emails reportedly list names, postal and email addresses and licence serial numbers. NI says passwords, logins and payment details were not copied, and that licences still work as normal.",
+   "title": "Native Instruments customer data was copied: expect phishing",
+   "todo": "Ignore any email link about your NI account, log in by typing the address yourself, and change the password anywhere you reused it.",
+   "url": "https://themusic.tech/news/native-instruments-data-incident-customer-account-information-copied"
+  },
+  {
+   "cat": "post",
+   "date": "2026-12-25",
+   "deep": "Quantum describes the case of one customer. The attackers created their own administrator accounts, logged in and used the reporting function to write files to the server. The company says no deletion or damage of data has been confirmed. It warns that attackers could run commands and reach stored passwords.\n\nThe update alone does not solve everything. Accounts that were created before the update stay in place, so somebody has to go through the user list. Quantum also advises checking the server for unknown programs, reading the logs and limiting access from the internet. If the update has to wait, the server should be taken offline. Customers without a support contract must ask their sales contact or dealer for it.\n\nThe desktop and web clients are not the weak point, according to the report. As a freelancer you probably do not run such a server, but your logins and your clients' unreleased material may be on one. The holidays are a good time for attackers, because nobody is watching.",
+   "signal": 3,
+   "source": "CiphersSecurity",
+   "take": "Attackers have used two flaws in Quantum's CatDV Server, a media library system found in post houses and broadcasters. One lets anyone on the network create an administrator account without logging in, and is rated 9.1 out of 10. All versions before 10.8.1 are affected. The fix came out on 4 December, and US authorities added the flaws to their list of actively exploited bugs on 23 December.",
+   "title": "Media servers running CatDV are under attack: install 10.8.1 now",
+   "todo": "If a client gives you CatDV access, ask whether the server runs 10.8.1, and change that password if you use it anywhere else.",
+   "url": "https://cipherssecurity.com/quantum-catdv-cve-2026-156441-exploited/"
+  },
+  {
+   "cat": "live",
+   "date": "2026-12-22",
+   "deep": "A straight line of subs gets narrower as frequency rises. Delaying the outer boxes bends the wavefront as if the line were curved, and that widens the coverage. Formulas for this exist, but each program uses its own. In the tests, some gave almost circular curves with long delays, one gave short elliptical ones, and one rose nearly in a straight line towards the ends. None of them reduced the level of the outer boxes.\n\nSo \"90° arc\" is not a setting you can copy from one program to another. If a rental company sends a file made in one tool and you rebuild it by angle in a second one, the low end may cover a different area.\n\nThis is part 1 of 3 and compares delay times only. It does not yet show which result covers the audience better. Sound-field comparisons and measurements are due in the next parts. The author works for a loudspeaker maker, which is worth knowing, although no brand is judged here.",
+   "signal": 2,
+   "source": "ProSoundWeb",
+   "take": "An acoustics engineer at TW Audio ran 22 tests on the delay algorithms used by six prediction programs. With identical inputs, the delays differed by up to 1.9 ms at 0.6 m spacing and up to 3.6 ms at 2.5 m, which equals 130° of phase at 100 Hz. One program applies no delay at all below a certain angle. The programs are not named.",
+   "title": "Six subwoofer-array tools, one design, six different delay settings",
+   "todo": "When you hand over a sub array design, send the delay time and position of every box, not just the angle, and check the result with measurements off to the sides.",
+   "url": "https://www.prosoundweb.com/going-inside-subwoofer-arrays-searching-for-the-ideal-line/"
+  },
+  {
+   "cat": "industry",
+   "date": "2026-12-25",
+   "deep": "The other four are TikTok, Meta, X and LinkedIn. Five ask for consent first: YouTube, for outside AI companies, plus Vimeo, SoundCloud, Bandcamp and Zoom. Spotify, Apple Podcasts and Audiomack do not say clearly.\n\nDescript is a good example of why the settings matter. Its help page describes training as something you opt into, but the article says the switch called \"Share data with Descript\" is set to \"Allowed\" by default. Turning it off afterwards may not undo training that has already taken place.\n\nFor an engineer this is a contract question. A confidentiality agreement for a documentary or an unreleased series normally covers the voices in the raw recordings. If the remote recording service has a licence to train on them, you may have broken your promise by pressing record. We have not read the platforms' own terms, and EU versions may differ, so read the version that applies to your account.",
+   "signal": 2,
+   "source": "Voice Over Herald",
+   "take": "Voice Over Herald compared the terms of 14 platforms. It lists six that can train AI on what you upload, including Riverside and Descript, which many people use for interviews and podcasts. Riverside offers an opt-out only to business customers with a written agreement. Descript has a switch that users can turn off. The site read the US versions, and the classification is its own.",
+   "title": "Riverside and Descript can train AI on your recordings: check before client work",
+   "todo": "Open Descript's App Settings, then Profile, and check the \"Share data with Descript\" switch; for Riverside, ask the client in writing before you record.",
+   "url": "https://www.voiceoverherald.com/upload-platforms-ai-training-terms-voice-actors-we-checked/"
+  },
+  {
+   "cat": "software",
+   "date": "2026-12-25",
+   "deep": "You may never use BandLab yourself, but young artists, songwriters and schools do, and their demos arrive at your studio as BandLab projects. After the change, a client on the free plan can still give you stems but can no longer fix a note, mute an effect or read the tempo from the session.\n\nBandLab's own notice adds a detail for collaborations: everyone who works on a shared project needs a paid plan. The date can also vary by account and region, so 22 January should not be treated as a safe deadline.\n\nNeither page says what this means for Cakewalk Sonar, which belongs to the same company and has a free version. The wider point is older than BandLab: a free cloud studio is a service on loan. Audio files, MIDI files and a note of the tempo will still open in ten years.",
+   "signal": 2,
+   "source": "Bedroom Producers Blog",
+   "take": "From 22 January, opening, creating or editing a project in BandLab Studio needs a paid membership on web, iOS and Android. Some regions have already changed. Projects stay in the library, and mixdowns and stems can still be downloaded. MIDI is the weak point: export it while you can still open the project. Pro costs $14.99 a month, or $70 for the first year and then $149.",
+   "title": "BandLab Studio closes to free users on 22 January, old projects included",
+   "todo": "Message every client with an open BandLab project now and ask for stems, MIDI, tempo and key.",
+   "url": "https://bedroomproducersblog.com/2026/12/25/bandlab-studio-no-longer-free/"
+  },
+  {
+   "breakthrough": true,
+   "cat": "science",
+   "date": "2026-12-22",
+   "deep": "Older restoration tools subtract what they think is noise. Generative ones rebuild the signal, which works far better on badly damaged audio but can swap a consonant or a note. AnyEnhance2 adds two brakes. In training, a type of audio that has stopped improving is pulled back to a safe target, so it is not pushed until it starts to degrade. In use, the model is steered away from a scrambled copy of the input's own content, which keeps it closer to what was really there.\n\nThe summary does not say whether the quality scores come from listeners or from a prediction model, and it gives no sample rate or speed. We found no plugin and no released code. A demo page has before and after clips.\n\nFor dialogue and archive work, this is the right question to put to any vendor: how much does your tool invent, and how do you measure it?",
+   "signal": 2,
+   "source": "arXiv",
+   "take": "AnyEnhance2 is a research model that repairs speech, singing and music with the same network. Its authors focus on the main fault of generative clean-up: producing plausible sound that was never in the recording. Across six test sets, the average quality score rose from 2.55 for the damaged audio to 4.12. This is a preprint; we read the abstract.",
+   "title": "One restoration model for speech and music, built to invent less",
+   "todo": "Next time you demo a generative restoration plugin, null its output against the raw take and read the script along with it.",
+   "url": "https://arxiv.org/abs/2612.37562"
+  },
+  {
+   "breakthrough": true,
+   "cat": "science",
+   "date": "2026-12-21",
+   "deep": "News reports have already described human artists being flagged. What is new here is a controlled test that points at a cause. Many detectors expect a fixed input length. A short clip is padded with zeros, and the padding itself pushes the score towards \"AI\". Test sets often pair short AI songs with long human ones, so the same effect makes detectors look better in benchmarks than they are.\n\nThis is a preprint by one author and has not been peer reviewed. We read the abstract, which does not name the detectors, so it is not known whether the systems used by Tidal, Deezer or distributors behave this way.\n\nThe risk for engineers sits in short files: library cues, stingers, trailer edits, stems and 30-second previews. A flag may say more about how the file was cut and encoded than about who made it. Your best defence is evidence that no detector can produce: dated sessions, raw takes and stems.",
+   "signal": 2,
+   "source": "arXiv",
+   "take": "A new preprint ran 21 AI-music detectors on human-made music, changing one property of the file at a time. For 13 of them, a different length or format alone moved the share of tracks flagged as AI by more than 10 percentage points. Detectors that fill short clips with silence flagged 63% to 97% of 30-second human excerpts. When the same excerpt was repeated to fill the time, that fell to 2% to 31%.",
+   "title": "AI-music detectors can flag human recordings because of the file",
+   "todo": "If a short cue is flagged as AI, send the full-length version for a second check, and keep the dated session and raw takes ready.",
+   "url": "https://arxiv.org/abs/2612.33975"
+  },
+  {
+   "cat": "plugins",
+   "date": "2026-12-22",
+   "deep": "Plugin delay compensation keeps the audio of all tracks lined up when some plugins need time to work. Synced effects also need a second piece of information: where the song is right now. According to Cableguys, Live corrects the audio but not that position for devices further down the same chain, so a tempo-synced volume shape starts at the wrong moment.\n\nThe size of the error follows the latency. A plugin that reports 1,024 samples at 48 kHz is about 21 ms, enough to make a ducking curve miss the front of a kick. Lookahead limiters, linear-phase EQs and noise reduction are the usual sources of large delays.\n\nThe description of the fault comes from the vendor, and we found no statement from Ableton. The device only corrects Cableguys' own plugins. For everything else, the safe habit is to put synced effects before any plugin with latency, or to print the effect and check it against the grid.",
+   "free": true,
+   "signal": 2,
+   "source": "KVR Audio",
+   "take": "Cableguys says Ableton Live has a long-standing fault: if one plugin on a track adds latency, Live sends the wrong song position to every plugin after it. It says this affects timeline-synced effects from any developer, including Live's own Auto Pan and Auto Filter. PDC AutoFix is a free Max for Live device that corrects it for six Cableguys plugins, including ShaperBox 3 and Kickstart 2. It needs Live 11 or later with Max for Live.",
+   "title": "Free fix for an Ableton Live timing bug that hits synced effects",
+   "todo": "In Live, put a high-latency plugin before a synced gate or tremolo, freeze and flatten the track, and compare the edges with the grid.",
+   "url": "https://www.kvraudio.com/news/cableguys-release-pdc-autofix-for-ableton-live-and-launches-winter-sale-70763"
+  },
+  {
+   "cat": "ai",
+   "date": "2026-12-22",
+   "deep": "Changing a line after the shoot normally means hiding it off camera, cutting around the mouth or reshooting. Flawless specialised in what it called visual dubbing: altering the picture so that the actor's lips fit different words. The company had earlier been used on Fall (2022) to replace swearing for a softer rating.\n\nThe report leaves out the part that matters most to sound people. It does not say whether the new lines were recorded as ADR, cut from existing takes or generated. Nothing in it supports a claim of voice cloning. It is also second-hand here: we read Digital Music News, not Deadline's original.\n\nIf picture can follow new words, a script change can land very late, on scenes the dialogue editor thought were locked. The new line then has to match the production sound around it: mic perspective, room tone, effort and movement. It also raises a supplier risk, because Deadline came across the story while looking into Flawless's sudden closure.",
+   "signal": 2,
+   "source": "Digital Music News",
+   "take": "Lionsgate used the AI company Flawless to alter dialogue in the first two acts of the Michael Jackson film after its third act was rewritten, according to a Deadline report relayed by Digital Music News. About two dozen shots were changed, reportedly with the cast's full consent. Flawless was not credited and the studio has not disclosed the work. Two former Flawless employees confirmed it.",
+   "title": "Report: \"Michael\" had dialogue changed with AI instead of reshoots",
+   "todo": "Ask for a clause in your next post contract that says who tells you about AI-altered dialogue or picture, and that late changes to locked reels are billed.",
+   "url": "https://www.digitalmusicnews.com/2026/12/22/lionsgate-michael-film-used-ai/"
+  },
+  {
+   "cat": "live",
+   "date": "2026-12-22",
+   "deep": "Two ideas here travel well beyond award shows. The first is using a feedback suppressor as a spill cleaner. PA sound returning to a vocal mic is what feeds a howl, and it is also what makes a live vocal sound distant in a broadcast mix. Taking it out first means that EQ and compression work on the voice and do not lift the room.\n\nThe second is treating effects as part of an artist's identity. The team accepts settings from an artist's representative and loads the same third-party plugin in the truck, instead of guessing at a similar reverb. For a tribute to Joy Division and New Order they rebuilt the original vocal reverb and delay.\n\nThe article leans on Waves products and gives no latency figures, settings or loudness targets. The company also mixed the NBC100 live special; ProSoundWeb puts that at about 224 stage inputs, with a stereo-style bus compressor wrapped around the 5.1 output.",
+   "signal": 2,
+   "source": "Mix",
+   "take": "Music Mix Mobile recorded the Rock & Roll Hall of Fame ceremony in Los Angeles on 14 November and remixed it for ABC's broadcast on 8 December. Alpha Labs De-Feedback reduced the house PA spill in the vocal mics, before a Waves F6 EQ and compression shaped the voice. The truck recalled each act's effects, down to reverb time and density. A Lawo console and two 192-track recorders captured the show.",
+   "title": "How a broadcast truck gave award-show vocals a studio sound",
+   "todo": "For the next multi-act recording, ask each artist's engineer for the plugin name and preset file of their main vocal effects, not a description.",
+   "url": "https://www.mixonline.com/post-and-broadcast/music-mix-mobile-rocks-the-hall-of-fame"
+  },
+  {
+   "cat": "industry",
+   "date": "2026-12-26",
+   "deep": "The theatre holds almost 1,000 people. The Nutcracker has moved to 23 January and La Traviata to 6 February; another show has no new date, and the concert may take place in February. Alternative halls were too small or not suitable. The reports do not say if crews and suppliers will be paid for the lost dates.\n\nFor a freelancer the point is simple. You can have a signed order, a tested rig and a sold-out hall, and lose the job over a certificate you never see. The permit, called agibilità, belongs to the venue. Its loss is not your fault, but without a clause in your contract it easily becomes your loss.\n\nThis kind of check is not specific to Mantua. Older theatres and multi-purpose halls often have gaps in their files after decades of small changes. Your part of the paperwork, such as declarations for temporary electrical systems and rigging, should be complete before anyone asks for it.",
+   "signal": 2,
+   "source": "Mantovauno",
+   "take": "The concert at the Teatro Sociale on 1 January is postponed because the theatre has no valid permit to admit an audience. The city's safety commission suspended the permit on 18 December. Original plans and test certificates for the electrical and fire systems were missing, and the fire prevention certificate had expired. The documents have since arrived, but the commission will not meet before 6 January.",
+   "title": "Mantua loses its New Year's concert because the theatre's papers were missing",
+   "todo": "Add a line to your offers: if the venue's permit is missing or suspended, a set part of the fee is still due.",
+   "url": "https://mantovauno.it/cultura-e-spettacolo/concerto-di-capodanno-rinviato-ipotesi-febbraio-per-carnevale-arrivati-i-documenti-mancanti-del-sociale/"
+  },
+  {
+   "cat": "industry",
+   "date": "2026-12-23",
+   "deep": "The client keeps back the percentage from the amount before VAT and pays it to the state for you. It is an advance and not an extra tax: you deduct it from your income tax later. The cost is in cash flow. On a €10,000 invoice at 3%, €300 reaches you months later.\n\nThe tax site Fiscomania says that income under the flat-rate scheme (regime forfettario) is excluded. It also says the measure does not replace the 20% withholding on professional fees, which keeps its own rules. How the two fit together is one of the things to ask your accountant, because the tax agency's instructions are still to come.\n\nA second change could be felt sooner. Businesses with overdue tax debts could no longer offset credits above €30,000 of debt, instead of €50,000. All of this is still a bill. If you rent out equipment or run a company under the ordinary scheme, it belongs in your plans for 2028.",
+   "signal": 2,
+   "source": "Partitaiva.it",
+   "take": "The 2027 budget bill raises a planned withholding on payments between businesses: 1% in 2028, 2% in 2029, 2.5% in 2030 and 2031, and 3% from 2032. Current law sets 0.5% in 2028 and 1% afterwards. Nothing changes on invoices in 2027. The Senate's final vote is expected on Tuesday 29 December.",
+   "title": "Italian budget: tax withheld on invoices between businesses would reach 3%",
+   "todo": "Ask your accountant whether your invoices would fall under the new withholding, and wait for the published text before you change anything.",
+   "url": "https://www.partitaiva.it/manovra-2027-partite-iva/"
+  },
+  {
+   "cat": "post",
+   "signal": 2,
+   "date": "2026-12-26",
+   "title": "FCP Mixer Pro can put automation in the wrong place when you export",
+   "take": "The free mixer for Final Cut Pro has a serious known fault. In betas 142 to 162, a channel with automation and more than one clip may get its automation at the wrong point in the exported file. Playback sounds correct, so you will not notice it while mixing. A fix is being tested.",
+   "source": "Production Expert",
+   "url": "https://www.production-expert.com/fcp-mixer-pro",
+   "free": true,
+   "deep": "This is a bad kind of bug because everything you check in the timeline is fine. The mistake exists only in the file you send. Production Expert, which makes the tool, says to listen to the whole export before delivery. Until the fix arrives, that is the only safe method the page gives.\n\nThe new versions also bring useful things. Beta 142 added a loudness panel, delivery targets and a check of the exported file. Beta 153 added a monitor section with two outputs, for a control room and a voice-over booth. Beta 162 adds insert presets, a polarity button on each channel and volume keys that control the monitor level.\n\nKnow the limits before you use it on paid work. It hosts Audio Units only and supports stereo projects; 5.1 is untested. Reverse or fast playback can make Final Cut hang. It is still a public beta, so keep a mix made with Final Cut's own tools as a fallback.",
+   "todo": "Export, bring the file back into a new timeline, and listen from start to end with your automation moves in view."
+  },
+  {
+   "cat": "ai",
+   "signal": 2,
+   "date": "2026-12-27",
+   "title": "ElevenLabs switches off its 19 stock voices on 31 December",
+   "take": "ElevenLabs' Default voices, including well-known ones such as Roger, Sarah and George, expire on 31 December. Only accounts created before March 2026 have them. The company offers new Infinity voices in their place, but says they are not a strict one-to-one match and that tone and style may differ.",
+   "source": "Voice Over Herald",
+   "url": "https://www.voiceoverherald.com/elevenlabs-default-voices-expire-december-31-infinity-voices/",
+   "deep": "This matters for more than new projects. Phone menus, e-learning courses and explainer videos often need one corrected sentence months later. If the voice is gone, the new sentence will not match the old ones and the whole text may need a new recording.\n\nThe deadline is not completely clear. ElevenLabs' main help page says all Default voices stop being accessible after 31 December. A second help article says voices that are not redirected can stop working at any time in 2027. The safe plan is to use the earlier date.\n\nThe suggested pairs include Roger to Darian, Sarah to Talia and George to Eldrin. ElevenLabs says the new voices are built from licensed recordings. Voice Over Herald points out that it does not say who recorded them or how those people are paid. For voice actors this is also an argument to use with clients: a rented voice can be withdrawn by its owner.",
+   "todo": "Before 31 December, list every live project that uses a Default voice, render the lines you still need and save them as WAV files."
+  },
+  {
+   "cat": "industry",
+   "date": "2026-12-24",
+   "deep": "The money comes from cohesion funds, so 40% must be spent in southern Italy. According to the report, the ministry finds that easier to achieve through international productions. It adds that the companies receiving the credit for foreign films are often Italian. Undersecretary Borgonzoni says the limits cannot be waived and announces a new allocation soon.\n\nThis is a proposal, not a decision, and the article does not mention sound. The link to our work is indirect but real. When Italian features wait for finance, start dates slip, and post production is usually the budget line that gets squeezed at the end.\n\nThe council had already asked in November for proper funding of the technical industries. International shoots do hire local crews, so for a location mixer the picture may differ from that of a dubbing stage.",
+   "signal": 1,
+   "source": "Box Office",
+   "take": "The culture ministry proposes to split the remaining €50 million of the 2026 cinema fund three ways: €10 million for Italian film productions, €20 million for international productions and €20 million for audiovisual works, including TV series. Trade bodies including Anica and CNA have asked for more support for national cinema. The plan goes to the sector's advisory council on Monday 28 December, and a decree follows.",
+   "title": "Italy: only €10 million of the last €50 million may go to Italian films",
+   "todo": "If you have an Italian feature pencilled in for early 2027, ask the producer which funds are confirmed before you turn down other work.",
+   "url": "https://boxofficebiz.it/news/fondo-cinema-solo-10-milioni-alle-produzioni-italiane-nel-nuovo-riparto/"
+  },
+  {
+   "cat": "plugins",
+   "date": "2026-12-24",
+   "deep": "Spectral effects split sound into many narrow frequency bands, change them separately and put them back together. That allows things an ordinary EQ or delay cannot do, such as freezing a texture, blurring speech into a pad or giving one sound the spectral shape of another.\n\nFree tools in this area are usually single effects. Here there are 57 modules and 288 presets, and old presets still load, so projects from a decade ago can be reopened. Open code also means it no longer depends on one company staying in business.\n\nThe cost is latency, which grows with the analysis size, so use it for design and printing, not for monitoring. Pro Tools users will need a wrapper or the standalone version.\n\nThe same team also updated its free synths: Surge XT 1.4 gains a convolution effect with about 490 impulse responses, and OB-Xf 1.1 gets full MPE.",
+   "free": true,
+   "signal": 1,
+   "source": "KVR Audio",
+   "take": "Surge Synth Team has re-released Little Endian's spectral effect, whose commercial development stopped in 2016. Version 3.0 keeps the processing of all 57 modules unchanged and adds a scalable interface, 100-step undo and support for current systems. It comes as CLAP, VST3, AU and standalone for Windows, macOS and Linux. AAX is not listed. The code is under the GPL3 licence.",
+   "title": "Free: SpectrumWorx returns with 57 spectral modules",
+   "todo": "Run one dry voice line through a few modules, print the results and keep the best as layers for a creature or spirit voice.",
+   "url": "https://www.kvraudio.com/news/surge-synth-team-updates-surge-xt-and-ob-xf-and-re-releases-spectrumworx-70731"
+  },
+  {
+   "cat": "hearing",
+   "date": "2026-12-21",
+   "deep": "Good passive protection has a known side effect: people lift it to hear a colleague, and lose the protection. Processing speech by its envelope, the slow rise and fall of level in each band, is an old idea. What the team adds is machine learning to choose the envelopes and a simple first filter that cuts the processing load, since a work headset has to last eight hours or more.\n\nThe target is hard places such as mines and ship engine rooms, where speech can sit 9 dB below the noise. That means the noise has about eight times the power of the speech, not that it sounds eight times louder. Hard walls and impact noise blur the envelope and remain a problem.\n\nNo product, latency or measured gain in intelligibility is given, and the researcher speaks of a belief that it helps in extreme cases. If it works, the obvious audio users would be stagehands, riggers and comms operators beside a loud stage.",
+   "signal": 1,
+   "source": "UConn Today",
+   "take": "University of Connecticut researchers have a US patent for a filter that blocks steady noise while letting speech and warning sounds through. It splits sound into 16 or 24 bands and uses machine learning to pick out the envelope of speech in each. An earlier stage removes slow, constant hum to save battery power. The article reports no test results.",
+   "title": "A hearing-protection filter that keeps speech and drops the machine hum",
+   "url": "https://today.uconn.edu/2026/12/block-the-noise-not-the-warning-with-smarter-hearing-protection"
+  },
+  {
+   "breakthrough": true,
+   "cat": "science",
+   "date": "2026-12-25",
+   "deep": "A rink is a hard place to record: concrete, glass, a long reverb, music and an audience. Air microphones pick up all of it. A sensor inside the ice picks up mainly what travels through the ice, so the blade is close and the room is far away. Broadcasters already use the idea for television; the maker of the mics heard at the Olympics sent some of them to Murray after the Games.\n\nThe research goal is to help judges, for example by counting turns. That is a long way off. The work was presented at a conference, and other researchers have not yet checked it in a journal.\n\nThe recording principle is useful today. When a room is too loud or too live, look for the solid object that carries the sound: a stage floor, a railing, a frozen lake, a door. A contact mic or a hydrophone on it gives a dry layer, which you can mix under the air mic.",
+   "signal": 1,
+   "source": "WAER / NPR",
+   "take": "Stephen Murray, a former elite skater who studies underwater acoustics at MIT and Woods Hole, embedded microphones in the ice of a rink on Cape Cod and added fibre-optic cable to locate sounds. After removing the rink noise, Murray could recognise jumps, double Axels and twizzles by their sound. The results are preliminary, with no accuracy figures.",
+   "title": "Mics frozen into the ice can hear which jump a skater does",
+   "todo": "Tape a contact mic to a surface on your next Foley or field session and blend it with the normal mic.",
+   "url": "https://www.waer.org/2026-12-25/sound-may-someday-be-an-aspect-of-ice-skating-judging"
+  },
+  {
+   "breakthrough": true,
+   "cat": "science",
+   "date": "2026-12-23",
+   "deep": "Neural networks can already copy a guitar effect. That kind of model works as a sealed box: it sounds right, but you cannot open it and change the delay time. InvDSP goes the other way and returns a readable signal chain with named controls. It needs no training, but it does need both the dry and the processed audio.\n\nThe limits are clear. The project has one author and a small test set, and its results on polyphonic synths were much weaker, at 4.77 dB. A spectral error of 2.5 dB can still be audible. The full process needs access to a language model, either online or on your own machine.\n\nA good use would be rescuing the sound of a discontinued plugin or a failing pedal for an old project. Whether you may distribute such a copy is a separate legal question.",
+   "free": true,
+   "signal": 1,
+   "source": "arXiv",
+   "take": "InvDSP listens to a dry recording and the same recording through an effect, then writes a program that imitates it. A language model proposes the signal chain and an ordinary optimiser sets the values. The result is Faust code, which can be compiled into a plugin. In the author's tests on 12 stereo effects, the average spectral error was 2.48 dB. The code is free under the MIT licence.",
+   "title": "A tool that turns an unknown effect into editable code",
+   "todo": "Print a dry and a wet pass of any ageing plugin you depend on now, while it still opens.",
+   "url": "https://arxiv.org/abs/2612.38842"
+  },
+  {
+   "cat": "craft",
+   "date": "2026-12-24",
+   "deep": "An object has a position in the room, and the renderer works out which speakers to use for it. A bed is tied to fixed channels. Working only with objects lets every sound be placed freely, including overhead. In return you have more to manage, and shared reverbs need a plan.\n\nThe 100 hours are the figure to remember when you quote. Apple Music offers the Atmos and stereo versions side by side, so the lengths must match exactly. Old analogue tapes drift, and edits made on the stereo master do not exist on the multitracks. Somebody has to rebuild them.\n\nThe songs also run into each other. To keep a reverb tail alive across the join, the mixers sometimes load the finished ADM of one song into the next session. The article does not name monitors or plugins and does not discuss the headphone version.",
+   "signal": 1,
+   "source": "Mix",
+   "take": "Karma Auger and Erich Gobel mixed Frank Zappa's One Size Fits All from the 24-track tapes using only Atmos objects. The 7.1 bed carries nothing but the LFE. They moved sounds by hand and avoided automated panning. Matching the songs to the length of the stereo version can take up to 100 hours for an album.",
+   "title": "Zappa in Atmos: objects only, with the bed kept for the LFE",
+   "todo": "When you quote an Atmos mix of an old album, list editing and sync to the stereo master as a separate line.",
+   "url": "https://www.mixonline.com/recording/music-production/bringing-zappas-one-size-fits-all-to-immersive-audio"
+  },
+  {
+   "cat": "post",
+   "date": "2026-12-23",
+   "deep": "Picture editors often mute a breath, an overlap or a bad line simply because it disturbs the cut. For the dialogue editor that material can be gold: a clean syllable, a bit of room tone, or an alternative mic. In many handovers it is simply gone, and somebody has to go back to the camera files or the sound rolls.\n\nThe treatment of speed changes needs care. The original sound is more useful than a processed version, but it will not match the picture until you apply the speed change yourself. The report gives the lengths you need for that.\n\nIf an external drive drops out during export, the app now delivers what it could read and lists what is missing. So a finished export is not necessarily a complete one. Read the report before you start editing.",
+   "signal": 1,
+   "source": "fcp2aaf",
+   "take": "When a picture editor silences part of a clip in Final Cut, version 26.12.03 now sends that part to the AAF as a separate clip, turned all the way down. The dialogue editor can bring it back with clip gain. Clips with speed changes arrive at their original speed, with the durations listed in a report. Dissolves and volume ramps follow Final Cut more closely.",
+   "title": "fcp2aaf keeps muted sound in the handover from Final Cut",
+   "todo": "Ask the editor to send the conversion report along with the AAF, and look at the missing-media lines first.",
+   "url": "https://fcp2aaf.com/changelog/"
+  },
+  {
+   "cat": "post",
+   "date": "2026-12-25",
+   "deep": "The plugins come as AU, VST3 and CLAP, work on two computers and process everything on your own machine. That last point matters for material under a confidentiality agreement, given that some cloud services may train on recordings.\n\nThe display of the words is a clever detail. The usual damage from strong noise reduction is a lost consonant, and it is easy to miss when you know the line. Seeing the text next to the sound can make you listen again.\n\nTreat the quality claims with care. The article says DialogLAB was tested against leading noise reduction plugins, but that comes from the maker. It does not state the loudness targets of DialogDirector or any latency. And since both Mac and Windows ask you to allow the installer by hand, a post house with locked computers may not be able to use it.",
+   "signal": 1,
+   "source": "Newsshooter",
+   "take": "Driftwood's DialogLAB reduces noise, hum, room echo and sharp S sounds, and shows the spoken words during playback. DialogDirector sets the level for a chosen destination, such as streaming or broadcast. DialogSoundFX creates over 1,000 backgrounds that do not loop. The suite costs $229, with 25% off until 23 January. Pro Tools versions are not out yet.",
+   "title": "Three dialogue plugins for Resolve and Final Cut, bought once",
+   "todo": "Use the 7-day trial on your three worst dialogue clips and check the loudness result with your own meter.",
+   "url": "https://www.newsshooter.com/2026/12/25/driftwood-dialoglab-dialogdirector-dialogsoundfx/"
+  },
+  {
+   "cat": "live",
+   "date": "2026-12-22",
+   "deep": "The gain is in paperwork: one set of technical parameters for many shows, rather than a new application each time. If dates or venues are unknown when you file, a letter at least 24 hours before operating fills the gap.\n\nThe local work stays. Users who may be affected must be notified separately for each venue, and a return to the same venue needs no new notice only if it falls within 90 days. Broadcast bands need coordination through the Society of Broadcast Engineers' network, and 1435–1525 MHz needs clearance from the aerospace coordinating council first.\n\nThe licence gives no protection. Operation is on a non-interference basis, and you must stop transmitting at once if you cause harmful interference. It applies only in the US; European tours still face separate rules in each country.",
+   "signal": 1,
+   "source": "Radio World",
+   "take": "The US regulator, the FCC, has set out how tours, leagues and promoters can seek a two-year experimental licence covering a whole series of events with more than 2,500 attendees. It builds on six-month permissions given to the NFL. Typical bands include 450–470, 647–663 and 1435–1525 MHz. Each request is still judged case by case and can be refused.",
+   "title": "US tours can now ask for one two-year spectrum licence",
+   "todo": "If you prepare RF for a US leg in 2027, ask the promoter now who will file, and which bands your packs actually tune to.",
+   "url": "https://www.radioworld.com/news-and-business/business-and-law/fcc-outlines-two-year-spectrum-licenses-for-major-live-events"
+  },
+  {
+   "cat": "live",
+   "date": "2026-12-23",
+   "deep": "Larger consoles have offered this for years, usually with a separate recorder or a laptop on the network. Putting it in firmware removes one machine and one point of failure from a small touring or installation rig. USB interface mode is independent of the USB recording, so a laptop can take a second copy.\n\nAlso new are two automatic-mixing groups with up to 32 inputs each, which suit panels and worship. Expansion capacity doubles to 128 channels each way, but the 128×128 Dante card that would use it is only planned, with no date or price.\n\nThe announcement does not say how many tracks the direct recorder can capture at each sample rate. That figure decides whether it can replace your current recorder, so ask before you rely on it.",
+   "free": true,
+   "signal": 1,
+   "source": "ProSoundWeb",
+   "take": "Violet Audio's V3 update records multitrack FLAC or WAV straight to a USB drive and plays sessions back at 96 kHz for virtual soundcheck, with no computer. The mixer also works as a USB interface with 2 to 128 channels at 48 or 96 kHz. Aux buses rise from 24 to 32 and the matrix from 12×12 to 16×16. It is a free download for owners.",
+   "title": "Free V3 firmware turns the dMix 128 into its own multitrack recorder",
+   "todo": "Before trusting it on a show, record the full channel count to your own USB drive for the length of a set and check the files.",
+   "url": "https://www.prosoundweb.com/violet-audio-announces-new-v3-firmware-for-dmix-128-mixing-platform/"
+  },
+  {
+   "cat": "games",
+   "date": "2026-12-22",
+   "deep": "HDR audio in games works like an exposure control. Each sound gets a loudness value, and louder or more important ones push the rest down in real time. Teams normally keep loops out of it, because a sustained sound holds the window in place and flattens everything else. This team broke that rule on purpose and kept the loops at the bottom.\n\nPassing vehicles carry spheres that update as they move. Entering one triggers an anticipation loop, then a short whoosh. Crash parts are classed as small, medium or large.\n\nFor field recordists: the source rig was a double M/S set of two MKH 8040s and an MKH 30, with small LOM mics and a Geofon. The designer says the 8040s hold content up to about 50 to 60 kHz, which leaves top end when a sound is slowed down, though the noise floor needs cleaning. No voice counts or asset level limits are given.",
+   "signal": 1,
+   "source": "A Sound Effect",
+   "take": "Fuse Games' audio team explains the mix of a racing game full of constant loops. Engines sit at the bottom of an HDR priority system, so every one-shot pushes them down. While race music plays, loops such as engines and wind drop by 3 dB at most, depending on priority. A multiband compressor on the music controls the ranges that masked the engines.",
+   "title": "How Star Wars: Galactic Racer keeps engines under everything else",
+   "todo": "In your next dense effects pre-dub, sidechain the constant beds from the one-shots by 2 to 3 dB before you reach for more level.",
+   "url": "https://www.asoundeffect.com/star-wars-galactic-racer-game-audio/"
+  },
+  {
+   "cat": "industry",
+   "signal": 1,
+   "date": "2026-12-24",
+   "title": "Italy: concert audiences nearly doubled, musicians still average 38 paid days",
+   "take": "The culture ministry's yearly figures count 31.5 million concert visitors in 2025, up from 16.6 million in 2019. Audiences spent over €1.8 billion on live performance. Yet concert and orchestra musicians in the national insurance data averaged 37.6 paid days and €5,453 for the year. The article gives no separate figure for sound technicians.",
+   "source": "AgenziaCult",
+   "url": "https://www.agenziacult.it/mic/minicifre-2026-cresce-il-pubblico-della-cultura-ma-le-famiglie-spendono-meno/"
+  }
+ ],
+ "radar": [
+  {
+   "date": "2026-12-29",
+   "title": "Final Senate vote on the Italian budget",
+   "note": "It includes the rise of the tax withheld on invoices between businesses.",
+   "url": "https://www.ilpoliticoweb.it/manovra-senato-decreto-ucraina-29-dicembre/"
+  },
+  {
+   "date": "2027-01-01",
+   "title": "New legal references on Italian invoices",
+   "note": "The new VAT code changes the article numbers, also for the flat-rate scheme.",
+   "url": "https://www.tusciafisco.it/dal-1-gennaio-2027-cosa-cambia-nei-riferimenti-in-fattura/"
+  },
+  {
+   "date": "2027-01-13",
+   "title": "Italian tax credit for technical and post-production companies closes",
+   "note": "First come, first served, until 23:59.",
+   "url": "https://www.pmi.it/economia/finanziamenti/484119/tax-credit-cinema.html"
+  },
+  {
+   "date": "2027-01-22",
+   "title": "BandLab Studio closes to free users",
+   "note": "Export stems, MIDI, tempo and key of old projects before then.",
+   "url": "https://bedroomproducersblog.com/2026/12/25/bandlab-studio-no-longer-free/"
+  }
+ ],
+ "craft": {
+  "title": "Spend one quiet hour on your weak points",
+  "body": "Many of this week's stories share one pattern: something people relied on every day changed without asking them. A codec had an open door, a music service closed its free version, and a stock voice got an end date.\n\nUse one quiet hour before the new year. List every device that is connected to a network, with its firmware version and password status. Then list every online service that holds work you cannot replace, and export one project from each to see if it really opens somewhere else. The first list protects you from strangers, and the second protects you from other people's business decisions."
+ }
+}
