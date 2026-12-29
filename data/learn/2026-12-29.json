@@ -1,0 +1,166 @@
+{
+ "key": "2026-12-29",
+ "label": "Tue 29 Dec 2026",
+ "generated": "2026-12-29T07:02:57+01:00",
+ "lesson": {
+  "title": "Equal-loudness contours: why level changes tone",
+  "topic": "Hearing and psychoacoustics",
+  "level": "core",
+  "summary": "The ear is not equally sensitive at all frequencies, and the difference depends on level. Equal-loudness contours show how many decibels each frequency needs to sound as loud as a tone at 1 kHz. They explain why a quiet mix seems to lose its bass, and why sound level meters use weighting filters.",
+  "body": "Loudness level is measured in phons. A sound has a loudness level of 40 phons if it seems as loud as a 1 kHz tone at 40 dB SPL. By definition, phons and decibels are the same number at 1 kHz only. Fletcher and Munson published the first well-known curves in 1933. The current standard is ISO 226, last revised in 2023 with very small changes from the 2003 edition.\n\nThe curves show two things. First, bass needs much more level. To sound as loud as 1 kHz at 40 dB, a 100 Hz tone needs about 64 dB and a tone at 31.5 Hz about 88 dB. The ear is most sensitive between about 2 and 5 kHz, where it needs a little less than at 1 kHz. Second, the curves become flatter as the level rises. At 80 phons, 100 Hz needs about 92 dB. That is a gap of only 12 dB instead of 24 dB.\n\nThis has a direct effect on mixing. Suppose a tone at 1 kHz and one at 100 Hz sound equally loud at 80 phons. You turn the monitors down by 40 dB, so both fall by the same amount. The 100 Hz tone now sits at 52 dB, but it would need 64 dB to keep up. The bass seems to have gone, although the mix is unchanged. A mix balanced very quietly often gets too much bass, and a mix balanced very loudly often gets too little.\n\nMeters use simplified versions of these curves. A-weighting comes from the old 40-phon curve and takes away 26.2 dB at 63 Hz. C-weighting takes away only 0.8 dB there. So dBA tells you little about subwoofers, and comparing dBA with dBC shows how much low-frequency energy is present.",
+  "keyPoints": [
+   "Phons equal dB SPL only at 1 kHz.",
+   "The ear is most sensitive between about 2 and 5 kHz.",
+   "At low levels, bass needs far more decibels to sound equally loud.",
+   "The curves get flatter as the level goes up.",
+   "A-weighting removes 26 dB at 63 Hz, C-weighting less than 1 dB.",
+   "Pick one monitoring level and return to it."
+  ],
+  "sayIt": "When you turn music down, your ears lose the bass faster than the middle, so the same mix sounds thinner.",
+  "inPractice": "Play a finished mix at your normal level and note the balance of bass and voice. Turn it down by 20 dB and listen again without changing anything. Then read the meter in dBA and dBC at your normal level and write down the difference.",
+  "mistake": "Many people think that dBA shows how loud a concert is for the neighbours. Bass passes through walls and travels far, and A-weighting hides most of it, so also look at dBC or octave bands.",
+  "terms": [
+   {
+    "term": "Phon",
+    "def": "The unit of loudness level, equal to the dB SPL of a 1 kHz tone that sounds equally loud."
+   },
+   {
+    "term": "Equal-loudness contour",
+    "def": "A curve that joins all levels and frequencies that sound equally loud."
+   },
+   {
+    "term": "ISO 226",
+    "def": "The international standard that defines the contours for pure tones."
+   },
+   {
+    "term": "A-weighting",
+    "def": "A meter filter that strongly reduces low frequencies, based on the 40-phon curve."
+   },
+   {
+    "term": "C-weighting",
+    "def": "A nearly flat meter filter that keeps most of the bass."
+   }
+  ]
+ },
+ "quiz": {
+  "questions": [
+   {
+    "level": "advanced",
+    "topic": "Psychoacoustics",
+    "q": "A 100 Hz tone needs 92 dB SPL to match a 1 kHz tone at 80 dB, and 64 dB to match one at 40 dB. The two match at the loud level, then you turn everything down by 40 dB. How far is the 100 Hz tone below a match?",
+    "options": [
+     "4 dB",
+     "28 dB",
+     "12 dB",
+     "40 dB"
+    ],
+    "answer": 2,
+    "explain": "The 100 Hz tone falls from 92 to 52 dB, but it would need 64 dB. The difference is 12 dB."
+   },
+   {
+    "level": "advanced",
+    "topic": "Acoustics",
+    "q": "A pure 63 Hz tone reads 90 dBC. At 63 Hz, A-weighting is −26.2 dB and C-weighting is −0.8 dB. What does the same tone read in dBA?",
+    "options": [
+     "About 65 dBA",
+     "About 90 dBA",
+     "About 77 dBA",
+     "About 50 dBA"
+    ],
+    "answer": 0,
+    "explain": "The unweighted level is 90.8 dB. Subtract 26.2 dB and you get 64.6 dBA."
+   },
+   {
+    "level": "advanced",
+    "topic": "Acoustics",
+    "q": "A pyro effect gives a 160 dB peak at 5 m. Assume simple free-field spreading. At what distance does the peak fall to 140 dB?",
+    "options": [
+     "10 m",
+     "25 m",
+     "100 m",
+     "50 m"
+    ],
+    "answer": 3,
+    "explain": "A drop of 20 dB needs ten times the distance, so 50 m. Real impulses and reflections can differ."
+   },
+   {
+    "level": "intermediate",
+    "topic": "Acoustics",
+    "q": "At a show the meter reads 98 dBA and 114 dBC. What does the gap tell you?",
+    "options": [
+     "The meter is broken",
+     "There is a lot of low-frequency energy",
+     "The sound is mostly above 4 kHz",
+     "The peak level is 16 dB above the average"
+    ],
+    "answer": 1,
+    "explain": "A-weighting removes most of the bass and C-weighting keeps it, so a large gap points to strong low frequencies."
+   },
+   {
+    "level": "intermediate",
+    "topic": "Digital audio",
+    "q": "An interface has one standard ADAT optical port using S/MUX. How many channels does it carry at 96 kHz?",
+    "options": [
+     "8",
+     "2",
+     "16",
+     "4"
+    ],
+    "answer": 3,
+    "explain": "ADAT carries 8 channels at 48 kHz. S/MUX spreads each 96 kHz channel over two of them, which leaves 4."
+   },
+   {
+    "level": "intermediate",
+    "topic": "Acoustics",
+    "q": "A room has a deep dip at 70 Hz at the mix position, caused by a reflection that cancels the direct sound. Why does boosting 70 Hz with EQ help so little?",
+    "options": [
+     "The boost also raises the reflection that causes the cancellation",
+     "EQ does not work below 100 Hz",
+     "The boost moves the dip to 140 Hz",
+     "Microphones cannot measure 70 Hz"
+    ],
+    "answer": 0,
+    "explain": "Direct sound and reflection rise together, so they still cancel. You lose headroom; moving the speaker or listener works better."
+   },
+   {
+    "level": "basic",
+    "topic": "Psychoacoustics",
+    "q": "At which frequency is a level in phons the same number as the level in dB SPL?",
+    "options": [
+     "100 Hz",
+     "1 kHz",
+     "4 kHz",
+     "10 kHz"
+    ],
+    "answer": 1,
+    "explain": "The phon is defined by comparison with a 1 kHz tone."
+   },
+   {
+    "level": "basic",
+    "topic": "Post workflow",
+    "q": "What does worldizing mean in film sound?",
+    "options": [
+     "Translating dialogue into other languages",
+     "Mixing in an immersive format",
+     "Playing a sound through speakers in a real space and re-recording it",
+     "Adding library ambience to every scene"
+    ],
+    "answer": 2,
+    "explain": "The re-recorded sound takes on the character of the speaker and the place."
+   },
+   {
+    "level": "basic",
+    "topic": "Connectors",
+    "q": "What travels through a classic 5-pin DIN MIDI cable?",
+    "options": [
+     "Digital messages such as note on and note off",
+     "Analogue audio",
+     "Digital audio at 44.1 kHz",
+     "Phantom power for microphones"
+    ],
+    "answer": 0,
+    "explain": "MIDI sends instructions, not sound. The receiving instrument makes the audio."
+   }
+  ]
+ }
+}

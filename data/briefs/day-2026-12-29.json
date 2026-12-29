@@ -1,0 +1,266 @@
+{
+ "period": "day",
+ "key": "2026-12-29",
+ "label": "Tue 29 Dec 2026",
+ "range": "27–29 Dec 2026",
+ "generated": "2026-12-29T07:02:57+01:00",
+ "headline": "Update your templates before New Year",
+ "lead": "Two deadlines fall this week. Windows users of Lydtrold's HDX plugins get their last updates by 31 December, and Italian invoices need new VAT article numbers from 1 January. In Yaoundé, the investigation is turning to closed gates and ticket sales, with claims that contradict each other. New Year crews get a mix of ordinances, stage figures and a reminder that ordinary meters cannot measure pyro peaks. We found no real technical breakthrough in these quiet days.",
+ "items": [
+  {
+   "cat": "software",
+   "signal": 3,
+   "date": "2026-12-28",
+   "title": "Pro Tools HDX: check your DSP plugins before Thursday",
+   "take": "Production Expert has updated its list of who still makes AAX DSP plugins, the type that runs on HDX cards. There are 17 outside developers, and four from the 2019 list have dropped the format. One date is close: Lydtrold has ended Windows sales of its DSP versions, and updates for them stop on 31 December. Its DSP support is then for Mac only.",
+   "source": "Production Expert",
+   "url": "https://www.production-expert.com/production-expert-1/aax-dsp-plug-ins-for-pro-tools-hdx-updated-developer-list",
+   "deep": "DSP plugins matter because they run on the card with very low and steady delay, which is useful when a singer or an actor listens through the mixer. If a plugin loses its DSP version, an old template may open with a native version or with an inactive insert.\n\nThe list contains several traps. Soothe Live still exists as a DSP plugin, but it now runs only on Avid's VENUE S6L live consoles, not on HDX. DMG Audio, Kush Audio and Wave Arts have left the format. The newer beta of Crane Song Phoenix II is native only, so users who need DSP should stay on the earlier version. Softube makes no new DSP plugins, and its Mk II Tube-Tech units do not support it. Massenburg's DSP upgrades are currently unavailable because of performance problems.\n\nSome of these changes are years old; Kush stopped in 2015. We did not check every developer's own page, and we found no second source for the Lydtrold date.",
+   "todo": "List the DSP plugins in your recording templates, save the installers of the versions that work, and do it before you update anything."
+  },
+  {
+   "cat": "industry",
+   "signal": 3,
+   "date": "2026-12-28",
+   "title": "Italian invoices: the VAT article numbers change on 1 January",
+   "take": "Italy's new VAT code replaces the old law, DPR 633/1972, on 1 January 2027. There are no new taxes or rates, but the article numbers that many invoices quote are different. Reverse charge moves from article 17 to 64, exports from article 8 to 45, exempt operations from article 10 to 37, and split payment from article 17-ter to 65.",
+   "source": "Giornale Partite Iva",
+   "url": "https://www.giornalepartiteiva.it/2026/12/28/leggi-notizia/argomenti/news-4/articolo/testo-unico-iva-dal-1-gennaio-cosa-cambia-nelle-fatture-e-cosa-resta-uguale.html",
+   "deep": "This concerns every freelancer with a fixed VAT line in an invoice template, above all those who work for clients abroad. Services to foreign companies often quote article 7-ter, which becomes article 17. That number is easy to confuse, because the old article 17 was the one for reverse charge.\n\nThere is a safety net. The new code says that references to the old law count as references to the matching new articles, so an old line should not make an invoice worthless. The article still recommends using the new numbers from 1 January. The codes N1 to N7 in the electronic invoice stay the same. A new version of the technical format, 1.10, can be used from 11 January.\n\nThe flat-rate scheme is less clear. This source says the old law of 2014 still governs it, while other trade sites we found name new articles. We did not read the law itself, so ask your accountant for the exact sentence before you print it.",
+   "todo": "Send your invoice template to your accountant this week and ask for the correct VAT line for each type of client you have."
+  },
+  {
+   "cat": "live",
+   "signal": 3,
+   "date": "2026-12-28",
+   "title": "Yaoundé crush: closed gates and tickets are now the focus",
+   "take": "New details have come out about the crowd crush on 26 December that killed 21 people and injured 31 before a Tiakola concert. The government says the stadium was far above its normal capacity of about 5,000 and speaks of parallel ticket sales. The organiser, World Angels, denies selling too many tickets. Witnesses describe a crowd held behind closed gates that were then opened to a harsh filter.",
+   "source": "24matins",
+   "url": "https://www.24matins.fr/drame-auconcert-de-tiakola-a-yaounde-ce-que-lenquete-cherche-deja-1426663",
+   "deep": "These are claims, not findings. The government quotes unnamed sources for the overcrowding. World Angels told the press that the show never sold out and that it had warned the public about fake tickets. Survivors say, according to a France Info report, that security forces demanded extra money from people who had already paid. Nobody has published how many tickets were sold or how many people were there.\n\nThe president has ordered investigations. A journalist quoted in the France Info report says they should look at three levels: the organiser, the security forces and the authorities that approved the event. The organisers have been arrested while this is examined. The Abidjan show on the same tour had also been interrupted by crowd movements some days earlier.\n\nFor technical crews, the point is that a full or delayed entrance is part of the show's risk, even if it is not part of your contract. That is our reading. A late opening of the doors, for example because soundcheck runs over, puts pressure on exactly this place.",
+   "todo": "Put the door time in your technical schedule as a hard limit, and agree who tells the gate staff if soundcheck runs late."
+  },
+  {
+   "cat": "ai",
+   "signal": 2,
+   "date": "2026-12-28",
+   "title": "Netflix's German dubbing rules start on 1 January, and a court case follows",
+   "take": "From 1 January, Netflix needs separate and explicit consent from a German dubbing actor before it clones their voice, and must pay for it. The deal gives no way to refuse AI training; that permission sits in the contract for each production. Matti Klemm, the German voice of Jason Momoa, says his voice was already used for training. A German court is due to deal with the case in January.",
+   "source": "Voice Over Herald",
+   "url": "https://www.voiceoverherald.com/netflix-german-dubbing-ai-clause-january-1-klemm-court/",
+   "deep": "We reported the agreement between Netflix and the actors' union BFFS in November. New are the start date, the detail about training and the court case. The actor's lawyer argues that training without explicit consent breaks European data protection law. Netflix does not comment on the case and says it follows the law in each country.\n\nThe deal also has money in it. Actors on Netflix's 15 most successful series and 15 most successful films will share €750,000 a year from 2027 to 2031, up from €319,140. There are no binding pay rules for AI training yet.\n\nThe report relies partly on the BBC, whose article we did not open, and no exact court date is given. For dubbing studios the interesting question is practical. A clean, isolated voice recording is what a training system wants. If you record or deliver such files, it helps to know what the actor has signed.",
+   "todo": "In your next dubbing or voice job, ask the client in writing whether the clean voice files may be used for AI training."
+  },
+  {
+   "cat": "hearing",
+   "signal": 2,
+   "date": "2026-12-28",
+   "title": "Pyro noise: your sound level meter may miss the real peak",
+   "take": "A US safety column reminds event crews that fireworks can peak at about 170 to 180 dB or more, according to NIOSH. Many common dosimeters and sound level meters cannot measure peaks above roughly 140 to 146 dB. A reading at the top of the scale may therefore be far too low.",
+   "source": "WorkersCompensation.com",
+   "url": "https://workerscompensation.com/daily-headlines/fireworks-just-a-july-problem-new-years-burns-hearing-injuries-and-occupational-exposure",
+   "deep": "The problem is familiar from recording. When a signal is above the maximum of the input, the meter shows the maximum and not the truth. A crew member next to a launch position can get a harmless-looking number on paper after a dangerous exposure.\n\nThe column also quotes a 2016 study that found more than 100 dB at launch positions and lower levels at remote firing points about 20 to 30 metres away. These figures and the peak values describe different things, so they cannot be compared directly. The US rule says impulse noise should not exceed 140 dB peak, but the authority treats it differently from its limits for continuous noise.\n\nThis is an article built on older sources, not new research, and it covers US rules. The advice travels well, though: keep distance, fire remotely, wear protection. After an incident, write down the distance, the time, the protection worn and whether the instrument could capture the peak at all.",
+   "todo": "Look up the maximum peak level in your meter's data sheet before Thursday, and do not use it as proof of safety above that number."
+  },
+  {
+   "cat": "live",
+   "signal": 2,
+   "date": "2026-12-28",
+   "title": "New Year's Eve: two towns, two very different noise rules",
+   "take": "Villa San Giovanni in Calabria lets music run until 5:00 on three nights, but normal noise limits stay in force. Outdoor sound needs an acoustic report by a qualified technician, and requests to exceed the limits are due by noon on 30 December. Agrigento relaxes its noise rules until 4:00 for town events, bars and other authorised shows.",
+   "source": "villasangiovanni.news",
+   "url": "https://www.villasangiovanni.news/villa-san-giovanni-musica-fino-alle-5-del-mattino-a-capodanno-ed-epifania-lordinanza/2026/12/28",
+   "deep": "The difference matters. In the first town, a later finishing time is not permission to play louder. A self-declaration is also accepted, but whoever signs it takes the responsibility. Even speakers inside a bar fall under the rule if they are heard outside. After 5:00 the systems must be off, apart from quiet background music that nobody hears outside. Fines run from €50 to €500.\n\nIn Agrigento, according to Report Sicilia, the ordinance was signed on 28 December. It also bans many objects in show areas, including tripods, laser pointers, drones, helmets and plastic bottles with caps. Artists and service staff are exempt.\n\nNeither article gives a limit in decibels, and we did not see the text of the ordinances. If you work somewhere else on Thursday, the lesson is the same: the time limit, the level limit and the permit are three separate questions, and one yes does not answer the others.",
+   "todo": "Ask the organiser for the ordinance itself, and carry a pass or letter that names you as technical crew."
+  },
+  {
+   "cat": "live",
+   "signal": 2,
+   "date": "2026-12-28",
+   "title": "Bari publishes the numbers behind its New Year stage",
+   "take": "The stage in Piazza Libertà measures 15 by 10 metres, is about 12 metres high and grows to 26 metres in width with its LED side towers. The closed audience area covers about 5,300 square metres for at most 8,480 standing people. Sound, light, video and cameras are run from the middle of the square.",
+   "source": "BariViva",
+   "url": "https://www.bariviva.it/notizie/bari-si-prepara-al-capodanno-2027-prende-forma-il-maxi-palco-di-piazza-liberta",
+   "deep": "Area and capacity together are useful, because they give the density: 1.6 people per square metre. That is our calculation. It tells a system designer how the audience will fill the space and how much of the square needs even coverage.\n\nThere are two entrances, both on Corso Vittorio Emanuele, with staff who count the people. A raised platform of 48 square metres is reserved for people with disabilities and has its own ramp. Platforms like this are easy to forget in a coverage plan, because the listeners sit higher and often at the side.\n\nThe article does not name the PA, the level limit or any delay positions. Pooh and Fred De Palma play on 31 December, and Ellen Allien plays a DJ set from 18:00 on 1 January. Dismantling starts on 2 January.",
+   "todo": "When a client sends you a site plan, ask for area and maximum capacity, and mark the accessible platform before you aim the system."
+  },
+  {
+   "cat": "live",
+   "signal": 2,
+   "date": "2026-12-28",
+   "title": "Weather stops a festival in Australia and a marquee in Bristol",
+   "take": "Beyond the Valley in Victoria cancelled the first two of its four days, 28 and 29 December, because of extreme weather forecasts. It plans to open on 30 December. In Bristol, a gust lifted a bar marquee off its base on 26 December, reportedly with visitors inside. Police and the operator report no injuries, and the site closed for the season.",
+   "source": "Digital Music News",
+   "url": "https://www.digitalmusicnews.com/2026/12/28/au-beyond-the-valley-two-day-cancellation/",
+   "deep": "The two cases show both ends of the same decision. The Australian organiser acted on a forecast, before the audience arrived. In Bristol, according to ITV News, emergency crews came after the structure had already moved.\n\nThe reports leave the technical questions open. ITV gives no wind speed and no cause. The Australian story covers refunds for ticket holders but says nothing about pay for crews and suppliers whose days have disappeared. That gap is typical: public statements talk about tickets, and contracts have to cover the rest.\n\nFor sound crews, wind is a direct matter. Line arrays, delay towers and covers catch it. A sensible plan fixes the limits before the show: at which speed the arrays come down, who reads the instrument, and who may give the order without asking the promoter first.",
+   "todo": "Check your day-rate terms for a weather clause that says what you are paid if a day is cancelled 24 hours before."
+  },
+  {
+   "cat": "post",
+   "signal": 2,
+   "date": "2026-12-28",
+   "title": "How \"Michael\" sent its concerts through real stadium speakers",
+   "take": "The new Tonebenders episode talks to re-recording mixers Paul Massey and David Giammarco and supervising sound editor John Warhurst about the Michael Jackson film. The team played music and crowds through real stadium PA systems and recorded them again in the space. They also built stadium chants from nothing and made each concert sound bigger than the last.",
+   "source": "Tonebenders",
+   "url": "https://tonebenderspodcast.com/393-michael-worldizing-everything/",
+   "deep": "Playing a finished sound through speakers in a real place and recording the result is called worldizing. An impulse response captures how a room answers at one moment, as a linear system. A worldized recording also contains the character of the loudspeakers, their distortion at high level and the movement of air across a large space.\n\nIt costs more: a location, a system, a quiet night and enough time. It is also less flexible, because the room is baked into the recording. So it makes sense to record the dry signal and several distances in sync and to decide in the mix.\n\nWe read the description and did not listen to the full episode. The page names no microphones or venues. The idea works at small scale too. A phone speaker in a kitchen or a radio in a parked car gives a source sound that is hard to imitate with an equaliser.",
+   "todo": "Play one source cue through a real small speaker in a real room, record it at two distances, and compare it with your usual reverb."
+  },
+  {
+   "cat": "post",
+   "signal": 2,
+   "date": "2026-12-28",
+   "title": "FrameBridge gives Cubase and Nuendo more video formats and an actor screen",
+   "take": "This Windows add-on lets the Cubase and Nuendo video player open MKV, MXF, AVI, HEVC, AV1 and many other files without conversion. It reads subtitles and dubbing scripts and opens a second synced window for the actor, which can show the next line. Beta 4 is dated 25 December. It costs $29 once.",
+   "source": "RedShark News",
+   "url": "https://www.redsharknews.com/new-filmmaking-apps-plugins-tools-roundup-2026",
+   "deep": "Video that will not open is a common reason for lost time at the start of a session. For dubbing, the second window is the more interesting part. The actor sees picture and text while the engineer keeps the normal view. The paid version of Beta 4 can also turn subtitles or scripts into Nuendo markers.\n\nBe careful with how it works. It replaces one of the program's own files. The developer says that the installer first saves the original and can restore it exactly. The files are not signed, so security software may complain. An update from Steinberg could also stop it from working; the developer lists the versions that were checked, up to Cubase 16.0.10 and Nuendo 15.0.40.\n\nThere is no Mac version and no sync by MIDI Time Code. When you export video, the subtitles are burned into the picture. The demo adds a watermark and stops after 40 seconds per file. We found no independent test.",
+   "todo": "Try the demo on a spare computer with a difficult file from an old job, not on the machine you need this week."
+  },
+  {
+   "cat": "gear",
+   "signal": 2,
+   "date": "2026-12-28",
+   "title": "Audient iD4+ measured: quiet, but check the limits at 96 kHz",
+   "take": "Amazona tested the successor of the iD44, which costs €629. In a loop from output to input it measured a signal-to-noise ratio of about 128 dB. The round trip in Logic took 4.6 ms with a buffer of 32 samples and 9 ms with 128. The score is 4 out of 5.",
+   "source": "AMAZONA.de",
+   "url": "https://www.amazona.de/test-audient-id4-audiointerface/",
+   "deep": "The good noise figure needs a comment. It was measured in a loop and does not describe the microphone inputs with gain. For those, the review gives a distortion of about 0.002%. There are four preamps with up to 75 dB of gain, and the first two have inserts.\n\nThe limits are the useful part. The built-in equaliser and compressor work only up to 48 kHz. At 96 kHz you lose half of the ADAT channels, and at 192 kHz all of them. There is a word clock output but no input, so this box cannot follow a house clock by that route.\n\nThe room correction also needs care. The reviewer found that it fills dips instead of only lowering peaks, which gave too much bass in that room. You cannot adjust the curve by hand. Filling a deep dip with an equaliser rarely works, because the room cancels the added energy as well.",
+   "todo": "If you use room correction, compare it with and without on a mix you know, at matched loudness, before you trust the bass."
+  },
+  {
+   "cat": "plugins",
+   "signal": 2,
+   "date": "2026-12-28",
+   "title": "Andrum lowers only the music that covers a voice",
+   "take": "This plugin analyses 61 bands and takes away just the parts of the music that mask the speech. You set how clear the voice should be and the most it may remove. It costs €59 for Mac and Windows as VST3, plus Audio Unit on the Mac. There is no AAX version, so it does not run in Pro Tools.",
+   "source": "RedShark News",
+   "url": "https://www.redsharknews.com/new-filmmaking-apps-plugins-tools-roundup-2026",
+   "deep": "Normal ducking turns down the whole music track when someone speaks, and the audience hears the pump. Spectral ducking works in narrow bands, so bass and high frequencies can stay where they are. Tools of this type exist already; this one is cheap and has zero delay by default. An optional lookahead adds up to 30 ms.\n\nVoice and music must be on separate tracks, so it cannot rescue a finished stereo mix. RedShark writes that it needs no sidechain. The developer's own page describes a link between two instances for video editors, and warns that the order in which tracks are processed can cause timing problems.\n\nThe percentage for clarity comes from a model. It is not a measurement of how many words a listener understands. Use it to find a starting point, and check the result at low volume. The Windows installer is not signed.",
+   "todo": "Use the 7-day trial on one dense scene and compare it with your own two-band dip at 2 to 4 kHz."
+  },
+  {
+   "cat": "gear",
+   "signal": 1,
+   "date": "2026-12-28",
+   "title": "Drawmer FC1 and OC1: two compressors for the 500 rack",
+   "take": "Bonedo tested the FET model FC1 and the optical OC1, at €399 each. The FC1 is faster and more precise on peaks but turns harsh at extreme settings. The OC1 sounds smoother and is the reviewer's favourite, though it is harder to match in stereo. Linking two units needs a rack that supports it, and attack and release stay separate.",
+   "source": "Bonedo",
+   "url": "https://www.bonedo.de/artikel/drawmer-oc1-fc1-test-500er-kompressoren-mit-fet-opto/",
+   "todo": "Before you buy a pair, check in the rack's manual that it has a stereo link."
+  },
+  {
+   "cat": "gear",
+   "signal": 1,
+   "date": "2026-12-28",
+   "title": "Black Lion MIDI Eight: many ports, no routing software",
+   "take": "This rack interface has eight MIDI inputs and eight outputs, needs no driver and costs €389. In Amazona's test, 8,192 note events across eight ports arrived without errors. There is no free routing matrix, filter or mapping, and the score is 3.6 out of 5.",
+   "source": "AMAZONA.de",
+   "url": "https://www.amazona.de/test-black-lion-audio-midi-eight-midi-interface/"
+  },
+  {
+   "cat": "plugins",
+   "signal": 1,
+   "date": "2026-12-27",
+   "title": "TugMultiEffect 2.1 is free, but it can change old sessions",
+   "take": "You connect 16 effects freely with cables, now with feedback loops and up to a second of delay on each cable. The update repairs a pitch shifter that was out of tune and four effects that sounded different at 88.2 kHz and above. Projects that use them will therefore sound different. It runs as VST3 and Audio Unit on Windows, Mac and Linux.",
+   "source": "KVR Audio",
+   "url": "https://www.kvraudio.com/news/2rule-updates-tugmultieffect-to-v2-1-70859",
+   "free": true,
+   "todo": "Print the effect in finished projects before you update."
+  },
+  {
+   "cat": "post",
+   "signal": 1,
+   "date": "2026-12-27",
+   "title": "SpliceKit 4.2.1 repairs mute and undo in its Final Cut mixer",
+   "take": "The free mixer for roles in Final Cut Pro now refreshes playback after a mute change and keeps playing during undo. Its conversion to a native mix checks clip timing more carefully. The notes still advise listening to the converted copy, and hardware faders have not been verified.",
+   "source": "SpliceKit",
+   "url": "https://splicekit.fcp.cafe/release-notes/",
+   "free": true
+  },
+  {
+   "cat": "plugins",
+   "signal": 1,
+   "date": "2026-12-28",
+   "title": "WERKAN EQ: a German-style tone EQ with a free small version",
+   "take": "MoReVoX based this Mac equaliser on a rare German unit from the late 1970s, which it does not name. The full version has two shelves, up to four bands and a high-pass filter, and costs $9 until 2 January, then $39. The free version keeps the two shelves and one wide band at 1 kHz. The full plugin comes as VST3, AU and AAX.",
+   "source": "rekkerd.org",
+   "url": "https://rekkerd.org/morevox-releases-werkan-eq-effect-plugin-for-macos/",
+   "free": true
+  },
+  {
+   "cat": "instruments",
+   "signal": 1,
+   "date": "2026-12-29",
+   "title": "Eowave Redondances: a four-head delay for Eurorack",
+   "take": "The module combines two digital delays with two heads each, two analogue feedback paths and two analogue filters. The sample rate can be turned from about 5 to 50 kHz, so the sound gets darker and rougher as the delay stretches. It costs €429, five years after it was first shown. The report gives no maximum delay time.",
+   "source": "Synth Anatomy",
+   "url": "https://synthanatomy.com/2026/12/eowave-redondances-a-quad-head-stereo-delay-with-analog-filtering-and-feedback.html"
+  },
+  {
+   "cat": "instruments",
+   "signal": 1,
+   "date": "2026-12-28",
+   "title": "Free browser tool manages the Roland TR-8S over USB",
+   "take": "Lihuel Sosa's tool loads samples into the drum machine without taking out the SD card and converts them to 16-bit, 44.1 kHz. It can also back up kits and patterns. It needs Chrome, Edge or Brave on a computer and does not send your audio to a server.",
+   "source": "Synthtopia",
+   "url": "https://www.synthtopia.com/content/2026/12/28/free-browser-tool-manages-roland-tr-8s-samples-kits-patterns-over-usb/",
+   "free": true,
+   "todo": "Copy the SD card first, because the tool can also delete samples."
+  },
+  {
+   "cat": "science",
+   "signal": 1,
+   "date": "2026-12-28",
+   "title": "A library of 330,369 mosquito sounds from 53 species",
+   "take": "Researchers have joined published recordings with their own from 17 places in Hungary. Each clip carries data such as species, sex, age, temperature and sampling rate. You can browse it on the MosquiTuner website. The announcement does not state a licence, so ask before you use a sound in a film.",
+   "source": "EurekAlert",
+   "url": "https://www.eurekalert.org/news-releases/1157263",
+   "todo": "Borrow the idea for your own library: note the temperature and the sampling rate with every insect recording."
+  },
+  {
+   "cat": "hearing",
+   "signal": 1,
+   "date": "2026-12-28",
+   "title": "Cochlear implants tuned by phone work as well in a very small test",
+   "take": "Twelve adults had their implant adjusted first in the clinic and later at home through a phone app, with a clinician in control. Speech understanding in noise was practically the same: a threshold of −2.61 dB after the clinic and −2.67 dB after the remote session. The study was not designed to prove that both are equal, and the order was always the same.",
+   "source": "Scienmag",
+   "url": "https://scienmag.com/remote-cochlear-implant-programming-worked-in-a-small-feasibility-study/"
+  },
+  {
+   "cat": "ai",
+   "signal": 1,
+   "date": "2026-12-29",
+   "title": "Korean musicians want consent before AI copies them",
+   "take": "The Federation of Korean Music Performers asked its members, and 851 replied. About 85% want to be asked before their voice is synthesised, and 81% before existing recordings are used for training. Three in four want labels that show which sections of a track used AI. So far, 8.3% report lower income.",
+   "source": "SBS News",
+   "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008914609",
+   "todo": "Note in the session which sections used AI, so that you can answer the question later."
+  }
+ ],
+ "radar": [
+  {
+   "date": "2026-12-29",
+   "title": "Final Senate vote on the Italian budget",
+   "note": "The confidence roll call starts around 12:30 and the final vote follows; there was no result when this brief was written.",
+   "url": "https://www.tgcom24.mediaset.it/politica/-manovra-governo-fiducia-senato_120638381-202602k.shtml"
+  },
+  {
+   "date": "2026-12-30",
+   "title": "Noise requests close in Villa San Giovanni",
+   "note": "Requests to exceed the acoustic limits must arrive by noon, with the acoustic report.",
+   "url": "https://www.villasangiovanni.news/villa-san-giovanni-musica-fino-alle-5-del-mattino-a-capodanno-ed-epifania-lordinanza/2026/12/28"
+  },
+  {
+   "date": "2027-01-11",
+   "title": "New Italian e-invoice format can be used",
+   "note": "Version 1.10 of the technical specifications becomes available.",
+   "url": "https://www.giornalepartiteiva.it/2026/12/28/leggi-notizia/argomenti/news-4/articolo/testo-unico-iva-dal-1-gennaio-cosa-cambia-nelle-fatture-e-cosa-resta-uguale.html"
+  }
+ ],
+ "craft": {
+  "title": "Clean your templates once a year",
+  "body": "Templates save time every day, and that is why nobody looks at them. A session template can carry a plugin that is no longer supported, and an invoice template can quote a law that no longer exists.\n\nTake one hour before the new year. Open your main session template and remove everything you have not used in months. Save the installers of the plugins that remain. Then open the invoice, the quote and the contract, and check every fixed sentence, date and rate. Put the year in the file name, so that you notice next December when it is time again."
+ }
+}
