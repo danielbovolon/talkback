@@ -1,0 +1,166 @@
+{
+ "key": "2026-12-30",
+ "label": "Wed 30 Dec 2026",
+ "generated": "2026-12-30T07:02:46+01:00",
+ "lesson": {
+  "title": "The DI box: what the transformer really does",
+  "topic": "Electronics and signal flow",
+  "level": "deeper",
+  "summary": "A DI box connects an unbalanced, high-impedance source to a balanced microphone input. A passive DI does this with a transformer, which trades voltage for a lower impedance and separates the two circuits electrically. An active DI does it with an amplifier circuit that needs power.",
+  "body": "A transformer has two coils that share a magnetic core. The ratio of their turns sets the voltage. A common passive DI uses 12:1, so the output voltage is one twelfth of the input, a drop of 20 × log10(12), or about 21.6 dB. That is why a DI output goes into a microphone preamp and not into a line input.\n\nImpedance changes with the square of the ratio. A 12:1 transformer multiplies the preamp's input impedance by 144. With a load of 1 kΩ, the guitar sees about 140 kΩ. In the other direction, the source is divided by 144, so a 10 kΩ source looks like about 70 Ω to the microphone cable. This is the real gain: a low source impedance can drive a long cable without losing treble, and the balanced line rejects interference.\n\nThe second benefit is isolation. The signal crosses as a magnetic field, so there is no direct electrical path between input and output. That breaks ground loops between a stage amplifier and the mixer. The ground lift switch opens the shield connection, normally pin 1 of the XLR, and the audio still passes through the transformer. The mains safety earth of the equipment must never be touched.\n\nChoose by source. Keyboards, laptops and active basses have strong, low-impedance outputs and suit a passive DI. Its core can saturate with very loud, low notes, so use the pad if it distorts. A passive piezo pickup needs a much higher input impedance, often 1 MΩ or more, or it loses its bass. That is a job for an active DI, powered by a battery or phantom power. A vintage-style passive bass sits between the two, and 140 kΩ can take a little off the top.",
+  "keyPoints": [
+   "Voltage follows the turns ratio; impedance follows its square.",
+   "A 12:1 DI lowers the level by about 21.6 dB.",
+   "A 1 kΩ preamp looks like about 140 kΩ to the instrument.",
+   "The transformer passes audio but breaks the direct electrical path.",
+   "Strong sources suit a passive DI; passive piezos need an active one.",
+   "Ground lift opens the shield, never the mains earth."
+  ],
+  "sayIt": "A DI box turns a keyboard or guitar signal into something that behaves like a microphone, so it can travel far without hum or dullness.",
+  "inPractice": "Record the same passive bass through a passive and an active DI, match the levels and compare the top end. Then plug a laptop into the passive DI, connect its charger, and listen to the buzz with the ground lift open and closed.",
+  "mistake": "Many people think that a DI box makes a signal louder. A passive DI makes it quieter by more than 20 dB, and the microphone preamp brings the level back.",
+  "terms": [
+   {
+    "term": "Turns ratio",
+    "def": "The number of windings on the input coil compared with the output coil."
+   },
+   {
+    "term": "Reflected impedance",
+    "def": "The impedance of a load as seen through a transformer, changed by the square of the turns ratio."
+   },
+   {
+    "term": "Galvanic isolation",
+    "def": "A connection that passes a signal without a direct electrical path."
+   },
+   {
+    "term": "Ground lift",
+    "def": "A switch that opens the shield connection between two devices to stop a ground loop."
+   },
+   {
+    "term": "Core saturation",
+    "def": "Distortion that appears when the magnetic core cannot carry more signal, first at low frequencies."
+   }
+  ]
+ },
+ "quiz": {
+  "questions": [
+   {
+    "level": "advanced",
+    "topic": "Impedance",
+    "q": "A source with 10 kΩ output impedance feeds an ideal 12:1 step-down transformer in a DI box. What source impedance does the mic preamp see?",
+    "options": [
+     "About 830 Ω",
+     "About 69 Ω",
+     "About 120 kΩ",
+     "About 1.44 MΩ"
+    ],
+    "answer": 1,
+    "explain": "Impedance changes with the square of the ratio: 10,000 ÷ 144 ≈ 69 Ω. Dividing by 12 is the common mistake."
+   },
+   {
+    "level": "advanced",
+    "topic": "Gain staging",
+    "q": "A keyboard sends +4 dBu into an ideal passive 12:1 DI with the pad off. What level reaches the mic preamp?",
+    "options": [
+     "About +4 dBu",
+     "About -8 dBu",
+     "About -39 dBu",
+     "About -18 dBu"
+    ],
+    "answer": 3,
+    "explain": "The voltage falls by 20 × log10(12) = 21.6 dB, so 4 - 21.6 = -17.6 dBu. For voltage you use 20 log, not 10 log."
+   },
+   {
+    "level": "advanced",
+    "topic": "Acoustics",
+    "q": "In a hall, the critical distance of a loudspeaker is 12 m. At what distance is the direct sound 6 dB above an even reverberant field?",
+    "options": [
+     "6 m",
+     "3 m",
+     "9 m",
+     "24 m"
+    ],
+    "answer": 0,
+    "explain": "At the critical distance both are equal. Halving the distance raises the direct sound by 6 dB, while the reverberant level stays the same."
+   },
+   {
+    "level": "intermediate",
+    "topic": "Connectors",
+    "q": "You press ground lift on a transformer DI, and the hum stops but the music continues. Why does the signal still pass?",
+    "options": [
+     "The signal travels through the phantom power",
+     "The shield is still connected through the mains",
+     "The audio crosses the transformer as a magnetic field",
+     "The preamp amplifies the remaining hum"
+    ],
+    "answer": 2,
+    "explain": "The switch opens only the shield. The audio uses the two signal conductors and the transformer."
+   },
+   {
+    "level": "intermediate",
+    "topic": "Gain staging",
+    "q": "A narration measures -26 dB RMS with a noise floor of -64 dB RMS. You raise it to -20 dB RMS. Does it meet a noise limit of -60 dB RMS?",
+    "options": [
+     "Yes, noise is not affected by gain",
+     "No, the noise floor is now -58 dB",
+     "Yes, the noise floor is now -70 dB",
+     "No, the noise floor is now -44 dB"
+    ],
+    "answer": 1,
+    "explain": "Gain raises voice and noise together. 6 dB more gives -58 dB, which is 2 dB above the limit."
+   },
+   {
+    "level": "intermediate",
+    "topic": "Live sound",
+    "q": "A wireless mic transmits 50 mW. What is that in dBm?",
+    "options": [
+     "5 dBm",
+     "50 dBm",
+     "27 dBm",
+     "17 dBm"
+    ],
+    "answer": 3,
+    "explain": "dBm is power relative to 1 mW: 10 × log10(50) = 17 dBm."
+   },
+   {
+    "level": "basic",
+    "topic": "Connectors",
+    "q": "Which source most needs an active DI with a very high input impedance?",
+    "options": [
+     "A passive piezo pickup",
+     "A laptop headphone output",
+     "A keyboard line output",
+     "A CD player"
+    ],
+    "answer": 0,
+    "explain": "A piezo behaves like a small capacitor. A low input impedance removes its bass."
+   },
+   {
+    "level": "basic",
+    "topic": "Live sound",
+    "q": "What does FOH mean on a show?",
+    "options": [
+     "Frequency of the horn",
+     "Feedback on headphones",
+     "Front of house, the mix position in the audience area",
+     "Final output headroom"
+    ],
+    "answer": 2,
+    "explain": "The FOH engineer mixes what the audience hears, usually from a position among the listeners."
+   },
+   {
+    "level": "basic",
+    "topic": "Post workflow",
+    "q": "What does pre-roll do when you punch in a recording?",
+    "options": [
+     "It plays a few seconds before the recording starts",
+     "It deletes the previous take",
+     "It raises the input gain",
+     "It adds a fade at the end of the file"
+    ],
+    "answer": 0,
+    "explain": "The performer hears the lead-in and can match tone and timing before recording begins."
+   }
+  ]
+ }
+}

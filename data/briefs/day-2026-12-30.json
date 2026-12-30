@@ -1,0 +1,286 @@
+{
+ "period": "day",
+ "key": "2026-12-30",
+ "label": "Wed 30 Dec 2026",
+ "range": "27–30 Dec 2026",
+ "generated": "2026-12-30T07:02:46+01:00",
+ "headline": "New rules for invoices and loud nights",
+ "lead": "Italy's 2027 budget is final. The flat-rate scheme now reaches €100,000, but VAT still starts at €85,000. A court in Sicily cancelled a mayor's noise exemption for a whole summer, which is worth knowing before you trust a town's signature. Trento and Merano have set their rules for tomorrow night, with snow on the higher roads. In research, a new model separates overlapping voices by using its knowledge of language.",
+ "items": [
+  {
+   "cat": "industry",
+   "signal": 3,
+   "date": "2026-12-29",
+   "title": "Italy's budget is final: flat tax to €100,000, VAT from €85,000",
+   "take": "The Senate passed the 2027 budget on 29 December by 107 votes to 60, without changes to the text we described last week. The income limit of the flat-rate scheme (regime forfettario) rises from €85,000 to €100,000. The VAT exemption stays at €85,000. The law still had to appear in the official gazette when these reports were written.",
+   "source": "FISCOeTASSE",
+   "url": "https://www.fiscoetasse.com/new-rassegna-stampa/4729-regime-forfettario-2027-limite-a-100000-euro-ma-non-per-liva.html",
+   "deep": "The new point is what happens to people who earned between €85,000 and €100,000 in 2026. According to FISCOeTASSE, they can stay in the flat-rate scheme in 2027 if they meet the other conditions, but they must charge VAT. You leave the income side at once above €115,000 and the VAT side at once above €100,000. The limit for income from employment is €35,000 for 2027, counted on 2026 income.\n\nThe tax withheld on invoices between businesses is also final. It starts at 1% in 2028 and reaches 3% from 2032, so nothing changes on these invoices in 2027. One rule comes sooner. From 1 January 2027, companies with overdue tax bills above €30,000 can no longer offset credits; the limit was €50,000.\n\nFor people taxed under the ordinary system, the 33% rate now runs up to €55,000, which saves at most €500 a year. We read trade reports, not the law itself.",
+   "todo": "If you invoiced more than €85,000 in 2026, call your accountant before you send the first January invoice."
+  },
+  {
+   "cat": "live",
+   "signal": 3,
+   "date": "2026-12-28",
+   "title": "A Sicilian court cancels a mayor's noise exemption for a whole summer",
+   "take": "The administrative court in Catania has annulled an ordinance by the mayor of Noto that let businesses exceed noise limits during the 2026 summer events. The court says a mayor has no power to make general noise rules; that belongs to the town council. The aim of promoting tourism did not change this. A resident had brought the case.",
+   "source": "Noto News",
+   "url": "https://www.notonews.it/musica-e-movida-estiva-il-tar-annulla-lordinanza-di-noto-il-nodo-delle-citta-turistiche/",
+   "deep": "The problem was the form as much as the volume. The ordinance covered a whole group of businesses for months, not single temporary events. It had already expired in September, but the court still decided, partly because the resident may ask for damages.\n\nA second case points the same way. As the legal site Brocardi reported on 17 December, the court for Emilia-Romagna ordered the city of Ferrara to pay €400 to each applicant over its summer festival. The permits had allowed up to 95 dB without proper reasons. The court held the organisers responsible for the limits that were broken during the shows.\n\nWe read one local report on Noto and not the ruling itself. It does not make every exemption invalid, and other regions and provinces have their own noise laws. But it shows that a signature from the town hall can fail later. As the person at the console, you want to know which document sets your limit.",
+   "todo": "Before an outdoor show, ask for the exemption for that event, with date, hours, level limit and the office that issued it."
+  },
+  {
+   "cat": "live",
+   "signal": 3,
+   "date": "2026-12-29",
+   "title": "Trento and Merano tomorrow night: limits, bans and snow on the passes",
+   "take": "Trento lets at most 5,000 people into Piazza Duomo, with music from 19:00 to 2:00. In the concert area, glass, cans and closed containers such as water flasks are banned, as are fireworks. Merano bans fireworks in the whole town, with live music and DJs from 22:00 to 2:00. Snow is forecast above about 800 to 1,200 metres in South Tyrol on Thursday.",
+   "source": "il Dolomiti",
+   "url": "https://www.ildolomiti.it/cronaca/2026/capodanno-a-trento-scatta-lordinanza-vietati-bicchieri-in-vetro-lattine-e-petardi-in-piazza-duomo-laccesso-consentito-ad-un-massimo-di-5mila-persone",
+   "deep": "Trento's ordinance runs from 18:00 on 31 December to 6:00 on 1 January, with fines from €89 to €534. In Merano, according to salto.bz, glass and pepper spray are banned in the centre from 10:00 on 31 December to 6:00 on 1 January. Only the mayor can allow an exception for fireworks, on a written request. Neither report gives a noise limit in decibels or says whether crews are exempt.\n\nThe forecast by MeteoLive keeps the Bolzano and Trento valleys free of snow. The morning is the worst time to travel, and the sky should clear in the afternoon. A stiff wind at altitude is expected from early afternoon. At midnight much of the area should be mostly clear, which often means cold air in the valleys.\n\nThis is a forecast from Tuesday, so check a fresh one. Cold and damp together are hard on connectors, batteries and condenser microphones. Let cases warm up closed before you open them indoors.",
+   "todo": "Load in before the closures start, carry proof that you are crew, and keep winter tyres or chains for the drive home."
+  },
+  {
+   "cat": "science",
+   "signal": 2,
+   "date": "2026-12-27",
+   "title": "One model separates several voices or pulls out the one you choose",
+   "take": "CoReSep is a research system for overlapping speech. It can split a recording into its speakers or extract one person from a sample of their voice. On a standard test with noise, the word error added by the process was 3.65% for separation and 3.93% for extraction. The paper is accepted for the ICLR 2027 conference.",
+   "source": "arXiv",
+   "url": "https://arxiv.org/abs/2612.43705",
+   "breakthrough": true,
+   "deep": "Most separation systems listen to acoustic clues, such as pitch and tone. They fail when two similar voices overlap. CoReSep uses a speech model that has learned how language normally continues, so it can also judge which words belong to which speaker. A second stage then restores the fine detail of the sound.\n\nThe authors report better results than specialised systems with three and four speakers, and on a test set with room reverberation. Those are conditions close to real location sound. Code and samples are published.\n\nThe limits are important for film work. The waveform is built again by the system, so you do not get the original recording with something removed. A wrong but natural-sounding word is possible, and that is worse than audible noise because nobody notices it. The authors call the sound quality competitive, not better. We read the abstract on a mirror site, and it gives no sample rate or delay.",
+   "todo": "If you try such a tool on an interview, compare every sentence with the original before it goes into the edit."
+  },
+  {
+   "cat": "live",
+   "signal": 2,
+   "date": "2026-12-28",
+   "title": "Wireless mics in Italy: what you may use and what protects you",
+   "take": "A new explainer by Graziano Melzi sums up the rules. Microphones up to 50 mW may use shared frequencies between 470 and 694 MHz, but they have no protection and must not disturb digital TV. The band from 863 to 865 MHz is free to use up to 10 mW. Audio links up to 5 W need their own right of use.",
+   "source": "Graziano Melzi",
+   "url": "https://grazianomelzi.substack.com/p/radiomicrofoni-sul-palco-lavoriamo",
+   "deep": "We compared the main points with the ministry's 2025 guidelines, and they match. The guidelines also list the fees for temporary use of professional radio microphones: €50 for up to 5 devices, €70 for 6 to 10, €140 for 11 to 15, €200 for 16 to 100 and €300 above that. Requests should preferably arrive at least 15 days before the event. We did not find out whether a newer edition exists.\n\nThe practical meaning of secondary use is simple. If a TV transmitter covers your channel, you move. If a neighbour's microphone does the same, you have to talk to each other, because neither has a stronger right.\n\nThe longer view is open. European rules keep 470 to 694 MHz for television and event audio until at least 2030. According to the article, a Commission report from July proposes no solution yet for the time after that. A world conference in 2031 will look at giving 614 to 694 MHz to mobile phones.",
+   "todo": "Before you buy a wireless system meant to last ten years, check how much of its tuning range lies below 614 MHz."
+  },
+  {
+   "cat": "industry",
+   "signal": 2,
+   "date": "2026-12-28",
+   "title": "Culture cooperatives in Italy get a new contract with 18% more pay",
+   "take": "Unions and cooperative associations have renewed the national contract for cooperatives in culture and live performance. Basic pay rises by 18% in four steps until the middle of 2028. The agreement also covers refunds for travel costs you pay in advance, on-call work and the use of AI.",
+   "source": "AgenziaCult",
+   "url": "https://www.agenziacult.it/economia/cultura-e-spettacolo-rinnovato-ccnl-delle-cooperative-aumenti-salariali-del-18/",
+   "deep": "Many technicians in Italy do not invoice each show themselves. They are employed for the day through a cooperative, which handles contributions and insurance. For them, this contract sets the lower limit of the pay.\n\nThe text was signed on 22 December and covers 2024 to 2027. It adds a 3% supplement band for on-call work and a daily supplement of €10 in engagement contracts, linked to the irregular nature of the work. Employers pay 1.5% into supplementary pensions from 1 January 2027.\n\nSeveral things are missing from the report. It gives no dates or amounts for each pay step, does not explain the guarantees on AI and does not mention sound technicians by name. If you work with your own VAT number, the contract does not apply to you, but it is a useful reference when a client says that rates have not moved.",
+   "todo": "If you work through a cooperative, ask which pay level you are in and when the first increase arrives."
+  },
+  {
+   "cat": "live",
+   "signal": 2,
+   "date": "2026-12-29",
+   "title": "Palermo's New Year show: how a risk score becomes ambulances",
+   "take": "The emergency service has published its plan for the Rai concert in Palermo. The event scores 28, a moderate to high risk, and a formula called the Maurer algorithm gives 30.5. For 17,000 people the plan sets seven ambulances, seven doctors, ten nurses and 40 volunteer rescuers.",
+   "source": "ilSicilia",
+   "url": "https://ilsicilia.it/capodanno-a-palermo-dietro-il-concertone-rai-la-maxi-macchina-dei-soccorsi-del-118/",
+   "deep": "The method is useful to know because it is the logic behind the safety plan of many public events. The Maurer algorithm turns facts such as the number of people, the type of event and known risks into points, and the points into staff and vehicles.\n\nThe rehearsal tonight gets its own plan, with 6,000 people expected, four ambulances and five doctors. That is a reminder that an open rehearsal is an event too. If the public is there, the exits and the announcements have to work as they do on the main night.\n\nFor the sound crew, there are two practical points. Rescue teams on foot need paths through the crowd, so delay towers and cable ramps must not block them. And the control room has to know who at front of house can lower the music for a safety message. The article does not describe either point.",
+   "todo": "Ask for the safety plan before you mark delay positions, and get the radio channel of the medical team."
+  },
+  {
+   "cat": "speakers",
+   "signal": 2,
+   "date": "2026-12-29",
+   "title": "Three numbers that made a stadium sound system easy to judge",
+   "take": "Wake Forest University asked for at least 103 dBA continuous, coverage within 3 dB up or down across the seats, and direct sound at least 6 dB above the reverberant sound. Computer modelling showed that 16 JBL VLA601Hi boxes would do it. An independent consultant then checked the installed system.",
+   "source": "FOH",
+   "url": "https://fohonline.com/featured/jbl-brings-a-new-game-day-sound-to-wake-forest-university/",
+   "deep": "The brand matters less than the method. Many requests for a system only say that it should be loud and clear. Here the client wrote three goals that can be modelled first and measured later. The third one is the most interesting. It describes speech clarity in a simple way: how much sound reaches you directly compared with the sound that the building sends back.\n\nThe system hides behind a fabric at the scoreboard, with 16 subwoofers and 29 Dante-enabled amplifiers. The number of subwoofers roughly doubled in the same space.\n\nThe article is close to the maker, so read it with care. It says the design exceeded the three goals in the model, but it prints no measured results. It also gives no throw distance or price. For a small venue you can use the same three questions with lower numbers.",
+   "todo": "Copy the three criteria into your next installation offer, with values that fit the room, and agree who measures them at the end."
+  },
+  {
+   "cat": "ai",
+   "signal": 2,
+   "date": "2026-12-29",
+   "title": "Free voice isolator now keeps the room around the voice",
+   "take": "Inworld's Voice Isolator 1.5 can keep the main speaker, all speakers or the vocals of a song in stereo. It can also return voice and background as two tracks. The new version leaves the natural reverb of the room in speech, which version 1 reduced. It was released on 22 December and reported this week.",
+   "source": "Voice Over Herald",
+   "url": "https://www.voiceoverherald.com/free-voice-cloner-singing-voice-lip-sync-dubs-christmas-week-voice-actors/",
+   "free": true,
+   "deep": "Keeping the reverb sounds like a small change, but it matters in a dialogue edit. A line that is completely dry stands out next to untreated lines from the same scene. The editor then has to rebuild the room. If noise goes and the room stays, the repaired line has a better chance of matching. That is our reasoning, not a tested result.\n\nThe separate background track is useful too. You can mix a little of it back to hide small faults, instead of choosing between all and nothing.\n\nThe tool is installed with Python, so it is not a plugin for your editor. The report says that code and model are under the Apache 2.0 licence, which allows commercial use. We found no independent test of version 1.5. Files are processed on your own computer, which helps with confidential material.",
+   "todo": "Process one noisy scene with both versions and cut the result against the untreated neighbour line."
+  },
+  {
+   "cat": "post",
+   "signal": 2,
+   "date": "2026-12-29",
+   "title": "Clients can review immersive mixes in Chrome, says a mixer",
+   "take": "Production Expert asked professionals for their product of the year. Nathaniel Reichman chose Google Chrome, because it has played the open immersive format IAMF since September. A client can open a YouTube link and hear an immersive mix without special software. Reichman's company makes a tool for this workflow.",
+   "source": "Production Expert",
+   "url": "https://www.production-expert.com/production-expert-1/audio-pros-products-of-2026-consoles-mics-eq-and-chrome",
+   "deep": "Approval has been a weak point of immersive work. The mixer hears twelve loudspeakers, and the client hears a file that may or may not play as intended. A normal browser removes one obstacle. IAMF is the open format behind the name Eclipsa Audio.\n\nThe question is what the client actually hears. A laptop will turn the mix into two channels, and the result depends on the headphones or speakers and on how the browser folds it down. The article does not explain this step. So use such a link to approve content and balance, not the exact position of an object.\n\nIt is one person's opinion with a declared interest, and we found no second source for the September date. In the same article, other engineers name SSL's Odyssey console with recall and the Spirit 47, a U47-style microphone that uses a transistor circuit in place of the valve.",
+   "todo": "Send yourself a test link first, and listen on the same kind of headphones that your client uses."
+  },
+  {
+   "cat": "plugins",
+   "signal": 2,
+   "date": "2026-12-28",
+   "title": "KORRELATE repairs only the frequencies that vanish in mono",
+   "take": "This plugin shows which frequencies cancel when left and right are summed, and how many decibels you lose. It then corrects only those, on the side signal, the mid signal or both. It is free until 9 January, then $39, and $59 from 25 January. It runs on Mac, Windows and Linux, but there is no AAX version.",
+   "source": "KVR Audio",
+   "url": "https://www.kvraudio.com/news/matari-audio-releases-korrelate-1-0-4-free-through-jan-9---spectral-correlation-correction-plugin-au-vst3-clap-70877",
+   "free": true,
+   "deep": "The usual answer to a mono problem is to narrow the whole mix or to make the bass mono. Both also change parts that were fine. Working by frequency is more precise. It is useful for wide synths, stereo ambiences and sound effects that will end up on a phone, a radio or a mono PA.\n\nWatch the delay. The dynamic mode adds none, but the others add between 5 and 91 ms at 48 kHz. That is no problem in a mix with delay compensation, but it rules them out on stage.\n\nThe claims are the maker's, and we found no independent test. Correcting phase by frequency can soften transients or move the image. The plugin has a button to hear only the difference, and that is the first thing to use. Also ask yourself if the cancelled sound was needed at all: a wide reverb that gets quieter in mono is often no fault.",
+   "todo": "Check your last stereo ambience in mono, and repair it only if something important disappears."
+  },
+  {
+   "cat": "industry",
+   "signal": 2,
+   "date": "2026-12-29",
+   "title": "Italian film money for 2027: €50 million more, and a regional call",
+   "take": "The final budget adds €50 million to the cinema and audiovisual fund for 2027. The trade site Capitalist reports that the ministry's proposal for the last €50 million of 2026 was due before the advisory council on 28 December; no result has been published that we could find. Emilia-Romagna opens a €1.7 million call on 19 January.",
+   "source": "Exibart",
+   "url": "https://www.exibart.com/attualita/legge-di-bilancio-2027-risorse-tagli-e-novita-per-la-cultura/",
+   "deep": "The regional call is described by Bologna2000. Production companies can receive up to €200,000 for a film or TV work, €60,000 for a documentary and up to €300,000 for large projects that promote the region. The first round closes on 2 March, and a second runs in July.\n\nThe conditions explain where the work goes. Fiction needs at least six days of shooting in the region. Documentaries and animation must spend at least 15% of their total cost there. The article does not say if sound post counts, but local spending is the kind of rule that can make a producer look for a studio nearby.\n\nFreelancers cannot apply themselves. For them, a call like this is information about who will be producing in 2027. The sources also give different totals for the national fund, so we quote only the increase.",
+   "todo": "If you know a documentary producer with a project in Emilia-Romagna, send them the dates and your post-production offer together."
+  },
+  {
+   "cat": "science",
+   "signal": 1,
+   "date": "2026-12-28",
+   "title": "Cleaning phone audio can make speech harder to recognise",
+   "take": "The REFRAIN system learns from several noise reducers, but it throws away training examples where all of them made speech recognition worse than the untouched recording. On real Mandarin phone calls it made fewer errors than the raw audio and than all its teachers. It works at 8 kHz only, and we read the abstract on a mirror site.",
+   "source": "arXiv",
+   "url": "https://arxiv.org/abs/2612.44976",
+   "todo": "Always compare a denoised line with the raw one for clarity of words, not only for noise."
+  },
+  {
+   "cat": "science",
+   "signal": 1,
+   "date": "2026-12-30",
+   "title": "A classic watermark holds up well against three AI-based ones",
+   "take": "Researchers damaged 1,000 short clips in 12 ways and compared a traditional audio watermark, STAMP, with AudioSeal, WavMark and SilentCipher. The old approach was as strong or stronger in most speech tests and the fastest to read. AudioSeal survived time-stretching better. The neural codec EnCodec was hard on all of them, and there was no formal listening test.",
+   "source": "Bioengineer.org",
+   "url": "https://bioengineer.org/classical-audio-watermarking-matches-neural-systems-in-robustness-tests/"
+  },
+  {
+   "cat": "post",
+   "signal": 1,
+   "date": "2026-12-29",
+   "title": "New sound libraries: 1960s Formula 1, dry thunder and Christmas lights",
+   "take": "A Sound Effect lists 20 new libraries. One has 52 minutes of restored 1960s Formula 1 cars, including a Lotus 24 and a Ferrari 156, for $34. Another offers 120 thunder sounds made by synthesis, without the usual ambience. A third records the magnetic hum of Christmas lights with a coil, from $7. The page gives no sample rates or microphones.",
+   "source": "A Sound Effect",
+   "url": "https://www.asoundeffect.com/20-new-sound-effects-libraries-vintage-f1-retro-arcade/",
+   "todo": "Put a coil pickup near your own Christmas lights before you take them down; it is a free electrical texture."
+  },
+  {
+   "cat": "craft",
+   "signal": 1,
+   "date": "2026-12-29",
+   "title": "Punch and roll, and the levels an audiobook needs",
+   "take": "In punch and roll, the narrator stops at a mistake, hears a few seconds of the last sentence and records over the error. The article also lists the rules of the audiobook platform ACX: −23 to −18 dB RMS, peaks no higher than −3 dB and a noise floor no higher than −60 dB RMS. Files must be 44.1 kHz MP3 at 192 kbps or more.",
+   "source": "Voice Over Herald",
+   "url": "https://www.voiceoverherald.com/punch-and-roll-audiobook-narrators-fix-mistakes/",
+   "todo": "Set a pre-roll of about five seconds and a 10 ms crossfade, and try it on your next narration."
+  },
+  {
+   "cat": "plugins",
+   "signal": 1,
+   "date": "2026-12-29",
+   "title": "PurlEbb brings the H3000 reverse shift to the Mac",
+   "take": "CatSiesta's plugin plays short reversed slices in two voices, each with its own pitch, length and feedback, like an effect in the Eventide H3000. It adds sync to tempo and ducking. It costs $24 until 20 January, then $39, as AU, VST3 and AAX. It needs a Mac with Apple silicon.",
+   "source": "KVR Audio",
+   "url": "https://www.kvraudio.com/news/catsiesta-releases-purlebb---dual-voice-reverse-pitch-shifter-for-macos-70747"
+  },
+  {
+   "cat": "plugins",
+   "signal": 1,
+   "date": "2026-12-29",
+   "title": "AX-H2: a neural Pultec-style EQ that does not need a graphics card",
+   "take": "AnalogX has modelled a Pultec equaliser with a neural network. It runs on the normal processor, and a supported graphics card adds higher quality modes. It comes as VST3, AU and AAX for Windows 11 and macOS 13 or later. The price is £34.99 until tomorrow, then £49.99.",
+   "source": "Sound On Sound",
+   "url": "https://www.soundonsound.com/news/analogx-release-ax-h2-vintage-program-eq"
+  },
+  {
+   "cat": "instruments",
+   "signal": 1,
+   "date": "2026-12-28",
+   "title": "Lamiera simulates thunder sheets, gongs and bowed metal for $9",
+   "take": "This synthesizer calculates the sound of metal plates instead of playing samples. You choose between eight objects and seven metals, and you hit, scrape or bow them. A mix control blends the air in front of the plate with a contact microphone on it. It runs as VST3, AU and standalone on Mac and Windows.",
+   "source": "rekkerd.org",
+   "url": "https://rekkerd.org/creature-from-the-black-releases-lamiera-metal-sheet-synthesizer/",
+   "todo": "Try it for horror and machine sounds, layered under a real recording of metal."
+  },
+  {
+   "cat": "instruments",
+   "signal": 1,
+   "date": "2026-12-29",
+   "title": "MAGPIE 0.7.4: free synth engines for the Akai MPC Sample",
+   "take": "This unofficial firmware starts from the SD card and leaves the installed Akai software in place. The update adds electric piano, reed and piano engines, a phase distortion engine and nine drum kits. There are now 728 presets. The project is open source.",
+   "source": "Synthtopia",
+   "url": "https://www.synthtopia.com/content/2026/12/29/thoughtgrain-magpie-update-synth-engines-effects-presets-mpc-sample/",
+   "free": true
+  },
+  {
+   "cat": "instruments",
+   "signal": 1,
+   "date": "2026-12-30",
+   "title": "An open kit lets you write your own engines for a €49 Behringer",
+   "take": "Developer Helge Sverre has published a free, unofficial toolkit for the JT-4000 Micro. It lets you load new sound engines, from drones to speech, and keep the synth's analogue filter. A web page tests them first and transfers them to the device. It is not supported by Behringer, and you use it at your own risk.",
+   "source": "Synth Anatomy",
+   "url": "https://synthanatomy.com/2026/12/behringer-jt-4000-micro-gets-an-unofficial-sdk-for-custom-synth-engines.html",
+   "free": true
+  },
+  {
+   "cat": "instruments",
+   "signal": 1,
+   "date": "2026-12-29",
+   "title": "MSW-808: an 808-style drum machine as a kit, with separate outputs",
+   "take": "Michigan Synth Works plans the kit for February 2027. It has individual outputs per drum or pair, three extra trigger outputs, and USB for MIDI and sync. Amazona gives a price of €1,149.95 for the kit and €1,532.95 assembled, without shipping. Detailed specifications are not out yet.",
+   "source": "AMAZONA.de",
+   "url": "https://www.amazona.de/michigan-synth-works-msw-808-diy-drum-machine/"
+  },
+  {
+   "cat": "hearing",
+   "signal": 1,
+   "date": "2026-12-28",
+   "title": "Free app shows live captions for a conversation in the room",
+   "take": "InnoCaption Live is made for deaf and hard-of-hearing people. It offers ten free hours of captions a month in more than 50 languages, and others can follow in a browser through a QR code. On the iPhone it can continue without internet. The report gives no figures for accuracy or delay.",
+   "source": "The Hearing Review",
+   "url": "https://hearingreview.com/hearing-products/amplification/assistive-devices/innocaption-launches-live-app-bringing-real-time-ai-captions-to-in-person-conversations",
+   "free": true,
+   "todo": "Try it at a production meeting with a colleague who hears badly, and add the show's names to the word list."
+  },
+  {
+   "cat": "live",
+   "signal": 1,
+   "date": "2026-12-30",
+   "title": "Beyond the Valley opens early after losing two days to the weather",
+   "take": "The Australian festival opened its gates at about 4:30 on Wednesday, 90 minutes before the plan. Organisers added entry lanes, traffic management and staff to scan tickets. The main stage started at midday, and refunds for the two lost days are confirmed.",
+   "source": "Rolling Stone Australia",
+   "url": "https://au.rollingstone.com/music/music-news/beyond-the-valley-opens-gates-after-first-two-days-cancelled"
+  }
+ ],
+ "radar": [
+  {
+   "date": "2026-12-31",
+   "title": "ElevenLabs Default voices and Lydtrold Windows updates end",
+   "note": "Render the last lines and save the installers today.",
+   "url": "https://www.voiceoverherald.com/elevenlabs-default-voices-expire-december-31-infinity-voices/"
+  },
+  {
+   "date": "2027-01-06",
+   "title": "CES 2027 opens in Las Vegas",
+   "note": "Expect news on MEMS speakers and immersive playback until 9 January.",
+   "url": "https://audioxpress.com/news/nakamichi-moonshot-27-15-4-8-wireless-cinema-system-unveiled-at-ces-2027"
+  },
+  {
+   "date": "2027-01-19",
+   "title": "Emilia-Romagna film call opens",
+   "note": "Applications run from 16:00 on 19 January to 16:00 on 2 March.",
+   "url": "https://www.bologna2000.com/2026/12/29/cinema-e-audiovisivo-dalla-regione-17-milioni-di-euro-per-le-produzioni-nazionali-e-internazionali-contributi-fino-a-300mila-euro/"
+  }
+ ],
+ "craft": {
+  "title": "Ask for the paper behind the yes",
+  "body": "In Noto, a town said yes to loud nights, and a court later said that the wrong person had said it. That happens on a small scale all the time. Somebody on site tells you that the limit is fine, that the street is closed or that overtime is agreed.\n\nMake it a habit to ask one friendly question: can you send me that in writing? Keep the noise permit, the running order and the agreed hours in one folder on your phone. You will rarely need it. On the night when someone stands at the console with a meter, it lets you stay calm and polite."
+ }
+}
