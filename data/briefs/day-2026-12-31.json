@@ -1,0 +1,317 @@
+{
+ "period": "day",
+ "key": "2026-12-31",
+ "label": "Thu 31 Dec 2026",
+ "range": "29 Dec – 31 Dec 2026",
+ "generated": "2026-12-31T14:12:27+01:00",
+ "auto": true,
+ "headline": "Today's sound headlines",
+ "lead": "30 new stories from 15 sound and audio news sources over the last 48 hours, including Sound On Sound, ProSoundWeb, FOH, TPi, CineD and 10 more. This edition is assembled automatically from the outlets' own feeds: titles and summaries are theirs, sorted into sections. Open a story for the full article.",
+ "items": [
+  {
+   "cat": "software",
+   "signal": 2,
+   "auto": true,
+   "date": "2026-12-31",
+   "title": "GC Audio update the Producer Channel",
+   "take": "GC Audio's new Advanced View plug-in greatly extends the remote-control functionality of their Producer Channel outboard channel strip.",
+   "source": "Sound On Sound",
+   "url": "https://www.soundonsound.com/news/gc-audio-update-producer-channel"
+  },
+  {
+   "cat": "hearing",
+   "signal": 2,
+   "auto": true,
+   "date": "2026-12-30",
+   "title": "#6: Beyond Mere Hearing: The Numerous Benefits Of Really Listening To Music",
+   "take": "\"If you put in the time listening, your mixes will improve. More importantly, your love for music will grow, and I would argue there’s no downside to that.\"",
+   "source": "ProSoundWeb",
+   "url": "https://www.prosoundweb.com/6-beyond-mere-hearing-the-numerous-benefits-of-really-listening-to-music/"
+  },
+  {
+   "cat": "instruments",
+   "signal": 2,
+   "auto": true,
+   "date": "2026-12-31",
+   "title": "The Best Electronic Albums of All Time : Top 300 list plus best 50 of 2026",
+   "take": "We covered some run downs of the best albums released in 2026 from <a href=\"https://sonicstate.com/news/2026/06/18/th...",
+   "source": "Sonicstate",
+   "url": "https://sonicstate.com/news/2026/12/31/best-electronic-albums/"
+  },
+  {
+   "cat": "gear",
+   "signal": 2,
+   "auto": true,
+   "date": "2026-12-31",
+   "title": "Peavey Nashville 400 Preamp: Legacy Preamp Series Expands",
+   "take": "The Peavey Nashville 400 is the lates model in the Legacy Preamp Series and is based on the Nashville 400/112 amp",
+   "source": "Gearnews",
+   "url": "https://www.gearnews.com/peavey-nashville-400-preamp/"
+  },
+  {
+   "cat": "live",
+   "signal": 2,
+   "auto": true,
+   "date": "2026-12-31",
+   "title": "BTS",
+   "take": "Tour: Arirang World Tour Sound Company: Clair Global",
+   "source": "FOH",
+   "url": "https://fohonline.com/articles/showtime/bts/"
+  },
+  {
+   "cat": "plugins",
+   "signal": 2,
+   "auto": true,
+   "date": "2026-12-31",
+   "title": "Soundtoys’ Crystallizer is so much more than crystal echoes: sound guide",
+   "take": "It's a pitch-shifting granular reverse echo synthesizer. Or it's the bride of classic 80s effect \"Crystal Echoes\" -- Terminator 2 to the Eventide H3000's Terminator. Or it's a Soundtoys plug-in you tuned out.",
+   "source": "CDM",
+   "url": "https://cdm.link/soundtoys-crystallizer-sound-guide/"
+  },
+  {
+   "cat": "plugins",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-30",
+   "title": "Plugin Alliance’s five-minute survey gets you $25 off Battalion, Kirchhoff-EQ, and more",
+   "take": "A $25 Plugin Alliance voucher brings the price of Unfiltered Audio’s Battalion drum machine or Three-Body Technology’s Kirchhoff-EQ down to $24.99 before tax, according to BPB readers. Thanks to Christian H for sharing the tip in our Deals & Freebies thread!",
+   "source": "Bedroom Producers Blog",
+   "url": "https://bedroomproducersblog.com/2026/12/30/plugin-alliance-five-minute-survey/"
+  },
+  {
+   "cat": "hearing",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-30",
+   "title": "UConn Researchers Patent AI-Driven Hearing Protector That Preserves Speech and Warning Sounds",
+   "take": "Researchers at the University of Connecticut have patented a machine learning-based algorithm for hearing protectors that filters hazardous workplace noise while preserving speech and critical warning signals.",
+   "source": "Hearing Review",
+   "url": "https://hearingreview.com/hearing-loss/hearing-loss-prevention/industrial-military/uconn-researchers-patent-ai-driven-hearing-protector-that-preserves-speech-and-warning-sounds"
+  },
+  {
+   "cat": "live",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-29",
+   "title": "ADJ adds UV option to Saber Spot series",
+   "take": "ADJ has expanded its Saber Spot range with the introduction of the Saber Spot UV, a compact LED pinspot designed to provide controlled ultraviolet illumination for live production, entertainment venues and permanent installations.",
+   "source": "TPi",
+   "url": "https://www.tpimagazine.com/adj-adds-uv-option-to-saber-spot-series/"
+  },
+  {
+   "cat": "post",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-31",
+   "title": "Insta360 Mirrorless Camera Planned With Its Own Quick-Release Lens Mount",
+   "take": "Insta360 is developing its first interchangeable-lens mirrorless camera, together with a matching set of lenses and a quick-release mount of its own design.",
+   "source": "CineD",
+   "url": "https://www.cined.com/insta360-mirrorless-camera-quick-release-lens-mount/"
+  },
+  {
+   "cat": "gear",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-31",
+   "title": "“Like raising my kids, and honouring my parents”: Brandi Carlile on helping Joni Mitchell return to the stage",
+   "take": "Her new album includes a tribute to her friend and influence",
+   "source": "MusicRadar",
+   "url": "https://www.musicradar.com/artists/singers-songwriters/best-of-2026-its-my-legacy-as-a-human-like-raising-my-kids-marrying-my-wife-and-honouring-my-parents-brandi-carlile-on-helping-joni-mitchell-return-to-the-stage-clone"
+  },
+  {
+   "cat": "instruments",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-31",
+   "title": "Chimera Adds Five Sound Engines And A Generative Sequencer To The PreenFM3",
+   "take": "Chimera is free alternative firmware for the preenFM3, adding five sound engines, six multitimbral Parts, a generative sequencer, effects and a browser-based editor.… Read More Chimera Adds Five Sound Engines And A Generative Sequencer To The PreenFM3",
+   "source": "Synthtopia",
+   "url": "https://www.synthtopia.com/content/2026/12/31/chimera-adds-five-sound-engines-and-a-generative-sequencer-to-the-preenfm3/"
+  },
+  {
+   "cat": "industry",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-31",
+   "title": "‘Twas a Great Year for Live and Ticketing Startups, Which Secured Over $800 Million in Funding During 2026, Preliminary DMN Pro Data Shows",
+   "take": "Earlier this week, preliminary DMN Pro data placed 2026’s core music industry funding at north of $13 billion and shed light on the prevalence of catalog raises therein.",
+   "source": "Digital Music News",
+   "url": "https://www.digitalmusicnews.com/2026/12/30/live-ticketing-music-industry-funding-2026/"
+  },
+  {
+   "cat": "software",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-30",
+   "title": "Arturia Spark 2.5: the final update for the drum machine with the modular heart",
+   "take": "Arturia has surprisingly released Spark 2.5, a final update for its drum machine plugin with native Apple Silicon support, VST3, and more. The V Collection is Arturia’s instrument bundle, which is constantly growing. It features [...]",
+   "source": "Synth Anatomy",
+   "url": "https://synthanatomy.com/2026/12/arturia-spark-2-5-the-final-update-for-the-drum-machine-with-the-modular-heart.html"
+  },
+  {
+   "cat": "industry",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-29",
+   "title": "Judge enters final judgment against Kanye West over unlicensed ‘Donda’ listening party sample, with damages totaling $438,558",
+   "take": "The total is below the $564,046 calculated by an expert for ARA at trial. That figure was based on ticket sales, Apple's payment to livestream the event, merchandise, and sales of a Yeezy x GAP jacket. Source",
+   "source": "Music Business Worldwide",
+   "url": "https://www.musicbusinessworldwide.com/judge-enters-final-judgment-against-kanye-west-over-unlicensed-donda-listening-party-sample-with-damages-totaling-438558/"
+  },
+  {
+   "cat": "speakers",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-30",
+   "title": "#7: Detailing The Process: More On Jamaican Sound System Culture With Loudspeaker Designer Fait Poms",
+   "take": "Talking with the Oakland-based sound engineer, manufacturer, and DJ/producer who's eight years into the loudspeaker-building journey about her designs, philosophy, and more.",
+   "source": "ProSoundWeb",
+   "url": "https://www.prosoundweb.com/7-detailing-the-process-more-on-jamaican-sound-system-culture-with-loudspeaker-designer-fait-poms/"
+  },
+  {
+   "cat": "instruments",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-30",
+   "title": "UJAM release Schmidt Vi",
+   "take": "Schmidt Vi faithfully recreates Schmidt Synthesizer's flagship analogue synth, and is now officially part of the UJAM line-up.",
+   "source": "Sound On Sound",
+   "url": "https://www.soundonsound.com/news/ujam-release-schmidt-vi"
+  },
+  {
+   "cat": "instruments",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-31",
+   "title": "Endtroducing: DJ Shadow & the BBC Symphony Orchestra : Live show marks 30 years of iconic sampled album",
+   "take": "DJ Shadow closed out the year by playing a special show alongside the BBC Symphony Orchestra at the Barbacan cen...",
+   "source": "Sonicstate",
+   "url": "https://sonicstate.com/news/2026/12/31/endtroducing-dj-shadow-the-bbc-symphony-orchestra/"
+  },
+  {
+   "cat": "live",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-31",
+   "title": "Bruno Mars",
+   "take": "Tour: The Romantic Tour Sound Company: Clair Global",
+   "source": "FOH",
+   "url": "https://fohonline.com/articles/showtime/bruno-mars-2/"
+  },
+  {
+   "cat": "software",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-31",
+   "title": "My Highlights of 2026: Stratocasters, community firmwares, and analog experiences",
+   "take": "My highlights of 2026: more NAM, fantastic shows, and analog experiences. What were yours?",
+   "source": "Gearnews",
+   "url": "https://www.gearnews.com/my-highlights-of-2026-guitar/"
+  },
+  {
+   "cat": "instruments",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-30",
+   "title": "Venus Theory releases forms:tines FREE Edition for Decent Sampler",
+   "take": "Developer Venus Theory has released the free edition of forms:tines for Decent Sampler. Venus Theory’s Forms series has been around long enough that we can safely make a few assumptions with each new addition.",
+   "source": "Bedroom Producers Blog",
+   "url": "https://bedroomproducersblog.com/2026/12/30/venus-theory-releases-formstines-free-edition-for-decent-sampler/",
+   "free": true
+  },
+  {
+   "cat": "software",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-29",
+   "title": "The best for last: 2026 in music",
+   "take": "We're ready to sit down and download or physically hold an album, and listen start to finish, and then a second time. It's time again to check in with David Abravanel for his year-end picks. It's the list of music we'd imagine would be on more lists of music, but somehow isn't. So you get it here.",
+   "source": "CDM",
+   "url": "https://cdm.link/the-best-for-last-2026-in-music/"
+  },
+  {
+   "cat": "live",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-29",
+   "title": "INFiLED debuted HaloCrystal and Black Kite LED series at LDI 2026",
+   "take": "“Rental houses do not buy panels, they buy inventory. Every extra line on the shelf is capital that is not working,” said Eddie Guo, CEO and Founder of INFiLED North America.",
+   "source": "TPi",
+   "url": "https://www.tpimagazine.com/infiled-debuted-halocrystal-and-black-kite-led-series-at-ldi-2026/"
+  },
+  {
+   "cat": "hearing",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-29",
+   "title": "Audiometric Screening Equipment Market Projected to Reach $3.1 Billion by 2034",
+   "take": "A new report from The Insight Partners projects the global audiometric screening equipment market will reach $3.1 billion by 2034, driven by expanding newborn programs, portable OAE and ABR technologies, and rising demand for digital workflows.",
+   "source": "Hearing Review",
+   "url": "https://hearingreview.com/hearing-products/testing-equipment/audiometric-screening-equipment-market-projected-to-reach-3-1-billion-by-2034"
+  },
+  {
+   "cat": "post",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-31",
+   "title": "LumaFold Turns the iPhone Duo Into a Foldable Two-Color Light",
+   "take": "LumaFold is a creative light app for the iPhone Duo that gives each half of the folding display its own color and brightness. You fold the phone to aim the light at a small object, then film with a second phone or camera.",
+   "source": "CineD",
+   "url": "https://www.cined.com/lumafold-iphone-duo-foldable-two-color-light-app/"
+  },
+  {
+   "cat": "gear",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-31",
+   "title": "Chaka Khan on her early encounter with the ‘80s star who would later cover one of her biggest hits",
+   "take": "\"I thought to myself, I was thinking, ‘God, she's going to be so great,’” she remembers",
+   "source": "MusicRadar",
+   "url": "https://www.musicradar.com/artists/best-of-2026-one-day-she-said-to-me-you-know-i-got-a-daughter-that-can-sing-i-said-oh-bring-her-down-she-came-down-and-she-held-her-own-she-was-brilliant-chaka-khan-on-her-early-encounter-with-the-80s-star-who-would-later-cover-one-of-her-biggest-hits-clone"
+  },
+  {
+   "cat": "industry",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-31",
+   "title": "Who’s Gonna Be Number One In ’27? Spotify Shaking Off Strong Subscriber Surges from Apple Music and YouTube, Latest DMN Pro Marketshare Data Reveals",
+   "take": "Last week, DMN Pro shed light on YouTube Music’s continued paid-user expansion as well as Apple Music’s own third-quarter subscriber growth. But will the services ever manage to dethrone and then hold a lead over Spotify in the all-important U.S. market?",
+   "source": "Digital Music News",
+   "url": "https://www.digitalmusicnews.com/2026/12/30/spotify-market-share-competition-analysis/"
+  },
+  {
+   "cat": "instruments",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-31",
+   "title": "STECKFELD Brings Modular Synthesis To TrimUI And Anbernic Handhelds",
+   "take": "STECKFELD turns compatible Knulli gaming handhelds into patchable modular synths, with 47 modules, sample slicing, performance effects, MIDI support and a scrolling 18-slot patch field.… Read More STECKFELD Brings Modular Synthesis To TrimUI And Anbernic Handhelds",
+   "source": "Synthtopia",
+   "url": "https://www.synthtopia.com/content/2026/12/30/steckfeld-brings-modular-synthesis-to-trimui-and-anbernic-handhelds/"
+  },
+  {
+   "cat": "software",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-30",
+   "title": "AudioKit Pro Super 808 Drums: a TR-808 emulation for iOS and macOS",
+   "take": "AudioKit Pro Super 808 Drums brings a fun, high-quality TR-808 emulation to your iPhone and iPad for on-the-go use, with a macOS version included as a bonus. Matthew Fecher, the developer behind the excellent AudioKit [...]",
+   "source": "Synth Anatomy",
+   "url": "https://synthanatomy.com/2026/12/audiokit-pro-super-808-drums-a-tr-808-emulation-for-ios-and-macos.html"
+  },
+  {
+   "cat": "live",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-30",
+   "title": "#8: The Quiet Signs: How To Determine When It’s Time To Upgrade Your Mixing Console",
+   "take": "At some point, the question stops being whether your console can handle the show and becomes whether it was truly designed for the way modern shows are built.",
+   "source": "ProSoundWeb",
+   "url": "https://www.prosoundweb.com/8-the-quiet-signs-how-to-determine-when-its-time-to-upgrade-your-mixing-console/"
+  }
+ ],
+ "craft": {
+  "body": "This year Atmos, MPEG-H and binaural delivery moved into ordinary DAWs. The tools will keep changing; the formats last longer. Spend a day with the actual delivery specs you are likely to meet (bed and object counts, loudness targets, binaural render modes) so that when a client asks for immersive delivery, the conversation is about creative choices rather than technical surprises.",
+  "title": "Learn the formats, not just the tools"
+ }
+}
