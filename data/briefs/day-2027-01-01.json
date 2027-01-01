@@ -1,0 +1,277 @@
+{
+ "period": "day",
+ "key": "2027-01-01",
+ "label": "Fri 1 Jan 2027",
+ "range": "30 Dec – 1 Jan 2027",
+ "generated": "2027-01-01T14:44:07+01:00",
+ "auto": true,
+ "headline": "Today's sound headlines",
+ "lead": "26 new stories from 8 sound and audio news sources over the last 48 hours, including Sound On Sound, ProSoundWeb, FOH, CineD, Gearnews and 3 more. This edition is assembled automatically from the outlets' own feeds: titles and summaries are theirs, sorted into sections. Open a story for the full article.",
+ "items": [
+  {
+   "cat": "gear",
+   "signal": 2,
+   "auto": true,
+   "date": "2027-01-01",
+   "title": "Fryette launch the ZMACS 8X8",
+   "take": "The ZMACS 8X8 doubles up on the capacity of the existing ZMACS 4X4, providing enough connectivity to hook up eight amps and eight cabinets.",
+   "source": "Sound On Sound",
+   "url": "https://www.soundonsound.com/news/fryette-launch-zmacs-8x8"
+  },
+  {
+   "cat": "live",
+   "signal": 2,
+   "auto": true,
+   "date": "2026-12-31",
+   "title": "#1: How Z Does It: A Six-Part Series Presenting A Range Of Practical Techniques",
+   "take": "A veteran audio professional and church sound tech provides step-by-step approaches developed over four decades that can help optimize live mixes.",
+   "source": "ProSoundWeb",
+   "url": "https://www.prosoundweb.com/1-how-z-does-it-a-seven-part-series-presenting-a-range-of-practical-techniques/"
+  },
+  {
+   "cat": "gear",
+   "signal": 2,
+   "auto": true,
+   "date": "2027-01-01",
+   "title": "Happy New Year 2027: Gearnews Wishes You a Music-Filled Year",
+   "take": "Ready for a happy New Year 2027? We look forward to the year ahead and ask the big question of the day: what’s your musical New Year’s resolution?",
+   "source": "Gearnews",
+   "url": "https://www.gearnews.com/happy-new-year-2027-gearnews/"
+  },
+  {
+   "cat": "live",
+   "signal": 2,
+   "auto": true,
+   "date": "2026-12-31",
+   "title": "The Weeknd",
+   "take": "Tour: After Hours til Dawn Tour Sound Companies: Clair Global / Britannia Row",
+   "source": "FOH",
+   "url": "https://fohonline.com/articles/showtime/the-weeknd-2/"
+  },
+  {
+   "cat": "instruments",
+   "signal": 2,
+   "auto": true,
+   "date": "2026-12-30",
+   "title": "Podcast: SonicTALK 923 - Itai Weissman - Digital Revival Project : Sampling ancient wind instruments",
+   "take": "This episode we talk to Itai Weissman who's Digital Revival Project has been sampling rare instruments such as the Ri...",
+   "source": "Sonicstate",
+   "url": "https://sonicstate.com/news/2026/12/30/sonictalk-923-itai-weissman-digital-revival-project/"
+  },
+  {
+   "cat": "instruments",
+   "signal": 2,
+   "auto": true,
+   "date": "2027-01-01",
+   "title": "Live Sampling And Granular Processing On The FM-1 (Sneak Preview)",
+   "take": "RaspiAudio’s second MF2 Blue Board video demonstrates live sampling with SLOOP’s granulator and details the ESP32-S3 motherboard upgrade planned for the M-VAVE FM-1.… Read More Live Sampling And Granular Processing On The FM-1 (Sneak Preview)",
+   "source": "Synthtopia",
+   "url": "https://www.synthtopia.com/content/2027/01/01/live-sampling-and-granular-processing-on-the-fm-1-sneak-preview/"
+  },
+  {
+   "cat": "post",
+   "signal": 1,
+   "auto": true,
+   "date": "2027-01-01",
+   "title": "Is the FUJIFILM X-T5 Being Discontinued? Body Only Gone at B&H, Lens Kits Discounted",
+   "take": "Is it time to say goodbye to the FUJIFILM X-T5? B&H now lists the body-only version as discontinued, in black and in silver, and CVP does not show the camera at all. FUJIFILM itself has not published a discontinuation notice that we could find.",
+   "source": "CineD",
+   "url": "https://www.cined.com/fujifilm-x-t5-discontinued-body-only-kits-discounted/"
+  },
+  {
+   "cat": "gear",
+   "signal": 1,
+   "auto": true,
+   "date": "2027-01-01",
+   "title": "\"The record company went berserk”: How Pat Benatar and Neil Giraldo had to fight to release Love Is A Battlefield",
+   "take": "Love Is a Battlefield introduced the Linn Drum into mainstream rock",
+   "source": "MusicRadar",
+   "url": "https://www.musicradar.com/artists/singles-albums/best-of-2026-they-refused-it-and-told-me-either-change-the-beat-change-the-tempo-take-the-talking-out-take-the-whistling-out-or-we-wont-release-it-how-pat-benatar-and-neil-giraldo-had-to-fight-to-release-their-1983-classic-clone"
+  },
+  {
+   "cat": "live",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-31",
+   "title": "#2: What The Studio Didn’t Teach Me: A Multi-Platinum Recording Mixer’s Transition Into Large-Venue Live Sound",
+   "take": "In a live environment, there is no trusted monitoring system waiting for you. Every venue sounds different. The PA is a variable, not a constant. The room is a variable. The sources coming off stage can be challenging.",
+   "source": "ProSoundWeb",
+   "url": "https://www.prosoundweb.com/2-what-the-studio-didnt-teach-me-a-multi-platinum-recording-mixers-transition-into-large-venue-live-sound/"
+  },
+  {
+   "cat": "gear",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-31",
+   "title": "Best Guitar Gear 2026: My Favourites From This Year",
+   "take": "Here are my personal picks for the best guitar gear of 2026. The guitars and amps that were released this year that I'd actually want to own.",
+   "source": "Gearnews",
+   "url": "https://www.gearnews.com/best-guitar-gear-2026-favourites-from-this-year/"
+  },
+  {
+   "cat": "live",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-31",
+   "title": "Harry Styles",
+   "take": "Tour: Together Together Tour Sound Company: Solotech",
+   "source": "FOH",
+   "url": "https://fohonline.com/articles/showtime/harry-styles/"
+  },
+  {
+   "cat": "instruments",
+   "signal": 1,
+   "auto": true,
+   "date": "2027-01-01",
+   "title": "How 1950s Science Fiction Imagined The Future Of Synthesizers",
+   "take": "A 2011 study by Nicholas C. Laudadio explores how 1950s science fiction imagined synthesizers as machines that could transform music, culture and the relationship between technology and human creativity.… Read More How 1950s Science Fiction Imagined The Future Of Synthesizers",
+   "source": "Synthtopia",
+   "url": "https://www.synthtopia.com/content/2027/01/01/how-1950s-science-fiction-imagined-the-future-of-synthesizers/"
+  },
+  {
+   "cat": "ai",
+   "signal": 1,
+   "auto": true,
+   "date": "2027-01-01",
+   "title": "Edit Room vs. Editroom – Can Two Free Video Editors Challenge Premiere?",
+   "take": "Two developers, two new apps, and almost the same name. Edit Room by Yoav Levavi and Editroom by Robbie Tilton are both made for Macs with Apple silicon, both cost nothing at the moment, and both let an AI assistant like Claude work directly on your timeline.",
+   "source": "CineD",
+   "url": "https://www.cined.com/edit-room-vs-editroom-free-video-editors-premiere-final-cut-pro/",
+   "free": true
+  },
+  {
+   "cat": "gear",
+   "signal": 1,
+   "auto": true,
+   "date": "2027-01-01",
+   "title": "“I thought, ‘Wouldn’t it be great to write a song with just one chord?’”: When Neil Diamond teamed up with Robbie Robertson",
+   "take": "“That song had to stay on that one chord to maintain the tension of the whole thing”",
+   "source": "MusicRadar",
+   "url": "https://www.musicradar.com/artists/best-of-2026-i-thought-wouldnt-it-be-great-to-write-a-song-with-just-one-chord-and-in-the-restriction-of-writing-with-one-chord-i-found-a-freedom-that-id-never-found-before-when-neil-diamond-broke-new-ground-with-the-bands-robbie-robertson"
+  },
+  {
+   "cat": "live",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-31",
+   "title": "#3: A Common Misnomer: Clarifying The Term “Power Amplifier” & What They Really Do",
+   "take": "Even if the term isn’t going away, understanding why it’s a misnomer matters – confusion leads to mismatched loads, misunderstood specifications, and unrealistic expectations.",
+   "source": "ProSoundWeb",
+   "url": "https://www.prosoundweb.com/3-a-common-misnomer-clarifying-the-term-power-amplifier-what-they-really-do/"
+  },
+  {
+   "cat": "live",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-31",
+   "title": "Bad Bunny",
+   "take": "Tour: Debí Tirar Más Fotos World Tour Sound Company: Clair Global",
+   "source": "FOH",
+   "url": "https://fohonline.com/articles/showtime/bad-bunny-2/"
+  },
+  {
+   "cat": "gear",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-30",
+   "title": "The Best Combo Amp for Every Budget: Orange, Marshall & More",
+   "take": "The best combo amp for 2027 is one that lets you practice at home, jam in the rehearsal room, and play gigs. Check out these 8 picks!",
+   "source": "Gearnews",
+   "url": "https://www.gearnews.com/best-combo-amp-for-every-budget-guitar-1/"
+  },
+  {
+   "cat": "instruments",
+   "signal": 1,
+   "auto": true,
+   "date": "2027-01-01",
+   "title": "Faderfox Christa Packs 82 High-Resolution Knobs Into A New MIDI Controller",
+   "take": "Faderfox Christa is a programmable MIDI controller with 82 high-resolution knobs, 13 buttons, an OLED display, USB-C and dual TRS MIDI connections for hardware and software.… Read More Faderfox Christa Packs 82 High-Resolution Knobs Into A New MIDI Controller",
+   "source": "Synthtopia",
+   "url": "https://www.synthtopia.com/content/2026/12/31/faderfox-christa-82-knob-midi-controller/"
+  },
+  {
+   "cat": "gear",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-31",
+   "title": "How the Boo Radleys wrote one of the most optimistic radio hits of the ‘90s, with fresh insight from its singer",
+   "take": "Wake Up Boo! defined the halcyon summer of 1995 - but its hit-potential wasn’t immediately obvious",
+   "source": "MusicRadar",
+   "url": "https://www.musicradar.com/artists/best-of-2026-it-was-too-successful-really-we-werent-cut-out-for-it-we-were-fish-out-of-water-how-the-boo-radleys-wrote-one-of-the-most-optimistic-radio-hits-of-the-90s-with-fresh-insight-from-its-singer-clone"
+  },
+  {
+   "cat": "post",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-31",
+   "title": "Camera Lab Tests 2026: The Best, the Worst and a 16-Stop Surprise – Focus Check ep149",
+   "take": "Every year, Nino asks Gunther to lab test a new device with a small sensor and a fixed lens, and every year Gunther says no. But this year, he finally said yes, and the DJI Osmo Pocket 4P showed 16 stops above the noise floor. We had never seen that before, not even from the ARRI ALEXA 35.",
+   "source": "CineD",
+   "url": "https://www.cined.com/camera-lab-tests-2026-the-best-the-worst-and-a-16-stop-surprise-focus-check-ep149/"
+  },
+  {
+   "cat": "live",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-31",
+   "title": "#4: Strategy Over Horsepower: Considerations For Running A Regional Sound Company In An Unpredictable Market",
+   "take": "The shops that seem best positioned right now aren’t necessarily the biggest, they’re the ones that can scale up cleanly during peak, scale down without breaking during slow periods, and keep a consistent level of quality throughout.",
+   "source": "ProSoundWeb",
+   "url": "https://www.prosoundweb.com/4-strategy-over-horsepower-considerations-for-running-a-regional-sound-company-in-an-unpredictable-market/"
+  },
+  {
+   "cat": "live",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-31",
+   "title": "Chris Brown & Usher",
+   "take": "Tour: The R&B Tour (Raymond & Brown Tour) Sound Company: Clair Global",
+   "source": "FOH",
+   "url": "https://fohonline.com/articles/showtime/chris-brown-usher/"
+  },
+  {
+   "cat": "industry",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-30",
+   "title": "My Highlights of 2026: My Equipment, Music, and Media Picks of the Year",
+   "take": "A look back through some of my key gear releases, acquisitions, and my favourite music picks of the year. Here are my highlights of 2026!",
+   "source": "Gearnews",
+   "url": "https://www.gearnews.com/my-highlights-stefan/"
+  },
+  {
+   "cat": "instruments",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-31",
+   "title": "Can A $60 Synth Match The Sound Of A Classic Access Virus Indigo?",
+   "take": "That's the question raised by this video, which compares the M-VAVE FM-1, running InfeKt-FM1 custom firmware, with an Access Virus Indigo.… Read More Can A $60 Synth Match The Sound Of A Classic Access Virus Indigo?",
+   "source": "Synthtopia",
+   "url": "https://www.synthtopia.com/content/2026/12/31/can-a-60-synth-match-the-sound-of-a-classic-access-virus-indigo/"
+  },
+  {
+   "cat": "gear",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-31",
+   "title": "“As an English boy you’re encouraged not to show your emotion”: How the young Robert Smith created a Cure’s classic",
+   "take": "The band’s first song to pass one billion streams on Spotify",
+   "source": "MusicRadar",
+   "url": "https://www.musicradar.com/artists/best-of-2026-when-i-was-growing-up-there-was-peer-pressure-on-you-to-conform-to-be-a-certain-way-and-as-an-english-boy-at-the-time-youre-encouraged-not-to-show-your-emotion-how-the-young-robert-smith-created-one-of-the-cures-definitive-songs-clone"
+  },
+  {
+   "cat": "post",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-30",
+   "title": "Shooting Documentaries Alone – Lukas Wunschik on Sound, Risk, and Crew Size",
+   "take": "Shrinking budgets and more powerful technology are changing documentary work. Cinematographer Lukas Wunschik regularly travels the world with a minimal crew, without an assistant or a sound recordist.",
+   "source": "CineD",
+   "url": "https://www.cined.com/shooting-documentaries-alone-lukas-wunschik-on-sound-risk-and-crew-size/"
+  }
+ ],
+ "craft": {
+  "body": "New interfaces lead with 32-bit specs, but in most rooms the noise floor lives somewhere else: ground loops, a shared mains strip, an unbalanced cable run, a laptop charger. Before upgrading, record ten seconds of silence through your current chain with gain where you actually use it, then look at a spectrum. Hum at 50 Hz and its harmonics means a grounding problem, and no converter will fix it.",
+  "title": "Find the noise before you buy the converter"
+ }
+}
