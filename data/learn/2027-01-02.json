@@ -1,0 +1,166 @@
+{
+ "key": "2027-01-02",
+ "label": "Sat 2 Jan 2027",
+ "generated": "2027-01-02T13:19:51+01:00",
+ "auto": true,
+ "lesson": {
+  "title": "Linear-phase vs minimum-phase EQ",
+  "topic": "Phase, polarity and time",
+  "level": "deeper",
+  "summary": "A minimum-phase EQ, like any analogue EQ, shifts phase wherever it changes gain, but adds no latency and puts all of its ringing after the input. A linear-phase EQ delays every frequency by the same amount, so it adds no phase distortion, at the cost of latency and ringing that starts before the sound it is filtering (pre-ringing).",
+  "body": "Every analogue EQ and most digital ones are minimum-phase. In a minimum-phase filter, the phase response is fixed by the magnitude response: wherever the gain changes, the phase shifts, and where the response is flat, it does not. Different frequencies come out with slightly different delays. The output never comes before the input, so the only ringing is after the event. The filter adds no latency beyond the system's normal buffer, which is why it is the right choice for tracking, live mixing and monitoring.\n\nA linear-phase EQ is built as a finite impulse response (FIR) filter with a symmetric impulse response. Every frequency is delayed by the same time, so the waveform shape is kept and only the tone changes. A symmetric FIR of N taps delays everything by (N − 1)/2 samples. That delay is the plugin's latency. A filter reporting 3072 samples of latency at 48 kHz is 64 ms late. The DAW's delay compensation hides this on playback, but it makes the plugin useless for live monitoring.\n\nThe symmetric impulse response also means that any ringing appears equally before and after the main peak. This is pre-ringing. It grows with the narrowness, depth and steepness of the EQ move and with lower frequencies, because those filters need longer impulse responses. A steep linear-phase high-pass or a narrow low-frequency cut on a kick or snare can produce an audible swell or 'suck' before each hit. Ears are much less forgiving of energy before a transient than after it, because post-ringing is masked by the transient itself.\n\nChoose by the job. Use linear-phase when you EQ one of several correlated signals and must not change their phase relationship. Examples are a snare top mic against its bottom mic, the mid or side of an M/S signal, a band in a multiband split, or parallel paths that will be summed again. In mastering it is also used for gentle broad moves. Use minimum-phase for steep or narrow corrective moves on transient material, for anything live, and whenever latency matters. On dialogue, a minimum-phase high-pass is usually the cleaner choice, because pre-ringing on plosives and footsteps is easy to hear.",
+  "keyPoints": [
+   "Minimum-phase: phase shift only where the gain changes, no latency, ringing only after the event.",
+   "Linear-phase: equal delay at all frequencies, so no phase distortion.",
+   "Symmetric FIR latency = (N − 1)/2 samples; 3072 samples at 48 kHz is 64 ms.",
+   "Pre-ringing grows with steep, narrow and low-frequency moves.",
+   "Use linear-phase on correlated or parallel signals; minimum-phase for live work and transients."
+  ],
+  "sayIt": "This EQ keeps the timing of every frequency identical, but it needs a little time to work, so we use it in the mix rather than while you are recording.",
+  "inPractice": "Put a steep 80 Hz high-pass on a dry snare, first in minimum-phase mode and then in linear-phase mode, and compare. Zoom in on the waveform and you will see energy appear before each hit in linear-phase mode; listen for the soft swell that comes with it.",
+  "mistake": "Many people assume linear-phase EQ is always higher quality. It only removes phase shift; it adds latency and pre-ringing, and on transient material a minimum-phase EQ often sounds cleaner.",
+  "terms": [
+   {
+    "term": "Minimum-phase filter",
+    "def": "A filter whose phase shift is fixed by its magnitude response and whose output never comes before its input. All analogue EQs are minimum-phase."
+   },
+   {
+    "term": "Linear-phase filter",
+    "def": "A filter that delays all frequencies by the same time, so the waveform shape is kept. In audio it is built as a symmetric FIR filter."
+   },
+   {
+    "term": "Pre-ringing",
+    "def": "Filter ringing that appears before a transient. It comes from the symmetric impulse response of a linear-phase filter."
+   },
+   {
+    "term": "Group delay",
+    "def": "The time delay a filter gives to each frequency. It is constant for a linear-phase filter and varies with frequency for a minimum-phase one."
+   },
+   {
+    "term": "Delay compensation",
+    "def": "The DAW feature that delays other tracks by a plugin's reported latency so everything stays in time."
+   }
+  ]
+ },
+ "quiz": {
+  "questions": [
+   {
+    "level": "advanced",
+    "topic": "Delay & time",
+    "q": "A linear-phase EQ on a kick channel reports 2048 samples of latency in a 48 kHz session, but delay compensation is switched off. The kick is also in the overheads. What happens?",
+    "options": [
+     "The kick channel is about 2 ms late, which causes mild comb filtering in the low mids",
+     "The kick channel is about 4.3 ms late, which only shifts the stereo image",
+     "The kick channel is about 42.7 ms late, which is heard as a flam or slap against the overheads",
+     "Nothing, because linear-phase EQ adds no phase shift"
+    ],
+    "answer": 2,
+    "explain": "2048 / 48 000 = 0.0427 s, about 42.7 ms. That is long enough to hear as a separate hit, not just a tonal comb. 'Linear-phase' means equal delay at all frequencies, not zero delay."
+   },
+   {
+    "level": "advanced",
+    "topic": "EQ & filters",
+    "q": "A narrow linear-phase cut at 60 Hz has an impulse response that keeps ringing for about 30 ms after its main peak. When does the ringing start?",
+    "options": [
+     "Exactly at the main peak, as with any filter",
+     "About 15 ms before the main peak",
+     "About 30 ms before the main peak, because the impulse response is symmetric",
+     "About 60 ms before the main peak"
+    ],
+    "answer": 2,
+    "explain": "A linear-phase FIR has a symmetric impulse response, so whatever rings after the peak also rings before it, by the same time. That pre-ringing is what you hear as a swell before transients."
+   },
+   {
+    "level": "advanced",
+    "topic": "Live sound",
+    "q": "A panel goes from 2 to 8 open microphones, all at the same gain. By how much does potential acoustic gain fall?",
+    "options": [
+     "12 dB",
+     "9 dB",
+     "6 dB",
+     "3 dB"
+    ],
+    "answer": 2,
+    "explain": "The NOM penalty is 10·log(NOM), so the change is 10·log(8/2) = 10·log(4) ≈ 6 dB. Two doublings at 3 dB each: an automixer that keeps only the active mics open wins this back."
+   },
+   {
+    "level": "intermediate",
+    "topic": "EQ & filters",
+    "q": "You want to EQ a snare top mic without changing how it sums with the snare bottom mic. Which EQ type keeps the phase relationship between the two unchanged?",
+    "options": [
+     "Linear-phase EQ, with delay compensation on",
+     "Minimum-phase EQ with a high Q",
+     "Minimum-phase EQ with a low Q",
+     "Any EQ, as long as you flip the polarity of the bottom mic"
+    ],
+    "answer": 0,
+    "explain": "Linear-phase EQ delays all frequencies equally, and delay compensation removes that delay, so only the level changes. Any minimum-phase move changes phase around the band and alters how the two mics sum."
+   },
+   {
+    "level": "intermediate",
+    "topic": "Psychoacoustics",
+    "q": "The same sound comes from two speakers at equal level, with the right one delayed by 10 ms. Where does a listener on the centre line hear it?",
+    "options": [
+     "Mostly at the left speaker",
+     "Mostly at the right speaker",
+     "Exactly in the middle",
+     "As two separate echoes"
+    ],
+    "answer": 0,
+    "explain": "This is the precedence (Haas) effect: for delays of a few milliseconds up to roughly 30–40 ms, the ear localises to the first arrival and fuses the two. Longer delays start to be heard as a distinct echo."
+   },
+   {
+    "level": "intermediate",
+    "topic": "Balanced lines",
+    "q": "What actually makes a balanced connection reject interference?",
+    "options": [
+     "The cold wire carries an inverted copy of the signal",
+     "Both conductors have equal impedance to ground, so noise induces equally on both and the differential input cancels it",
+     "The shield carries the audio, protecting it",
+     "Balanced lines run at a higher voltage, so noise is relatively smaller"
+    ],
+    "answer": 1,
+    "explain": "Common-mode rejection depends on equal impedances from each conductor to ground. Noise picked up equally on both wires is cancelled by the differential input. Many balanced outputs do send an inverted signal on pin 3, but it's the impedance balance, not that mirror signal, that rejects the noise."
+   },
+   {
+    "level": "basic",
+    "topic": "EQ & filters",
+    "q": "Which EQ type is the better choice on a live vocal channel, where latency must be as low as possible?",
+    "options": [
+     "Linear-phase EQ",
+     "Long FIR EQ",
+     "Minimum-phase EQ",
+     "Any mastering EQ in high-quality mode"
+    ],
+    "answer": 2,
+    "explain": "Minimum-phase EQ adds no latency beyond the system buffer. Linear-phase EQ adds tens of milliseconds, which a performer hears as a slap in their monitors."
+   },
+   {
+    "level": "basic",
+    "topic": "Digital audio",
+    "q": "When should dither be applied in a typical music or post workflow?",
+    "options": [
+     "On every track as it is recorded",
+     "After every plugin",
+     "Once, at the final reduction to a lower fixed bit depth",
+     "Never, if the session is 24-bit"
+    ],
+    "answer": 2,
+    "explain": "Dither belongs at the last step where word length is reduced, such as the 16-bit master. Applying it repeatedly stacks noise, and changing gain after dithering undoes its benefit."
+   },
+   {
+    "level": "basic",
+    "topic": "Professional practice",
+    "q": "Which item belongs in a session handover note?",
+    "options": [
+     "The client's personal phone contacts",
+     "Your hourly rate",
+     "A list of unused takes deleted from the session",
+     "Sample rate, frame rate and start timecode"
+    ],
+    "answer": 3,
+    "explain": "The recipient needs the technical settings to open, sync and continue the session correctly."
+   }
+  ]
+ }
+}

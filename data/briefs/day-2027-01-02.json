@@ -1,0 +1,229 @@
+{
+ "period": "day",
+ "key": "2027-01-02",
+ "label": "Sat 2 Jan 2027",
+ "range": "31 Dec – 2 Jan 2027",
+ "generated": "2027-01-02T13:19:51+01:00",
+ "auto": true,
+ "headline": "Today's sound headlines",
+ "lead": "21 new stories from 10 sound and audio news sources over the last 48 hours, including Sound On Sound, Production Expert, ProSoundWeb, FOH, Gearnews and 5 more. This edition is assembled automatically from the outlets' own feeds: titles and summaries are theirs, sorted into sections. Open a story for the full article.",
+ "items": [
+  {
+   "cat": "software",
+   "signal": 2,
+   "auto": true,
+   "date": "2027-01-02",
+   "title": "SeekCut 2 - An Updated Free macOS Video Edit Logging Tool",
+   "take": "Designed for sound editors and re-recording mixers, SeekCut automatically detects video edits and exports precise MIDI marker files for import directly into Pro Tools. No guesswork, no banging on the + and – keys trying to find every cut.",
+   "source": "Production Expert",
+   "url": "https://www.production-expert.com/production-expert-1/seekcut-2-an-updated-free-macos-video-edit-logging-tool",
+   "free": true
+  },
+  {
+   "cat": "gear",
+   "signal": 2,
+   "auto": true,
+   "date": "2027-01-02",
+   "title": "VSL release Vienna Lyrics Choir Tenors",
+   "take": "Rather than being limited to preset vowels and syllables, Vienna Lyrics Choir Tenors allows users to simply write their parts in as text in English, German or Latin.",
+   "source": "Sound On Sound",
+   "url": "https://www.soundonsound.com/news/vsl-release-vienna-lyrics-choir-tenors"
+  },
+  {
+   "cat": "live",
+   "signal": 2,
+   "auto": true,
+   "date": "2026-12-31",
+   "title": "#5: The One Thing I Knew: The Trials, Tribulations & Lessons Of “Learning The Trade” Back In The Day",
+   "take": "When I come back to asking, “How did I learn to do this?” I still marvel at how I was able to piece together enough information to actually do the job. Here's how it went...",
+   "source": "ProSoundWeb",
+   "url": "https://www.prosoundweb.com/5-the-one-thing-i-knew-the-trials-tribulations-lessons-of-learning-the-trade-back-in-the-day/"
+  },
+  {
+   "cat": "speakers",
+   "signal": 2,
+   "auto": true,
+   "date": "2027-01-02",
+   "title": "The Best-Selling Studio Headphones of 2026",
+   "take": "We look at the best-selling studio headphones this year, including options that are trusted by thousands of musicians for recording and music production.",
+   "source": "Gearnews",
+   "url": "https://www.gearnews.com/best-selling-studio-headphones/"
+  },
+  {
+   "cat": "industry",
+   "signal": 2,
+   "auto": true,
+   "date": "2027-01-02",
+   "title": "NAMM-tastic! (Good Signs, Good Times)",
+   "take": "George Petersen notes that the 2027 NAMM show is shaping up to be one of the best ever.",
+   "source": "FOH",
+   "url": "https://fohonline.com/articles/editors-note/namm-tastic-good-signs-good-times/"
+  },
+  {
+   "cat": "software",
+   "signal": 2,
+   "auto": true,
+   "date": "2027-01-02",
+   "title": "Sound code skill-up: a sprawling new free Csound website",
+   "take": "No tool is interwoven with the history of computer music and DSP like Csound and its predecessor MUSIC by Max Mathews. Dr. B's Csound Instrument Library brings together a mind-boggling number of tutorials, compositions, and sound examples.",
+   "source": "CDM",
+   "url": "https://cdm.link/new-free-csound-website/",
+   "free": true
+  },
+  {
+   "cat": "gear",
+   "signal": 1,
+   "auto": true,
+   "date": "2027-01-02",
+   "title": "We talk to Embrace about the extraordinary song that put them on the indie map",
+   "take": "Embrace announced their arrival with one of the most memorable songs of the post-Britpop age, we catch up with its creator to discuss its legacy",
+   "source": "MusicRadar",
+   "url": "https://www.musicradar.com/artists/best-of-2026-for-about-six-months-we-were-the-coolest-band-on-the-planet-we-talk-to-embrace-about-the-extraordinary-song-that-put-them-on-the-indie-map-clone"
+  },
+  {
+   "cat": "instruments",
+   "signal": 1,
+   "auto": true,
+   "date": "2027-01-02",
+   "title": "midiphy LoopA v3 Combines MIDI, MPE And Polyphonic CV Sequencing",
+   "take": "midiphy’s LoopA v3 is a 38HP Eurorack sequencer for MIDI, MPE and polyphonic CV, featuring 64 tracks, a 15-minute ghost recorder, expression editing and extensive connectivity.… Read More midiphy LoopA v3 Combines MIDI, MPE And Polyphonic CV Sequencing",
+   "source": "Synthtopia",
+   "url": "https://www.synthtopia.com/content/2027/01/01/midiphy-loopa-v3-combines-midi-mpe-and-polyphonic-cv-sequencing/"
+  },
+  {
+   "cat": "plugins",
+   "signal": 1,
+   "auto": true,
+   "date": "2027-01-01",
+   "title": "Happy New Year 2027: a recap, I didn’t build a plugin and a look into the future",
+   "take": "I wish you a happy New Year 2027: a recap, I didn’t build a plugin, and a look into the future of Synth Anatomy. 2026 is now history; the first day of 2027 has dawned. [...]",
+   "source": "Synth Anatomy",
+   "url": "https://synthanatomy.com/2027/01/happy-new-year-2027-a-recap-i-didnt-build-a-plugin-and-a-look-into-the-future.html"
+  },
+  {
+   "cat": "industry",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-31",
+   "title": "Rapper Lil Tony Arrested on Felony Murder and Aggravated Assault Charges 18 Months Following Fatal Atlanta Shooting",
+   "take": "Rapper Lil Tony (real name Tekai Key) has been arrested on a felony murder charge in connection with a 2025 shooting in his native Atlanta. The Atlanta PD’s Fugitive Unit, the FBI Violent Crime Task Force, and other agencies apprehended the “Thou Shalt Not Murder” artist on December 29th.",
+   "source": "Digital Music News",
+   "url": "https://www.digitalmusicnews.com/2026/12/31/lil-tony-arrest-felony-murder/"
+  },
+  {
+   "cat": "industry",
+   "signal": 1,
+   "auto": true,
+   "date": "2027-01-02",
+   "title": "Must-See Products at NAMM 2027",
+   "take": "Everybody’s favorite convention returns to Anaheim this month, and we preview some of the hottest new live sound products to check out at the show.",
+   "source": "FOH",
+   "url": "https://fohonline.com/articles/show-preview/must-see-products-at-namm-2027/"
+  },
+  {
+   "cat": "gear",
+   "signal": 1,
+   "auto": true,
+   "date": "2027-01-01",
+   "title": "How to Learn Guitar More Effectively in 2027",
+   "take": "Understanding how to learn guitar more effectively is vital for making progress. Here's how to push past the beginner barrier.",
+   "source": "Gearnews",
+   "url": "https://www.gearnews.com/how-to-learn-guitar-more-effectively-in-2027/"
+  },
+  {
+   "cat": "gear",
+   "signal": 1,
+   "auto": true,
+   "date": "2027-01-02",
+   "title": "Olivia Rodrigo on how being a \"novice\" guitarist led to a happy accident while writing The Cure",
+   "take": "She and her collaborator Dan Nigro have been digging into the song's creation",
+   "source": "MusicRadar",
+   "url": "https://www.musicradar.com/artists/best-of-2026-im-not-great-at-guitar-i-was-trying-to-play-a-chord-and-i-played-it-wrong-i-messed-up-where-my-fingers-were-but-it-actually-just-sounded-cool-olivia-rodrigo-on-how-being-a-novice-guitarist-led-to-a-happy-accident-when-she-was-writing-the-cure"
+  },
+  {
+   "cat": "instruments",
+   "signal": 1,
+   "auto": true,
+   "date": "2027-01-02",
+   "title": "MiniXpander Puts Five Classic Synths In A USB-C Stick",
+   "take": "The MiniXpander packs five virtual instruments based on classic synthesizers and a drum machine into a multitimbral USB-C module, with multichannel MIDI and stereo audio output.… Read More MiniXpander Puts Five Classic Synths In A USB-C Stick",
+   "source": "Synthtopia",
+   "url": "https://www.synthtopia.com/content/2027/01/01/minixpander-five-synths-usb-c-stick/"
+  },
+  {
+   "cat": "industry",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-31",
+   "title": "Exclusive: AXS Wins Decisive Judgment Over SecureMyPass; Defendant Ordered to Pay $1.3 Million, Slapped With Sweeping Permanent Injunction",
+   "take": "Back in January, AEG’s AXS sued SecureMyPass (SMP) for allegedly enabling brokers to sell counterfeit event tickets to unsuspecting consumers. Now, the defendant has been slapped with a permanent injunction and ordered to pay nearly $1.3 million.",
+   "source": "Digital Music News",
+   "url": "https://www.digitalmusicnews.com/2026/12/31/axs-securemypass-trademark-lawsuit/"
+  },
+  {
+   "cat": "instruments",
+   "signal": 1,
+   "auto": true,
+   "date": "2026-12-31",
+   "title": "Best hardware experimental Synthesizer releases 2026",
+   "take": "Discover the best experimental hardware Synthesizer releases of 2026, including drone machines, fascinating noise boxes, and more. It is December 31st, and I am wrapping up 2026 just as I have in previous years—with my [...]",
+   "source": "Synth Anatomy",
+   "url": "https://synthanatomy.com/2026/12/best-hardware-experimental-synthesizer-releases-2026.html"
+  },
+  {
+   "cat": "live",
+   "signal": 1,
+   "auto": true,
+   "date": "2027-01-02",
+   "title": "5 Seconds of Summer",
+   "take": "We take an inside look at this Aussie band’s phenomenally successful \"Everyone’s a Star\" world tour.",
+   "source": "FOH",
+   "url": "https://fohonline.com/articles/tour-focus/5-seconds-of-summer/"
+  },
+  {
+   "cat": "instruments",
+   "signal": 1,
+   "auto": true,
+   "date": "2027-01-02",
+   "title": "Fig Sequencer Is An Eight-Track MIDI Performance Sequencer For iOS",
+   "take": "Fig Sequencer is an eight-track MIDI performance sequencer for iPhone and iPad, with AUv3 support, polymetric patterns, 110 scales, Launchpad integration and tools for arranging complete performances.… Read More Fig Sequencer Is An Eight-Track MIDI Performance Sequencer For iOS",
+   "source": "Synthtopia",
+   "url": "https://www.synthtopia.com/content/2027/01/01/fig-sequencer-is-an-eight-track-midi-performance-sequencer-for-ios/"
+  },
+  {
+   "cat": "gear",
+   "signal": 1,
+   "auto": true,
+   "date": "2027-01-01",
+   "title": "Singer-songwriter Eloise talks voice notes, vocal harmonies and learning guitar by watching YouTube",
+   "take": "“I don't write any lyrics down, because I've always had this rule, which is if it's a good song and you have got your feelings right, you will remember it the next day”",
+   "source": "MusicRadar",
+   "url": "https://www.musicradar.com/artists/best-of-2026-i-dont-know-any-of-the-chord-names-i-would-describe-my-guitar-playing-style-as-nothing-technical-its-technically-bad-actually-but-it-feels-correct-singer-songwriter-eloise-talks-voice-notes-vocal-harmonies-and-learning-guitar-by-watching-youtube-clone"
+  },
+  {
+   "cat": "live",
+   "signal": 1,
+   "auto": true,
+   "date": "2027-01-02",
+   "title": "Doja Cat’s ‘Tour Ma Vie’ World Tour",
+   "take": "Photojournalist Steve Jennings checks out this hot tour that’s been packing venues worldwide.",
+   "source": "FOH",
+   "url": "https://fohonline.com/articles/production-profile/doja-cats-tour-ma-vie-world-tour/"
+  },
+  {
+   "cat": "instruments",
+   "signal": 1,
+   "auto": true,
+   "date": "2027-01-02",
+   "title": "NoriSynth Offers 124 Free Synthesizers And Audio Tools In Your Web Browser",
+   "take": "NoriSynth is a free browser-based music studio with 124 synthesizers, drum machines, sequencers and audio tools, generating sound locally with the Web Audio API.… Read More NoriSynth Offers 124 Free Synthesizers And Audio Tools In Your Web Browser",
+   "source": "Synthtopia",
+   "url": "https://www.synthtopia.com/content/2027/01/01/norisynth-offers-124-free-synthesizers-and-audio-tools-in-your-web-browser/",
+   "free": true
+  }
+ ],
+ "craft": {
+  "body": "Two stories this week come back to one question: who owns and who has cleared the audio you touch. That covers a Suno cue a director drops into the cut, a stem you separate from a master, and a board recording you make at a gig.\n\nAdd two short lines to your standard quote: the client confirms all supplied material is cleared, and the quote states who owns any recordings you make on the job. It takes five minutes once and protects you on every job after.",
+  "title": "Put the rights question in writing"
+ }
+}
